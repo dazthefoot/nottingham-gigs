@@ -1,0 +1,668 @@
+{
+ "generated": "2026-11-30T22:30:00Z",
+ "weekOf": "2026-11-30",
+ "summary": "Kneecap bring their arena tour to Motorpoint, Hospital Records turn 30 with a two-room DnB takeover, and Spiritualized play an acoustic set at the Albert Hall.",
+ "gigs": [
+  {
+   "id": "g01",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "artist": "Razorlight",
+   "support": "The Molotovs",
+   "title": "'America' 20th anniversary tour",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.ticketmaster.co.uk/discover/nottingham?categoryId=KZFzniwnSyZfZ7v7nJ",
+   "source": "Ticketmaster",
+   "note": "Low availability"
+  },
+  {
+   "id": "g02",
+   "date": "2026-12-01",
+   "time": "18:00",
+   "artist": "Julia Jacklin",
+   "venue": "Rough Trade",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43273832-julia-jacklin-at-rough-trade-nottingham",
+   "source": "Songkick",
+   "soldOut": true
+  },
+  {
+   "id": "g03",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "artist": "Cory Wong",
+   "venue": "Rock City",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic",
+   "note": "Vulfpeck's funk guitar wizard"
+  },
+  {
+   "id": "g04",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "artist": "Daydreamers",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.seetickets.com/town/nottingham/list/11",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g05",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "artist": "Level 42",
+   "support": "Uncle Frank",
+   "venue": "Royal Concert Hall",
+   "genre": "jazz",
+   "url": "https://www.ticketmaster.co.uk/discover/nottingham?categoryId=KZFzniwnSyZfZ7v7nJ",
+   "source": "Ticketmaster",
+   "note": "Limited availability"
+  },
+  {
+   "id": "g06",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "artist": "Fat Dog",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic"
+  },
+  {
+   "id": "g07",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "artist": "Wings of Desire",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43221257-wings-of-desire-at-bodega",
+   "source": "Songkick"
+  },
+  {
+   "id": "g08",
+   "date": "2026-12-03",
+   "time": "",
+   "artist": "Honey Dips",
+   "title": "Bedazzle Workshop + Party",
+   "venue": "Movers",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2561366",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g09",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "artist": "Déjà Vega",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/deja-vega/7493567",
+   "source": "Ents24",
+   "note": "Psychedelic rock trio"
+  },
+  {
+   "id": "g10",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "artist": "Gaz Brookfield & The Company of Thieves",
+   "venue": "Rescue Rooms",
+   "genre": "folk",
+   "url": "https://www.seetickets.com/town/nottingham/list/11",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g11",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "artist": "Hospital30 x Critical Sound",
+   "support": "Fred V, Hoax, Jayfor, Lolly, Simula",
+   "title": "Square One: two-room takeover",
+   "venue": "Stealth & Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/e/42649167",
+   "source": "Skiddle",
+   "note": "Hospital Records' 30th birthday, 10pm to 4am"
+  },
+  {
+   "id": "g12",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Wilkinson & MORE",
+   "title": "Groovebox x Submerged",
+   "venue": "The Nest",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2527796",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g13",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Duty Free #6",
+   "venue": "The Model",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2553227",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g14",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "disko kix",
+   "title": "Disco, funk, house, soul & leftfield",
+   "venue": "Movers",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2536640",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g15",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Chico Rose",
+   "title": "Concord presents",
+   "venue": "Calluna",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2594124",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g16",
+   "date": "2026-12-05",
+   "time": "",
+   "artist": "Ordinary People",
+   "title": "Deep house & jazz",
+   "venue": "Movers",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2516685",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g17",
+   "date": "2026-12-05",
+   "time": "",
+   "artist": "Kitty Hall",
+   "title": "Groovebox",
+   "venue": "The Nest",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2555489",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "g18",
+   "date": "2026-12-05",
+   "time": "",
+   "artist": "Beans On Toast",
+   "title": "In Your Neck Of The Woods tour",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.stereoboard.com/beans-on-toast-tickets/nottingham/2026-12-05",
+   "source": "Stereoboard"
+  },
+  {
+   "id": "g19",
+   "date": "2026-12-05",
+   "time": "",
+   "artist": "Good Health Good Wealth",
+   "venue": "Rescue Rooms",
+   "genre": "pop",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic"
+  },
+  {
+   "id": "g20",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "artist": "Paint By Numbers",
+   "title": "All-day show",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.planomato.com/en/nottingham/p/paint-by-numbers-nottingham",
+   "source": "Planomato",
+   "note": "Doors 2pm, 16+"
+  },
+  {
+   "id": "g21",
+   "date": "2026-12-06",
+   "time": "",
+   "artist": "When Rivers Meet",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic",
+   "note": "Blues rock duo"
+  },
+  {
+   "id": "g22",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "artist": "Spiritualized",
+   "title": "Acoustic Mainlines",
+   "venue": "Albert Hall",
+   "genre": "indie",
+   "url": "https://www.alberthallnottingham.co.uk/WhatsOn",
+   "source": "Albert Hall",
+   "soldOut": true,
+   "note": "One of only four rare acoustic shows"
+  },
+  {
+   "id": "g23",
+   "date": "2026-12-08",
+   "time": "",
+   "artist": "Andrew Cushin",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic"
+  },
+  {
+   "id": "g24",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "artist": "mustbejohn",
+   "venue": "The Bodega",
+   "genre": "pop",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/mustbejohn/7499382",
+   "source": "Ents24"
+  },
+  {
+   "id": "g25",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "artist": "Keyside",
+   "support": "Strata",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.gigsandtours.com/town/nottingham/list/2/20",
+   "source": "Gigs and Tours"
+  },
+  {
+   "id": "g26",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "artist": "Pete Tong presents Ibiza Classics",
+   "venue": "Motorpoint Arena",
+   "genre": "electronic",
+   "url": "https://www.ticketmaster.co.uk/discover/nottingham?categoryId=KZFzniwnSyZfZ7v7nJ",
+   "source": "Ticketmaster",
+   "note": "Orchestral house anthems"
+  },
+  {
+   "id": "g27",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "artist": "CVC",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/rough-trade/cvc/7543487",
+   "source": "Ents24"
+  },
+  {
+   "id": "g28",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "artist": "Michael Head & The Red Elastic Band",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/michael-head-and-the-red-elastic-band/7538508",
+   "source": "Ents24",
+   "note": "Scouse songwriting royalty"
+  },
+  {
+   "id": "g29",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Slift",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/news/what-s-on-in-nottingham-the-east-midlands-2026-live-music-events",
+   "source": "Gigantic",
+   "note": "French space-rock heavyweights"
+  },
+  {
+   "id": "g30",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "artist": "Inland Knights",
+   "title": "Smokescreen's annual Yuletide meltdown",
+   "venue": "The Brickworks",
+   "genre": "electronic",
+   "url": "https://www.technoairlines.com/event/smokescreen-soundsystems-annual-yuletide-meltdown-with-inland-knights-the-brickworks-2026-12-11",
+   "source": "Techno Airlines",
+   "note": "Notts house heroes on home turf"
+  },
+  {
+   "id": "g31",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "artist": "Tied In Knots",
+   "title": "Electro, breaks & UK funky",
+   "support": "M75, dj come",
+   "venue": "Fisher Gate Point",
+   "genre": "electronic",
+   "url": "https://www.technoairlines.com/event/tied-in-knots-electro-breaks-uk-funky-fisher-gate-point-2026-12-11",
+   "source": "Techno Airlines"
+  },
+  {
+   "id": "g32",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "artist": "Kneecap",
+   "title": "Fenian tour",
+   "venue": "Motorpoint Arena",
+   "genre": "hiphop",
+   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/kneecap/7527528",
+   "source": "Ents24",
+   "note": "The Belfast trio's biggest Notts show yet"
+  },
+  {
+   "id": "g33",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "artist": "Desperate Journalist",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/desperate-journalist/7524637",
+   "source": "Ents24"
+  },
+  {
+   "id": "g34",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Rossettis",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/rough-trade",
+   "source": "Ents24"
+  },
+  {
+   "id": "g35",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "artist": "Sevendust",
+   "venue": "The Palais",
+   "genre": "heavy",
+   "url": "https://www.seetickets.com/Town/Nottingham/List/2/200?lang=en-GB",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g36",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "artist": "Cowboyy",
+   "venue": "The Chapel at The Angel",
+   "genre": "indie",
+   "url": "https://www.seetickets.com/Town/Nottingham/List/2/200?lang=en-GB",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g37",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "artist": "The Black Queen",
+   "title": "'Fever Daydream' 10-year anniversary tour",
+   "venue": "The Bodega",
+   "genre": "electronic",
+   "url": "https://www.stereoboard.com/the-black-queen-tickets/nottingham/2026-12-13",
+   "source": "Stereoboard"
+  },
+  {
+   "id": "g38",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "artist": "Worry Club",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.seetickets.com/Town/Nottingham/List/2/200?lang=en-GB",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g39",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "Cruel Season",
+   "venue": "Rough Trade",
+   "genre": "heavy",
+   "url": "https://www.seetickets.com/Town/Nottingham/List/2/200?lang=en-GB",
+   "source": "See Tickets"
+  },
+  {
+   "id": "g40",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "Sweet",
+   "support": "John Otway",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.seetickets.com/Town/Nottingham/List/2/200?lang=en-GB",
+   "source": "See Tickets",
+   "note": "Glam rock legends"
+  },
+  {
+   "id": "g41",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "The Dunwells",
+   "venue": "Rough Trade",
+   "genre": "folk",
+   "url": "https://www.ents24.com/nottingham-events/rough-trade/the-dunwells/7532218",
+   "source": "Ents24",
+   "note": "Rescheduled from September"
+  },
+  {
+   "id": "g42",
+   "date": "2027-01-21",
+   "time": "",
+   "artist": "The Loveless",
+   "support": "ft Marc Almond",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/the-loveless/",
+   "source": "Metronome",
+   "note": "Garage rock and 60s R&B"
+  },
+  {
+   "id": "g43",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Tom Browne + The Brit Funk Association",
+   "venue": "Metronome",
+   "genre": "jazz",
+   "url": "https://metronome.uk.com/events/tom-browne/",
+   "source": "Metronome",
+   "note": "Jazz-funk royalty"
+  },
+  {
+   "id": "g44",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Shovel Dance Collective",
+   "venue": "Metronome",
+   "genre": "folk",
+   "url": "https://metronome.uk.com/events/shovel-dance-collective/",
+   "source": "Metronome"
+  }
+ ],
+ "regulars": [
+  {
+   "name": "Stealth vs Rescued",
+   "when": "Every Saturday",
+   "venue": "Stealth & Rescue Rooms",
+   "genre": "electronic",
+   "blurb": "The city's long-running Saturday blowout across two connected venues: house, indie, garage, pop and more in one ticket.",
+   "url": "https://list.co.uk/venues/the-rescue-rooms-4833",
+   "source": "The List"
+  }
+ ],
+ "news": [
+  {
+   "id": "n1",
+   "date": "2026-11-03",
+   "title": "Eyre Llew talk their second album and their show at The Nest",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/?show=music",
+   "summary": "The Notts ambient rockers sat down with LeftLion ahead of a homecoming show at The Nest."
+  },
+  {
+   "id": "n2",
+   "date": "2026-11-01",
+   "title": "Hockley Hustle 2026 reviewed",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/?show=music",
+   "summary": "LeftLion's verdict on this year's edition of the city's sprawling one-day, multi-venue charity music festival."
+  },
+  {
+   "id": "n3",
+   "date": "2026-12-04",
+   "title": "Hospital Records turns 30 with a two-room Notts takeover",
+   "source": "Skiddle",
+   "url": "https://www.skiddle.com/e/42649167",
+   "summary": "Hospitality and Critical Sound take over both Stealth and Rescue Rooms. The promoters are calling it one of the biggest multi-room drum and bass line-ups the city has seen in years."
+  },
+  {
+   "id": "n4",
+   "date": "2026-07-01",
+   "title": "Splendour bows out after its final edition",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Splendour_in_Nottingham",
+   "summary": "The organisers announced in June that July 2026 at Wollaton Park would be the last Splendour, ending a run that began in 2008."
+  },
+  {
+   "id": "n5",
+   "date": "2026-09-04",
+   "title": "Latest Listens #51: Amantes, People Laughing and more",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-51-stone-black-witches-amantes-people-laughing-revenge-of-calculon",
+   "summary": "LeftLion's music team on the best new local releases, from soulful indie upstarts Amantes to People Laughing's darker fourth release."
+  },
+  {
+   "id": "n6",
+   "date": "2026-07-06",
+   "title": "Kneecap's Fenian arena tour lands in Nottingham on 12 December",
+   "source": "NME",
+   "url": "https://nme.com/news/music/kneecap-announce-fenian-world-tour-2026-uk-ireland-arena-dates-3966329",
+   "summary": "The Belfast trio's winter arena run calls at Motorpoint Arena before wrapping up in Dublin."
+  }
+ ],
+ "rising": [
+  {
+   "name": "Amantes",
+   "genre": "indie",
+   "blurb": "A Nottingham three-piece whose soulful indie has taken off fast since they formed last year.",
+   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-51-stone-black-witches-amantes-people-laughing-revenge-of-calculon",
+   "source": "LeftLion"
+  },
+  {
+   "name": "Willow Bay",
+   "genre": "folk",
+   "blurb": "Folk trio whose seven-track debut EP Evangeline launched to a packed room at The Carousel in February.",
+   "url": "https://leftlion.co.uk/features/2026/03/new-music-reviews-41-willow-bay-drivelheads-local-loser-firmament/",
+   "source": "LeftLion"
+  },
+  {
+   "name": "ronnietoldus",
+   "genre": "electronic",
+   "blurb": "Aaron Price's blurry-eyed electronic project. Mash Up, from the I told ya so EP, is built for Friday nights.",
+   "url": "https://leftlion.co.uk/features/2026/08/new-music-reviews-50-di-mal-wayne-banks-rainbow-frog-biscuits-laura-williams-ronnietoldus/",
+   "source": "LeftLion"
+  },
+  {
+   "name": "Leah Wilcox",
+   "genre": "pop",
+   "blurb": "Maximalist, 70s-drenched folk-pop. Her single Hollywood throws glam guitars, ukulele and marching drums into one song.",
+   "url": "https://leftlion.co.uk/features/2026/03/new-music-reviews-42-leah-wilcox-eyre-llew-origin-one-snowy/",
+   "source": "LeftLion"
+  },
+  {
+   "name": "Firmament",
+   "genre": "heavy",
+   "blurb": "Local band who launched their nationwide tour at the Saltbox, and who keep turning up in LeftLion's picks.",
+   "url": "https://leftlion.co.uk/features/2026/04/new-music-reviews-43-book-of-churches-dusty4track-firmament-jj-lovegrove/",
+   "source": "LeftLion"
+  }
+ ],
+ "venues": [
+  {
+   "name": "Rock City",
+   "area": "Talbot Street",
+   "cap": "",
+   "blurb": "The city's legendary rock and indie institution, with Stealth and Rescue Rooms on its doorstep.",
+   "url": "https://www.rock-city.co.uk/",
+   "source": "Official site"
+  },
+  {
+   "name": "Rescue Rooms",
+   "area": "Masonic Place",
+   "cap": "550",
+   "blurb": "A live music fixture since 2003, which has hosted The Killers, The Libertines and Ellie Goulding. Saturdays turn into Stealth vs Rescued.",
+   "url": "https://list.co.uk/venues/the-rescue-rooms-4833",
+   "source": "The List"
+  },
+  {
+   "name": "Stealth",
+   "area": "Masonic Place",
+   "cap": "",
+   "blurb": "Next door to Rock City since 2004. Two rooms of Funktion-One sound and the Midlands' drum and bass home, open until 4am.",
+   "url": "https://www.technoairlines.com/club/stealth-nottingham",
+   "source": "Techno Airlines"
+  },
+  {
+   "name": "The Bodega",
+   "area": "23 Pelham Street",
+   "cap": "250",
+   "blurb": "Hockley's beloved small room, where you catch bands a year before everyone else does.",
+   "url": "https://www.songkick.com/venues/4603755-bodega-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "name": "Rough Trade",
+   "area": "5 Broad Street",
+   "cap": "",
+   "blurb": "Record shop by day, intimate gig room by night, right in the heart of Hockley.",
+   "url": "https://songkick.com/venues/2819443-rough-trade-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "name": "Metronome",
+   "area": "City centre",
+   "cap": "",
+   "blurb": "Music venue whose programme runs from folk to jazz-funk to cult heroes.",
+   "url": "https://metronome.uk.com/",
+   "source": "Official site"
+  },
+  {
+   "name": "Albert Hall",
+   "area": "North Circus Street",
+   "cap": "",
+   "blurb": "A grand Victorian hall for the special shows.",
+   "url": "https://www.alberthallnottingham.co.uk/WhatsOn",
+   "source": "Official site"
+  },
+  {
+   "name": "Motorpoint Arena",
+   "area": "Bolero Square, Lace Market",
+   "cap": "",
+   "blurb": "The biggest live entertainment venue in the East Midlands.",
+   "url": "https://en.wikipedia.org/wiki/Nottingham_Arena",
+   "source": "Wikipedia"
+  },
+  {
+   "name": "The Nest",
+   "area": "Notts County FC",
+   "cap": "1,500",
+   "blurb": "A big club space at Meadow Lane, home of the Groovebox x Submerged all-nighters.",
+   "url": "https://www.skiddle.com/news/all/Best-clubs-in-Nottingham/61245/",
+   "source": "Skiddle"
+  },
+  {
+   "name": "Royal Concert Hall",
+   "area": "Theatre Square",
+   "cap": "",
+   "blurb": "The city's big seated hall for legends and orchestral nights.",
+   "url": "https://www.trch.co.uk/whats-on",
+   "source": "Official site"
+  }
+ ]
+}

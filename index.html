@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ff3b1f">
+<title>Notts Gig Guide</title>
+<meta name="description" content="Every band and DJ worth catching in Nottingham this week, plus scene news, rising local acts and venues. Updated every Monday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, loud: the city's gig wall, cut down to what's on this week
+   IDEA a Hockley fly-poster wall; every listing is a tear-off ticket stub
+   PICTURE the week's headline gigs drawn as overlapping, slightly skewed posters on brick, generated from the data
+   COLOUR white / warm night; poster red dominant, cobalt support, sun yellow accent; one colour per genre
+   TYPE Anton (poster condensed) + Work Sans
+   LAYOUT masthead + poster wall band, sticky tabs, one working list; phone: wall scrolls sideways, list stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#e6dfd9,#33292a);--card:light-dark(#f6f2ee,#1f191a);--red:#ff3b1f;--blue:#2a3cff;--sun:#ffd400;--brick:light-dark(#b8452f,#3a1b16);--mortar:light-dark(#d9785e,#2a1411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.anton{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px);text-transform:uppercase}
+a{color:inherit}
+.band{padding:clamp(22px,4vw,44px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mast{background:var(--red);color:#fff;padding:18px max(5vw,16px) 16px}
+.mast .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:flex-end;justify-content:space-between}
+.mast h1{font-size:clamp(44px,8vw,92px);text-transform:uppercase;line-height:.9}
+.mast p{margin:0;max-width:56ch;font-weight:600}
+.mast .upd{font-size:14px;opacity:.9}
+.wall{position:relative;background-color:var(--brick);background-image:linear-gradient(var(--mortar) 2px,transparent 2px),linear-gradient(90deg,var(--mortar) 2px,transparent 2px),linear-gradient(90deg,var(--mortar) 2px,transparent 2px);background-size:100% 28px,64px 56px,64px 56px;background-position:0 0,0 0,32px 28px;padding:28px max(5vw,16px) 34px;overflow:hidden}
+.posters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:1240px;margin:0 auto}
+.poster{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:250px;padding:16px 14px 14px;color:#fff;text-decoration:none;box-shadow:0 8px 0 rgba(0,0,0,.22);transform:rotate(var(--r,0deg));transition:transform .2s}
+.poster:hover,.poster:focus-visible{transform:rotate(0) translateY(-4px)}
+.poster .d{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.poster{container-type:inline-size}
+.poster .n{font-family:Anton,Impact,sans-serif;font-size:min(44px,calc((100cqi - 4px) / (var(--L,8) * .5)));line-height:.95;text-transform:uppercase}
+.poster .v{font-weight:700;font-size:14px;border-top:3px solid currentColor;padding-top:6px}
+.poster::before{content:"";position:absolute;top:-8px;left:50%;width:46px;height:16px;margin-left:-23px;background:rgba(255,255,255,.55);transform:rotate(-3deg)}
+.poster.t{color:#16120f}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink);display:flex;gap:2px;overflow-x:auto;padding:6px max(5vw,16px)}
+nav button{flex:none;min-height:44px;padding:0 16px;border:0;background:none;color:var(--ink);font:400 20px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;border-radius:4px}
+nav button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+nav .ct{font:700 12px "Work Sans",sans-serif;background:var(--red);color:#fff;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:4px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.panel[hidden]{display:none}
+.lede{color:var(--soft);max-width:68ch;margin:8px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);font:600 15px "Work Sans",sans-serif;cursor:pointer;white-space:nowrap}
+.chip i{width:12px;height:12px;border-radius:50%;background:var(--c,var(--ink))}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+input,select{font:16px "Work Sans",sans-serif;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 220px;max-width:340px}
+.day{display:flex;align-items:baseline;gap:12px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
+.day h3{font-size:clamp(26px,3.4vw,34px);text-transform:uppercase}
+.day .tag{font:700 13px "Work Sans",sans-serif;padding:3px 10px;border-radius:999px;background:var(--red);color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.stubs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.stub{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;background:var(--card);border-radius:10px;overflow:hidden;position:relative}
+.stub .tm{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 6px;background:var(--c);color:#fff;font:400 24px Anton,Impact,sans-serif;border-right:3px dashed var(--bg)}
+.stub .tm small{font:700 11px "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.05em;opacity:.9}
+.stub.t .tm{color:#16120f}
+.stub .bd{padding:12px 14px}
+.stub .ar{font:400 clamp(22px,2.6vw,28px)/1.02 Anton,Impact,sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.stub .sub{font-weight:600;margin-top:2px}
+.stub .mt{color:var(--soft);font-size:14px;margin-top:2px}
+.stub .mt b{color:var(--ink)}
+.stub .gl{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--c);color:#fff;margin-right:6px;vertical-align:1px}
+.stub.t .gl{color:#16120f}
+.stub .sold{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:4px;background:var(--ink);color:var(--bg);margin-left:6px;vertical-align:2px}
+.stub .ac{display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:flex-end;gap:6px;padding:10px 12px;max-width:340px}
+.stub .via{flex-basis:100%;text-align:right;font-size:13px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:700 14px "Work Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.o{background:none;color:var(--ink)}
+.star{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:none;color:var(--soft);font-size:20px;cursor:pointer;align-self:center}
+.star[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#16120f}
+.row{display:flex;gap:6px;justify-content:flex-end}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18em),1fr));gap:14px;margin-top:18px}
+.card{display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:10px;background:var(--card);border-top:8px solid var(--c,var(--ink))}
+.card h3{font-size:26px;text-transform:uppercase}
+.card p{margin:0;flex:1}
+.card .src{font-size:13px;color:var(--soft)}
+.card a.more{font-weight:700}
+.reg{margin-top:28px;padding:16px 18px;border:3px dashed var(--ink);border-radius:10px}
+.empty{padding:28px;border:3px dashed var(--line);border-radius:10px;color:var(--soft);text-align:center;margin-top:18px}
+.note{font-size:14px;color:var(--soft);margin-top:20px}
+footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:9;max-width:calc(100% - 32px)}
+.toast[hidden]{display:none}
+@media(max-width:980px){.posters{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,44%);overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 10px}.poster{scroll-snap-align:start}}
+@media(max-width:600px){.posters{grid-auto-columns:72%}.stub{grid-template-columns:4.4em minmax(0,1fr)}.stub .ac{grid-column:1/-1;max-width:none;justify-content:stretch;border-top:1px solid var(--line);padding:8px 12px}.stub .ac .btn:first-child{flex:1}.stub .via{text-align:left}.stub .tm{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.poster,.poster:hover{transition:none;transform:none}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <h1>Notts Gig Guide</h1>
+  <div><p id="summary">Every band and DJ worth catching in Nottingham this week.</p><p class="upd" id="upd"></p></div>
+</div></header>
+<section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
+<nav role="tablist" aria-label="Sections">
+  <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
+  <button role="tab" data-tab="news" id="t-news">News</button>
+  <button role="tab" data-tab="rising" id="t-rising">Rising</button>
+  <button role="tab" data-tab="venues" id="t-venues">Venues</button>
+  <button role="tab" data-tab="saved" id="t-saved">Saved<span class="ct" id="savedCt" hidden></span></button>
+</nav>
+<main>
+  <section class="panel band" id="p-gigs"><div class="wrap">
+    <h2>What's on</h2>
+    <div class="tools" id="when"></div>
+    <div class="tools" id="genres"></div>
+    <div class="tools"><input type="search" id="q" placeholder="Search bands, DJs, venues" aria-label="Search gigs"><select id="venue" aria-label="Venue"></select></div>
+    <div id="list"></div>
+    <div class="reg" id="regulars"></div>
+  </div></section>
+  <section class="panel band" id="p-news" hidden><div class="wrap">
+    <h2>Scene news</h2><p class="lede">What's happening in Nottingham music: new releases, big announcements and reviews, with links to the full stories.</p>
+    <div class="grid" id="news"></div>
+  </div></section>
+  <section class="panel band" id="p-rising" hidden><div class="wrap">
+    <h2>Notts on the rise</h2><p class="lede">Local acts making noise right now. Catch them in a small room while you still can.</p>
+    <div class="grid" id="rising"></div>
+  </div></section>
+  <section class="panel band" id="p-venues" hidden><div class="wrap">
+    <h2>The venues</h2><p class="lede">Where it all happens. Tap a venue to see what's on there.</p>
+    <div class="grid" id="venues"></div>
+  </div></section>
+  <section class="panel band" id="p-saved" hidden><div class="wrap">
+    <h2>Your gigs</h2><p class="lede">Star gigs to keep them here. Saved on this phone only.</p>
+    <div class="tools"><button class="btn o" type="button" id="share">Copy my list</button></div>
+    <div id="saved"></div>
+  </div></section>
+</main>
+<footer><div class="wrap">Updated every Monday by Claude. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.</div></footer>
+<div class="toast" id="toast" hidden role="status"></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const G={indie:['Indie & rock','#2a3cff'],electronic:['Club & DJs','#ff3b1f'],jazz:['Jazz, soul & funk','#e08a00'],hiphop:['Hip hop','#8a2be2'],folk:['Folk & roots','#0f8a5f'],heavy:['Punk & metal','#16120f'],pop:['Pop & other','#ff5fa2']};
+const LIGHT=new Set([]);
+const col=g=>(G[g]||G.pop)[1];
+const lab=g=>(G[g]||G.pop)[0];
+const LS='notts-gigs';let st={};try{st=JSON.parse(localStorage.getItem(LS))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
+st.saved=Array.isArray(st.saved)?st.saved:[];
+const V={when:'week',genre:'all',venue:'all',q:''};
+let D={gigs:[],news:[],rising:[],venues:[],regulars:[]};
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const dOf=s=>new Date(s+'T12:00:00');
+const dayLabel=s=>dOf(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const dayDiff=s=>Math.round((dOf(s)-today()-12*36e5)/864e5);
+const tmins=t=>{if(!t)return 2000;const[h,m]=t.split(':').map(Number);return(h<6?h+24:h)*60+(m||0)};
+let tt=0;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2600)};
+
+const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||tmins(a.time)-tmins(b.time));
+const inWhen=g=>{const n=dayDiff(g.date);if(V.when==='tonight')return n===0;if(V.when==='weekend'){const t=today(),dow=(t.getDay()+6)%7,fri=4-dow,sun=6-dow;return n>=Math.max(0,fri)&&n<=sun}if(V.when==='week')return n<=6;return true};
+
+const renderPosters=()=>{
+  const pick=upcoming().filter(g=>dayDiff(g.date)<=13);
+  const big=[...pick.filter(g=>g.note),...pick.filter(g=>!g.note)].slice(0,6).sort((a,b)=>a.date.localeCompare(b.date));
+  const rot=[-2.2,1.6,-1.1,2.4,-1.8,1.2],pal=['#ff3b1f','#2a3cff','#ffd400','#16120f','#ff5fa2','#0f8a5f'];
+  $('posters').innerHTML=big.map((g,i)=>{const u=safe(g.url),bg=pal[i%pal.length],light=bg==='#ffd400';
+    return`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="${esc(u)}" target="_blank" rel="noopener"><span class="d">${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' · '+esc(g.time):''}</span><span class="n" style="--L:${Math.max(4,...String(g.artist).split(/\s+/).map(w=>w.length))}">${esc(g.artist)}</span><span class="v">${esc(g.venue)}</span></a>`}).join('')||'<p style="color:#fff">New listings land on Monday.</p>';
+};
+
+const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false;
+  return`<li class="stub" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
+  <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':''}</div>
+  ${g.title||g.support?`<div class="sub">${esc([g.title,g.support?(/^ft/i.test(g.support)?g.support:'+ '+g.support):''].filter(Boolean).join(' · '))}</div>`:''}
+  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}</div></div>
+  <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div></li>`};
+
+const groupDays=list=>{const days=[...new Set(list.map(g=>g.date))];
+  return days.map(d=>{const n=dayDiff(d);const tag=n===0?'Tonight':n===1?'Tomorrow':'';
+    return`<div class="day"><h3>${esc(dayLabel(d))}</h3>${tag?`<span class="tag">${tag}</span>`:''}</div><ul class="stubs">${list.filter(g=>g.date===d).map(stub).join('')}</ul>`}).join('')};
+
+const renderGigs=()=>{
+  const W=[['tonight','Tonight'],['weekend','This weekend'],['week','Next 7 days'],['all','Everything']];
+  $('when').innerHTML=W.map(([k,l])=>`<button class="chip" type="button" data-when="${k}" aria-pressed="${V.when===k}">${l}</button>`).join('');
+  $('genres').innerHTML=`<button class="chip" type="button" data-genre="all" aria-pressed="${V.genre==='all'}">All genres</button>`+Object.entries(G).map(([k,[l,c]])=>`<button class="chip" type="button" data-genre="${k}" aria-pressed="${V.genre===k}" style="--c:${c}"><i></i>${l}</button>`).join('');
+  const vs=[...new Set(upcoming().map(g=>g.venue))].sort();const sel=V.venue;
+  $('venue').innerHTML='<option value="all">All venues</option>'+vs.map(v=>`<option${v===sel?' selected':''}>${esc(v)}</option>`).join('');
+  const q=V.q.toLowerCase().trim();
+  const list=upcoming().filter(g=>inWhen(g)&&(V.genre==='all'||g.genre===V.genre)&&(V.venue==='all'||g.venue===V.venue)&&(!q||[g.artist,g.title,g.support,g.venue,g.note].join(' ').toLowerCase().includes(q)));
+  $('list').innerHTML=list.length?groupDays(list):`<div class="empty">${V.when==='tonight'?'Nothing listed for tonight. Try "This weekend" or "Everything".':'Nothing matches. Loosen a filter or try "Everything".'}</div>`;
+  $('regulars').innerHTML='<h3 style="font-size:24px;text-transform:uppercase">Weekly regulars</h3>'+D.regulars.map(r=>{const u=safe(r.url);return`<p style="margin:8px 0 0"><b>${esc(r.name)}</b> · ${esc(r.when)} at ${esc(r.venue)}. ${esc(r.blurb)} ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">More</a>`:''}</p>`}).join('');
+};
+const renderNews=()=>{$('news').innerHTML=[...D.news].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(n=>{const u=safe(n.url);return`<article class="card" style="--c:var(--red)"><span class="src">${esc(n.source)}${n.date?' · '+esc(dOf(n.date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})):''}</span><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${u?`<a class="more" href="${esc(u)}" target="_blank" rel="noopener">Read on ${esc(n.source)}</a>`:''}</article>`}).join('')};
+const renderRising=()=>{$('rising').innerHTML=D.rising.map(r=>{const u=safe(r.url);return`<article class="card" style="--c:${col(r.genre)}"><span class="src">${esc(lab(r.genre))}</span><h3>${esc(r.name)}</h3><p>${esc(r.blurb)}</p>${u?`<a class="more" href="${esc(u)}" target="_blank" rel="noopener">Via ${esc(r.source)}</a>`:''}</article>`}).join('')};
+const renderVenues=()=>{const up=upcoming();$('venues').innerHTML=D.venues.map(v=>{const u=safe(v.url),n=up.filter(g=>g.venue===v.name||g.venue.includes(v.name)).length;
+  return`<article class="card"><span class="src">${esc(v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} upcoming</button>`:''}${u?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}</div></article>`}).join('')};
+const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));$('savedCt').hidden=!s.length;$('savedCt').textContent=s.length;
+  $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
+const render=()=>{renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
+
+const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let s,e;
+  if(g.time){const[h,m]=g.time.split(':').map(Number);s=`DTSTART;TZID=Europe/London:${d}T${p(h)}${p(m)}00`;const eh=(h+3)%24;e=`DTEND;TZID=Europe/London:${eh<h?String(+d+1):d}T${p(eh)}${p(m)}00`}
+  else{s=`DTSTART;VALUE=DATE:${d}`;e=''}
+  const t=x=>String(x||'').replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,' ');
+  return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Notts Gig Guide//EN','BEGIN:VEVENT',`UID:${g.id}-${d}@notts-gig-guide`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z`,s,e,`SUMMARY:${t(g.artist)}${g.title?' - '+t(g.title):''}`,`LOCATION:${t(g.venue)}, Nottingham`,`DESCRIPTION:${t(safe(g.url))}`,'END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n')};
+
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.when){V.when=b.dataset.when;renderGigs();return}
+  if(b.dataset.genre){V.genre=b.dataset.genre;renderGigs();return}
+  if(b.dataset.star){const id=b.dataset.star,i=st.saved.indexOf(id);i<0?st.saved.push(id):st.saved.splice(i,1);save();renderGigs();renderSaved();toast(i<0?'Saved':'Removed');return}
+  if(b.dataset.ics){const g=D.gigs.find(x=>x.id===b.dataset.ics);if(!g)return;const url=URL.createObjectURL(new Blob([ics(g)],{type:'text/calendar'}));const a=document.createElement('a');a.href=url;a.download=(g.artist.replace(/[^a-z0-9]+/gi,'-')||'gig')+'.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);return}
+  if(b.dataset.showvenue){V.venue=b.dataset.showvenue;V.when='all';V.genre='all';const vs=[...$('venue').options].map(o=>o.value);if(!vs.includes(V.venue)){const m=vs.find(x=>x.includes(V.venue));if(m)V.venue=m}location.hash='gigs';show();renderGigs();scrollTo({top:$('p-gigs').offsetTop-60});return}
+});
+$('venue').onchange=()=>{V.venue=$('venue').value;renderGigs()};
+let qt=0;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{V.q=e.target.value;if(V.q)V.when='all';renderGigs()},150)});
+$('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if(!s.length){toast('Nothing saved yet');return}
+  const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
+  (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
+
+const TABS=['gigs','news','rising','venues','saved'];
+const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
+addEventListener('hashchange',show);show();
+
+fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
+  const A=x=>Array.isArray(x)?x:[];
+  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars)};
+  if(v.summary)$('summary').textContent=v.summary;
+  if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+  if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';
+  render();
+}).catch(()=>{$('list').innerHTML='<div class="empty">Couldn\'t load the listings. Check your connection and refresh.</div>'});
+}
+</script>
+</body>
+</html>
