@@ -117,7 +117,7 @@
    "date": "2026-12-04",
    "time": "22:00",
    "artist": "Hospital30 x Critical Sound",
-   "support": "Fred V, Hoax, Jayfor, Lolly, Simula",
+   "support": "Fred V, Hoax, Simula, SMG",
    "title": "Square One: two-room takeover",
    "venue": "Stealth & Rescue Rooms",
    "genre": "electronic",
@@ -751,6 +751,148 @@
    "genre": "heavy",
    "url": "https://www.concertarchives.org/locations/nottingham-uk",
    "source": "Concert Archives"
+  },
+  {
+   "id": "r01",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "artist": "NottsGotSoul x DubFat: Wookie",
+   "venue": "Fisher Gate Point",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2586236",
+   "source": "Resident Advisor",
+   "support": "Garage room plus a dub-to-jungle room"
+  },
+  {
+   "id": "r02",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "artist": "Pleasure Promise: Conflict Bureau",
+   "venue": "The Model",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2535446",
+   "source": "Resident Advisor",
+   "support": "Wes Baggaley, No Caller ID"
+  },
+  {
+   "id": "r03",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "artist": "Belle and Sebastian After Party with Richard Colburn",
+   "venue": "Movers",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2581710",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "r04",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "artist": "WHO'S NXT?: TITAN, Norty + more",
+   "venue": "Nottingham Secret Garden",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2593749",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "r05",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "Dance For Plants",
+   "venue": "Movers",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2587373",
+   "source": "Resident Advisor",
+   "support": "Spicy Velvet, Meg.Mog"
+  },
+  {
+   "id": "r06",
+   "date": "2026-12-18",
+   "time": "",
+   "artist": "Groovebox: Marsolo",
+   "venue": "The Nest",
+   "genre": "electronic",
+   "url": "https://ra.co/dj/marsolo/tour-dates",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "r07",
+   "date": "2026-12-18",
+   "time": "",
+   "artist": "Boundary Keys: Palestine Fundraiser",
+   "venue": "The Model",
+   "genre": "electronic",
+   "url": "https://ra.co/dj/tomo-uk/tour-dates",
+   "source": "Resident Advisor",
+   "support": "Markos, Tom O, Dylan Whicher"
+  },
+  {
+   "id": "r08",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "RUFFGROOVE x Starz21 Mad Friday",
+   "venue": "Starz 21, Mansfield",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2594661",
+   "source": "Resident Advisor",
+   "support": "Mister Speaker, Paul Daws"
+  },
+  {
+   "id": "r09",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "artist": "RUFFGROOVE Boxing Day",
+   "venue": "Ye Olde Ramme Inne, Mansfield",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2594662",
+   "source": "Resident Advisor",
+   "support": "B3Z, Mister Speaker, Paul Daws and more"
+  },
+  {
+   "id": "r10",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Suonare Sessions Vol. 3",
+   "venue": "The Cell",
+   "genre": "electronic",
+   "url": "https://ra.co/clubs/180955",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "r11",
+   "date": "2027-03-11",
+   "time": "",
+   "artist": "4am Kru: From The Ground Up Tour",
+   "venue": "The Level",
+   "genre": "electronic",
+   "url": "https://ra.co/dj/4amkru",
+   "source": "Resident Advisor"
+  },
+  {
+   "id": "r12",
+   "date": "2027-06-05",
+   "time": "",
+   "artist": "Groovebox In The Park 2027: Jamie Jones",
+   "venue": "Wollaton Park",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2562334",
+   "source": "Resident Advisor",
+   "support": "Hedex, Anil Aras, Laura De Greef, Kepler and more",
+   "pick": true,
+   "why": "A full day of house, techno and drum and bass at Wollaton Hall, after last year's debut sold out."
+  },
+  {
+   "id": "r13",
+   "date": "2027-06-11",
+   "time": "",
+   "artist": "Roni Size & Reprazent: New Forms 30th Anniversary",
+   "venue": "Rock City",
+   "genre": "electronic",
+   "url": "https://ra.co/dj/grooverider/tour-dates",
+   "source": "Resident Advisor",
+   "support": "Fabio, Grooverider",
+   "pick": true,
+   "why": "The Mercury Prize-winning drum and bass classic, thirty years on. Read their story in the Stories tab."
   }
  ],
  "regulars": [
@@ -1130,75 +1272,118 @@
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/298283",
    "kind": "club"
+  },
+  {
+   "name": "The Cell",
+   "area": "22B Fletcher Gate",
+   "cap": "",
+   "blurb": "Small Lace Market club for house and tech house sessions.",
+   "url": "https://ra.co/clubs/180955",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/180955",
+   "kind": "club"
+  },
+  {
+   "name": "Wollaton Park",
+   "area": "Wollaton Road",
+   "cap": "",
+   "blurb": "The grounds of Wollaton Hall, home to Groovebox In The Park.",
+   "url": "https://ra.co/clubs/173597",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/173597",
+   "kind": "big"
+  },
+  {
+   "name": "Unit 13",
+   "area": "Burton Street",
+   "cap": "",
+   "blurb": "Space where Our Yard and Brickworks crews put on bigger shows.",
+   "url": "https://ra.co/clubs/195029",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/195029",
+   "kind": "club"
+  },
+  {
+   "name": "Binks Yard",
+   "area": "The Island Quarter",
+   "cap": "",
+   "blurb": "Huge outdoor terrace stage for daytime raves and open-air shows.",
+   "url": "https://ra.co/clubs/262255",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/262255",
+   "kind": "big"
   }
  ],
- "storyTheme": "Notts originals",
+ "storyTheme": "On the bill",
  "stories": [
   {
-   "id": "2026-11-30-sleaford-mods",
+   "id": "2026-11-30-fat-dog",
    "week": "2026-11-30",
-   "name": "Sleaford Mods",
+   "name": "Fat Dog",
    "kind": "Band",
    "genre": "heavy",
-   "headline": "The racket from the basement",
-   "standfirst": "Two blokes, a laptop and a lot to say. Nottingham's most furious export started with a cigarette outside a tiny club.",
+   "headline": "The lockdown project that learned to bark",
+   "standfirst": "One man, a laptop and a lot of pent-up energy. Now one of the wildest live bands in Britain, at Rock City on Thursday.",
    "paras": [
-    "Jason Williamson was born in 1970 and grew up in Grantham, in Lincolnshire. For years, music just would not work out for him. Bands came and went, and so did dreams of acting. According to his Apple Music biography, he even did session work for Spiritualized along the way. In 2007, in Nottingham, he started something on his own and called it Sleaford Mods: him, a microphone, and a lot to get off his chest, ranting over beats and samples.",
-    "The turning point came one night at the Chameleon, a tiny club in Nottingham. Williamson had just played a support slot and was outside having a cigarette when he heard music drifting up from the basement. It was a DJ playing his own rough, stripped-back tracks. That DJ was Andrew Fearn, who grew up on a farm in the Lincolnshire village of Saxilby and had dropped out of music college in Newark after a year.",
-    "By 2012 the two of them were Sleaford Mods. The deal was simple. Williamson writes the words, Fearn makes the music. Their first album as a duo, Austerity Dogs, set the template: bare, thudding loops and bass lines, with Williamson raging over the top about austerity Britain, dead-end jobs and working-class life, in an accent that is pure East Midlands. One of their best-loved songs is called Tied Up in Nottz.",
-    "On stage it is the strangest double act in British music. Williamson paces and spits his lines like a man arguing with the whole country. Fearn presses play on a laptop and dances like he is having the best night of his life. It should not work. It works brilliantly. Over the years they have collaborated with The Prodigy, Leftfield, Orbital and Hot Chip.",
-    "In January 2026 they released their thirteenth album, The Demise of Planet X, on Rough Trade Records, with guests including the actor Gwendoline Christie, Aldous Harding and Sue Tompkins. In the autumn they took it across Europe, including a night in Amsterdam on a bill with The Prodigy. Closer to home, they even put out a live album recorded at The Bodega on Pelham Street.",
-    "So next time you walk past a small Notts club with a racket coming up from downstairs, stop and listen. That is how this whole story started."
+    "Fat Dog started with one person. During the 2020 lockdowns, Joe Love sat in his South London bedroom making intense electronic tracks on a laptop. He had played in a post-punk band before, but he wanted to make something louder, stranger and more danceable.",
+    "When small, socially distanced gigs were allowed again, Love played those tracks live over a backing track to seated crowds. By his own account it didn't feel great. So he built a band to turn the bedroom tracks into something people could move to, with synths, saxophone, guitars and drums. The name was a last-minute idea, made up before a show when they realised they didn't have one.",
+    "The thing that changed everything was a crowd allowed to stand up. Fat Dog's gigs turned into mosh pits, with a drummer in a latex dog mask, and word spread fast. NME called them the wildest live band of 2023. That same year, before they had released much music at all, they signed to Domino, the label behind Arctic Monkeys and Wet Leg.",
+    "Their first single, King of the Slugs, ran to about seven minutes and mashed techno, punk and even klezmer together. Love has said some of that klezmer flavour came from video game music. The debut album, WOOF., arrived in September 2024, made with producer James Ford.",
+    "In October 2026 came album two, Cancel Me (I'm Tired). Apple Music's editors said it shows off the songwriting that the chaos of the live shows can hide. The line-up has shifted over the years, but the idea is the same: a rave, a punk gig and a party all at once. Rock City should be ready for it."
    ],
    "facts": [
     {
-     "k": "Formed",
-     "v": "Nottingham, 2007"
+     "k": "From",
+     "v": "South London, formed 2020"
     },
     {
-     "k": "Members",
-     "v": "Jason Williamson, Andrew Fearn"
-    },
-    {
-     "k": "Latest album",
-     "v": "The Demise of Planet X, 2026"
+     "k": "Founder",
+     "v": "Joe Love"
     },
     {
      "k": "Label",
-     "v": "Rough Trade Records"
+     "v": "Domino"
+    },
+    {
+     "k": "Albums",
+     "v": "WOOF. (2024), Cancel Me (I'm Tired) (2026)"
     }
    ],
-   "local": "Their live record Tied Up in The Bodega was recorded at the Hockley venue, and it all clicked at the Chameleon.",
+   "local": "Fat Dog play Rock City on Thursday 3 December, with GANS and LEMONSUCKR in support.",
    "listen": [
     {
-     "label": "Spotify: The Demise of Planet X",
-     "url": "https://open.spotify.com/album/4SWvydRBO91rnCEYHsvcK9"
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
+    },
+    {
+     "label": "Apple Music: Cancel Me (I'm Tired)",
+     "url": "https://music.apple.com/us/album/cancel-me-im-tired/6774692705"
     }
    ],
    "sources": [
     {
-     "label": "Wikipedia: Sleaford Mods",
-     "url": "https://en.wikipedia.org/wiki/Sleaford_Mods"
+     "label": "Wikipedia: Fat Dog",
+     "url": "https://en.wikipedia.org/wiki/Fat_Dog_(band)"
     },
     {
-     "label": "Sound On Sound: the making of UK Grim",
-     "url": "https://www.soundonsound.com/people/sleaford-mods"
+     "label": "Music Week: On The Radar",
+     "url": "https://www.musicweek.com/public_html/index.php/radar/read/on-the-radar-fat-dog/089286"
     },
     {
-     "label": "Songfacts: artist facts",
-     "url": "https://www.songfacts.com/facts/sleaford-mods"
+     "label": "DIY: Class of 2024",
+     "url": "https://diymag.com/interview/fat-dog-class-of-2024"
     },
     {
-     "label": "Apple Music biography",
-     "url": "https://music.apple.com/us/artist/sleaford-mods/501699727"
+     "label": "Apple Music: Cancel Me (I'm Tired)",
+     "url": "https://music.apple.com/us/album/cancel-me-im-tired/6774692705"
     },
     {
-     "label": "Concert Archives: 2026 dates",
-     "url": "https://www.concertarchives.org/bands/sleaford-mods?year=2026"
+     "label": "Spotify: tour dates",
+     "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
     }
    ],
-   "audio": "audio/2026-11-30-sleaford-mods.mp3",
-   "audioSecs": 147
+   "audio": "audio/2026-11-30-fat-dog.mp3",
+   "audioSecs": 115
   },
   {
    "id": "2026-11-30-inland-knights",
@@ -1267,73 +1452,69 @@
    "audioSecs": 121
   },
   {
-   "id": "2026-11-30-eyre-llew",
+   "id": "2026-11-30-roni-size",
    "week": "2026-11-30",
-   "name": "Eyre Llew",
-   "kind": "Band",
-   "genre": "indie",
-   "headline": "The wandering lions took their time",
-   "standfirst": "Nine years between albums. Then a record so big it needed The Nest.",
+   "name": "Roni Size & Reprazent",
+   "kind": "DJ / Live",
+   "genre": "electronic",
+   "headline": "The night drum and bass won the Mercury",
+   "standfirst": "In 1997 a Bristol crew took jungle into the mainstream. Thirty years on, the album comes to Rock City.",
    "paras": [
-    "Eyre Llew began in 2014 as a studio project and grew into a Nottingham trio: Sam Heaton on vocals and guitar, Jack Clark on drums and piano, and Jack Bennett on guitar and piano. The band has said the name translates roughly as wandering lion, or travelling brave one, a nod to their mix of Welsh and English roots.",
-    "Their music is the kind you feel in your chest. It's part shoegaze, part post-rock, part dream pop, with modern classical touches, building from near silence to huge waves of sound. One magazine called them Britain's answer to Sigur Ros, and it's easy to hear why.",
-    "Their debut album, Atelo, came out in 2017 and drew praise from Kerrang! and Louder Than War. Then came the long wait. Writing the second record took years, and the lockdowns shaped it deeply. The band raised money to make it with fundraiser shows, including one at the Saltbox in Nottingham in March 2024.",
-    "In 2026 the singles started to land, first Miningsby, then the title track, then Oban and Everywhere. Finally, on the eighteenth of September, Bloom arrived on Penance Music Group. Clash called it their most expansive work yet and singled out a colossal instrumental called Nova. Live, the band now play as a bigger line-up, so they can do the songs justice.",
-    "The band lined up a hometown launch at The Nest, and in November LeftLion sat down with them to talk about the new album and that show. After nine years away, the wandering lions are back in their own den."
+    "Roni Size grew up in St Andrews, a suburb of Bristol, the son of Jamaican parents. In the early nineties he was making twelve-inch records just as breakbeat hardcore was turning into jungle. In 1993 he set up his own label, Full Cycle, with a tight circle of Bristol producers.",
+    "Size wanted to play his studio music live, with real instruments and voices, not just from the decks. So he built Reprazent. Alongside him were fellow producers Krust, DJ Die and Suv, with singer Onallee, Dynamite MC on the mic, and live bass and drums. Their first live show was at the Tribal Gathering festival in April 1997.",
+    "Two months later came the album, New Forms. It brought out the jazz and soul hidden inside drum and bass, and tracks like Share the Fall and Brown Paper Bag became club classics. Onallee's voice was on every single, and ravers still react when Brown Paper Bag drops.",
+    "Then, that summer, New Forms won the Mercury Prize. The shortlist that year included the Spice Girls. For a moment, an underground sound from Bristol was the most celebrated album in the country. It went on to sell well, and is still cited as one of the best drum and bass albums ever made.",
+    "In June 2027 the album turns thirty, and Size is marking it with a New Forms anniversary tour, joined by drum and bass pioneers Fabio and Grooverider. The Nottingham date is at Rock City on Friday the eleventh of June. If you were there the first time round, this is your chance to hear it again. If you weren't, this is a piece of history."
    ],
    "facts": [
     {
      "k": "From",
-     "v": "Nottingham, formed 2014"
+     "v": "Bristol"
     },
     {
-     "k": "Members",
-     "v": "Sam Heaton, Jack Clark, Jack Bennett"
+     "k": "Label",
+     "v": "Full Cycle, founded 1993"
     },
     {
-     "k": "Debut",
-     "v": "Atelo, 2017"
+     "k": "Crew",
+     "v": "Roni Size, Krust, DJ Die, Suv, Onallee, Dynamite MC"
     },
     {
-     "k": "New album",
-     "v": "Bloom, September 2026"
+     "k": "Big moment",
+     "v": "Mercury Prize, 1997"
     }
    ],
-   "local": "Their big hometown show is at The Nest. LeftLion's November interview has the details.",
+   "local": "The New Forms 30th anniversary show is at Rock City on 11 June 2027, with Fabio and Grooverider.",
    "listen": [
     {
-     "label": "Spotify: Bloom (single)",
-     "url": "https://open.spotify.com/track/72lpjBlWcmxKNyByeDcJtB"
+     "label": "Apple Music",
+     "url": "https://music.apple.com/us/artist/reprazent/3268087"
     }
    ],
    "sources": [
     {
-     "label": "Gigantic: Interview With Eyre Llew",
-     "url": "https://gigantic.com/news/interview-with-eyre-llew"
+     "label": "Wikipedia: Roni Size & Reprazent",
+     "url": "https://en.wikipedia.org/wiki/Roni_Size_%26_Reprazent"
     },
     {
-     "label": "Joy of Violent Movement: Bloom",
-     "url": "https://joyofviolentmovement.com/tag/eyre-llew-atelo/"
+     "label": "Wikipedia: New Forms",
+     "url": "https://en.wikipedia.org/wiki/New_Forms"
     },
     {
-     "label": "Under the Radar: news",
-     "url": "https://www.undertheradarmag.com/artists/eyre_llew"
+     "label": "uDiscover: New Forms",
+     "url": "https://www.udiscovermusic.com/stories/roni-size-reprazent-new-forms/"
     },
     {
-     "label": "Clash: review of Bloom",
-     "url": "https://www.clashmusic.com/reviews/eyre-llew-bloom/"
+     "label": "Encyclopedia.com: Roni Size",
+     "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/size-roni"
     },
     {
-     "label": "Backseat Mafia: Bloom",
-     "url": "https://www.backseatmafia.com/news-nottingham-band-eyre-llew-unveil-the-ethereal-bloom-title-track-for-their-new-album-and-ahead-of-uk-tour-dates/"
-    },
-    {
-     "label": "The Most Radicalist: Bloom",
-     "url": "https://themostradicalist.com/article-page/eyre-llew"
+     "label": "RA: tour dates",
+     "url": "https://ra.co/dj/grooverider/tour-dates"
     }
    ],
-   "audio": "audio/2026-11-30-eyre-llew.mp3",
-   "audioSecs": 105
+   "audio": "audio/2026-11-30-roni-size.mp3",
+   "audioSecs": 114
   }
  ],
  "links": {
@@ -1458,6 +1639,20 @@
    {
     "label": "Apple Music",
     "url": "https://music.apple.com/sg/artist/sunn-o/206246072",
+    "checked": "2026-12-01"
+   }
+  ],
+  "roni size reprazent new forms 30th anniversary": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/reprazent/3268087",
+    "checked": "2026-12-01"
+   }
+  ],
+  "roni size": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/reprazent/3268087",
     "checked": "2026-12-01"
    }
   ]
