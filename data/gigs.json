@@ -472,7 +472,9 @@
    "genre": "jazz",
    "url": "https://metronome.uk.com/events/tom-browne/",
    "source": "Metronome",
-   "note": "Jazz-funk royalty"
+   "note": "Jazz-funk royalty",
+   "pick": true,
+   "why": "Jazz-funk trumpet legend Tom Browne, backed by The Brit Funk Association."
   },
   {
    "id": "g44",
@@ -483,6 +485,272 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/shovel-dance-collective/",
    "source": "Metronome"
+  },
+  {
+   "id": "a01",
+   "date": "2027-01-24",
+   "time": "18:00",
+   "artist": "Electric Callboy",
+   "venue": "Motorpoint Arena",
+   "genre": "heavy",
+   "url": "https://www.seetickets.com/venue/motorpoint-arena/1751",
+   "source": "See Tickets",
+   "pick": true,
+   "why": "Germany's maddest metalcore party band in an arena. Expect costumes, pyro and a crowd dancing like it's a wedding."
+  },
+  {
+   "id": "a02",
+   "date": "2027-01-26",
+   "time": "",
+   "artist": "Kate Nash",
+   "venue": "Rough Trade",
+   "genre": "pop",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham",
+   "source": "Songkick",
+   "pick": true,
+   "why": "A pop star in a record-shop room. This one will be tiny, sweaty and over far too soon."
+  },
+  {
+   "id": "a03",
+   "date": "2027-02-04",
+   "time": "18:30",
+   "artist": "Nothing But Thieves",
+   "venue": "Motorpoint Arena",
+   "genre": "indie",
+   "url": "https://www.seetickets.com/venue/motorpoint-arena/1751",
+   "source": "See Tickets"
+  },
+  {
+   "id": "a04",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Seafret",
+   "venue": "Rescue Rooms",
+   "genre": "folk",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/april-2025",
+   "source": "Songkick"
+  },
+  {
+   "id": "a05",
+   "date": "2027-03-08",
+   "time": "",
+   "artist": "Editors",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.eventworld.com/nottingham/concerts",
+   "source": "Eventworld",
+   "pick": true,
+   "why": "Big, brooding, dancefloor indie, and Rock City is exactly the right size for it."
+  },
+  {
+   "id": "a06",
+   "date": "2027-03-12",
+   "time": "",
+   "artist": "Megadeth",
+   "venue": "Motorpoint Arena",
+   "genre": "heavy",
+   "url": "https://www.seetickets.com/venue/motorpoint-arena/1751",
+   "source": "See Tickets"
+  },
+  {
+   "id": "a07",
+   "date": "2027-03-22",
+   "time": "19:00",
+   "artist": "Lighthouse Family",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/genre/pop",
+   "source": "Songkick"
+  },
+  {
+   "id": "a08",
+   "date": "2027-03-26",
+   "time": "",
+   "artist": "Kim Wilde",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/genre/pop",
+   "source": "Songkick"
+  },
+  {
+   "id": "a09",
+   "date": "2027-04-09",
+   "time": "",
+   "artist": "Ministry",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.jambase.com/venue/nottingham-rock-city",
+   "source": "JamBase",
+   "support": "Die Krupps",
+   "pick": true,
+   "why": "Industrial-metal pioneers with German industrial legends in support. A proper double bill."
+  },
+  {
+   "id": "a10",
+   "date": "2027-04-11",
+   "time": "",
+   "artist": "Brass Against",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/genre/classical",
+   "source": "Songkick"
+  },
+  {
+   "id": "a11",
+   "date": "2027-04-16",
+   "time": "",
+   "artist": "Senser",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/genre/classical",
+   "source": "Songkick"
+  },
+  {
+   "id": "a12",
+   "date": "2027-04-28",
+   "time": "",
+   "artist": "Sunn O)))",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham",
+   "source": "Songkick",
+   "pick": true,
+   "why": "Drone-metal volume you feel in your ribcage, from a duo who've spent more than 25 years perfecting it. One for the brave."
+  },
+  {
+   "id": "a13",
+   "date": "2027-05-04",
+   "time": "19:00",
+   "artist": "Supergrass",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.gigsandtours.com/town/nottingham/list/2",
+   "source": "Gigs and Tours",
+   "pick": true,
+   "why": "Britpop's most joyful band at Rock City. Alright will raise the roof."
+  },
+  {
+   "id": "a14",
+   "date": "2027-05-05",
+   "time": "",
+   "artist": "Erasure",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://www.concertarchives.org/venues/motorpoint-arena-nottingham--2",
+   "source": "Concert Archives",
+   "support": "Ladytron",
+   "pick": true,
+   "why": "Synth-pop royalty, with electro cult heroes Ladytron in support."
+  },
+  {
+   "id": "a15",
+   "date": "2027-05-10",
+   "time": "18:30",
+   "artist": "Simple Minds",
+   "venue": "Motorpoint Arena",
+   "genre": "indie",
+   "url": "https://www.gigsandtours.com/town/nottingham/list/2",
+   "source": "Gigs and Tours",
+   "support": "Gary Numan"
+  },
+  {
+   "id": "a16",
+   "date": "2027-05-12",
+   "time": "",
+   "artist": "Glasvegas",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/april-2025",
+   "source": "Songkick"
+  },
+  {
+   "id": "a17",
+   "date": "2027-05-13",
+   "time": "",
+   "artist": "Lanterns on the Lake",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/april-2025",
+   "source": "Songkick",
+   "support": "CLOTH",
+   "pick": true,
+   "why": "Gorgeous, slow-building indie that suits an intimate room, with CLOTH in support."
+  },
+  {
+   "id": "a18",
+   "date": "2027-05-29",
+   "time": "",
+   "artist": "The S.O.S. Band",
+   "venue": "Royal Concert Hall",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/april-2025",
+   "source": "Songkick",
+   "pick": true,
+   "why": "Eighties funk and soul legends. Take Your Time (Do It Right) will have the Concert Hall on its feet."
+  },
+  {
+   "id": "a19",
+   "date": "2027-06-04",
+   "time": "",
+   "artist": "Shonen Knife",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham/genre/classical",
+   "source": "Songkick"
+  },
+  {
+   "id": "a20",
+   "date": "2027-08-21",
+   "time": "",
+   "artist": "The Wonderland Festival 2027",
+   "venue": "Nottingham",
+   "genre": "pop",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "id": "a21",
+   "date": "2027-10-29",
+   "time": "",
+   "artist": "Frank Turner",
+   "venue": "Rock City",
+   "genre": "folk",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham",
+   "source": "Songkick",
+   "support": "Skinny Lister, Beans on Toast"
+  },
+  {
+   "id": "a22",
+   "date": "2027-11-25",
+   "time": "",
+   "artist": "The Lightning Seeds",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.concertarchives.org/locations/nottingham-uk",
+   "source": "Concert Archives"
+  },
+  {
+   "id": "a23",
+   "date": "2027-12-04",
+   "time": "",
+   "artist": "The Human League",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://www.songkick.com/metro-areas/24549-uk-nottingham",
+   "source": "Songkick",
+   "support": "Marc Almond, Haircut One Hundred",
+   "pick": true,
+   "why": "Three eighties pop institutions on one bill, a year ahead of time. Book early."
+  },
+  {
+   "id": "a24",
+   "date": "2028-01-26",
+   "time": "",
+   "artist": "Black Stone Cherry",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.concertarchives.org/locations/nottingham-uk",
+   "source": "Concert Archives"
   }
  ],
  "regulars": [
@@ -590,7 +858,8 @@
    "cap": "",
    "blurb": "The city's legendary rock and indie institution, with Stealth and Rescue Rooms on its doorstep.",
    "url": "https://www.rock-city.co.uk/",
-   "source": "Official site"
+   "source": "Official site",
+   "ra": "https://ra.co/clubs/6700"
   },
   {
    "name": "Rescue Rooms",
@@ -598,7 +867,8 @@
    "cap": "550",
    "blurb": "A live music fixture since 2003, which has hosted The Killers, The Libertines and Ellie Goulding. Saturdays turn into Stealth vs Rescued.",
    "url": "https://list.co.uk/venues/the-rescue-rooms-4833",
-   "source": "The List"
+   "source": "The List",
+   "ra": "https://ra.co/clubs/1045"
   },
   {
    "name": "Stealth",
@@ -606,7 +876,8 @@
    "cap": "",
    "blurb": "Next door to Rock City since 2004. Two rooms of Funktion-One sound and the Midlands' drum and bass home, open until 4am.",
    "url": "https://www.technoairlines.com/club/stealth-nottingham",
-   "source": "Techno Airlines"
+   "source": "Techno Airlines",
+   "ra": "https://ra.co/clubs/1258"
   },
   {
    "name": "The Bodega",
@@ -614,7 +885,8 @@
    "cap": "250",
    "blurb": "Hockley's beloved small room, where you catch bands a year before everyone else does.",
    "url": "https://www.songkick.com/venues/4603755-bodega-nottingham",
-   "source": "Songkick"
+   "source": "Songkick",
+   "ra": "https://ra.co/clubs/13670"
   },
   {
    "name": "Rough Trade",
@@ -622,15 +894,17 @@
    "cap": "",
    "blurb": "Record shop by day, intimate gig room by night, right in the heart of Hockley.",
    "url": "https://songkick.com/venues/2819443-rough-trade-nottingham",
-   "source": "Songkick"
+   "source": "Songkick",
+   "ra": "https://ra.co/clubs/103018"
   },
   {
    "name": "Metronome",
-   "area": "City centre",
+   "area": "Marco Island, Huntingdon Street",
    "cap": "",
    "blurb": "Music venue whose programme runs from folk to jazz-funk to cult heroes.",
    "url": "https://metronome.uk.com/",
-   "source": "Official site"
+   "source": "Official site",
+   "ra": "https://ra.co/clubs/171874"
   },
   {
    "name": "Albert Hall",
@@ -646,7 +920,8 @@
    "cap": "",
    "blurb": "The biggest live entertainment venue in the East Midlands.",
    "url": "https://en.wikipedia.org/wiki/Nottingham_Arena",
-   "source": "Wikipedia"
+   "source": "Wikipedia",
+   "ra": "https://ra.co/clubs/2055"
   },
   {
    "name": "The Nest",
@@ -654,7 +929,8 @@
    "cap": "1,500",
    "blurb": "A big club space at Meadow Lane, home of the Groovebox x Submerged all-nighters.",
    "url": "https://www.skiddle.com/news/all/Best-clubs-in-Nottingham/61245/",
-   "source": "Skiddle"
+   "source": "Skiddle",
+   "ra": "https://ra.co/clubs/273690"
   },
   {
    "name": "Royal Concert Hall",
@@ -662,7 +938,198 @@
    "cap": "",
    "blurb": "The city's big seated hall for legends and orchestral nights.",
    "url": "https://www.trch.co.uk/whats-on",
-   "source": "Official site"
+   "source": "Official site",
+   "ra": "https://ra.co/clubs/80872"
+  },
+  {
+   "name": "Secret Vault",
+   "area": "3 Talbot Street",
+   "cap": "",
+   "blurb": "An underground hideaway in the city centre hosting bassline, house, techno and drum and bass.",
+   "url": "https://ra.co/clubs/246071",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/246071",
+   "kind": "club"
+  },
+  {
+   "name": "Movers",
+   "area": "15 Hockley",
+   "cap": "",
+   "blurb": "Hockley club behind nights like disko kix, Honey Dips and Ordinary People.",
+   "url": "https://ra.co/clubs/262186",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/262186",
+   "kind": "club"
+  },
+  {
+   "name": "The Model",
+   "area": "23 Goose Gate",
+   "cap": "",
+   "blurb": "Goose Gate club, home of the Duty Free parties.",
+   "url": "https://ra.co/clubs/266992",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/266992",
+   "kind": "club"
+  },
+  {
+   "name": "Calluna",
+   "area": "11 Forman Street",
+   "cap": "",
+   "blurb": "City-centre club hosting house nights like Concord.",
+   "url": "https://ra.co/clubs/266335",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/266335",
+   "kind": "club"
+  },
+  {
+   "name": "The Brickworks",
+   "area": "Newark Street",
+   "cap": "",
+   "blurb": "Club space where Smokescreen throw their Yuletide meltdown.",
+   "url": "https://ra.co/clubs/83240",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/83240",
+   "kind": "club"
+  },
+  {
+   "name": "Fisher Gate Point",
+   "area": "1a Fisher Gate",
+   "cap": "",
+   "blurb": "Lace Market spot for leftfield nights like Tied In Knots.",
+   "url": "https://ra.co/clubs/187586",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/187586",
+   "kind": "club"
+  },
+  {
+   "name": "The Palais",
+   "area": "Lower Parliament Street",
+   "cap": "",
+   "blurb": "Large club and gig space, which hosts touring rock and metal acts too.",
+   "url": "https://ra.co/clubs/292540",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/292540",
+   "kind": "club"
+  },
+  {
+   "name": "Bunkers Hill",
+   "area": "36/38 Hockley",
+   "cap": "",
+   "blurb": "Hockley bar and venue, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/159366",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/159366",
+   "kind": "bar"
+  },
+  {
+   "name": "Ronin",
+   "area": "7 Hockley",
+   "cap": "",
+   "blurb": "Hockley bar and club space, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/297089",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/297089",
+   "kind": "bar"
+  },
+  {
+   "name": "Mssng Pieces",
+   "area": "34 Heathcote Street",
+   "cap": "",
+   "blurb": "Small club off Hockley, a regular on the city's weekend listings.",
+   "url": "https://ra.co/clubs/303053",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/303053",
+   "kind": "club"
+  },
+  {
+   "name": "The Carousel",
+   "area": "25 Hockley",
+   "cap": "",
+   "blurb": "Intimate Hockley room where local bands launch their records.",
+   "url": "https://ra.co/clubs/240729",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/240729",
+   "kind": "small"
+  },
+  {
+   "name": "The Chameleon Arts Cafe",
+   "area": "17 Angel Row",
+   "cap": "",
+   "blurb": "The tiny arts cafe venue where Sleaford Mods' story really began.",
+   "url": "https://ra.co/clubs/96952",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/96952",
+   "kind": "small"
+  },
+  {
+   "name": "Bohunk Institute",
+   "area": "3 Fishergate Point",
+   "cap": "",
+   "blurb": "Space by the Lace Market, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/114887",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/114887",
+   "kind": "small"
+  },
+  {
+   "name": "Spanky Van Dykes",
+   "area": "17 Goldsmith Street",
+   "cap": "",
+   "blurb": "Bar and gig room in the Rock City corner of town.",
+   "url": "https://ra.co/clubs/28610",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/28610",
+   "kind": "small"
+  },
+  {
+   "name": "The Maze",
+   "area": "257 Mansfield Road",
+   "cap": "",
+   "blurb": "Mansfield Road pub venue that hosts local music nights.",
+   "url": "https://ra.co/clubs/5324",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/5324",
+   "kind": "small"
+  },
+  {
+   "name": "The Golden Fleece",
+   "area": "105 Mansfield Road",
+   "cap": "",
+   "blurb": "Mansfield Road pub, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/3566",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/3566",
+   "kind": "small"
+  },
+  {
+   "name": "Alcove Nottingham",
+   "area": "26 St James's Street",
+   "cap": "",
+   "blurb": "St James's Street bar and club, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/260944",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/260944",
+   "kind": "bar"
+  },
+  {
+   "name": "Below Bricks",
+   "area": "110 Derby Road",
+   "cap": "",
+   "blurb": "Derby Road basement venue, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/220921",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/220921",
+   "kind": "club"
+  },
+  {
+   "name": "Arc Space",
+   "area": "Western Street",
+   "cap": "",
+   "blurb": "Events space off Hockley, listed on RA's club guide.",
+   "url": "https://ra.co/clubs/298283",
+   "source": "Resident Advisor",
+   "ra": "https://ra.co/clubs/298283",
+   "kind": "club"
   }
  ],
  "storyTheme": "Notts originals",
@@ -897,6 +1364,11 @@
     "label": "Mixcloud",
     "url": "https://www.mixcloud.com/andrew-riley/",
     "checked": "2026-11-30"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/inland-knights",
+    "checked": "2026-12-01"
    }
   ],
   "eyre llew": [
@@ -919,6 +1391,76 @@
     "url": "https://music.apple.com/us/artist/spiritualized/459702",
     "checked": "2026-11-30"
    }
+  ],
+  "fat dog": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe",
+    "checked": "2026-12-01"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/fat-dog/1696953372",
+    "checked": "2026-12-01"
+   }
+  ],
+  "julia jacklin": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/julia-jacklin/1058385827",
+    "checked": "2026-12-01"
+   }
+  ],
+  "cory wong": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/cory-wong/1277188895",
+    "checked": "2026-12-01"
+   },
+   {
+    "label": "Spotify: Starship Syncopation",
+    "url": "https://open.spotify.com/album/4pg7Me8QZeJoW2qvcLiwSN",
+    "checked": "2026-12-01"
+   }
+  ],
+  "supergrass": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0sHeX8oQ6o7xic3wMf4NBU/discography/all?edv=1",
+    "checked": "2026-12-01"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/supergrass/391069",
+    "checked": "2026-12-01"
+   }
+  ],
+  "wilkinson": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/wilkinsonuk",
+    "checked": "2026-12-01"
+   }
+  ],
+  "hospital30": [
+   {
+    "label": "SoundCloud: Hospital30",
+    "url": "https://soundcloud.com/hospitalrecords/sets/hospital30",
+    "checked": "2026-12-01"
+   },
+   {
+    "label": "Mixcloud",
+    "url": "https://www.mixcloud.com/hospitalrecords/",
+    "checked": "2026-12-01"
+   }
+  ],
+  "sunn o": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/sg/artist/sunn-o/206246072",
+    "checked": "2026-12-01"
+   }
   ]
- }
+ },
+ "raGuide": "https://ra.co/clubs/uk/nottingham"
 }
