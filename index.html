@@ -85,6 +85,31 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .reg{margin-top:28px;padding:16px 18px;border:3px dashed var(--ink);border-radius:10px}
 .empty{padding:28px;border:3px dashed var(--line);border-radius:10px;color:var(--soft);text-align:center;margin-top:18px}
 .note{font-size:14px;color:var(--soft);margin-top:20px}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20em),1fr));gap:16px;margin-top:18px}
+.story{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:12px;color:#fff;background:var(--c);position:relative;overflow:hidden}
+.story .k{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.05em;opacity:.9}
+.story h3{font-size:clamp(34px,4vw,46px);text-transform:uppercase;line-height:.95}
+.story .hl{font-weight:700;font-size:18px;line-height:1.3}
+.story p{margin:0;flex:1}
+.story .row{justify-content:flex-start;flex-wrap:wrap;margin-top:6px}
+.story .btn{background:#fff;color:#16120f;border-color:#fff}
+.story .btn.o{background:none;color:#fff}
+.svc{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0}
+.svc.sp{background:#14833b}.svc.am{background:#d6264a}.svc.ot{background:var(--ink);color:var(--bg)}
+dialog#reader{width:min(760px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;margin:0 auto;padding:0;border:0;background:var(--bg);color:var(--ink)}
+@media(min-width:800px){dialog#reader{height:auto;max-height:92dvh;margin-top:4dvh;border-radius:14px}}
+dialog#reader::backdrop{background:rgba(20,16,15,.65)}
+.rbar{position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:center;padding:10px 14px;background:var(--c,var(--red));color:#fff}
+.rbar audio{flex:1;min-width:0;height:40px}
+.rbar .x{width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;font-size:24px;cursor:pointer;flex:none}
+.rbody{padding:10px clamp(16px,4vw,40px) 40px}
+.rbody h2{font-size:clamp(40px,6vw,60px);margin:14px 0 6px}
+.rbody .sf{font-size:19px;font-weight:700;margin:0 0 16px}
+.rbody p.para{font-size:18px;line-height:1.7;margin:0 0 16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:10px;margin:20px 0}
+.facts div{padding:12px;border-radius:10px;background:var(--card)}
+.facts b{display:block;font-size:13px;color:var(--soft)}
+.rbody ul{padding-left:18px;font-size:15px}
 footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px;color:var(--soft)}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:9;max-width:calc(100% - 32px)}
 .toast[hidden]{display:none}
@@ -101,6 +126,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
+  <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="news" id="t-news">News</button>
   <button role="tab" data-tab="rising" id="t-rising">Rising</button>
   <button role="tab" data-tab="venues" id="t-venues">Venues</button>
@@ -114,6 +140,10 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
     <div class="tools"><input type="search" id="q" placeholder="Search bands, DJs, venues" aria-label="Search gigs"><select id="venue" aria-label="Venue"></select></div>
     <div id="list"></div>
     <div class="reg" id="regulars"></div>
+  </div></section>
+  <section class="panel band" id="p-stories" hidden><div class="wrap">
+    <h2 id="storyTitle">Stories</h2><p class="lede">Every week, three Nottingham artists get their story told, with a narrated version you can listen to on the bus. New stories every Monday.</p>
+    <div class="stories" id="stories"></div>
   </div></section>
   <section class="panel band" id="p-news" hidden><div class="wrap">
     <h2>Scene news</h2><p class="lede">What's happening in Nottingham music: new releases, big announcements and reviews, with links to the full stories.</p>
@@ -133,7 +163,8 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
     <div id="saved"></div>
   </div></section>
 </main>
-<footer><div class="wrap">Updated every Monday by Claude. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.</div></footer>
+<footer><div class="wrap">Updated every Monday by Claude. Stories are written and narrated by Claude from checked sources. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.</div></footer>
+<dialog id="reader" aria-label="Story"><div class="rbar" id="rbar"><audio id="aud" controls preload="none"></audio><button class="x" type="button" id="rclose" aria-label="Close">×</button></div><div class="rbody" id="rbody"></div></dialog>
 <div class="toast" id="toast" hidden role="status"></div>
 <script>
 {
@@ -148,7 +179,7 @@ const LS='notts-gigs';let st={};try{st=JSON.parse(localStorage.getItem(LS))||{}}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
 st.saved=Array.isArray(st.saved)?st.saved:[];
 const V={when:'week',genre:'all',venue:'all',q:''};
-let D={gigs:[],news:[],rising:[],venues:[],regulars:[]};
+let D={gigs:[],news:[],rising:[],venues:[],regulars:[],stories:[],links:{},storyTheme:''};
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const dOf=s=>new Date(s+'T12:00:00');
 const dayLabel=s=>dOf(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
@@ -171,7 +202,7 @@ const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),lig
   return`<li class="stub" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':''}</div>
   ${g.title||g.support?`<div class="sub">${esc([g.title,g.support?(/^ft/i.test(g.support)?g.support:'+ '+g.support):''].filter(Boolean).join(' · '))}</div>`:''}
-  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}</div></div>
+  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}</div>${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
   <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div></li>`};
 
 const groupDays=list=>{const days=[...new Set(list.map(g=>g.date))];
@@ -195,7 +226,25 @@ const renderVenues=()=>{const up=upcoming();$('venues').innerHTML=D.venues.map(v
   return`<article class="card"><span class="src">${esc(v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} upcoming</button>`:''}${u?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}</div></article>`}).join('')};
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));$('savedCt').hidden=!s.length;$('savedCt').textContent=s.length;
   $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
-const render=()=>{renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+const svc=name=>{const L=D.links||{},k=norm(name),arr=Array.isArray(L[k])?L[k]:[];return arr.map(l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`}).join('')};
+const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
+const renderStories=()=>{if(D.storyTheme)$('storyTitle').textContent='Stories: '+D.storyTheme;
+  $('stories').innerHTML=D.stories.length?D.stories.map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
+const openStory=(id,play)=>{const s=D.stories.find(x=>x.id===id);if(!s)return;const L=x=>(Array.isArray(x)?x:[]).map(l=>{const u=safe(l&&l.url);return u?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||u)}</a></li>`:''}).join('');
+  $('rbar').style.setProperty('--c',col(s.genre));const a=$('aud');const src=/^audio\/[a-z0-9-]+\.mp3$/.test(s.audio||'')?s.audio:'';a.hidden=!src;if(src&&!a.src.endsWith(src))a.src=src;
+  try{if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:s.name+': '+s.headline,artist:'Notts Gig Guide stories'})}catch(e){}
+  const up=upcoming().filter(g=>norm(g.artist).includes(norm(s.name))||norm(s.name).includes(norm(g.artist)));
+  $('rbody').innerHTML=`<h2>${esc(s.name)}</h2><p class="sf">${esc(s.headline)}. ${esc(s.standfirst)}</p>${(s.paras||[]).map(p=>`<p class="para">${esc(p)}</p>`).join('')}
+  ${Array.isArray(s.facts)&&s.facts.length?`<div class="facts">${s.facts.map(f=>`<div><b>${esc(f.k)}</b>${esc(f.v)}</div>`).join('')}</div>`:''}
+  ${s.local?`<h3 style="font-size:24px;text-transform:uppercase">In Notts</h3><p>${esc(s.local)}</p>`:''}
+  ${up.length?`<ul class="stubs" style="margin-top:12px">${up.map(stub).join('')}</ul>`:''}
+  ${svc(s.name)||L(s.listen)?`<h3 style="font-size:24px;text-transform:uppercase;margin-top:20px">Listen</h3><p>${svc(s.name)}</p><ul>${L(s.listen)}</ul>`:''}
+  <h3 style="font-size:24px;text-transform:uppercase;margin-top:20px">Sources</h3><ul>${L(s.sources)}</ul><p class="note">Written and narrated by Claude from the sources above. Every link has been checked.</p>`;
+  $('reader').showModal();$('rbody').scrollTop=0;if(play&&src)a.play().catch(()=>{})};
+$('rclose').onclick=()=>$('reader').close();
+$('reader').addEventListener('close',()=>{$('aud').pause()});
+const render=()=>{renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
 
 const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let s,e;
   if(g.time){const[h,m]=g.time.split(':').map(Number);s=`DTSTART;TZID=Europe/London:${d}T${p(h)}${p(m)}00`;const eh=(h+3)%24;e=`DTEND;TZID=Europe/London:${eh<h?String(+d+1):d}T${p(eh)}${p(m)}00`}
@@ -204,6 +253,7 @@ const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let
   return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Notts Gig Guide//EN','BEGIN:VEVENT',`UID:${g.id}-${d}@notts-gig-guide`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').slice(0,15)}Z`,s,e,`SUMMARY:${t(g.artist)}${g.title?' - '+t(g.title):''}`,`LOCATION:${t(g.venue)}, Nottingham`,`DESCRIPTION:${t(safe(g.url))}`,'END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n')};
 
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.story){openStory(b.dataset.story,!!b.dataset.play);return}
   if(b.dataset.when){V.when=b.dataset.when;renderGigs();return}
   if(b.dataset.genre){V.genre=b.dataset.genre;renderGigs();return}
   if(b.dataset.star){const id=b.dataset.star,i=st.saved.indexOf(id);i<0?st.saved.push(id):st.saved.splice(i,1);save();renderGigs();renderSaved();toast(i<0?'Saved':'Removed');return}
@@ -216,14 +266,14 @@ $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
 
-const TABS=['gigs','news','rising','venues','saved'];
+const TABS=['gigs','stories','news','rising','venues','saved'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 addEventListener('hashchange',show);show();
 
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
-  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars)};
+  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},storyTheme:v.storyTheme||''};
   if(v.summary)$('summary').textContent=v.summary;
   if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';
