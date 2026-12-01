@@ -106,6 +106,17 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .dj .none{font-size:13px;opacity:.65;margin:6px 0 0}
 .dj .mix{border-radius:12px;padding:6px 12px;line-height:1.3;display:flex;width:fit-content;max-width:100%}
 .dj.has{border-color:var(--c,#ff3b1f)}
+.gold{position:relative;margin:22px 0 6px;padding:20px 18px 18px;border-radius:18px;border:3px solid #6b4e00;color:#2a1d00;
+background:linear-gradient(135deg,#fff3b0 0%,#f2c94c 28%,#d4a017 55%,#f7dc6f 78%,#b8860b 100%);box-shadow:5px 5px 0 #6b4e00,0 0 0 6px rgba(212,160,23,.18)}
+.gold::after{content:"";position:absolute;inset:0;border-radius:15px;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%);background-size:250% 100%;animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{background-position:120% 0}60%,100%{background-position:-120% 0}}@media (prefers-reduced-motion:reduce){.gold::after{animation:none}}
+.gold .tagg{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:#2a1d00;color:#f7dc6f;padding:3px 10px;border-radius:999px}
+.gold h3{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1;text-transform:uppercase;margin:10px 0 4px;color:#2a1d00}
+.gold .hl{display:block;font-weight:800;font-size:18px;margin-bottom:6px}.gold p{margin:6px 0 10px;font-size:15px;line-height:1.45}
+.gold .nx{font-weight:700;font-size:14px}
+.gold .btn{background:#2a1d00;color:#f7dc6f;border-color:#2a1d00}.gold .btn.o{background:transparent;color:#2a1d00}
+.gold .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;position:relative;z-index:1}.gold a,.gold button{position:relative;z-index:1}
+.dj.goldc{border-color:#b8860b;background:linear-gradient(135deg,#fff6cc,#f2c94c);box-shadow:4px 4px 0 #6b4e00}
 .svc{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0}
 .svc.sp{background:#14833b}.svc.am{background:#d6264a}.svc.sc{background:#e85a00}
 .svc.mc{background:#3a3fbf}
@@ -165,6 +176,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
   </div></section>
   <section class="panel band" id="p-mixes" hidden><div class="wrap">
     <h2>DJ mixes</h2><p class="lede">Every DJ playing Nottingham in the next two months, with their latest mixes so you can hear them before you go. Only official uploads, checked every Monday. Fresh mixes get a NEW badge.</p>
+    <div id="spot"></div>
     <h3 class="anton" id="djStoryTitle" style="font-size:28px;text-transform:uppercase;margin-top:22px">Top 3 DJs this month</h3>
     <div class="stories" id="djstories"></div>
     <h3 class="anton" style="font-size:28px;text-transform:uppercase;margin-top:28px">On the decks</h3>
@@ -266,14 +278,19 @@ const svc=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
 const djWin=()=>{const up=upcoming();const lim=new Date(today().getTime()+62*864e5);return (Array.isArray(D.djs)?D.djs:[]).map(dj=>{const gs=up.filter(g=>(dj.gigs||[]).includes(g.id)&&dOf(g.date)<=lim);return gs.length?{...dj,next:gs[0]}:null}).filter(Boolean).sort((a,b)=>a.next.date.localeCompare(b.next.date))};
 const mixLink=m=>{if(!m||!safe(m.url))return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener">▶ ${esc(m.title)}${m.posted?' · '+esc(m.posted.slice(0,4)):''}${fresh?' <span class="newb">NEW</span>':''}</a>`};
-const renderMixes=()=>{const ds=D.stories.filter(s=>s.section==='dj');if(D.djStoryTheme)$('djStoryTitle').textContent=D.djStoryTheme;
+const renderSpot=()=>{const sp=D.spotlight||{};const s=D.stories.find(x=>x.id===sp.story);if(!s){$('spot').innerHTML='';return}
+  const X=D.mixes||{};const dj=(D.djs||[]).find(x=>x.key===sp.key)||{};const mm=[...new Set((dj.mixes||[]).map(k=>X[k]).filter(Boolean))];const m=Math.max(1,Math.round((+s.audioSecs||0)/60));
+  $('spot').innerHTML=`<article class="gold" aria-label="Rising DJ spotlight"><span class="tagg">★ Rising DJ spotlight</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><p class="nx">${esc(s.local||'')}</p>
+  <div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read the story</button></div>
+  <div class="row">${mm.map(mixLink).join('')}</div></article>`};
+const renderMixes=()=>{renderSpot();const ds=D.stories.filter(s=>s.section==='dj');if(D.djStoryTheme)$('djStoryTitle').textContent=D.djStoryTheme;
   $('djstories').innerHTML=ds.length?ds.map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">DJ · ${esc(s.local||'')}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New DJ stories land on Monday.</div>';
   const X=D.mixes||{},list=djWin();
   $('djs').innerHTML=list.length?list.map(dj=>{const ms=(dj.mixes||[]).map(k=>X[k]).filter(Boolean);const seen=new Set();const mm=ms.filter(m=>!seen.has(m.url)&&seen.add(m.url));const g=dj.next;const st=storyFor(dj.name);
     const prof=(dj.profiles||[]).map(l=>{const u=safe(l.url);return u?`<a class="svc ${/soundcloud/.test(u)?'sc':/mixcloud/.test(u)?'mc':'ot'}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label)}</a>`:''}).join('');
-    return`<li class="dj${mm.length?' has':''}" style="--c:${col('electronic')}"><h4>${esc(dj.name)}</h4>${dj.sound?`<div class="snd">${esc(dj.sound)}</div>`:''}<p class="nx">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))} · <button type="button" data-showvenue="${esc(g.venue)}">${esc(g.venue)}</button> · ${esc(g.artist)}</p>${mm.map(mixLink).join('')}${prof}${st&&st.section==='dj'?`<button class="svc ot" type="button" data-story="${esc(st.id)}" style="border:0;cursor:pointer">Read their story</button>`:''}${!mm.length&&!prof?'<p class="none">No official mixes found yet. We look again every Monday.</p>':''}</li>`}).join(''):'<div class="empty">The DJ list refreshes every Monday.</div>'};
+    return`<li class="dj${mm.length?' has':''}${(D.spotlight||{}).key===dj.key?' goldc':''}" style="--c:${col('electronic')}"><h4>${esc(dj.name)}</h4>${dj.sound?`<div class="snd">${esc(dj.sound)}</div>`:''}<p class="nx">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))} · <button type="button" data-showvenue="${esc(g.venue)}">${esc(g.venue)}</button> · ${esc(g.artist)}</p>${mm.map(mixLink).join('')}${prof}${st&&st.section?`<button class="svc ot" type="button" data-story="${esc(st.id)}" style="border:0;cursor:pointer">Read their story</button>`:''}${!mm.length&&!prof?'<p class="none">No official mixes found yet. We look again every Monday.</p>':''}</li>`}).join(''):'<div class="empty">The DJ list refreshes every Monday.</div>'};
 const renderStories=()=>{if(D.storyTheme)$('storyTitle').textContent='Stories: '+D.storyTheme;
-  $('stories').innerHTML=D.stories.filter(s=>s.section!=='dj').length?D.stories.filter(s=>s.section!=='dj').map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
+  $('stories').innerHTML=D.stories.filter(s=>!s.section).length?D.stories.filter(s=>!s.section).map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
 const openStory=(id,play)=>{const s=D.stories.find(x=>x.id===id);if(!s)return;const L=x=>(Array.isArray(x)?x:[]).map(l=>{const u=safe(l&&l.url);return u?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||u)}</a></li>`:''}).join('');
   $('rbar').style.setProperty('--c',col(s.genre));const a=$('aud');const src=/^audio\/[a-z0-9-]+\.mp3$/.test(s.audio||'')?s.audio:'';a.hidden=!src;if(src&&!a.src.endsWith(src))a.src=src;
   try{if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:s.name+': '+s.headline,artist:'Notts Gig Guide stories'})}catch(e){}
@@ -323,7 +340,7 @@ addEventListener('hashchange',show);show();
 
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
-  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
+  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),spotlight:v.spotlight&&typeof v.spotlight==='object'?v.spotlight:{},djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
   if(v.summary)$('summary').textContent=v.summary;
   if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';

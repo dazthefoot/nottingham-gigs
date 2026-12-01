@@ -535,6 +535,17 @@
    "note": "The Belfast trio's biggest Notts show yet"
   },
   {
+   "id": "r14",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "artist": "Mimm & Our Yard: Mala vs SINAI SoundSystem",
+   "venue": "The Brickworks",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2584755",
+   "source": "Resident Advisor",
+   "support": "Lvndlxrd, M75, Aurelias"
+  },
+  {
    "id": "c05",
    "date": "2026-12-12",
    "time": "18:30",
@@ -2287,6 +2298,88 @@
    ],
    "audio": "audio/2026-11-30-dj-marsolo.mp3",
    "audioSecs": 99
+  },
+  {
+   "id": "2026-11-30-spot-m75",
+   "week": "2026-11-30",
+   "section": "spotlight",
+   "name": "M75",
+   "kind": "Rising DJ",
+   "genre": "electronic",
+   "headline": "The bass-weight selector behind Cold Brewed",
+   "standfirst": "Grime, garage, techno and leftfield wonk, all in one set. Meet the Notts DJ playing two of December's best nights back to back.",
+   "paras": [
+    "M75 is Sonu, a British Indian DJ who grew up in the West Midlands and now calls Nottingham home. He has been DJing for around ten years, and when he isn't behind the decks he works as a photographer and videographer.",
+    "His sound is hard to pin down, and that's the point. One of his radio shows was billed as an hour-long workout of techno, bass, grime, garage and leftfield wonk. His RA biography sums it up as bass weight, soundsystem culture and club experimentation, with sets built on tension, unpredictability and movement.",
+    "The engine behind all of it is Cold Brewed. It started as a show on Voices Radio, which he still hosts on the second Wednesday of every month, and grew into a club night for forward-thinking, bass-driven sounds. Cold Brewed parties have filled Bar Eleven, Rough Trade, Mimm Studios and The Model, bringing guests from Manchester, Bristol and beyond and pairing them with Nottingham talent. In October 2026 the night celebrated its second birthday with Bristol-based selector k means.",
+    "He's part of the Mimm Studios collective in Hockley, and his reach is spreading. In 2025 he played a three-deck mix live on Radio Radio FM in Amsterdam, and in 2026 he appeared on Sigil Radio.",
+    "December is a big month. On Friday the eleventh he plays Tied In Knots at Fisher Gate Point with dj come, a night run by young promoters from the Beatknots Music Academy. The next evening he's on the bill at The Brickworks for Mimm and Our Yard's Mala versus Sinai SoundSystem, sharing a lineup with one of dubstep's founding fathers. Catch him in a small room while you still can."
+   ],
+   "facts": [
+    {
+     "k": "Real name",
+     "v": "Sonu, from the West Midlands"
+    },
+    {
+     "k": "Based",
+     "v": "Nottingham"
+    },
+    {
+     "k": "Sound",
+     "v": "Bass, grime, garage, techno, leftfield"
+    },
+    {
+     "k": "Runs",
+     "v": "Cold Brewed, club night and Voices Radio show"
+    }
+   ],
+   "local": "M75 plays Tied In Knots at Fisher Gate Point on Fri 11 December, then Mala vs Sinai SoundSystem at The Brickworks on Sat 12 December.",
+   "listen": [
+    {
+     "label": "SoundCloud: 3 Deck Mix, Radio Radio FM Amsterdam",
+     "url": "https://soundcloud.com/msevenfive/m75-3-deck-mix-rrfm-13042025"
+    },
+    {
+     "label": "SoundCloud: DJ Come b2b M75, Voices Radio",
+     "url": "https://soundcloud.com/msevenfive/090725-cold-brewed-w-dj-come"
+    },
+    {
+     "label": "SoundCloud: M75",
+     "url": "https://soundcloud.com/msevenfive"
+    }
+   ],
+   "sources": [
+    {
+     "label": "RA: M75 biography",
+     "url": "https://ra.co/dj/m75/biography"
+    },
+    {
+     "label": "RA: M75 profile",
+     "url": "https://ra.co/dj/m75"
+    },
+    {
+     "label": "Sigil Radio: M75",
+     "url": "https://sigilradio.live/broadcasts/artist/m75"
+    },
+    {
+     "label": "RA: Cold Brewed",
+     "url": "https://ra.co/promoters/144934"
+    },
+    {
+     "label": "Voices Radio show: Birthday Special",
+     "url": "https://soundcloud.com/msevenfive/cold-brewed-show-w-m75-birthday-special-voices-radio-091024"
+    },
+    {
+     "label": "RA: Mala vs Sinai SoundSystem",
+     "url": "https://ra.co/events/2584755"
+    },
+    {
+     "label": "RA: Tied In Knots",
+     "url": "https://ra.co/promoters/190343"
+    }
+   ],
+   "audio": "audio/2026-11-30-spot-m75.mp3",
+   "audioSecs": 120
   }
  ],
  "links": {
@@ -2520,6 +2613,15 @@
    "posted": "",
    "seen": "2026-12-01",
    "newUntil": ""
+  },
+  "m75 rrfm": {
+   "title": "3 Deck Mix, live on Radio Radio FM Amsterdam",
+   "url": "https://soundcloud.com/msevenfive/m75-3-deck-mix-rrfm-13042025",
+   "platform": "SoundCloud",
+   "by": "M75",
+   "posted": "2025-04",
+   "seen": "2026-12-01",
+   "newUntil": ""
   }
  },
  "djs": [
@@ -2648,14 +2750,21 @@
   {
    "name": "M75",
    "key": "m75",
-   "sound": "Bass, electro and club experiments",
+   "sound": "Bass, grime, garage and techno. Runs Cold Brewed",
    "gigs": [
-    "g31"
+    "g31",
+    "r14"
    ],
    "mixes": [
-    "m75"
+    "m75",
+    "m75 rrfm"
    ],
-   "profiles": []
+   "profiles": [
+    {
+     "label": "SoundCloud",
+     "url": "https://soundcloud.com/msevenfive"
+    }
+   ]
   },
   {
    "name": "dj come",
@@ -2802,7 +2911,22 @@
    ],
    "mixes": [],
    "profiles": []
+  },
+  {
+   "name": "Mala",
+   "key": "mala",
+   "sound": "Dubstep pioneer, Digital Mystikz and DMZ",
+   "gigs": [
+    "r14"
+   ],
+   "mixes": [],
+   "profiles": []
   }
  ],
- "djStoryTheme": "Top 3 DJs this month"
+ "djStoryTheme": "Top 3 DJs this month",
+ "spotlight": {
+  "key": "m75",
+  "story": "2026-11-30-spot-m75",
+  "week": "2026-11-30"
+ }
 }
