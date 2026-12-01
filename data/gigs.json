@@ -1582,7 +1582,10 @@
    "blurb": "The city's legendary rock and indie institution, with Stealth and Rescue Rooms on its doorstep.",
    "url": "https://www.rock-city.co.uk/",
    "source": "Official site",
-   "ra": "https://ra.co/clubs/6700"
+   "ra": "https://ra.co/clubs/6700",
+   "postcode": "NG1 5GG",
+   "lat": 52.956143,
+   "lon": -1.154879
   },
   {
    "name": "Rescue Rooms",
@@ -1591,7 +1594,10 @@
    "blurb": "A live music fixture since 2003, which has hosted The Killers, The Libertines and Ellie Goulding. Saturdays turn into Stealth vs Rescued.",
    "url": "https://list.co.uk/venues/the-rescue-rooms-4833",
    "source": "The List",
-   "ra": "https://ra.co/clubs/1045"
+   "ra": "https://ra.co/clubs/1045",
+   "postcode": "NG1 5LB",
+   "lat": 52.956474,
+   "lon": -1.153295
   },
   {
    "name": "Stealth",
@@ -1600,7 +1606,10 @@
    "blurb": "Next door to Rock City since 2004. Two rooms of Funktion-One sound and the Midlands' drum and bass home, open until 4am.",
    "url": "https://www.technoairlines.com/club/stealth-nottingham",
    "source": "Techno Airlines",
-   "ra": "https://ra.co/clubs/1258"
+   "ra": "https://ra.co/clubs/1258",
+   "postcode": "NG1 5GG",
+   "lat": 52.95632,
+   "lon": -1.15405
   },
   {
    "name": "The Bodega",
@@ -1609,7 +1618,10 @@
    "blurb": "Hockley's beloved small room, where you catch bands a year before everyone else does.",
    "url": "https://www.songkick.com/venues/4603755-bodega-nottingham",
    "source": "Songkick",
-   "ra": "https://ra.co/clubs/13670"
+   "ra": "https://ra.co/clubs/13670",
+   "postcode": "NG1 2ED",
+   "lat": 52.953858,
+   "lon": -1.14577
   },
   {
    "name": "Rough Trade",
@@ -1618,7 +1630,10 @@
    "blurb": "Record shop by day, intimate gig room by night, right in the heart of Hockley.",
    "url": "https://songkick.com/venues/2819443-rough-trade-nottingham",
    "source": "Songkick",
-   "ra": "https://ra.co/clubs/103018"
+   "ra": "https://ra.co/clubs/103018",
+   "postcode": "NG1 3AJ",
+   "lat": 52.954189,
+   "lon": -1.144319
   },
   {
    "name": "Metronome",
@@ -1627,7 +1642,10 @@
    "blurb": "Music venue whose programme runs from folk to jazz-funk to cult heroes.",
    "url": "https://metronome.uk.com/",
    "source": "Official site",
-   "ra": "https://ra.co/clubs/171874"
+   "ra": "https://ra.co/clubs/171874",
+   "postcode": "NG1 1AP",
+   "lat": 52.9557228,
+   "lon": -1.1422102
   },
   {
    "name": "Albert Hall",
@@ -1635,7 +1653,10 @@
    "cap": "",
    "blurb": "A grand Victorian hall for the special shows.",
    "url": "https://www.alberthallnottingham.co.uk/WhatsOn",
-   "source": "Official site"
+   "source": "Official site",
+   "postcode": "NG1 5AA",
+   "lat": 52.954544,
+   "lon": -1.156206
   },
   {
    "name": "Motorpoint Arena",
@@ -1644,7 +1665,10 @@
    "blurb": "The biggest live entertainment venue in the East Midlands.",
    "url": "https://en.wikipedia.org/wiki/Nottingham_Arena",
    "source": "Wikipedia",
-   "ra": "https://ra.co/clubs/2055"
+   "ra": "https://ra.co/clubs/2055",
+   "postcode": "NG1 1LA",
+   "lat": 52.9528,
+   "lon": -1.1395
   },
   {
    "name": "The Nest",
@@ -1653,7 +1677,10 @@
    "blurb": "A big club space at Meadow Lane, home of the Groovebox x Submerged all-nighters.",
    "url": "https://www.skiddle.com/news/all/Best-clubs-in-Nottingham/61245/",
    "source": "Skiddle",
-   "ra": "https://ra.co/clubs/273690"
+   "ra": "https://ra.co/clubs/273690",
+   "postcode": "NG2 3HU",
+   "lat": 52.943247,
+   "lon": -1.139103
   },
   {
    "name": "Royal Concert Hall",
@@ -1662,7 +1689,10 @@
    "blurb": "The city's big seated hall for legends and orchestral nights.",
    "url": "https://www.trch.co.uk/whats-on",
    "source": "Official site",
-   "ra": "https://ra.co/clubs/80872"
+   "ra": "https://ra.co/clubs/80872",
+   "postcode": "NG1 5ND",
+   "lat": 52.9557,
+   "lon": -1.1518
   },
   {
    "name": "Secret Vault",
@@ -1862,7 +1892,10 @@
    "url": "https://ra.co/clubs/180955",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/180955",
-   "kind": "club"
+   "kind": "club",
+   "postcode": "NG1 2FZ",
+   "lat": 52.952243,
+   "lon": -1.146203
   },
   {
    "name": "Wollaton Park",
