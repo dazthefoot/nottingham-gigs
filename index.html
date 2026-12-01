@@ -226,7 +226,7 @@ const renderGigs=()=>{
   $('venue').innerHTML='<option value="all">All venues</option>'+vs.map(v=>`<option${v===sel?' selected':''}>${esc(v)}</option>`).join('');
   const q=V.q.toLowerCase().trim();
   const list=upcoming().filter(g=>inWhen(g)&&(V.genre==='all'||g.genre===V.genre)&&(V.venue==='all'||g.venue===V.venue)&&(!q||[g.artist,g.title,g.support,g.venue,g.note].join(' ').toLowerCase().includes(q)));
-  $('list').innerHTML=list.length?groupDays(list):`<div class="empty">${V.when==='tonight'?'Nothing listed for tonight. Try "This weekend" or "Everything".':'Nothing matches. Loosen a filter or try "Everything".'}</div>`;
+  $('list').innerHTML=list.length?groupDays(list):`<div class="empty">${(()=>{const nx=upcoming().find(g=>(V.genre==='all'||g.genre===V.genre)&&(V.venue==='all'||g.venue===V.venue));return nx?`Nothing in this window. Next up: ${esc(nx.artist)} at ${esc(nx.venue)}, ${esc(dOf(nx.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}. Tap "Everything" to see it all.`:'Nothing matches. Loosen a filter or try "Everything".'})()}</div>`;
   $('regulars').innerHTML='<h3 style="font-size:24px;text-transform:uppercase">Weekly regulars</h3>'+D.regulars.map(r=>{const u=safe(r.url);return`<p style="margin:8px 0 0"><b>${esc(r.name)}</b> · ${esc(r.when)} at ${esc(r.venue)}. ${esc(r.blurb)} ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">More</a>`:''}</p>`}).join('');
 };
 const renderNews=()=>{$('news').innerHTML=[...D.news].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(n=>{const u=safe(n.url);return`<article class="card" style="--c:var(--red)"><span class="src">${esc(n.source)}${n.date?' · '+esc(dOf(n.date).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})):''}</span><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${u?`<a class="more" href="${esc(u)}" target="_blank" rel="noopener">Read on ${esc(n.source)}</a>`:''}</article>`}).join('')};
@@ -277,7 +277,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.ics){const g=D.gigs.find(x=>x.id===b.dataset.ics);if(!g)return;const url=URL.createObjectURL(new Blob([ics(g)],{type:'text/calendar'}));const a=document.createElement('a');a.href=url;a.download=(g.artist.replace(/[^a-z0-9]+/gi,'-')||'gig')+'.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),4000);return}
   if(b.dataset.showvenue){V.venue=b.dataset.showvenue;V.when='all';V.genre='all';const vs=[...$('venue').options].map(o=>o.value);if(!vs.includes(V.venue)){const m=vs.find(x=>x.includes(V.venue));if(m)V.venue=m}location.hash='gigs';show();renderGigs();scrollTo({top:$('p-gigs').offsetTop-60});return}
 });
-$('venue').onchange=()=>{V.venue=$('venue').value;renderGigs()};
+$('venue').onchange=()=>{V.venue=$('venue').value;if(V.venue!=='all')V.when='all';renderGigs()};
+$('q').addEventListener('input',()=>{if($('q').value.trim().length>2&&V.when!=='all'){V.when='all'}},{capture:true});
 let qt=0;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{V.q=e.target.value;if(V.q)V.when='all';renderGigs()},150)});
 $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if(!s.length){toast('Nothing saved yet');return}
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
