@@ -2549,6 +2549,11 @@
   ],
   "kneecap": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0z5uyAUrflFAnjBR2EhW9J",
+    "checked": "2026-12-01"
+   },
+   {
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/kneecap/1330315811",
     "checked": "2026-11-30"
@@ -2641,6 +2646,41 @@
    {
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/reprazent/3268087",
+    "checked": "2026-12-01"
+   }
+  ],
+  "jake bugg": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4hf3caW9H8uFwwbv5pFjcg",
+    "checked": "2026-12-01"
+   }
+  ],
+  "nothing but thieves": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp",
+    "checked": "2026-12-01"
+   }
+  ],
+  "glasvegas": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5cuMfLdaowL8CSaqb2qidF",
+    "checked": "2026-12-01"
+   }
+  ],
+  "editors": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/7hYiX6LMP8w8d0kEc4KWuW",
+    "checked": "2026-12-01"
+   }
+  ],
+  "razorlight": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/0PdMKgALb0tw0cX3zEuktg",
     "checked": "2026-12-01"
    }
   ]
