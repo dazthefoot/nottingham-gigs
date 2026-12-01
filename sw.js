@@ -1,6 +1,6 @@
 // Offline support. Pages and data: network first, cached copy when there's no signal.
 // Images, fonts and audio: cached copy first.
-const V='nottingham-gigs-v3';
+const V='nottingham-gigs-v4';
 const CORE=["./", "index.html", "data/gigs.json", "img/hero-900.webp", "img/hero.webp", "img/gigs-900.webp", "img/djs-900.webp", "img/gold-900.webp", "img/icon-192.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
