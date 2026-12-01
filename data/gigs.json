@@ -2227,5 +2227,61 @@
    }
   ]
  },
- "raGuide": "https://ra.co/clubs/uk/nottingham"
+ "raGuide": "https://ra.co/clubs/uk/nottingham",
+ "mixes": {
+  "inland knights": {
+   "title": "030 – Inland Knights, recorded live from fabric",
+   "url": "https://soundcloud.com/fabric/030-inland-knights-recorded",
+   "platform": "SoundCloud",
+   "by": "fabric",
+   "posted": "2026-01",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  },
+  "marsolo": {
+   "title": "Hide&Seek Archives 014: Marsolo",
+   "url": "https://soundcloud.com/hideandseekfestival/hide-seek-archives-014-marsolo",
+   "platform": "SoundCloud",
+   "by": "Hide&Seek Festival",
+   "posted": "2026",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  },
+  "jamie jones": {
+   "title": "Hot Robot Radio (his weekly show, newest episode first)",
+   "url": "https://www.mixcloud.com/JamieJones/",
+   "platform": "Mixcloud",
+   "by": "Jamie Jones",
+   "posted": "",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  },
+  "chico rose": {
+   "title": "1001Tracklists 'Story Starters' Spotlight Mix",
+   "url": "https://www.mixcloud.com/1001Tracklists/chico-rose-1001tracklists-story-starters-spotlight-mix/",
+   "platform": "Mixcloud",
+   "by": "1001Tracklists",
+   "posted": "",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  },
+  "fabio": {
+   "title": "Lemons Pt 111: Fabio & Grooverider guest mix",
+   "url": "https://soundcloud.com/tobyspin/lemons-pt-111-ft-guest-mixes",
+   "platform": "SoundCloud",
+   "by": "Toby Spin",
+   "posted": "2026-04",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  },
+  "grooverider": {
+   "title": "Lemons Pt 111: Fabio & Grooverider guest mix",
+   "url": "https://soundcloud.com/tobyspin/lemons-pt-111-ft-guest-mixes",
+   "platform": "SoundCloud",
+   "by": "Toby Spin",
+   "posted": "2026-04",
+   "seen": "2026-12-01",
+   "newUntil": ""
+  }
+ }
 }

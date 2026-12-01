@@ -94,6 +94,10 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .story .row{justify-content:flex-start;flex-wrap:wrap;margin-top:6px}
 .story .btn{background:#fff;color:#16120f;border-color:#fff}
 .story .btn.o{background:none;color:#fff}
+.mix{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0;background:#16120f}
+.mix.sc{background:#e85a00}.mix.mc{background:#3a3fbf}
+.newb{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:4px;background:var(--sun);color:#16120f;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.55}}@media (prefers-reduced-motion:reduce){.newb{animation:none}}
 .svc{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0}
 .svc.sp{background:#14833b}.svc.am{background:#d6264a}.svc.sc{background:#e85a00}
 .svc.mc{background:#3a3fbf}
@@ -207,11 +211,15 @@ const renderPosters=()=>{
     return`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="${esc(u)}" target="_blank" rel="noopener"><span class="d">${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' · '+esc(g.time):''}</span><span class="n" style="--L:${Math.max(4,...String(g.artist).split(/\s+/).map(w=>w.length))}">${esc(g.artist)}</span><span class="v">${esc(g.venue)}</span></a>`}).join('')||'<p style="color:#fff">New listings land on Monday.</p>';
 };
 
+const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join(', ').split(/\s*(?:&|\+|,|:|\bb2b\b|\bx\b|\band\b|\bwith\b|\bft\.?\b|\bpresents?\b)\s*/i).map(norm).filter(Boolean);
+  for(const k of [norm(g.artist),...parts]){if(X[k]&&safe(X[k].url))return X[k]}return null};
+const mixBtn=g=>{if(g.genre!=='electronic')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
+  return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>`};
 const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false;
   return`<li class="stub" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}</div>
   ${g.title||g.support?`<div class="sub">${esc([g.title,g.support?(/^ft/i.test(g.support)?g.support:'+ '+g.support):''].filter(Boolean).join(' · '))}</div>`:''}
-  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}</div>${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
+  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}</div>${mixBtn(g)}${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
   <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div></li>`};
 
 const groupDays=list=>{const days=[...new Set(list.map(g=>g.date))];
@@ -291,7 +299,7 @@ addEventListener('hashchange',show);show();
 
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
-  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},storyTheme:v.storyTheme||''};
+  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},storyTheme:v.storyTheme||''};
   if(v.summary)$('summary').textContent=v.summary;
   if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';
