@@ -98,6 +98,14 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .mix.sc{background:#e85a00}.mix.mc{background:#3a3fbf}
 .newb{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:4px;background:var(--sun);color:#16120f;animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.55}}@media (prefers-reduced-motion:reduce){.newb{animation:none}}
+.djs{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.dj{background:var(--card,#fff);border:3px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
+.dj h4{font-family:Anton,Impact,sans-serif;font-size:24px;text-transform:uppercase;margin:0;line-height:1.05}
+.dj .snd{font-size:14px;opacity:.8;margin:2px 0 8px}
+.dj .nx{font-size:14px;font-weight:700;margin:0 0 6px}.dj .nx button{all:unset;cursor:pointer;text-decoration:underline}
+.dj .none{font-size:13px;opacity:.65;margin:6px 0 0}
+.dj .mix{border-radius:12px;padding:6px 12px;line-height:1.3;display:flex;width:fit-content;max-width:100%}
+.dj.has{border-color:var(--c,#ff3b1f)}
 .svc{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0}
 .svc.sp{background:#14833b}.svc.am{background:#d6264a}.svc.sc{background:#e85a00}
 .svc.mc{background:#3a3fbf}
@@ -133,6 +141,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
   <button role="tab" data-tab="ahead" id="t-ahead">Plan ahead</button>
+  <button role="tab" data-tab="mixes" id="t-mixes">DJ mixes</button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="news" id="t-news">News</button>
   <button role="tab" data-tab="rising" id="t-rising">Rising</button>
@@ -153,6 +162,13 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
     <h3 class="anton" style="font-size:28px;text-transform:uppercase;margin-top:22px">Our picks</h3>
     <div class="grid" id="picks"></div>
     <div id="months"></div>
+  </div></section>
+  <section class="panel band" id="p-mixes" hidden><div class="wrap">
+    <h2>DJ mixes</h2><p class="lede">Every DJ playing Nottingham in the next two months, with their latest mixes so you can hear them before you go. Only official uploads, checked every Monday. Fresh mixes get a NEW badge.</p>
+    <h3 class="anton" id="djStoryTitle" style="font-size:28px;text-transform:uppercase;margin-top:22px">Top 3 DJs this month</h3>
+    <div class="stories" id="djstories"></div>
+    <h3 class="anton" style="font-size:28px;text-transform:uppercase;margin-top:28px">On the decks</h3>
+    <ul class="djs" id="djs"></ul>
   </div></section>
   <section class="panel band" id="p-stories" hidden><div class="wrap">
     <h2 id="storyTitle">Stories</h2><p class="lede">Every week, three Nottingham artists get their story told, with a narrated version you can listen to on the bus. New stories every Monday.</p>
@@ -248,8 +264,16 @@ const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));$('
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const svc=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),arr=[];keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{if(l&&!seen.has(l.url)){seen.add(l.url);arr.push(l)}}));return arr.map(l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/soundcloud\.com/.test(u)?'sc':/mixcloud\.com/.test(u)?'mc':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`}).join('')};
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
+const djWin=()=>{const up=upcoming();const lim=new Date(today().getTime()+62*864e5);return (Array.isArray(D.djs)?D.djs:[]).map(dj=>{const gs=up.filter(g=>(dj.gigs||[]).includes(g.id)&&dOf(g.date)<=lim);return gs.length?{...dj,next:gs[0]}:null}).filter(Boolean).sort((a,b)=>a.next.date.localeCompare(b.next.date))};
+const mixLink=m=>{if(!m||!safe(m.url))return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener">▶ ${esc(m.title)}${m.posted?' · '+esc(m.posted.slice(0,4)):''}${fresh?' <span class="newb">NEW</span>':''}</a>`};
+const renderMixes=()=>{const ds=D.stories.filter(s=>s.section==='dj');if(D.djStoryTheme)$('djStoryTitle').textContent=D.djStoryTheme;
+  $('djstories').innerHTML=ds.length?ds.map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">DJ · ${esc(s.local||'')}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New DJ stories land on Monday.</div>';
+  const X=D.mixes||{},list=djWin();
+  $('djs').innerHTML=list.length?list.map(dj=>{const ms=(dj.mixes||[]).map(k=>X[k]).filter(Boolean);const seen=new Set();const mm=ms.filter(m=>!seen.has(m.url)&&seen.add(m.url));const g=dj.next;const st=storyFor(dj.name);
+    const prof=(dj.profiles||[]).map(l=>{const u=safe(l.url);return u?`<a class="svc ${/soundcloud/.test(u)?'sc':/mixcloud/.test(u)?'mc':'ot'}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label)}</a>`:''}).join('');
+    return`<li class="dj${mm.length?' has':''}" style="--c:${col('electronic')}"><h4>${esc(dj.name)}</h4>${dj.sound?`<div class="snd">${esc(dj.sound)}</div>`:''}<p class="nx">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))} · <button type="button" data-showvenue="${esc(g.venue)}">${esc(g.venue)}</button> · ${esc(g.artist)}</p>${mm.map(mixLink).join('')}${prof}${st&&st.section==='dj'?`<button class="svc ot" type="button" data-story="${esc(st.id)}" style="border:0;cursor:pointer">Read their story</button>`:''}${!mm.length&&!prof?'<p class="none">No official mixes found yet. We look again every Monday.</p>':''}</li>`}).join(''):'<div class="empty">The DJ list refreshes every Monday.</div>'};
 const renderStories=()=>{if(D.storyTheme)$('storyTitle').textContent='Stories: '+D.storyTheme;
-  $('stories').innerHTML=D.stories.length?D.stories.map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
+  $('stories').innerHTML=D.stories.filter(s=>s.section!=='dj').length?D.stories.filter(s=>s.section!=='dj').map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
 const openStory=(id,play)=>{const s=D.stories.find(x=>x.id===id);if(!s)return;const L=x=>(Array.isArray(x)?x:[]).map(l=>{const u=safe(l&&l.url);return u?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||u)}</a></li>`:''}).join('');
   $('rbar').style.setProperty('--c',col(s.genre));const a=$('aud');const src=/^audio\/[a-z0-9-]+\.mp3$/.test(s.audio||'')?s.audio:'';a.hidden=!src;if(src&&!a.src.endsWith(src))a.src=src;
   try{if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:s.name+': '+s.headline,artist:'Notts Gig Guide stories'})}catch(e){}
@@ -268,7 +292,7 @@ const renderAhead=()=>{const far=upcoming().filter(g=>dayDiff(g.date)>21);
   $('picks').innerHTML=picks.length?picks.map(g=>{const u=safe(g.url);return`<article class="card" style="--c:${col(g.genre)}"><span class="src">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}))} · ${esc(g.venue)}</span><h3>${esc(g.artist)}</h3>${g.support?`<span class="src">with ${esc(g.support)}</span>`:''}<p>${esc(g.why||'')}</p><p style="flex:0">${svc(g.artist)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${st.saved.includes(g.id)}" aria-label="Save ${esc(g.artist)}">★</button></div></article>`}).join(''):'<div class="empty">Picks land as big shows are announced.</div>';
   const months=[...new Set(far.map(g=>g.date.slice(0,7)))];
   $('months').innerHTML=months.map(m=>`<div class="day"><h3>${esc(dOf(m+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h3></div><ul class="stubs">${far.filter(g=>g.date.startsWith(m)).map(stub).join('')}</ul>`).join('')};
-const render=()=>{renderAhead();renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
+const render=()=>{renderAhead();renderMixes();renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
 
 const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let s,e;
   if(g.time){const[h,m]=g.time.split(':').map(Number);s=`DTSTART;TZID=Europe/London:${d}T${p(h)}${p(m)}00`;const eh=(h+3)%24;e=`DTEND;TZID=Europe/London:${eh<h?String(+d+1):d}T${p(eh)}${p(m)}00`}
@@ -292,14 +316,14 @@ $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
 
-const TABS=['gigs','ahead','stories','news','rising','venues','saved'];
+const TABS=['gigs','ahead','mixes','stories','news','rising','venues','saved'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)})};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 addEventListener('hashchange',show);show();
 
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
-  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},storyTheme:v.storyTheme||''};
+  D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
   if(v.summary)$('summary').textContent=v.summary;
   if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';
