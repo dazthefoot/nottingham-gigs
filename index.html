@@ -25,12 +25,17 @@ h2{font-size:clamp(30px,4.5vw,44px);text-transform:uppercase}
 a{color:inherit}
 .band{padding:clamp(22px,4vw,44px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.mast{background:var(--red);color:#fff;padding:18px max(5vw,16px) 16px}
-.mast .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:flex-end;justify-content:space-between}
-.mast h1{font-size:clamp(44px,8vw,92px);text-transform:uppercase;line-height:.9}
-.mast p{margin:0;max-width:56ch;font-weight:600}
-.mast .upd{font-size:14px;opacity:.9}
-.wall{position:relative;background-color:var(--brick);background-image:linear-gradient(var(--mortar) 2px,transparent 2px),linear-gradient(90deg,var(--mortar) 2px,transparent 2px),linear-gradient(90deg,var(--mortar) 2px,transparent 2px);background-size:100% 28px,64px 56px,64px 56px;background-position:0 0,0 0,32px 28px;padding:28px max(5vw,16px) 34px;overflow:hidden}
+.mast{position:relative;isolation:isolate;overflow:hidden;background:#0e0a0b;color:#fff;padding:clamp(150px,22vw,300px) max(5vw,16px) 22px;min-height:clamp(340px,34vw,500px);display:flex;align-items:flex-end}
+.mimg img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:28% 50%;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.08)}}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,10,11,.05) 0%,rgba(14,10,11,.35) 45%,rgba(14,10,11,.92) 100%),linear-gradient(90deg,rgba(14,10,11,.55),transparent 60%)}
+.mast .wrap{width:100%;display:flex;flex-wrap:wrap;gap:10px 32px;align-items:flex-end;justify-content:space-between}
+.mast h1{font-size:clamp(52px,9vw,112px);text-transform:uppercase;line-height:.88;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.mast .kick{display:block;font:700 12px "Work Sans",sans-serif;letter-spacing:.18em;color:var(--sun);margin-bottom:10px;text-shadow:none}
+.mast p{margin:0;max-width:56ch;font-weight:500;color:rgba(255,255,255,.88)}
+.mast .upd{font-size:13px;margin-top:8px;color:rgba(255,255,255,.6);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.mast #summary{border-left:3px solid var(--red);padding-left:12px}
+.wall{position:relative;background:linear-gradient(180deg,#0e0a0b 0%,rgba(14,10,11,.82) 30%,rgba(14,10,11,.9) 100%),url(img/gigs-900.webp) center 40%/cover #0e0a0b;padding:28px max(5vw,16px) 34px;overflow:hidden}
 .posters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:1240px;margin:0 auto}
 .poster{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:250px;padding:16px 14px 14px;color:#fff;text-decoration:none;box-shadow:0 8px 0 rgba(0,0,0,.22);transform:rotate(var(--r,0deg));transition:transform .2s}
 .poster:hover,.poster:focus-visible{transform:rotate(0) translateY(-4px)}
@@ -106,8 +111,8 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .dj .none{font-size:13px;opacity:.65;margin:6px 0 0}
 .dj .mix{border-radius:12px;padding:6px 12px;line-height:1.3;display:flex;width:fit-content;max-width:100%}
 .dj.has{border-color:var(--c,#ff3b1f)}
-.gold{position:relative;margin:22px 0 6px;padding:20px 18px 18px;border-radius:18px;border:3px solid #6b4e00;color:#2a1d00;
-background:linear-gradient(135deg,#fff3b0 0%,#f2c94c 28%,#d4a017 55%,#f7dc6f 78%,#b8860b 100%);box-shadow:5px 5px 0 #6b4e00,0 0 0 6px rgba(212,160,23,.18)}
+.gold{position:relative;margin:22px 0 6px;padding:22px 20px 20px;border-radius:18px;border:2px solid #8a6508;color:#241800;
+background:linear-gradient(90deg,rgba(255,236,170,.55),rgba(255,236,170,.12) 35%,rgba(255,236,170,.12) 65%,rgba(255,236,170,.55)),url(img/gold-900.webp) center/cover #d9b25a;box-shadow:5px 5px 0 #6b4e00,0 0 0 6px rgba(212,160,23,.18)}
 .gold::after{content:"";position:absolute;inset:0;border-radius:15px;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%);background-size:250% 100%;animation:shine 5s ease-in-out infinite}
 @keyframes shine{0%{background-position:120% 0}60%,100%{background-position:-120% 0}}@media (prefers-reduced-motion:reduce){.gold::after{animation:none}}
 .gold .tagg{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:#2a1d00;color:#f7dc6f;padding:3px 10px;border-radius:999px}
@@ -141,11 +146,23 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
 @media(max-width:980px){.posters{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,44%);overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 10px}.poster{scroll-snap-align:start}}
 @media(max-width:600px){.posters{grid-auto-columns:72%}.stub{grid-template-columns:4.4em minmax(0,1fr)}.stub .ac{grid-column:1/-1;max-width:none;justify-content:stretch;border-top:1px solid var(--line);padding:8px 12px}.stub .ac .btn:first-child{flex:1}.stub .via{text-align:left}.stub .tm{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.poster,.poster:hover{transition:none;transform:none}}
+
+.banner{position:relative;margin:0 0 22px;border-radius:14px;overflow:hidden;aspect-ratio:3/1;background:#0e0a0b;color:#fff}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,10,11,.85),rgba(14,10,11,.2) 70%)}
+.banner .bt{position:absolute;z-index:1;left:clamp(16px,3vw,32px);bottom:clamp(14px,2.4vw,26px);right:16px}
+.banner h2{font-size:clamp(38px,6vw,68px);color:#fff}
+.banner span{display:block;font:700 12px "Work Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sun);margin-bottom:6px}
+nav{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav button[aria-selected=true]{background:var(--red);color:#fff}
+.poster{box-shadow:0 14px 30px -10px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.14)}
+@media(prefers-reduced-motion:reduce){.mimg img{animation:none}}
+@media(max-width:700px){.banner{aspect-ratio:auto;height:170px}}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
-  <h1>Notts Gig Guide</h1>
+<header class="mast"><picture class="mimg"><source media="(max-width:900px)" srcset="img/hero-900.webp"><img src="img/hero.webp" alt="" fetchpriority="high" width="1792" height="592"></picture><div class="wrap">
+  <h1><span class="kick">Live music &amp; club nights · Nottingham</span>Notts Gig Guide</h1>
   <div><p id="summary">Every band and DJ worth catching in Nottingham this week.</p><p class="upd" id="upd"></p></div>
 </div></header>
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
@@ -175,7 +192,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
     <div id="months"></div>
   </div></section>
   <section class="panel band" id="p-mixes" hidden><div class="wrap">
-    <h2>DJ mixes</h2><p class="lede">Every DJ playing Nottingham in the next two months, with their latest mixes so you can hear them before you go. Only official uploads, checked every Monday. Fresh mixes get a NEW badge.</p>
+    <figure class="banner"><img src="img/djs-900.webp" srcset="img/djs-900.webp 900w, img/djs.webp 1792w" sizes="(max-width:1240px) 92vw, 1240px" alt="" loading="lazy"><div class="bt"><span>Next 2 months · official uploads</span><h2>DJ mixes</h2></div></figure><p class="lede">Every DJ playing Nottingham in the next two months, with their latest mixes so you can hear them before you go. Only official uploads, checked every Monday. Fresh mixes get a NEW badge.</p>
     <div id="spot"></div>
     <h3 class="anton" id="djStoryTitle" style="font-size:28px;text-transform:uppercase;margin-top:22px">Top 3 DJs this month</h3>
     <div class="stories" id="djstories"></div>
@@ -183,7 +200,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
     <ul class="djs" id="djs"></ul>
   </div></section>
   <section class="panel band" id="p-stories" hidden><div class="wrap">
-    <h2 id="storyTitle">Stories</h2><p class="lede">Every week, three Nottingham artists get their story told, with a narrated version you can listen to on the bus. New stories every Monday.</p>
+    <figure class="banner"><img src="img/gigs-900.webp" srcset="img/gigs-900.webp 900w, img/gigs.webp 1792w" sizes="(max-width:1240px) 92vw, 1240px" alt="" loading="lazy"><div class="bt"><span>Read or listen · new every Monday</span><h2 id="storyTitle">Stories</h2></div></figure><p class="lede">Every week, three Nottingham artists get their story told, with a narrated version you can listen to on the bus. New stories every Monday.</p>
     <div class="stories" id="stories"></div>
   </div></section>
   <section class="panel band" id="p-news" hidden><div class="wrap">
