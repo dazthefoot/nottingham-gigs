@@ -322,12 +322,14 @@ const renderMap=async()=>{const MW=[['tonight','Tonight'],['week','Next 7 days']
   if(MLAYER)MLAYER.remove();MLAYER=L.layerGroup().addTo(MAP);
   const up=upcoming().filter(g=>V.mw==='tonight'?dayDiff(g.date)===0:V.mw==='week'?dayDiff(g.date)<=6:true);
   const pts=[];let shown=0;
+  const same={};vs.forEach(v=>{const k=v.lat.toFixed(5)+','+v.lon.toFixed(5);(same[k]=same[k]||[]).push(v)});
+  const pos=v=>{const g=same[v.lat.toFixed(5)+','+v.lon.toFixed(5)];if(g.length<2)return[v.lat,v.lon];const i=g.indexOf(v),a=2*Math.PI*i/g.length,r=0.00022;return[v.lat+r*Math.cos(a),v.lon+r*1.6*Math.sin(a)]};
   vs.forEach(v=>{const gs=venueGigs(v,up);if(V.mw!=='all'&&!gs.length)return;shown++;
     const c=gs.length?col(gs[0].genre):'#8a817b';
     const icon=L.divIcon({className:'',html:`<div class="vpin${gs.length?'':' dim'}" style="--c:${c}"><b>${gs.length||''}</b></div>`,iconSize:[30,30],iconAnchor:[15,30],popupAnchor:[0,-28]});
     const dir=`https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lon}`;
-    const html=`<h4>${esc(v.name)}</h4><div>${esc(v.area||'')}${v.postcode?' · '+esc(v.postcode):''}</div>${gs.length?`<ul>${gs.slice(0,5).map(g=>`<li>${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' '+esc(g.time):''}: <b>${esc(g.artist)}</b></li>`).join('')}</ul>`:'<p style="margin:6px 0">Nothing listed in this window.</p>'}<div class="pa"><button type="button" data-showvenue="${esc(v.name)}">See gigs</button><a class="o" href="${dir}" target="_blank" rel="noopener">Directions</a></div>`;
-    L.marker([v.lat,v.lon],{icon,title:v.name}).bindPopup(html).addTo(MLAYER);pts.push([v.lat,v.lon])});
+    const html=`<h4>${esc(v.name)}</h4><div>${esc(v.address||v.area||'')}${v.postcode?', '+esc(v.postcode):''}</div>${gs.length?`<ul>${gs.slice(0,5).map(g=>`<li>${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' '+esc(g.time):''}: <b>${esc(g.artist)}</b></li>`).join('')}</ul>`:'<p style="margin:6px 0">Nothing listed in this window.</p>'}<div class="pa"><button type="button" data-showvenue="${esc(v.name)}">See gigs</button><a class="o" href="${dir}" target="_blank" rel="noopener">Directions</a></div>`;
+    const pp=pos(v);L.marker(pp,{icon,title:v.name}).bindPopup(html).addTo(MLAYER);pts.push(pp)});
   if(pts.length>1)MAP.fitBounds(pts,{padding:[40,40],maxZoom:16});else if(pts.length===1)MAP.setView(pts[0],16);
   setTimeout(()=>MAP.invalidateSize(),50);
   $('mapNote').textContent=(shown?'':'No mapped venues have gigs in this window. ')+(unmapped?`${unmapped} smaller venues aren't on the map yet. They're added as their addresses are checked each Monday.`:'')};
@@ -390,7 +392,7 @@ const renderRising=()=>{$('rising').innerHTML=D.rising.map(r=>{const u=safe(r.ur
 const VK=[['all','All'],['big','Gig venues'],['club','Clubs'],['small','Small rooms'],['bar','Bars']];
 const renderVenues=()=>{const up=upcoming();$('vkind').innerHTML=VK.map(([k,l])=>`<button class="chip" type="button" data-vk="${k}" aria-pressed="${(V.vk||'all')===k}">${l}</button>`).join('');
   $('venues').innerHTML=D.venues.filter(v=>(V.vk||'all')==='all'||(v.kind||'big')===V.vk).map(v=>{const u=safe(v.url),n=up.filter(g=>g.venue===v.name||g.venue.includes(v.name)).length;
-  return`<article class="card"><span class="src">${esc(v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} upcoming</button>`:''}${u&&u!==safe(v.ra)?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}${safe(v.ra)?`<a class="btn o" href="${esc(safe(v.ra))}" target="_blank" rel="noopener">On RA</a>`:''}</div></article>`}).join('')};
+  return`<article class="card"><span class="src">${esc(v.address?v.address+(v.postcode?', '+v.postcode:''):v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} upcoming</button>`:''}${u&&u!==safe(v.ra)?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}${safe(v.ra)?`<a class="btn o" href="${esc(safe(v.ra))}" target="_blank" rel="noopener">On RA</a>`:''}</div></article>`}).join('')};
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!s.length;$('savedCt').textContent=s.length;
   $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();

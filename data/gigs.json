@@ -1585,7 +1585,8 @@
    "ra": "https://ra.co/clubs/6700",
    "postcode": "NG1 5GG",
    "lat": 52.956143,
-   "lon": -1.154879
+   "lon": -1.154879,
+   "address": "8 Talbot Street"
   },
   {
    "name": "Rescue Rooms",
@@ -1597,7 +1598,8 @@
    "ra": "https://ra.co/clubs/1045",
    "postcode": "NG1 5LB",
    "lat": 52.956474,
-   "lon": -1.153295
+   "lon": -1.153295,
+   "address": "25 Goldsmith Street"
   },
   {
    "name": "Stealth",
@@ -1609,7 +1611,8 @@
    "ra": "https://ra.co/clubs/1258",
    "postcode": "NG1 5GG",
    "lat": 52.95632,
-   "lon": -1.15405
+   "lon": -1.15405,
+   "address": "Masonic Place, Goldsmith Street"
   },
   {
    "name": "The Bodega",
@@ -1621,7 +1624,8 @@
    "ra": "https://ra.co/clubs/13670",
    "postcode": "NG1 2ED",
    "lat": 52.953858,
-   "lon": -1.14577
+   "lon": -1.14577,
+   "address": "23 Pelham Street"
   },
   {
    "name": "Rough Trade",
@@ -1633,7 +1637,8 @@
    "ra": "https://ra.co/clubs/103018",
    "postcode": "NG1 3AJ",
    "lat": 52.954189,
-   "lon": -1.144319
+   "lon": -1.144319,
+   "address": "5 Broad Street"
   },
   {
    "name": "Metronome",
@@ -1645,7 +1650,8 @@
    "ra": "https://ra.co/clubs/171874",
    "postcode": "NG1 1AP",
    "lat": 52.9557228,
-   "lon": -1.1422102
+   "lon": -1.1422102,
+   "address": "Marco Island, Huntingdon Street"
   },
   {
    "name": "Albert Hall",
@@ -1656,7 +1662,8 @@
    "source": "Official site",
    "postcode": "NG1 5AA",
    "lat": 52.954544,
-   "lon": -1.156206
+   "lon": -1.156206,
+   "address": "North Circus Street"
   },
   {
    "name": "Motorpoint Arena",
@@ -1668,7 +1675,8 @@
    "ra": "https://ra.co/clubs/2055",
    "postcode": "NG1 1LA",
    "lat": 52.9528,
-   "lon": -1.1395
+   "lon": -1.1395,
+   "address": "Bolero Square, Lace Market"
   },
   {
    "name": "The Nest",
@@ -1680,7 +1688,8 @@
    "ra": "https://ra.co/clubs/273690",
    "postcode": "NG2 3HU",
    "lat": 52.943247,
-   "lon": -1.139103
+   "lon": -1.139103,
+   "address": "Iremonger Road"
   },
   {
    "name": "Royal Concert Hall",
@@ -1692,7 +1701,8 @@
    "ra": "https://ra.co/clubs/80872",
    "postcode": "NG1 5ND",
    "lat": 52.9557,
-   "lon": -1.1518
+   "lon": -1.1518,
+   "address": "Theatre Square"
   },
   {
    "name": "Secret Vault",
@@ -1702,7 +1712,11 @@
    "url": "https://ra.co/clubs/246071",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/246071",
-   "kind": "club"
+   "kind": "club",
+   "address": "3 Talbot Street",
+   "postcode": "NG1 5GQ",
+   "lat": 52.955743,
+   "lon": -1.152937
   },
   {
    "name": "Movers",
@@ -1712,7 +1726,11 @@
    "url": "https://ra.co/clubs/262186",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/262186",
-   "kind": "club"
+   "kind": "club",
+   "address": "15 Hockley",
+   "postcode": "NG1 1FH",
+   "lat": 52.953865,
+   "lon": -1.14056
   },
   {
    "name": "The Model",
@@ -1722,7 +1740,11 @@
    "url": "https://ra.co/clubs/266992",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/266992",
-   "kind": "club"
+   "kind": "club",
+   "address": "23 Goose Gate",
+   "postcode": "NG1 1FE",
+   "lat": 52.953845,
+   "lon": -1.142689
   },
   {
    "name": "Calluna",
@@ -1732,7 +1754,11 @@
    "url": "https://ra.co/clubs/266335",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/266335",
-   "kind": "club"
+   "kind": "club",
+   "address": "11 Forman Street",
+   "postcode": "NG1 4AA",
+   "lat": 52.955406,
+   "lon": -1.149833
   },
   {
    "name": "The Brickworks",
@@ -1742,7 +1768,11 @@
    "url": "https://ra.co/clubs/83240",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/83240",
-   "kind": "club"
+   "kind": "club",
+   "address": "Newark Street, Sneinton",
+   "postcode": "NG2 4PP",
+   "lat": 52.951433,
+   "lon": -1.134981
   },
   {
    "name": "Fisher Gate Point",
@@ -1752,7 +1782,11 @@
    "url": "https://ra.co/clubs/187586",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/187586",
-   "kind": "club"
+   "kind": "club",
+   "address": "1 Fisher Gate",
+   "postcode": "NG1 1GD",
+   "lat": 52.950932,
+   "lon": -1.138966
   },
   {
    "name": "The Palais",
@@ -1762,7 +1796,11 @@
    "url": "https://ra.co/clubs/292540",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/292540",
-   "kind": "club"
+   "kind": "club",
+   "address": "Lower Parliament Street",
+   "postcode": "NG1 3BB",
+   "lat": 52.955423,
+   "lon": -1.143387
   },
   {
    "name": "Bunkers Hill",
@@ -1772,7 +1810,11 @@
    "url": "https://ra.co/clubs/159366",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/159366",
-   "kind": "bar"
+   "kind": "bar",
+   "address": "36-38 Hockley",
+   "postcode": "NG1 1FP",
+   "lat": 52.953577,
+   "lon": -1.140461
   },
   {
    "name": "Ronin",
@@ -1782,7 +1824,11 @@
    "url": "https://ra.co/clubs/297089",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/297089",
-   "kind": "bar"
+   "kind": "bar",
+   "address": "7 Hockley",
+   "postcode": "NG1 1FH",
+   "lat": 52.953865,
+   "lon": -1.14056
   },
   {
    "name": "Mssng Pieces",
@@ -1792,7 +1838,11 @@
    "url": "https://ra.co/clubs/303053",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/303053",
-   "kind": "club"
+   "kind": "club",
+   "address": "34 Heathcoat Street",
+   "postcode": "NG1 3AA",
+   "lat": 52.954611,
+   "lon": -1.142986
   },
   {
    "name": "The Carousel",
@@ -1802,7 +1852,11 @@
    "url": "https://ra.co/clubs/240729",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/240729",
-   "kind": "small"
+   "kind": "small",
+   "address": "25 Hockley",
+   "postcode": "NG1 1FH",
+   "lat": 52.953865,
+   "lon": -1.14056
   },
   {
    "name": "The Chameleon Arts Cafe",
@@ -1812,7 +1866,11 @@
    "url": "https://ra.co/clubs/96952",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/96952",
-   "kind": "small"
+   "kind": "small",
+   "address": "Newcastle Chambers, 17A Angel Row",
+   "postcode": "NG1 6HL",
+   "lat": 52.95352,
+   "lon": -1.152579
   },
   {
    "name": "Bohunk Institute",
@@ -1822,7 +1880,11 @@
    "url": "https://ra.co/clubs/114887",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/114887",
-   "kind": "small"
+   "kind": "small",
+   "address": "Fisher Gate Point, Fisher Gate",
+   "postcode": "NG1 1GD",
+   "lat": 52.950932,
+   "lon": -1.138966
   },
   {
    "name": "Spanky Van Dykes",
@@ -1832,7 +1894,11 @@
    "url": "https://ra.co/clubs/28610",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/28610",
-   "kind": "small"
+   "kind": "small",
+   "address": "17 Goldsmith Street",
+   "postcode": "NG1 5JT",
+   "lat": 52.956111,
+   "lon": -1.152945
   },
   {
    "name": "The Maze",
@@ -1852,7 +1918,11 @@
    "url": "https://ra.co/clubs/3566",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/3566",
-   "kind": "small"
+   "kind": "small",
+   "address": "105 Mansfield Road",
+   "postcode": "NG1 3FN",
+   "lat": 52.960372,
+   "lon": -1.150346
   },
   {
    "name": "Alcove Nottingham",
@@ -1862,7 +1932,11 @@
    "url": "https://ra.co/clubs/260944",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/260944",
-   "kind": "bar"
+   "kind": "bar",
+   "address": "26 St James's Street",
+   "postcode": "NG1 6FH",
+   "lat": 52.952871,
+   "lon": -1.152368
   },
   {
    "name": "Below Bricks",
@@ -1882,7 +1956,11 @@
    "url": "https://ra.co/clubs/298283",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/298283",
-   "kind": "club"
+   "kind": "club",
+   "address": "Western House, Western Street",
+   "postcode": "NG1 3AZ",
+   "lat": 52.955049,
+   "lon": -1.143975
   },
   {
    "name": "The Cell",
@@ -1895,7 +1973,8 @@
    "kind": "club",
    "postcode": "NG1 2FZ",
    "lat": 52.952243,
-   "lon": -1.146203
+   "lon": -1.146203,
+   "address": "Unit 2, 22a Fletcher Gate"
   },
   {
    "name": "Wollaton Park",
@@ -1905,7 +1984,11 @@
    "url": "https://ra.co/clubs/173597",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/173597",
-   "kind": "big"
+   "kind": "big",
+   "address": "Wollaton Hall & Park",
+   "postcode": "NG8 2AE",
+   "lat": 52.9478,
+   "lon": -1.210956
   },
   {
    "name": "Unit 13",
@@ -1915,7 +1998,9 @@
    "url": "https://ra.co/clubs/195029",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/195029",
-   "kind": "club"
+   "kind": "club",
+   "address": "Burton Street",
+   "postcode": "NG1 4BT"
   },
   {
    "name": "Binks Yard",
@@ -1925,7 +2010,11 @@
    "url": "https://ra.co/clubs/262255",
    "source": "Resident Advisor",
    "ra": "https://ra.co/clubs/262255",
-   "kind": "big"
+   "kind": "big",
+   "address": "The Island Quarter, 1 The Great Northern Close",
+   "postcode": "NG2 3JL",
+   "lat": 52.9485,
+   "lon": -1.139579
   }
  ],
  "storyTheme": "On the bill",
