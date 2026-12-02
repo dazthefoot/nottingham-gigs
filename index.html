@@ -191,6 +191,9 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
 .mact{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 .mbtn.crew{background:#c8102e;border-color:#c8102e;color:#fff}
+.stub.is-saved{background:color-mix(in srgb,var(--sun) 9%,var(--card))}
+.stub.in-crew::after{content:"";position:absolute;inset:0;border:2px solid #c8102e;border-radius:inherit;pointer-events:none;z-index:2}
+.crewtag{margin-top:6px;font:700 12px "Work Sans",sans-serif;color:light-dark(#a00d25,#ff8a9a)}
 .cpick{grid-column:1/-1;margin:4px 12px 12px;padding:12px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink)}
 .cpick>b{display:block;margin-bottom:6px}.cprow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}.cprow span{flex:1 1 100%;font-weight:700}.cprow .btn{flex:1}
 .cpick .note{margin:6px 0 0;font-size:13px;opacity:.8}.btn.sm{min-height:36px;padding:0 12px;font-size:13px}
@@ -384,11 +387,11 @@ const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join('
   for(const k of [norm(g.artist),...parts]){if(X[k]&&safe(X[k].url))return X[k]}return null};
 const mixBtn=g=>{if(g.genre!=='electronic')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
   return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>${mstar(m,g.artist)}`};
-const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false;
-  return`<li class="stub" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
+const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false,cw=CREWED[g.id]||[];
+  return`<li class="stub${on?' is-saved':''}${cw.length?' in-crew':''}" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':g.lowTickets?'<span class="sold low">Last few tickets</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}</div>
   ${g.title||g.support?`<div class="sub">${esc([g.title,g.support?(/^ft/i.test(g.support)?g.support:'+ '+g.support):''].filter(Boolean).join(' · '))}</div>`:''}
-  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}${priceTag(g)}</div>${Array.isArray(g.setTimes)&&g.setTimes.length?`<ul class="sets">${g.setTimes.filter(s=>s&&s.name).map(s=>`<li><b>${esc(s.time||'')}</b> ${esc(s.name)}</li>`).join('')}</ul>`:''}${mixBtn(g)}${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
+  <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}${priceTag(g)}</div>${cw.length?`<div class="crewtag">👥 ${cw.map(x=>`${esc(x.n.slice(0,40))} · ${x.s==='going'?'going':'keen'}`).join(' &nbsp;·&nbsp; ')}</div>`:''}${Array.isArray(g.setTimes)&&g.setTimes.length?`<ul class="sets">${g.setTimes.filter(s=>s&&s.name).map(s=>`<li><b>${esc(s.time||'')}</b> ${esc(s.name)}</li>`).join('')}</ul>`:''}${mixBtn(g)}${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
   <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button>${INSAVED&&on&&myCrews().length?`<button class="btn o" type="button" data-tocrew="${esc(g.id)}" aria-expanded="${CREWPICK===g.id}" aria-label="Add ${esc(g.artist)} to a crew">👥 Crew</button>`:''}<button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div>${INSAVED&&CREWPICK===g.id?crewPick(g):''}</li>`};
 let INSAVED=false,CREWPICK=null;
 const crewPick=g=>`<div class="cpick"><b>Add ${esc(g.artist)} to…</b>${myCrews().map(c=>`<div class="cprow"><span>👥 ${esc((c.n||'My crew').slice(0,40))}</span><a class="btn sm" href="crew/?g=${c.g}&add=${encodeURIComponent(g.id)}&s=going">I'm going</a><a class="btn o sm" href="crew/?g=${c.g}&add=${encodeURIComponent(g.id)}&s=keen">Keen</a></div>`).join('')}<p class="note">Opens the crew and posts it for you. Keen means you'd go if someone else does.</p></div>`;
@@ -424,11 +427,14 @@ const renderSavedMixes=s=>{const q=savedQueue(s);if(QI>=q.length)QI=0;
   $('savedMixes').innerHTML=`<h3 class="sh">Your mixes</h3>`+(q.length?`<div class="tools"><button class="btn" type="button" id="playNext" data-next="1">▶ Play ${QI?'next':'first'} · ${QI+1} of ${q.length}</button><button class="btn o" type="button" id="copyMixes">Copy mix links</button></div>
   <ol class="mq">${q.map((x,i)=>`<li class="${i<QI?'done':''}${i===QI?' cur':''}"><span class="n">${i+1}</span><div class="b"><a class="mt" href="${esc(x.u)}" target="_blank" rel="noopener" data-qi="${i}">▶ ${esc(x.m.title||'Mix')}</a><span class="w">${esc(x.dj||'')}${x.m.platform?' · '+esc(x.m.platform):''}${x.why==='starred'?'':' · from your gig: '+esc(x.why)}</span></div>${mstar(x.m,x.dj)}</li>`).join('')}</ol>`
   :'<div class="empty">No mixes yet. Tap ★ next to any mix on the DJ mixes tab, or save a club night that has one.</div>')};
+const crewGigs=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}'),P=c.posted||{},m={};(c.list||[]).forEach(x=>(Array.isArray(P[x.g])?P[x.g]:[]).forEach(p=>{if(p&&p.id)(m[p.id]=m[p.id]||[]).push({n:x.n||'My crew',s:p.s})}));return m}catch(e){return{}}};
+let CREWED=crewGigs();
 const myCrews=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}');return (c.list||[]).filter(x=>x&&/^[A-Za-z0-9]{12,40}$/.test(x.g||''))}catch(e){return[]}};
-const renderCrews=()=>{const L=myCrews(),a=c=>`<a class="mbtn crew" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`;
+const renderCrews=()=>{CREWED=crewGigs();const L=myCrews(),a=c=>`<a class="mbtn crew" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`;
   $('crewLinks').innerHTML=L.slice(0,3).map(a).join('')+(L.length>3?`<a class="mbtn" href="crew/">All ${L.length} crews →</a>`:'');
   $('crewTools').innerHTML=L.length?L.map(c=>`<a class="btn" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`).join('')+`<a class="btn o" href="crew/">Start another crew</a>`:`<a class="btn" href="crew/">Gig Crew: who's going? →</a>`};
-window.addEventListener('pageshow',renderCrews);window.addEventListener('storage',e=>{if(e.key==='notts-crews')renderCrews()});
+const crewRefresh=()=>{const before=JSON.stringify(CREWED);renderCrews();if(D.gigs.length&&JSON.stringify(CREWED)!==before){renderGigs();renderSaved();renderAhead()}};
+window.addEventListener('pageshow',crewRefresh);window.addEventListener('storage',e=>{if(e.key==='notts-crews')crewRefresh()});
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));renderSavedMixes(s);const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!(s.length+st.mixes.length);$('savedCt').textContent=s.length+st.mixes.length;
   INSAVED=true;$('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>';INSAVED=false};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();

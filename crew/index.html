@@ -240,6 +240,7 @@ const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.mem
   ${leaveAsk?`<p class="note">Leaving takes your name, your gigs and your comments off this crew's board. You can rejoin later with the link.</p>`:''}</section>`;
   if(showAdd){renderAdd();const a=$('aq');a.oninput=e=>{addQ=e.target.value;renderAdd()}}
   if(first&&S.members[ME]){first=false;crews.seen[GID]=Date.now();saveCrews()}
+  if(S.members[ME]){crews.posted=crews.posted||{};const mine=S.posts.filter(p=>p.uid===ME&&p.id).map(p=>({id:String(p.id),s:p.s})).sort((a,b)=>a.id.localeCompare(b.id));if(JSON.stringify(mine)!==JSON.stringify(crews.posted[GID]||[])){crews.posted[GID]=mine;saveCrews()}}
   if(params.has('new')&&S.members[ME]){history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''))}
   if(PENDING&&S.members[ME]){const x=PENDING;PENDING=null;history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''));const g=D.gigs.find(g=>g.id===x.id);
     if(!g||dayDiff(g.date)<0){toast("Couldn't find that gig. It may have finished.")}else{const k=keyOf(g),cur=S.posts.find(p=>p.uid===ME&&p.k===k);
@@ -259,7 +260,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
   if(b.dataset.copylink){const u=BASE+'?g='+GID+(MOCK?'&mock':'');try{await navigator.clipboard.writeText(u);toast('Crew link copied. Keep it somewhere safe.')}catch(_){prompt('Copy this link',u)}return}
   if(b.dataset.leave==='1'){leaveAsk=true;render();return}
   if(b.dataset.leave==='0'){leaveAsk=false;render();return}
-  if(b.dataset.leave==='2'){b.disabled=true;await B.leave(GID);crews.list=crews.list.filter(c=>c.g!==GID);delete crews.seen[GID];delete crews.names[GID];saveCrews();location.href='./'+(MOCK?'?mock':'');return}
+  if(b.dataset.leave==='2'){b.disabled=true;await B.leave(GID);crews.list=crews.list.filter(c=>c.g!==GID);delete crews.seen[GID];delete crews.names[GID];if(crews.posted)delete crews.posted[GID];saveCrews();location.href='./'+(MOCK?'?mock':'');return}
   if(b.dataset.dismiss){FRESH=[];render();return}
   if(b.dataset.openadd){showAdd=true;render();setTimeout(()=>$('aq')&&$('aq').focus(),60);return}
   if(b.dataset.closeadd){showAdd=false;addQ='';render();return}
