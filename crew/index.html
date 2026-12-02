@@ -268,7 +268,7 @@ document.addEventListener('submit',async e=>{const f=e.target.closest('form[data
   if(!GID){landing();return}
   try{GROUP=await B.getGroup(GID)}catch(e){console.warn(e)}
   if(!GROUP){$('main').innerHTML=`<section><div class="empty">This crew link doesn't work. Ask whoever sent it for a fresh one, or <a href="./${MOCK?'?mock':''}">start your own crew</a>.</div></section>`;return}
-  crews.list=crews.list.filter(c=>c.g!==GID);crews.list.unshift({g:GID,n:GROUP.name});saveCrews();
+  if(crews.list.some(c=>c.g===GID)){crews.list=crews.list.filter(c=>c.g!==GID);crews.list.unshift({g:GID,n:GROUP.name});saveCrews()}
   const timer=setTimeout(()=>{if(first)$('main').innerHTML='<section><div class="empty">Still loading the board… check your signal.</div></section>'},10000);
   B.watch(GID,st=>{clearTimeout(timer);if(prevKeys&&S.members[ME]){const mineK=new Set(st.posts.filter(p=>p.uid===ME).map(p=>p.k));const nw=st.posts.filter(p=>p.uid!==ME&&!prevKeys.has(p.k+'_'+p.uid)&&st.members[p.uid]);const hit=nw.find(p=>mineK.has(p.k));if(hit)toast(`${String((st.members[hit.uid]||{}).name||'Someone')} fancies ${hit.artist} too. It's on! 🎉`);else if(nw[0])toast(`${String((st.members[nw[0].uid]||{}).name||'Someone')} posted ${nw[0].artist}`)}prevKeys=new Set(st.posts.map(p=>p.k+'_'+p.uid));S=st;const y=scrollY,ae=document.activeElement,keep=ae&&ae.closest&&ae.closest('form[data-say]')?null:ae&&ae.id;render();scrollTo(0,y);if(keep&&$(keep)){const el=$(keep);el.focus();if(el.setSelectionRange){const v=el.value;el.setSelectionRange(v.length,v.length)}}});
 })();

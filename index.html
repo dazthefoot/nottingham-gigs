@@ -189,6 +189,8 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
 @media(max-width:700px){.banner{aspect-ratio:auto;height:170px}}
 
 .mact{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
+.mbtn.crew{background:#c8102e;border-color:#c8102e;color:#fff}
 .mbtn{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid #fff;background:#fff;color:#16120f;font:700 14px "Work Sans",sans-serif;cursor:pointer}
 .itip{font-size:14px;color:#fff;margin:8px 0 0;max-width:40ch}
 .mapbox{margin:18px 0 10px}
@@ -214,7 +216,7 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
 <header class="mast"><picture class="mimg"><source media="(max-width:900px)" srcset="img/hero-900.webp"><img src="img/hero.webp" alt="" fetchpriority="high" width="1792" height="592"></picture><div class="wrap">
   <h1><span class="kick">Live music &amp; club nights · Nottingham</span>Notts Gig Guide</h1>
   <div><p id="summary">Every band and DJ worth catching in Nottingham this week.</p><p class="upd" id="upd"></p>
-  <div class="mact"><button class="mbtn" type="button" id="installBtn" hidden>Install the app</button></div>
+  <div class="mact"><span id="crewLinks" style="display:contents"></span><button class="mbtn" type="button" id="installBtn" hidden>Install the app</button></div>
   <p class="itip" id="installTip" hidden>On iPhone or iPad: tap the Share button, then "Add to Home Screen". It opens like an app and works with no signal.</p></div>
 </div></header>
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
@@ -272,7 +274,7 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
     <h2>Saved</h2><p class="lede">Star gigs and mixes to keep them here. Saved on this phone only.</p>
     <div id="savedMixes"></div>
     <h3 class="sh">Your gigs</h3>
-    <div class="tools"><a class="btn" href="crew/">Gig Crew: who's going? →</a><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button></div>
+    <div class="tools"><span id="crewTools" style="display:contents"><a class="btn" href="crew/">Gig Crew: who's going? →</a></span><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button></div>
     <div id="lowAlert"></div>
     <div id="saved"></div>
   </div></section>
@@ -417,6 +419,11 @@ const renderSavedMixes=s=>{const q=savedQueue(s);if(QI>=q.length)QI=0;
   $('savedMixes').innerHTML=`<h3 class="sh">Your mixes</h3>`+(q.length?`<div class="tools"><button class="btn" type="button" id="playNext" data-next="1">▶ Play ${QI?'next':'first'} · ${QI+1} of ${q.length}</button><button class="btn o" type="button" id="copyMixes">Copy mix links</button></div>
   <ol class="mq">${q.map((x,i)=>`<li class="${i<QI?'done':''}${i===QI?' cur':''}"><span class="n">${i+1}</span><div class="b"><a class="mt" href="${esc(x.u)}" target="_blank" rel="noopener" data-qi="${i}">▶ ${esc(x.m.title||'Mix')}</a><span class="w">${esc(x.dj||'')}${x.m.platform?' · '+esc(x.m.platform):''}${x.why==='starred'?'':' · from your gig: '+esc(x.why)}</span></div>${mstar(x.m,x.dj)}</li>`).join('')}</ol>`
   :'<div class="empty">No mixes yet. Tap ★ next to any mix on the DJ mixes tab, or save a club night that has one.</div>')};
+const myCrews=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}');return (c.list||[]).filter(x=>x&&/^[A-Za-z0-9]{12,40}$/.test(x.g||''))}catch(e){return[]}};
+const renderCrews=()=>{const L=myCrews(),a=c=>`<a class="mbtn crew" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`;
+  $('crewLinks').innerHTML=L.slice(0,3).map(a).join('')+(L.length>3?`<a class="mbtn" href="crew/">All ${L.length} crews →</a>`:'');
+  $('crewTools').innerHTML=L.length?L.map(c=>`<a class="btn" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`).join('')+`<a class="btn o" href="crew/">Start another crew</a>`:`<a class="btn" href="crew/">Gig Crew: who's going? →</a>`};
+window.addEventListener('pageshow',renderCrews);window.addEventListener('storage',e=>{if(e.key==='notts-crews')renderCrews()});
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));renderSavedMixes(s);const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!(s.length+st.mixes.length);$('savedCt').textContent=s.length+st.mixes.length;
   $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
