@@ -143,7 +143,8 @@ const mockBackend=()=>{const K='crew-mock';const all=()=>ld(K,{groups:{}});const
     setPost:async(gid,k,d)=>{const s=all();s.groups[gid].posts[k+'_'+uid]={...d,uid,k,t:Date.now()};put(s)},
     delPost:async(gid,k)=>{const s=all();delete s.groups[gid].posts[k+'_'+uid];put(s)},
     addComment:async(gid,k,text)=>{const s=all();s.groups[gid].comments[rid(12)]={uid,k,text,t:Date.now()};put(s)},
-    delComment:async(gid,id)=>{const s=all();delete s.groups[gid].comments[id];put(s)}}};
+    delComment:async(gid,id)=>{const s=all();delete s.groups[gid].comments[id];put(s)},
+    leave:async gid=>{const s=all(),g=s.groups[gid];if(!g)return;for(const k of Object.keys(g.posts))if(g.posts[k].uid===uid)delete g.posts[k];for(const k of Object.keys(g.comments))if(g.comments[k].uid===uid)delete g.comments[k];delete g.members[uid];put(s)}}};
 const fbBackend=async cfg=>{const V='10.12.2',U=`https://www.gstatic.com/firebasejs/${V}/`;
   const [{initializeApp},{getAuth,signInAnonymously,onAuthStateChanged},F]=await Promise.all([import(U+'firebase-app.js'),import(U+'firebase-auth.js'),import(U+'firebase-firestore.js')]);
   const app=initializeApp(cfg),auth=getAuth(app),db=F.getFirestore(app);
@@ -161,7 +162,8 @@ const fbBackend=async cfg=>{const V='10.12.2',U=`https://www.gstatic.com/firebas
     setPost:async(gid,k,d)=>F.setDoc(F.doc(db,'groups',gid,'posts',k+'_'+uid),{...d,uid,k,t:Date.now()}),
     delPost:async(gid,k)=>F.deleteDoc(F.doc(db,'groups',gid,'posts',k+'_'+uid)),
     addComment:async(gid,k,text)=>F.addDoc(col(gid,'comments'),{uid,k,text,t:Date.now()}),
-    delComment:async(gid,id)=>F.deleteDoc(F.doc(db,'groups',gid,'comments',id))}};
+    delComment:async(gid,id)=>F.deleteDoc(F.doc(db,'groups',gid,'comments',id)),
+    leave:async gid=>{for(const c of ['posts','comments']){const q=await F.getDocs(F.query(col(gid,c),F.where('uid','==',uid)));await Promise.all(q.docs.map(d=>F.deleteDoc(d.ref)))}await F.deleteDoc(F.doc(db,'groups',gid,'members',uid))}}};
 
 // ---------------- gig data ----------------
 let D={gigs:[],links:{},mixes:{}};
@@ -232,12 +234,15 @@ const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.mem
   ${company.length?`<section><h2>Keep someone company<span class="n" style="background:var(--keen);color:#16120f">${company.length}</span></h2><p class="lede">One of the crew fancies these and nobody's said yes yet. Tap "I'm going" or "Keen" and it's on.</p><ul class="cards">${company.map(x=>card(x,'company')).join('')}</ul></section>`:''}
   ${waiting.length?`<section><h2>Waiting for company</h2><p class="lede">Your gigs nobody's joined yet. Give the crew a nudge.</p><ul class="cards">${waiting.map(x=>card(x,'waiting')).join('')}</ul></section>`:''}
   <section><h2>The crew</h2><ul class="members">${ms.sort((a,b)=>(a[1].t||0)-(b[1].t||0)).map(([u,m])=>`<li><span class="av" style="--fc:${fcol(u)}">${esc(ini(m.name))}</span>${esc(u===ME?m.name+' (you)':m.name)}</li>`).join('')}</ul>
-  <p class="note" style="margin-top:12px">Your crew is saved on this phone. Open the crew link on another phone and you'll join as a new person there.${crews.list.length>1?` · <a href="./${MOCK?'?mock':''}">Your other crews</a>`:''} · <a href="./${MOCK?'?mock':''}" data-newcrew="1">Start another crew</a></p></section>`;
+  <p class="note" style="margin-top:12px">Your crew is saved on this phone. Open the crew link on another phone and you'll join as a new person there.${crews.list.length>1?` · <a href="./${MOCK?'?mock':''}">Your other crews</a>`:''} · <a href="./${MOCK?'?mock':''}" data-newcrew="1">Start another crew</a></p>
+  <div class="tools"><button class="btn o sm" type="button" data-copylink="1">Copy crew link</button>${leaveAsk?`<button class="btn red sm" type="button" data-leave="2">Yes, leave ${esc(GROUP.name)}</button><button class="btn o sm" type="button" data-leave="0">Cancel</button>`:`<button class="btn o sm" type="button" data-leave="1">Leave this crew</button>`}</div>
+  ${leaveAsk?`<p class="note">Leaving takes your name, your gigs and your comments off this crew's board. You can rejoin later with the link.</p>`:''}</section>`;
   if(showAdd){renderAdd();const a=$('aq');a.oninput=e=>{addQ=e.target.value;renderAdd()}}
   if(first&&S.members[ME]){first=false;crews.seen[GID]=Date.now();saveCrews()}
   if(params.has('new')&&S.members[ME]){history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''))}
 };
 
+let leaveAsk=false;
 const post=async(k,s,id)=>{const g=liveGig(k,id)||(buildGigs().find(x=>x.k===k)||{}).g;if(!g)return;const cur=S.posts.find(p=>p.uid===ME&&p.k===k);
   if(cur&&cur.s===s){await B.delPost(GID,k);toast('Taken off');return}
   const others=S.posts.filter(p=>p.k===k&&p.uid!==ME&&S.members[p.uid]);
@@ -247,6 +252,10 @@ const post=async(k,s,id)=>{const g=liveGig(k,id)||(buildGigs().find(x=>x.k===k)|
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
   try{
   if(b.dataset.invite){invite();return}
+  if(b.dataset.copylink){const u=BASE+'?g='+GID+(MOCK?'&mock':'');try{await navigator.clipboard.writeText(u);toast('Crew link copied. Keep it somewhere safe.')}catch(_){prompt('Copy this link',u)}return}
+  if(b.dataset.leave==='1'){leaveAsk=true;render();return}
+  if(b.dataset.leave==='0'){leaveAsk=false;render();return}
+  if(b.dataset.leave==='2'){b.disabled=true;await B.leave(GID);crews.list=crews.list.filter(c=>c.g!==GID);delete crews.seen[GID];delete crews.names[GID];saveCrews();location.href='./'+(MOCK?'?mock':'');return}
   if(b.dataset.dismiss){FRESH=[];render();return}
   if(b.dataset.openadd){showAdd=true;render();setTimeout(()=>$('aq')&&$('aq').focus(),60);return}
   if(b.dataset.closeadd){showAdd=false;addQ='';render();return}
