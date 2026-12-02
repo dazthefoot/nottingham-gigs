@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fancy a gig? · My Notts gig picks</title>
+<meta name="description" content="Gigs I'm going to in Nottingham. Tap the ones you're up for and send your answers back.">
+<meta name="theme-color" content="#0e0a0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fancy a gig?">
+<meta property="og:description" content="Here's what I'm going to in Nottingham. Tap the ones you're up for.">
+<meta property="og:image" content="https://nottsgigs.inkroomsolutions.com/img/og-picks.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#e6dfd9,#33292a);--card:light-dark(#f6f2ee,#1f191a);--red:#ff3b1f;--blue:#2a3cff;--sun:#ffd400;--in:#1f9d55;--maybe:#e8a400;--no:#8a8380}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Work Sans",system-ui,sans-serif;padding-bottom:110px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+.mast{position:relative;isolation:isolate;overflow:hidden;background:#0e0a0b;color:#fff;padding:150px 0 26px;min-height:340px;display:flex;align-items:flex-end}
+.mast img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,10,11,.05) 0%,rgba(14,10,11,.4) 45%,rgba(14,10,11,.93) 100%),linear-gradient(90deg,rgba(14,10,11,.55),transparent 65%)}
+.mast .wrap{width:100%}
+.kick{display:block;font:800 12px "Work Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);margin-bottom:8px}
+.mast h1{font-size:clamp(48px,12vw,96px);line-height:.9;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.mast p{margin:12px 0 0;max-width:48ch;font-weight:500;color:rgba(255,255,255,.9);border-left:3px solid var(--red);padding-left:12px}
+.mast .back{position:absolute;top:14px;left:max(5vw,16px);font:700 13px "Work Sans",sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.45);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+section{padding:22px 0 6px}
+h2{font-size:30px;text-transform:uppercase;margin:0 0 6px}
+.lede{color:var(--soft);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:800 15px "Work Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;color:var(--ink)}
+.btn.wa{background:#25d366;border-color:#25d366;color:#08240f}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.sm{min-height:36px;padding:0 13px;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.seg{display:inline-flex;border:2px solid var(--line);border-radius:999px;padding:3px}
+.seg button{min-height:34px;padding:0 13px;border:0;border-radius:999px;background:none;color:var(--ink);font:700 14px "Work Sans",sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{background:var(--card);border-radius:16px;padding:16px;margin:0 0 16px}
+.box label{display:block;font-weight:700;font-size:14px;margin:0 0 4px}
+.box input{width:100%;min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:600 16px "Work Sans",sans-serif;margin:0 0 10px}
+.box small,.note{display:block;color:var(--soft);font-size:13px;line-height:1.4}
+.banner{border:3px solid var(--sun);background:color-mix(in srgb,var(--sun) 14%,var(--bg));border-radius:16px;padding:14px 16px;margin:16px 0 0}
+.banner b{display:block;font-size:17px;margin-bottom:4px}
+.gigs{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.gig{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0;background:var(--card);border-radius:16px;overflow:hidden;border:2px solid transparent}
+.gig.sel-in{border-color:var(--in)}.gig.sel-maybe{border-color:var(--maybe)}.gig.sel-no{opacity:.62}
+.date{background:var(--c,var(--red));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;text-align:center;line-height:1}
+.date .dw{font:800 12px "Work Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.date .dd{font:400 38px Anton,Impact,sans-serif;margin:4px 0 2px}
+.date .dm{font:800 13px "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.date .soon{margin-top:6px;font:800 10px "Work Sans",sans-serif;background:rgba(0,0,0,.28);padding:2px 6px;border-radius:999px;letter-spacing:.06em}
+.body{padding:12px 14px 14px;min-width:0}
+.ar{font:400 26px/1.02 Anton,Impact,sans-serif;text-transform:uppercase;word-wrap:break-word}
+.sub{font-size:14px;color:var(--soft);margin-top:2px}
+.mt{font-size:14px;margin-top:6px}.mt b{font-weight:800}
+.flag{display:inline-block;font:800 11px "Work Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin:6px 6px 0 0;background:var(--red);color:#fff}
+.flag.low{background:var(--sun);color:#16120f}.flag.got{background:var(--in)}
+.price{font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.svc{display:inline-flex;align-items:center;min-height:32px;padding:0 11px;border-radius:999px;font:800 13px "Work Sans",sans-serif;text-decoration:none;color:#fff;background:#4a4442}
+.svc.sp{background:#1db954;color:#06210f}.svc.am{background:#fa2d48}.svc.sc{background:#ff5500}.svc.mc{background:#3a3fbf}.svc.tk{background:var(--ink);color:var(--bg)}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.who .none{font-size:13px;color:var(--soft)}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 4px;border-radius:999px;font:700 13px "Work Sans",sans-serif;background:var(--bg);border:2px solid var(--line)}
+.chip i{font-style:normal;width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;font-size:11px;font-weight:800;color:#fff;background:var(--fc,#555)}
+.chip.in{border-color:var(--in)}.chip.maybe{border-color:var(--maybe)}.chip.no{opacity:.6;text-decoration:line-through}
+.ans{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.ans button{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 14px "Work Sans",sans-serif;cursor:pointer}
+.ans button[data-s=in][aria-pressed=true]{background:var(--in);border-color:var(--in);color:#fff}
+.ans button[data-s=maybe][aria-pressed=true]{background:var(--maybe);border-color:var(--maybe);color:#16120f}
+.ans button[data-s=no][aria-pressed=true]{background:var(--no);border-color:var(--no);color:#fff}
+.tick{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:14px;cursor:pointer}
+.tick input{width:22px;height:22px;accent-color:var(--in)}
+.row2{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.rm{border:0;background:none;color:var(--soft);font:700 13px "Work Sans",sans-serif;text-decoration:underline;cursor:pointer;padding:6px 0}
+.friends{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.friends li{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:12px;padding:10px 12px}
+.friends li .n{flex:1;font-weight:800}.friends li small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.empty{background:var(--card);border-radius:16px;padding:18px;color:var(--soft)}
+.add input{width:100%;min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:600 16px "Work Sans",sans-serif;margin:0 0 10px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:60vh;overflow:auto}
+.alist li{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:var(--card)}
+.alist .t{flex:1;min-width:0}.alist .t b{display:block;font-weight:800;line-height:1.25}.alist .t small{color:var(--soft);font-size:13px}
+.star{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:none;color:var(--soft);font-size:18px;cursor:pointer}
+.star[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#16120f}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:2px solid var(--line);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom))}
+.bar .wrap{padding:0;display:flex;gap:8px;align-items:center}.bar .btn{flex:1}.bar #send2{flex:none;width:52px;padding:0}
+.bar .cnt{font-size:13px;color:var(--soft);font-weight:700;white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:800;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+footer{padding:30px 0 10px;color:var(--soft);font-size:13px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="mast"><img id="heroImg" src="../img/hero-900.webp" srcset="../img/hero-900.webp 900w, ../img/hero.webp 1800w" sizes="100vw" alt="">
+  <a class="back" href="../">← Notts Gig Guide</a>
+  <div class="wrap"><span class="kick" id="kick">Notts Gig Guide · My picks</span><h1 id="title">Fancy a gig?</h1><p id="intro">Loading…</p></div>
+</header>
+<main class="wrap" id="main"></main>
+<div class="bar" id="bar" hidden><div class="wrap" id="barIn"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="wrap"><footer>Gig info comes from the <a href="../">Notts Gig Guide</a>, checked every Monday. Answers are saved on each person's phone only; nothing is stored online.</footer></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+const dOf=s=>new Date(s+'T12:00:00');
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const dayDiff=s=>Math.round((dOf(s)-today())/864e5-.5);
+const keyOf=g=>g.date+'|'+norm(g.artist).slice(0,40);
+const GC={indie:'#ff3b1f',electronic:'#2a3cff',jazz:'#b8452f',hiphop:'#7a1fff',folk:'#1f8a5b',heavy:'#16120f',pop:'#ff2a8a'};
+const fcol=n=>{let h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 62% 42%)`};
+const ini=n=>String(n||'?').trim().split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),1800)};
+const b64e=o=>{const b=new TextEncoder().encode(JSON.stringify(o));let s='';b.forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
+const b64d=s=>{try{s=String(s).replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const bin=atob(s);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);const o=JSON.parse(new TextDecoder().decode(u));return o&&typeof o==='object'?o:null}catch(e){return null}};
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const BASE=location.origin+location.pathname;
+const clip=async t=>{try{await navigator.clipboard.writeText(t);return true}catch(e){return false}};
+const shareOr=async(d)=>{try{if(navigator.share){await navigator.share(d);return}}catch(e){if(e&&e.name==='AbortError')return}if(await clip(d.text?d.text+(d.url&&!d.text.includes(d.url)?'\n'+d.url:''):d.url))toast('Copied, paste it anywhere');else toast('Copy not available')};
+const waLink=(num,text)=>`https://wa.me/${String(num||'').replace(/\D/g,'')}?text=${encodeURIComponent(text)}`;
+const fmt=(s,o)=>dOf(s).toLocaleDateString('en-GB',o);
+const shortD=s=>fmt(s,{weekday:'short',day:'numeric',month:'short'});
+const svcLinks=(D,name)=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),out=[];
+  keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{const u=safe(l&&l.url);if(u&&!seen.has(u)&&/spotify|apple|soundcloud|mixcloud/.test(u)&&out.length<2){seen.add(u);out.push(l)}}));
+  const X=D.mixes||{};const mk=keys.find(k=>X[k]&&safe(X[k].url));
+  let h=out.map(l=>{const u=safe(l.url),c=/spotify/.test(u)?'sp':/apple/.test(u)?'am':/soundcloud/.test(u)?'sc':'mc';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(/spotify/.test(u)?'Spotify':/apple/.test(u)?'Apple Music':l.label||'Listen')}</a>`}).join('');
+  if(mk)h+=`<a class="svc ${X[mk].platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(X[mk].url))}" target="_blank" rel="noopener">▶ Hear a mix</a>`;return h};
+// calendar
+const ukDate=(ymd,hm)=>{const[y,mo,d]=ymd.split('-').map(Number);const[h,mi]=(hm||'19:00').split(':').map(Number);const guess=Date.UTC(y,mo-1,d,h,mi);
+  const off=(()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date(guess));const g=t=>+p.find(x=>x.type===t).value;return Date.UTC(g('year'),g('month')-1,g('day'),g('hour')%24,g('minute'))-guess})();return new Date(guess-off)};
+const icsE=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/([,;])/g,'\\$1');
+const icsD=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+const ics=(gs,fname)=>{const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//dazthefoot//notts-picks//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'],now=icsD(new Date());
+  gs.forEach(g=>{const s=ukDate(g.date,g.time);L.push('BEGIN:VEVENT','UID:picks-'+keyOf(g).replace(/[^a-z0-9]/gi,'')+'@nottsgigs','DTSTAMP:'+now,'DTSTART:'+icsD(s),'DTEND:'+icsD(new Date(s.getTime()+3*36e5)),'SUMMARY:'+icsE(g.artist+' @ '+g.venue),'LOCATION:'+icsE(g.venue+', Nottingham'));if(safe(g.url))L.push('URL:'+g.url);L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsE(g.artist),'TRIGGER:-PT120M','END:VALARM','END:VEVENT')});
+  L.push('END:VCALENDAR');const blob=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=fname;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},4000)};
+
+const dateBlock=g=>{const n=dayDiff(g.date);return`<div class="date" style="--c:${GC[g.genre]||'#ff3b1f'}"><span class="dw">${esc(fmt(g.date,{weekday:'short'}))}</span><span class="dd">${esc(fmt(g.date,{day:'numeric'}))}</span><span class="dm">${esc(fmt(g.date,{month:'short'}))}</span>${n===0?'<span class="soon">TONIGHT</span>':n===1?'<span class="soon">TOMORROW</span>':n>1&&n<=7?`<span class="soon">IN ${n} DAY${n>1?'S':''}</span>`:''}</div>`};
+const gigInfo=g=>`<div class="ar">${esc(g.artist)}</div>${g.support?`<div class="sub">${esc(/^ft/i.test(g.support)?g.support:'+ '+g.support)}</div>`:''}<div class="mt"><b>${esc(g.venue)}</b>${g.time?' · '+esc(g.time):''}${g.free===true||g.price===0?' · <span class="price">Free</span>':typeof g.price==='number'?` · <span class="price">from £${esc(String(Math.round(g.price*100)/100))}</span>`:''}</div>${g.soldOut?'<span class="flag">Sold out</span>':g.lowTickets?'<span class="flag low">Last few tickets</span>':''}`;
+
+// ---------- data ----------
+let D={gigs:[],links:{},mixes:{}};
+const load=()=>fetch('../data/gigs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(v=>{D={gigs:Array.isArray(v.gigs)?v.gigs.filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)):[],links:v.links||{},mixes:v.mixes||{}}});
+const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||String(a.time||'').localeCompare(String(b.time||'')));
+const findGig=(id,k)=>D.gigs.find(g=>g.id===id)||D.gigs.find(g=>keyOf(g)===k);
+
+const params=new URLSearchParams(location.search);
+const P=params.get('p')?b64d(params.get('p')):null;
+const R=params.get('r')?b64d(params.get('r')):null;
+
+// ================= FRIEND VIEW =================
+const friendView=()=>{
+  const owner=String(P.n||'Your mate').slice(0,40),num=String(P.w||'').replace(/\D/g,'');
+  const items=(Array.isArray(P.g)?P.g:[]).map(a=>Array.isArray(a)?{id:a[0],date:a[1],time:a[2],artist:a[3],venue:a[4]}:null).filter(x=>x&&/^\d{4}-\d\d-\d\d$/.test(x.date)&&x.artist);
+  const gigs=items.map(x=>{const live=findGig(x.id,keyOf(x));return live?{...live,_k:keyOf(x)}:{...x,_k:keyOf(x),_old:true}}).filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date));
+  const LK='notts-picks-friend';const F=ld(LK,{me:'',ans:{}});const tag=norm(owner)+'|'+(P.t||'');F.ans[tag]=F.ans[tag]||{};const A=F.ans[tag];const save=()=>sv(LK,F);
+  $('heroImg').src='../img/gigs-900.webp';$('heroImg').srcset='../img/gigs-900.webp 900w, ../img/gigs.webp 1800w';
+  $('kick').textContent='Fancy a gig?';$('title').textContent=owner+"'s going to these";
+  $('intro').textContent=`Tap what you fancy, then send your answers back to ${owner}. No sign-up, and you can change your mind later.`;
+  document.title=owner+"'s gig picks · Fancy a gig?";
+  const render=()=>{
+    const n=Object.entries(A).filter(([k,v])=>v&&!k.endsWith('#got')).length;
+    $('main').innerHTML=`<section><div class="box"><label for="me">Your name</label><input id="me" autocomplete="given-name" placeholder="So ${esc(owner)} knows who's in" value="${esc(F.me)}"><small>Saved on this phone so you don't have to type it again.</small></div>
+    ${gigs.length?`<ul class="gigs">${gigs.map(g=>{const s=A[g._k]||'';const got=A[g._k+'#got'];return`<li class="gig${s?' sel-'+s:''}">${dateBlock(g)}<div class="body">${gigInfo(g)}
+      <div class="links">${safe(g.url)?`<a class="svc tk" href="${esc(safe(g.url))}" target="_blank" rel="noopener">Tickets &amp; info</a>`:g._old?'<a class="svc tk" href="../">Check the guide</a>':''}${svcLinks(D,g.artist)}</div>
+      <div class="ans" role="group" aria-label="Are you going to ${esc(g.artist)}?"><button type="button" data-k="${esc(g._k)}" data-s="in" aria-pressed="${s==='in'}">I'm in</button><button type="button" data-k="${esc(g._k)}" data-s="maybe" aria-pressed="${s==='maybe'}">Maybe</button><button type="button" data-k="${esc(g._k)}" data-s="no" aria-pressed="${s==='no'}">Can't</button></div>
+      ${s==='in'?`<label class="tick"><input type="checkbox" data-got="${esc(g._k)}" ${got?'checked':''}> I've got my ticket</label><div class="row2"><button class="btn o sm" type="button" data-cal="${esc(g._k)}">+ Add to calendar</button></div>`:''}</div></li>`}).join('')}</ul>`
+    :`<div class="empty">All of ${esc(owner)}'s picks in this link have been and gone. Ask them for a fresh link.</div>`}
+    <p class="note" style="margin-top:18px">Want your own picks page to send round? Star gigs in the <a href="../">Notts Gig Guide</a>, then open <a href="./">My picks</a>.</p></section>`;
+    $('bar').hidden=!gigs.length;
+    $('barIn').innerHTML=`<span class="cnt">${n} of ${gigs.length}</span><button class="btn wa" type="button" id="send"${n?'':' disabled style="opacity:.5"'}>Send to ${esc(owner)}</button><button class="btn o" type="button" id="send2" aria-label="Share another way">⋯</button>`;
+    $('me').oninput=e=>{F.me=e.target.value.slice(0,30);save()};
+  };
+  const reply=()=>{const me=(F.me||'').trim();if(!me){toast('Add your name first');$('me').focus();return null}
+    const a={};Object.entries(A).forEach(([k,v])=>{if(v&&!k.endsWith('#got'))a[k]=A[k+'#got']&&v==='in'?'got':v});
+    const url=BASE+'?r='+b64e({v:1,to:owner,f:me,a,t:Date.now()});
+    const by=s=>gigs.filter(g=>(a[g._k]||'')===s||(s==='in'&&a[g._k]==='got')).map(g=>`${g.artist} (${shortD(g.date)})${a[g._k]==='got'?' 🎟️ got my ticket':''}`);
+    const lines=[`Hi ${owner}, it's ${me} 👋`];const yi=by('in'),ym=by('maybe'),yn=by('no');
+    if(yi.length)lines.push('✅ I\'m in: '+yi.join(', '));if(ym.length)lines.push('🤔 Maybe: '+ym.join(', '));if(yn.length)lines.push('❌ Can\'t: '+yn.join(', '));
+    lines.push('','Tap to add my answers to your picks page: '+url);return{text:lines.join('\n'),url}};
+  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.s){const k=b.dataset.k;A[k]=A[k]===b.dataset.s?'':b.dataset.s;if(A[k]!=='in')delete A[k+'#got'];save();render();return}
+    if(b.dataset.cal){const g=gigs.find(x=>x._k===b.dataset.cal);if(g)ics([g],'gig-'+norm(g.artist).replace(/ /g,'-')+'.ics');return}
+    if(b.id==='send'){const r=reply();if(!r)return;window.open(waLink(num,r.text),'_blank','noopener');toast('Opening WhatsApp');return}
+    if(b.id==='send2'){const r=reply();if(!r)return;shareOr({title:'My gig answers',text:r.text});return}});
+  document.addEventListener('change',e=>{const c=e.target.closest('[data-got]');if(c){A[c.dataset.got+'#got']=c.checked;save();render()}});
+  render();
+};
+
+// ================= OWNER VIEW =================
+const ownerView=()=>{
+  const LS='notts-gigs',LP='notts-picks';
+  const G=()=>{const s=ld(LS,{});s.saved=Array.isArray(s.saved)?s.saved:[];return s};
+  const M=ld(LP,{name:'',wa:'',friends:{},got:{},sort:'date'});M.friends=M.friends||{};M.got=M.got||{};
+  const saveM=()=>sv(LP,M);
+  const picks=()=>{const ids=G().saved;return upcoming().filter(g=>ids.includes(g.id))};
+  const toggle=id=>{const s=G(),i=s.saved.indexOf(id);i<0?s.saved.push(id):s.saved.splice(i,1);sv(LS,s);return i<0};
+  const ansFor=k=>Object.entries(M.friends).map(([n,f])=>({n,s:(f.a||{})[k]})).filter(x=>x.s);
+  const score=k=>ansFor(k).reduce((t,x)=>t+(x.s==='in'||x.s==='got'?2:x.s==='maybe'?1:0),0);
+  let pending=null,showAdd=false,q='';
+  if(R&&R.f&&R.a&&typeof R.a==='object')pending={f:String(R.f).slice(0,30),a:R.a,to:String(R.to||''),t:R.t||0};
+  const setHead=()=>{$('title').textContent=M.name?M.name+"'s gig picks":'My gig picks';$('intro').textContent='The gigs I\'m going to. Share the list with mates, they tap what they fancy, and their answers land back here.'};
+  const shareUrl=()=>{const g=picks().map(x=>[x.id,x.date,x.time||'',x.artist,x.venue]);return BASE+'?p='+b64e({v:1,n:M.name||'',w:M.wa||'',t:Date.now().toString(36),g})};
+  const shareText=()=>{const ps=picks();return`Fancy any of these gigs? 🎶 Tap the ones you're up for and send them back:\n${ps.slice(0,6).map(g=>`• ${g.artist}, ${g.venue}, ${shortD(g.date)}`).join('\n')}${ps.length>6?`\n…and ${ps.length-6} more`:''}`};
+  const render=()=>{setHead();const ps=picks();const fr=Object.entries(M.friends);
+    const list=[...ps];if(M.sort==='mates')list.sort((a,b)=>score(keyOf(b))-score(keyOf(a))||a.date.localeCompare(b.date));
+    $('main').innerHTML=`${pending?`<div class="banner"><b>${esc(pending.f)} sent you their answers</b>${Object.values(pending.a).filter(s=>s==='in'||s==='got').length} in, ${Object.values(pending.a).filter(s=>s==='maybe').length} maybe.${M.friends[pending.f]?` This replaces ${esc(pending.f)}'s earlier answers.`:''}<div class="tools" style="margin:10px 0 0"><button class="btn" type="button" id="addR">Add to my picks</button><button class="btn o" type="button" id="skipR">Not now</button></div></div>`:''}
+    ${!M.name?`<section><div class="box"><label for="nm">Your first name</label><input id="nm" autocomplete="given-name" placeholder="e.g. Daz"><label for="wa">Your WhatsApp number (optional)</label><input id="wa" inputmode="tel" placeholder="e.g. 07700 900123"><small>Your name shows on the page you share. If you add your number, friends' answers come straight to your WhatsApp chat. It goes inside the link you share, so only add it if you're happy for those friends to see it.</small><div class="tools" style="margin:12px 0 0"><button class="btn" type="button" id="saveMe">Save</button></div></div></section>`:''}
+    <section><h2>My picks</h2><p class="lede">${ps.length?`${ps.length} gig${ps.length>1?'s':''} I'm going to.`:'Nothing picked yet.'} Star gigs here or in the <a href="../">Notts Gig Guide</a> and they appear in this list.</p>
+    ${ps.length?`<div class="tools"><button class="btn red" type="button" id="share">Share my picks</button><a class="btn wa" id="waShare" href="${esc(waLink('',shareText()+'\n'+shareUrl()))}" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="tools"><div class="seg"><button type="button" data-sort="date" aria-pressed="${M.sort!=='mates'}">By date</button><button type="button" data-sort="mates" aria-pressed="${M.sort==='mates'}">Most mates in</button></div><button class="btn o sm" type="button" id="calAll">+ Calendar</button></div>
+    <ul class="gigs">${list.map(g=>{const k=keyOf(g),as=ansFor(k);const ins=as.filter(x=>x.s==='in'||x.s==='got');return`<li class="gig">${dateBlock(g)}<div class="body">${gigInfo(g)}${M.got[k]?'<span class="flag got">Got my ticket</span>':''}
+      <div class="who">${as.length?as.sort((a,b)=>({got:0,in:0,maybe:1,no:2}[a.s]-{got:0,in:0,maybe:1,no:2}[b.s])).map(x=>`<span class="chip ${x.s==='got'?'in':x.s}" title="${esc(x.n)}: ${x.s==='got'?'in, got a ticket':x.s}"><i style="--fc:${fcol(x.n)}">${esc(ini(x.n))}</i>${esc(x.n)}${x.s==='got'?' 🎟️':x.s==='maybe'?' ?':''}</span>`).join(''):'<span class="none">No answers yet</span>'}${ins.length?`<span class="none">· ${ins.length} in</span>`:''}</div>
+      <div class="links">${safe(g.url)?`<a class="svc tk" href="${esc(safe(g.url))}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}${svcLinks(D,g.artist)}</div>
+      <label class="tick"><input type="checkbox" data-mygot="${esc(k)}" ${M.got[k]?'checked':''}> I've got my ticket</label>
+      <button class="rm" type="button" data-unpick="${esc(g.id)}">Remove from my picks</button></div></li>`}).join('')}</ul>`:'<div class="empty">Tap "Add gigs" below, or star gigs in the Notts Gig Guide. Then share the list with your mates.</div>'}
+    </section>
+    <section class="add"><h2>Add gigs</h2>${showAdd?`<input id="q" type="search" placeholder="Search artist or venue" value="${esc(q)}" aria-label="Search gigs"><ul class="alist" id="alist"></ul>`:`<button class="btn o" type="button" id="openAdd">Browse upcoming gigs</button>`}</section>
+    ${fr.length?`<section><h2>Mates</h2><p class="lede">Answers people have sent back. Send the link again any time; new answers replace old ones.</p><ul class="friends">${fr.sort((a,b)=>(b[1].t||0)-(a[1].t||0)).map(([n,f])=>{const v=Object.values(f.a||{});return`<li><span class="chip" style="border:0;padding:0;background:none"><i style="--fc:${fcol(n)}">${esc(ini(n))}</i></span><span class="n">${esc(n)}<small>${v.filter(s=>s==='in'||s==='got').length} in · ${v.filter(s=>s==='maybe').length} maybe · ${v.filter(s=>s==='no').length} can't</small></span><button class="rm" type="button" data-unfriend="${esc(n)}">Remove</button></li>`}).join('')}</ul></section>`:''}
+    ${M.name?`<section><p class="note">Showing as <b>${esc(M.name)}</b>${M.wa?' · replies go to your WhatsApp':''}. <button class="rm" type="button" id="editMe">Change</button></p></section>`:''}`;
+    if(showAdd)renderAdd();
+    $('bar').hidden=true;
+  };
+  const renderAdd=()=>{const ids=G().saved;const qq=norm(q);const L=upcoming().filter(g=>!qq||norm(g.artist+' '+g.venue+' '+(g.support||'')).includes(qq)).slice(0,qq?80:40);
+    $('alist').innerHTML=L.length?L.map(g=>{const on=ids.includes(g.id);return`<li><div class="t"><b>${esc(g.artist)}</b><small>${esc(shortD(g.date))} · ${esc(g.venue)}${g.time?' · '+esc(g.time):''}</small></div><button class="star" type="button" data-pick="${esc(g.id)}" aria-pressed="${on}" aria-label="${on?'Remove':'Add'} ${esc(g.artist)}">★</button></li>`}).join(''):'<li><div class="t"><small>No gigs match.</small></div></li>';
+    const qi=$('q');if(qi&&!qi.oninput){qi.oninput=e=>{q=e.target.value;renderAdd()}}};
+  document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.id==='saveMe'){M.name=$('nm').value.trim().slice(0,30);M.wa=$('wa').value.replace(/[^\d+]/g,'').replace(/^\+/,'').replace(/^0/,'44');if(!M.name){toast('Add your name');return}saveM();render();return}
+    if(b.id==='editMe'){M.name='';saveM();render();setTimeout(()=>{$('nm').value='';$('wa').value=M.wa?'+'+M.wa:''},0);return}
+    if(b.id==='share'){if(!M.name){toast('Add your name first');return}await shareOr({title:'Fancy a gig?',text:shareText(),url:shareUrl()});return}
+    if(b.dataset.sort){M.sort=b.dataset.sort;saveM();render();return}
+    if(b.id==='calAll'){ics(picks(),'my-gig-picks.ics');return}
+    if(b.id==='openAdd'){showAdd=true;render();setTimeout(()=>$('q')&&$('q').focus(),50);return}
+    if(b.dataset.pick){const on=toggle(b.dataset.pick);toast(on?'Added to my picks':'Removed');const y=scrollY;render();scrollTo(0,y);return}
+    if(b.dataset.unpick){toggle(b.dataset.unpick);toast('Removed');render();return}
+    if(b.dataset.unfriend){delete M.friends[b.dataset.unfriend];saveM();render();return}
+    if(b.id==='addR'){const a={};Object.entries(pending.a).forEach(([k,v])=>{if(['in','maybe','no','got'].includes(v))a[String(k).slice(0,80)]=v});M.friends[pending.f]={a,t:pending.t||Date.now()};saveM();toast(pending.f+"'s answers added");pending=null;history.replaceState(null,'',BASE);render();return}
+    if(b.id==='skipR'){pending=null;history.replaceState(null,'',BASE);render();return}});
+  document.addEventListener('change',e=>{const c=e.target.closest('[data-mygot]');if(c){M.got[c.dataset.mygot]=c.checked;if(!c.checked)delete M.got[c.dataset.mygot];saveM();render()}});
+  // keep the WhatsApp share link fresh
+  document.addEventListener('pointerdown',e=>{const a=e.target.closest('#waShare');if(a)a.href=waLink('',shareText()+'\n'+shareUrl())});
+  render();
+};
+
+load().then(()=>{if(P)friendView();else ownerView()});
+}
+</script>
+</body>
+</html>
