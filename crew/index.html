@@ -125,6 +125,7 @@ const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){retu
 const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const BASE=location.origin+location.pathname;
 const params=new URLSearchParams(location.search);
+let PENDING=params.get('add')?{id:params.get('add'),s:params.get('s')==='going'?'going':'keen'}:null;
 const GID=(params.get('g')||'').replace(/[^A-Za-z0-9]/g,'').slice(0,24);
 const MOCK=params.has('mock');
 const rid=n=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789',r=crypto.getRandomValues(new Uint8Array(n));return[...r].map(x=>a[x%a.length]).join('')};
@@ -240,6 +241,9 @@ const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.mem
   if(showAdd){renderAdd();const a=$('aq');a.oninput=e=>{addQ=e.target.value;renderAdd()}}
   if(first&&S.members[ME]){first=false;crews.seen[GID]=Date.now();saveCrews()}
   if(params.has('new')&&S.members[ME]){history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''))}
+  if(PENDING&&S.members[ME]){const x=PENDING;PENDING=null;history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''));const g=D.gigs.find(g=>g.id===x.id);
+    if(!g||dayDiff(g.date)<0){toast("Couldn't find that gig. It may have finished.")}else{const k=keyOf(g),cur=S.posts.find(p=>p.uid===ME&&p.k===k);
+      if(cur&&cur.s===x.s)toast(`${g.artist} is already on the board`);else post(k,x.s,g.id).catch(e=>{console.warn(e);toast('That did not save. Try again.')})}}
 };
 
 let leaveAsk=false;

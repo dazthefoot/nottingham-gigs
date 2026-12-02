@@ -173,7 +173,7 @@ footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:9;max-width:calc(100% - 32px)}
 .toast[hidden]{display:none}
 @media(max-width:980px){.posters{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,44%);overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 10px}.poster{scroll-snap-align:start}}
-@media(max-width:600px){.posters{grid-auto-columns:72%}.stub{grid-template-columns:4.4em minmax(0,1fr)}.stub .ac{grid-column:1/-1;max-width:none;justify-content:stretch;border-top:1px solid var(--line);padding:8px 12px}.stub .ac .btn:first-child{flex:1}.stub .via{text-align:left}.stub .tm{font-size:20px}}
+@media(max-width:600px){.posters{grid-auto-columns:72%}.stub{grid-template-columns:4.4em minmax(0,1fr)}.stub .ac{grid-column:1/-1;max-width:none;justify-content:stretch;border-top:1px solid var(--line);padding:8px 12px}.stub .ac .btn:first-child{flex:1 0 auto}.stub .ac{flex-wrap:wrap}.stub .via{text-align:left}.stub .tm{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.poster,.poster:hover{transition:none;transform:none}}
 
 .banner{position:relative;margin:0 0 22px;border-radius:14px;overflow:hidden;aspect-ratio:3/1;background:#0e0a0b;color:#fff}
@@ -191,6 +191,9 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
 .mact{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 .mbtn.crew{background:#c8102e;border-color:#c8102e;color:#fff}
+.cpick{grid-column:1/-1;margin:4px 12px 12px;padding:12px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink)}
+.cpick>b{display:block;margin-bottom:6px}.cprow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}.cprow span{flex:1 1 100%;font-weight:700}.cprow .btn{flex:1}
+.cpick .note{margin:6px 0 0;font-size:13px;opacity:.8}.btn.sm{min-height:36px;padding:0 12px;font-size:13px}
 .mbtn{min-height:40px;padding:0 16px;border-radius:999px;border:2px solid #fff;background:#fff;color:#16120f;font:700 14px "Work Sans",sans-serif;cursor:pointer}
 .itip{font-size:14px;color:#fff;margin:8px 0 0;max-width:40ch}
 .mapbox{margin:18px 0 10px}
@@ -386,7 +389,9 @@ const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),lig
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':g.lowTickets?'<span class="sold low">Last few tickets</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}</div>
   ${g.title||g.support?`<div class="sub">${esc([g.title,g.support?(/^ft/i.test(g.support)?g.support:'+ '+g.support):''].filter(Boolean).join(' · '))}</div>`:''}
   <div class="mt"><span class="gl">${esc(lab(g.genre))}</span><b>${esc(g.venue)}</b>${g.note?' · '+esc(g.note):''}${priceTag(g)}</div>${Array.isArray(g.setTimes)&&g.setTimes.length?`<ul class="sets">${g.setTimes.filter(s=>s&&s.name).map(s=>`<li><b>${esc(s.time||'')}</b> ${esc(s.name)}</li>`).join('')}</ul>`:''}${mixBtn(g)}${svc(g.artist)}${storyFor(g.artist)?`<button class="svc ot" type="button" data-story="${esc(storyFor(g.artist).id)}" style="border:0;cursor:pointer">Read their story</button>`:''}</div>
-  <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div></li>`};
+  <div class="ac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button>${INSAVED&&on&&myCrews().length?`<button class="btn o" type="button" data-tocrew="${esc(g.id)}" aria-expanded="${CREWPICK===g.id}" aria-label="Add ${esc(g.artist)} to a crew">👥 Crew</button>`:''}<button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${on}" aria-label="Save ${esc(g.artist)}">★</button><span class="via">via ${esc(g.source||'listing')}</span></div>${INSAVED&&CREWPICK===g.id?crewPick(g):''}</li>`};
+let INSAVED=false,CREWPICK=null;
+const crewPick=g=>`<div class="cpick"><b>Add ${esc(g.artist)} to…</b>${myCrews().map(c=>`<div class="cprow"><span>👥 ${esc((c.n||'My crew').slice(0,40))}</span><a class="btn sm" href="crew/?g=${c.g}&add=${encodeURIComponent(g.id)}&s=going">I'm going</a><a class="btn o sm" href="crew/?g=${c.g}&add=${encodeURIComponent(g.id)}&s=keen">Keen</a></div>`).join('')}<p class="note">Opens the crew and posts it for you. Keen means you'd go if someone else does.</p></div>`;
 
 const groupDays=list=>{const days=[...new Set(list.map(g=>g.date))];
   return days.map(d=>{const n=dayDiff(d);const tag=n===0?'Tonight':n===1?'Tomorrow':'';
@@ -425,7 +430,7 @@ const renderCrews=()=>{const L=myCrews(),a=c=>`<a class="mbtn crew" href="crew/?
   $('crewTools').innerHTML=L.length?L.map(c=>`<a class="btn" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`).join('')+`<a class="btn o" href="crew/">Start another crew</a>`:`<a class="btn" href="crew/">Gig Crew: who's going? →</a>`};
 window.addEventListener('pageshow',renderCrews);window.addEventListener('storage',e=>{if(e.key==='notts-crews')renderCrews()});
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));renderSavedMixes(s);const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!(s.length+st.mixes.length);$('savedCt').textContent=s.length+st.mixes.length;
-  $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
+  INSAVED=true;$('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>';INSAVED=false};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const svc=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),arr=[];keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{if(l&&!seen.has(l.url)){seen.add(l.url);arr.push(l)}}));return arr.map(l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/soundcloud\.com/.test(u)?'sc':/mixcloud\.com/.test(u)?'mc':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`}).join('')};
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
@@ -482,6 +487,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.mstar){const u=b.dataset.mstar,i=st.mixes.findIndex(x=>x.url===u);if(i<0){const r=MIXIDX[u]||{m:{url:u}};const m=r.m;st.mixes.push({url:u,title:m.title||'',platform:m.platform||'',by:m.by||'',posted:m.posted||'',dj:r.dj||'',at:new Date().toISOString().slice(0,10)})}else st.mixes.splice(i,1);save();renderMixes();renderGigs();renderSaved();renderAhead();toast(i<0?'Mix saved':'Mix removed');return}
   if(b.dataset.next){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));if(!q.length)return;const x=q[QI%q.length];window.open(x.u,'_blank','noopener');QI=(QI+1)%q.length;renderSaved();return}
   if(b.id==='copyMixes'){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));const txt=q.map((x,i)=>`${i+1}. ${x.dj?x.dj+' – ':''}${x.m.title||''}\n${x.u}`).join('\n\n');(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Mix links copied'),()=>toast('Copy not available'));return}
+  if(b.dataset.tocrew){CREWPICK=CREWPICK===b.dataset.tocrew?null:b.dataset.tocrew;renderSaved();return}
   if(b.dataset.star){const id=b.dataset.star,i=st.saved.indexOf(id);i<0?st.saved.push(id):st.saved.splice(i,1);save();renderGigs();renderSaved();renderAhead();toast(i<0?'Saved':'Removed');return}
   if(b.dataset.ics){const g=D.gigs.find(x=>x.id===b.dataset.ics);if(!g)return;downloadICS([gigEvent(g)],(g.artist.replace(/[^a-z0-9]+/gi,'-')||'gig')+'.ics');return}
   if(b.dataset.price){V.price=b.dataset.price;renderGigs();return}
