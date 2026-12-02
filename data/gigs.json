@@ -123,6 +123,17 @@
    "source": "Songkick"
   },
   {
+   "id": "n113",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "artist": "Chloe Rodgers",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/chloe-rodgers-tickets/nottingham-the-grove/2026-12-03-19-00",
+   "source": "Gigantic",
+   "note": "Full band show"
+  },
+  {
    "id": "n002",
    "date": "2026-12-03",
    "time": "19:30",
@@ -302,6 +313,17 @@
    "source": "Rock City"
   },
   {
+   "id": "n114",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "artist": "Bucko",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/bucko-uk-tickets/nottingham-the-grove/2026-12-05-19-00",
+   "source": "Gigantic",
+   "note": "Christmas Bash & EP launch"
+  },
+  {
    "id": "g16",
    "date": "2026-12-05",
    "time": "",
@@ -397,6 +419,17 @@
    "note": "Old Bus Depot"
   },
   {
+   "id": "n115",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "artist": "Keane Baldwin",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/keane-baldwin-matinee-show-tickets/nottingham-the-grove/2026-12-06-13-00",
+   "source": "Gigantic",
+   "note": "Matinee show"
+  },
+  {
    "id": "g20",
    "date": "2026-12-06",
    "time": "14:00",
@@ -452,6 +485,16 @@
    "support": "Clambake"
   },
   {
+   "id": "n116",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "artist": "Nottingham Folk Night",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/nottingham-folk-night-tickets/nottingham-the-grove/2026-12-07-18-30",
+   "source": "Gigantic"
+  },
+  {
    "id": "b01",
    "date": "2026-12-07",
    "time": "",
@@ -485,6 +528,16 @@
    "source": "Ents24"
   },
   {
+   "id": "n117",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "artist": "Canvas Tile",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/canvas-tile-tickets/nottingham-the-grove/2026-12-08-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "g23",
    "date": "2026-12-08",
    "time": "",
@@ -503,6 +556,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43524846-dog-explosion-at-billy-bootleggers",
    "source": "Songkick"
+  },
+  {
+   "id": "n118",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "artist": "Soot Sprite",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/soot-sprite-tickets/nottingham-the-grove/2026-12-09-19-00",
+   "source": "Gigantic",
+   "note": "Solo"
   },
   {
    "id": "g25",
@@ -567,6 +631,17 @@
    "source": "Ents24"
   },
   {
+   "id": "n119",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "artist": "Campfire Social",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/campfire-social-pillow-fort-little-bribes-sustinere-tickets/nottingham-the-grove/2026-12-10-19-00",
+   "source": "Gigantic",
+   "support": "Pillow Fort, Little Bribes, Sustinere"
+  },
+  {
    "id": "r01",
    "date": "2026-12-10",
    "time": "22:00",
@@ -608,6 +683,16 @@
    "url": "https://www.ents24.com/nottingham-events/the-bodega/michael-head-and-the-red-elastic-band/7538508",
    "source": "Ents24",
    "note": "Scouse songwriting royalty"
+  },
+  {
+   "id": "n120",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "artist": "Full Blast Extravaganza",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/full-blast-extravaganza-tickets/nottingham-the-grove/2026-12-11-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "g31",
@@ -761,6 +846,16 @@
    "genre": "indie",
    "url": "https://www.ents24.com/nottingham-events/the-bodega/desperate-journalist/7524637",
    "source": "Ents24"
+  },
+  {
+   "id": "n121",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "artist": "Itch?",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/itch-tickets/nottingham-the-grove/2026-12-12-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "o02",
@@ -919,6 +1014,16 @@
    "source": "Stereoboard"
   },
   {
+   "id": "n122",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "artist": "Harrison Rimmer",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/harrison-rimmer-tickets/nottingham-the-grove/2026-12-13-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n018",
    "date": "2026-12-13",
    "time": "",
@@ -950,6 +1055,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n123",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "artist": "Dusty 4 Track",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/dusty-4-track-tickets/nottingham-the-grove/2026-12-15-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "g39",
    "date": "2026-12-16",
    "time": "19:00",
@@ -971,6 +1086,16 @@
    "support": "Spicy Velvet, Meg.Mog"
   },
   {
+   "id": "n124",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "Fem Frequencies",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/fem-frequencies-tickets/nottingham-the-grove/2026-12-16-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "g40",
    "date": "2026-12-17",
    "time": "19:00",
@@ -981,6 +1106,17 @@
    "url": "https://beta.ents24.com/nottingham-events/rock-city",
    "source": "Ents24",
    "note": "Glam rock legends"
+  },
+  {
+   "id": "n125",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "Mallory Chipman",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/mallory-chipman-/-lily-monaghan-tickets/nottingham-the-grove/2026-12-17-19-00",
+   "source": "Gigantic",
+   "support": "Lily Monaghan"
   },
   {
    "id": "n021",
@@ -1047,6 +1183,17 @@
    "url": "https://ehtickets.com/event/eat-static-nottingham/",
    "source": "Event Horizon Tickets",
    "price": 22.4
+  },
+  {
+   "id": "n126",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "Soft Serve Presents Grove Actually",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-18-19-00",
+   "source": "Gigantic",
+   "note": "Night one"
   },
   {
    "id": "r08",
@@ -1160,6 +1307,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43542144-saving-graces-at-billy-bootleggers",
    "source": "Songkick"
+  },
+  {
+   "id": "n127",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "artist": "Soft Serve Presents Grove Actually",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-19-19-00",
+   "source": "Gigantic",
+   "note": "Night two"
   },
   {
    "id": "c06",
@@ -1421,6 +1579,26 @@
    "support": "Masquerader, Ahreman"
   },
   {
+   "id": "n128",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "artist": "ELI",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/eli-tickets/nottingham-the-grove/2027-01-15-19-00",
+   "source": "Gigantic"
+  },
+  {
+   "id": "n129",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "artist": "Calaveras",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/calaveras-live-at-the-grove-nottingham-tickets/nottingham-the-grove/2027-01-16-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "c08",
    "date": "2027-01-16",
    "time": "",
@@ -1429,6 +1607,16 @@
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43413471-evil-scarecrow-at-nottingham-rock-city",
    "source": "Songkick"
+  },
+  {
+   "id": "n130",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "artist": "The Royal Deficiency",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/the-royal-deficiency-tickets/nottingham-the-grove/2027-01-17-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "n044",
@@ -1524,6 +1712,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n131",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "artist": "Davoli",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/davoli-tickets/nottingham-the-grove/2027-01-23-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n051",
    "date": "2027-01-23",
    "time": "",
@@ -1574,6 +1772,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43464607-tummyache-at-bodega",
    "source": "Songkick"
+  },
+  {
+   "id": "n132",
+   "date": "2027-01-25",
+   "time": "19:00",
+   "artist": "Conrad Ellis",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/conrad-ellis-tickets/nottingham-the-grove/2027-01-25-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "e06",
@@ -1629,6 +1837,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n133",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "artist": "EEVAH",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/eevah-tickets/nottingham-the-grove/2027-01-27-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n057",
    "date": "2027-01-27",
    "time": "",
@@ -1681,6 +1899,16 @@
    "support": "Mercury's Well, Yeah Maybe"
   },
   {
+   "id": "n134",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "artist": "Pixie Kut",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/pixie-kut-tickets/nottingham-the-grove/2027-01-29-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n061",
    "date": "2027-01-29",
    "time": "",
@@ -1699,6 +1927,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43244213-pigeon-at-bodega",
    "source": "Songkick"
+  },
+  {
+   "id": "n135",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "artist": "Evening Plans",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/evening-plans-tickets/nottingham-the-grove/2027-01-30-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "e07",
@@ -1870,6 +2108,16 @@
    "source": "Ents24"
   },
   {
+   "id": "n136",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "artist": "Kitty O'Neal",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/kitty-o-neal-tickets/nottingham-the-grove/2027-02-11-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "m03",
    "date": "2027-02-11",
    "time": "",
@@ -1900,6 +2148,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n137",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "artist": "Dara Dubh",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/dara-dubh-tickets/nottingham-the-grove/2027-02-15-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "m04",
    "date": "2027-02-17",
    "time": "19:00",
@@ -1907,6 +2165,16 @@
    "venue": "Metronome",
    "genre": "folk",
    "url": "https://www.gigantic.com/jon-boden-tickets/nottingham-metronome-nottingham/2027-02-17-19-00",
+   "source": "Gigantic"
+  },
+  {
+   "id": "n138",
+   "date": "2027-02-17",
+   "time": "19:00",
+   "artist": "Ben McElroy",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/ben-mcelroy-tickets/nottingham-the-grove/2027-02-17-19-00",
    "source": "Gigantic"
   },
   {
@@ -1940,6 +2208,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43525366-inspiral-carpets-at-rough-trade-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n139",
+   "date": "2027-02-19",
+   "time": "19:00",
+   "artist": "Dekker",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/dekker-tickets/nottingham-the-grove/2027-02-19-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "o03",
@@ -2034,6 +2312,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n140",
+   "date": "2027-03-01",
+   "time": "19:00",
+   "artist": "Kylie Fox",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/kylie-fox-tickets/nottingham-the-grove/2027-03-01-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n076",
    "date": "2027-03-03",
    "time": "",
@@ -2042,6 +2330,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43519331-wildernesses-at-rough-trade-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n141",
+   "date": "2027-03-04",
+   "time": "19:00",
+   "artist": "Grace Smith Trio",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/grace-smith-trio-tickets/nottingham-the-grove/2027-03-04-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "e10",
@@ -2231,6 +2529,16 @@
    "support": "Tiffany"
   },
   {
+   "id": "n142",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "artist": "Vehicle",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/vehicle-tickets/nottingham-the-grove/2027-03-28-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "c10",
    "date": "2027-03-28",
    "time": "",
@@ -2259,6 +2567,16 @@
    "genre": "folk",
    "url": "https://www.concertarchives.org/venues/metronome",
    "source": "Concert Archives"
+  },
+  {
+   "id": "n143",
+   "date": "2027-04-06",
+   "time": "19:00",
+   "artist": "Charm of Finches",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/charm-of-finches-tickets/nottingham-the-grove/2027-04-06-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "n083",
@@ -2292,6 +2610,16 @@
    "genre": "jazz",
    "url": "https://www.songkick.com/concerts/43235955-mansur-brown-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n144",
+   "date": "2027-04-11",
+   "time": "19:00",
+   "artist": "Pons Aelius",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/pons-aelius-tickets/nottingham-the-grove/2027-04-11-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "a10",
@@ -2376,6 +2704,17 @@
    "why": "Drone-metal volume you feel in your ribcage, from a duo who've spent more than 25 years perfecting it. One for the brave."
   },
   {
+   "id": "n145",
+   "date": "2027-04-30",
+   "time": "19:00",
+   "artist": "Cheap Dirty Horse",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-04-30-19-00",
+   "source": "Gigantic",
+   "note": "Night one"
+  },
+  {
    "id": "m09",
    "date": "2027-04-30",
    "time": "",
@@ -2404,6 +2743,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43395289-bec-omalley-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n146",
+   "date": "2027-05-01",
+   "time": "19:00",
+   "artist": "Cheap Dirty Horse",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-05-01-19-00",
+   "source": "Gigantic",
+   "note": "Night two"
   },
   {
    "id": "a13",
@@ -2460,6 +2810,26 @@
    "url": "https://www.songkick.com/concerts/43397134-simple-minds-at-motorpoint-arena",
    "source": "Songkick",
    "support": "Gary Numan"
+  },
+  {
+   "id": "n147",
+   "date": "2027-05-11",
+   "time": "19:00",
+   "artist": "Chimer",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/chimer-tickets/nottingham-the-grove/2027-05-11-19-00",
+   "source": "Gigantic"
+  },
+  {
+   "id": "n148",
+   "date": "2027-05-12",
+   "time": "19:00",
+   "artist": "Bitter Kisses",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/bitter-kisses-tickets/nottingham-the-grove/2027-05-12-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "a16",
@@ -2563,6 +2933,16 @@
    "support": "Hedex, Anil Aras, Laura De Greef, Kepler and more",
    "pick": true,
    "why": "A full day of house, techno and drum and bass at Wollaton Hall, after last year's debut sold out."
+  },
+  {
+   "id": "n149",
+   "date": "2027-06-07",
+   "time": "19:00",
+   "artist": "Murphy Campbell",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/murphy-campbell-tickets/nottingham-the-grove/2027-06-07-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "r13",
@@ -3234,6 +3614,15 @@
    "address": "76–80 Lower Parliament Street",
    "postcode": "NG1 1EH",
    "blurb": "City-centre club hosting big drum & bass, jungle and trance all-nighters."
+  },
+  {
+   "name": "The Grove",
+   "url": "https://thegrovenotts.co.uk/events",
+   "area": "Sneinton Market",
+   "cap": "",
+   "source": "The Grove",
+   "kind": "small",
+   "blurb": "Independent music venue and recording studio in Sneinton Market. Up-and-coming bands, singer-songwriters and folk nights."
   }
  ],
  "storyTheme": "On the bill",
