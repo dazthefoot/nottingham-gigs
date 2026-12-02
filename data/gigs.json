@@ -2945,6 +2945,17 @@
    "source": "Gigantic"
   },
   {
+   "id": "n150",
+   "date": "2027-06-11",
+   "time": "19:00",
+   "artist": "Toots and the Maytals",
+   "venue": "The Level",
+   "genre": "jazz",
+   "note": "featuring Leba Hibbert · 18+",
+   "url": "https://www.seetickets.com/event/toots-and-the-maytals/the-level/3744057",
+   "source": "See Tickets"
+  },
+  {
    "id": "r13",
    "date": "2027-06-11",
    "time": "",
@@ -3623,6 +3634,17 @@
    "source": "The Grove",
    "kind": "small",
    "blurb": "Independent music venue and recording studio in Sneinton Market. Up-and-coming bands, singer-songwriters and folk nights."
+  },
+  {
+   "name": "The Level",
+   "url": "",
+   "area": "Shakespeare Street (Nottingham Trent SU)",
+   "cap": "",
+   "source": "",
+   "kind": "big",
+   "address": "Shakespeare Street",
+   "postcode": "NG1 4GH",
+   "blurb": "Nottingham Trent Students' Union venue on Shakespeare Street, hosting touring bands and club nights."
   }
  ],
  "storyTheme": "On the bill",
