@@ -126,6 +126,17 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .dj .snd{font-size:14px;opacity:.8;margin:2px 0 8px}
 .dj .nx{font-size:14px;font-weight:700;margin:0 0 6px}.dj .nx button{all:unset;cursor:pointer;text-decoration:underline}
 .dj .none{font-size:13px;opacity:.65;margin:6px 0 0}
+.mrow{display:flex;align-items:center;gap:6px;max-width:100%}.mrow .mix{margin:4px 0 0}.mlist{position:relative;z-index:1}
+.mstar{flex:none;width:34px;height:34px;margin-top:4px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--soft);font-size:16px;cursor:pointer;line-height:1}
+.mstar[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#16120f}
+.gold .mstar{background:#fff6cc;border-color:#8a6508;color:#6b4e00}.gold .mstar[aria-pressed=true]{background:#2a1d00;border-color:#2a1d00;color:#f7dc6f}
+.sh{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:24px;margin:22px 0 10px}
+.mq{list-style:none;margin:10px 0 6px;padding:0;display:grid;gap:8px}
+.mq li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--card);border-left:6px solid #ff5a1f}
+.mq li.cur{outline:2px solid var(--sun)}.mq li.done{opacity:.6}
+.mq .n{font-family:Anton,Impact,sans-serif;font-size:22px;min-width:1.4em;text-align:center}
+.mq .b{flex:1;min-width:0;display:grid;gap:2px}.mq .mt{color:var(--ink);font-weight:800;text-decoration:none;line-height:1.3}.mq .mt:hover{text-decoration:underline}
+.mq .w{font-size:13px;color:var(--soft)}.mq .mstar{margin:0}
 .dj .mix{border-radius:12px;padding:6px 12px;line-height:1.3;display:flex;width:fit-content;max-width:100%}
 .dj.has{border-color:var(--c,#ff3b1f)}
 .gold{position:relative;margin:22px 0 6px;padding:22px 20px 20px;border-radius:18px;border:2px solid #8a6508;color:#241800;
@@ -258,7 +269,9 @@ nav button[aria-selected=true]{background:var(--red);color:#fff}
     <div class="grid" id="venues"></div>
   </div></section>
   <section class="panel band" id="p-saved" hidden><div class="wrap">
-    <h2>Your gigs</h2><p class="lede">Star gigs to keep them here. Saved on this phone only.</p>
+    <h2>Saved</h2><p class="lede">Star gigs and mixes to keep them here. Saved on this phone only.</p>
+    <div id="savedMixes"></div>
+    <h3 class="sh">Your gigs</h3>
     <div class="tools"><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button></div>
     <div id="lowAlert"></div>
     <div id="saved"></div>
@@ -341,7 +354,7 @@ const col=g=>(G[g]||G.pop)[1];
 const lab=g=>(G[g]||G.pop)[0];
 const LS='notts-gigs';let st={};try{st=JSON.parse(localStorage.getItem(LS))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
-st.saved=Array.isArray(st.saved)?st.saved:[];
+st.saved=Array.isArray(st.saved)?st.saved:[];st.mixes=Array.isArray(st.mixes)?st.mixes.filter(m=>m&&m.url):[];
 const V={when:'week',genre:'all',venue:'all',q:'',price:'any',mw:'week'};
 let D={gigs:[],news:[],rising:[],venues:[],regulars:[],stories:[],links:{},storyTheme:''};
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
@@ -365,7 +378,7 @@ const renderPosters=()=>{
 const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join(', ').split(/\s*(?:&|\+|,|:|\bb2b\b|\bx\b|\band\b|\bwith\b|\bft\.?\b|\bpresents?\b)\s*/i).map(norm).filter(Boolean);
   for(const k of [norm(g.artist),...parts]){if(X[k]&&safe(X[k].url))return X[k]}return null};
 const mixBtn=g=>{if(g.genre!=='electronic')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
-  return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>`};
+  return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>${mstar(m,g.artist)}`};
 const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false;
   return`<li class="stub" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':g.lowTickets?'<span class="sold low">Last few tickets</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}</div>
@@ -394,24 +407,38 @@ const VK=[['all','All'],['big','Gig venues'],['club','Clubs'],['small','Small ro
 const renderVenues=()=>{const up=upcoming();$('vkind').innerHTML=VK.map(([k,l])=>`<button class="chip" type="button" data-vk="${k}" aria-pressed="${(V.vk||'all')===k}">${l}</button>`).join('');
   $('venues').innerHTML=D.venues.filter(v=>(V.vk||'all')==='all'||(v.kind||'big')===V.vk).map(v=>{const u=safe(v.url),n=up.filter(g=>g.venue===v.name||g.venue.includes(v.name)).length;
   return`<article class="card"><span class="src">${esc(v.address?v.address+(v.postcode?', '+v.postcode:''):v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} upcoming</button>`:''}${u&&u!==safe(v.ra)?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}${safe(v.ra)?`<a class="btn o" href="${esc(safe(v.ra))}" target="_blank" rel="noopener">On RA</a>`:''}</div></article>`}).join('')};
-const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!s.length;$('savedCt').textContent=s.length;
+const savedQueue=s=>{const out=[],seen=new Set(),X=D.mixes||{};const add=(m,dj,why)=>{const u=safe(m&&m.url);if(!u||seen.has(u))return;seen.add(u);out.push({m,dj,why,u})};
+  st.mixes.forEach(x=>add(x,x.dj,'starred'));
+  s.forEach(g=>{const lbl=dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' · '+g.venue;const mf=mixFor(g);if(mf)add(mf,g.artist,lbl);
+    (D.djs||[]).filter(d=>Array.isArray(d.gigs)&&d.gigs.includes(g.id)).forEach(d=>(d.mixes||[]).forEach(k=>X[k]&&add(X[k],d.name,lbl)))});
+  return out};
+let QI=0;
+const renderSavedMixes=s=>{const q=savedQueue(s);if(QI>=q.length)QI=0;
+  $('savedMixes').innerHTML=`<h3 class="sh">Your mixes</h3>`+(q.length?`<div class="tools"><button class="btn" type="button" id="playNext" data-next="1">▶ Play ${QI?'next':'first'} · ${QI+1} of ${q.length}</button><button class="btn o" type="button" id="copyMixes">Copy mix links</button></div>
+  <ol class="mq">${q.map((x,i)=>`<li class="${i<QI?'done':''}${i===QI?' cur':''}"><span class="n">${i+1}</span><div class="b"><a class="mt" href="${esc(x.u)}" target="_blank" rel="noopener" data-qi="${i}">▶ ${esc(x.m.title||'Mix')}</a><span class="w">${esc(x.dj||'')}${x.m.platform?' · '+esc(x.m.platform):''}${x.why==='starred'?'':' · from your gig: '+esc(x.why)}</span></div>${mstar(x.m,x.dj)}</li>`).join('')}</ol>`
+  :'<div class="empty">No mixes yet. Tap ★ next to any mix on the DJ mixes tab, or save a club night that has one.</div>')};
+const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));renderSavedMixes(s);const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!(s.length+st.mixes.length);$('savedCt').textContent=s.length+st.mixes.length;
   $('saved').innerHTML=s.length?groupDays(s):'<div class="empty">Nothing saved yet. Tap ★ on any gig.</div>'};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const svc=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),arr=[];keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{if(l&&!seen.has(l.url)){seen.add(l.url);arr.push(l)}}));return arr.map(l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/soundcloud\.com/.test(u)?'sc':/mixcloud\.com/.test(u)?'mc':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`}).join('')};
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
 const djWin=()=>{const up=upcoming();const lim=new Date(today().getTime()+62*864e5);return (Array.isArray(D.djs)?D.djs:[]).map(dj=>{const gs=up.filter(g=>(dj.gigs||[]).includes(g.id)&&dOf(g.date)<=lim);return gs.length?{...dj,next:gs[0]}:null}).filter(Boolean).sort((a,b)=>a.next.date.localeCompare(b.next.date))};
+const MIXIDX={};
+const mixOn=u=>st.mixes.some(x=>x.url===u);
+const mstar=(m,dj)=>{const u=safe(m&&m.url);if(!u)return'';MIXIDX[u]={m,dj:dj||''};const on=mixOn(u);return`<button class="mstar" type="button" data-mstar="${esc(u)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} mix: ${esc(m.title||'')}">★</button>`};
+const mixRow=(m,dj)=>safe(m&&m.url)?`<div class="mrow">${mixLink(m)}${mstar(m,dj)}</div>`:'';
 const mixLink=m=>{if(!m||!safe(m.url))return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener">▶ ${esc(m.title)}${m.posted?' · '+esc(m.posted.slice(0,4)):''}${fresh?' <span class="newb">NEW</span>':''}</a>`};
 const renderSpot=()=>{const sp=D.spotlight||{};const s=D.stories.find(x=>x.id===sp.story);if(!s){$('spot').innerHTML='';return}
   const X=D.mixes||{};const dj=(D.djs||[]).find(x=>x.key===sp.key)||{};const mm=[...new Set((dj.mixes||[]).map(k=>X[k]).filter(Boolean))];const m=Math.max(1,Math.round((+s.audioSecs||0)/60));
   $('spot').innerHTML=`<article class="gold" aria-label="Rising DJ spotlight"><span class="tagg">★ Rising DJ spotlight</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><p class="nx">${esc(s.local||'')}</p>
   <div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read the story</button></div>
-  <div class="row">${mm.map(mixLink).join('')}</div></article>`};
+  <div class="mlist">${mm.map(m=>mixRow(m,s.name)).join('')}</div></article>`};
 const renderMixes=()=>{renderSpot();const ds=D.stories.filter(s=>s.section==='dj');if(D.djStoryTheme)$('djStoryTitle').textContent=D.djStoryTheme;
   $('djstories').innerHTML=ds.length?ds.map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">DJ · ${esc(s.local||'')}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New DJ stories land on Monday.</div>';
   const X=D.mixes||{},list=djWin();
   $('djs').innerHTML=list.length?list.map(dj=>{const ms=(dj.mixes||[]).map(k=>X[k]).filter(Boolean);const seen=new Set();const mm=ms.filter(m=>!seen.has(m.url)&&seen.add(m.url));const g=dj.next;const st=storyFor(dj.name);
     const prof=(dj.profiles||[]).map(l=>{const u=safe(l.url);return u?`<a class="svc ${/soundcloud/.test(u)?'sc':/mixcloud/.test(u)?'mc':'ot'}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label)}</a>`:''}).join('');
-    return`<li class="dj${mm.length?' has':''}${(D.spotlight||{}).key===dj.key?' goldc':''}" style="--c:${col('electronic')}"><h4>${esc(dj.name)}</h4>${dj.sound?`<div class="snd">${esc(dj.sound)}</div>`:''}<p class="nx">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))} · <button type="button" data-showvenue="${esc(g.venue)}">${esc(g.venue)}</button> · ${esc(g.artist)}</p>${mm.map(mixLink).join('')}${prof}${st&&st.section?`<button class="svc ot" type="button" data-story="${esc(st.id)}" style="border:0;cursor:pointer">Read their story</button>`:''}${!mm.length&&!prof?'<p class="none">No official mixes found yet. We look again every Monday.</p>':''}</li>`}).join(''):'<div class="empty">The DJ list refreshes every Monday.</div>'};
+    return`<li class="dj${mm.length?' has':''}${(D.spotlight||{}).key===dj.key?' goldc':''}" style="--c:${col('electronic')}"><h4>${esc(dj.name)}</h4>${dj.sound?`<div class="snd">${esc(dj.sound)}</div>`:''}<p class="nx">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))} · <button type="button" data-showvenue="${esc(g.venue)}">${esc(g.venue)}</button> · ${esc(g.artist)}</p>${mm.map(m=>mixRow(m,dj.name)).join('')}${prof}${st&&st.section?`<button class="svc ot" type="button" data-story="${esc(st.id)}" style="border:0;cursor:pointer">Read their story</button>`:''}${!mm.length&&!prof?'<p class="none">No official mixes found yet. We look again every Monday.</p>':''}</li>`}).join(''):'<div class="empty">The DJ list refreshes every Monday.</div>'};
 const renderStories=()=>{if(D.storyTheme)$('storyTitle').textContent='Stories: '+D.storyTheme;
   $('stories').innerHTML=D.stories.filter(s=>!s.section).length?D.stories.filter(s=>!s.section).map(s=>{const m=Math.max(1,Math.round((+s.audioSecs||0)/60));return`<article class="story" style="--c:${col(s.genre)}"><span class="k">${esc(s.kind||'')} · ${esc(lab(s.genre))}</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><div class="row"><button class="btn" type="button" data-story="${esc(s.id)}" data-play="1">▶ Listen${s.audioSecs?' · '+m+' min':''}</button><button class="btn o" type="button" data-story="${esc(s.id)}">Read</button></div></article>`}).join(''):'<div class="empty">New stories land on Monday.</div>'};
 const openStory=(id,play)=>{const s=D.stories.find(x=>x.id===id);if(!s)return;const L=x=>(Array.isArray(x)?x:[]).map(l=>{const u=safe(l&&l.url);return u?`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||u)}</a></li>`:''}).join('');
@@ -445,6 +472,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.vk){V.vk=b.dataset.vk;renderVenues();return}
   if(b.dataset.when){V.when=b.dataset.when;renderGigs();return}
   if(b.dataset.genre){V.genre=b.dataset.genre;renderGigs();return}
+  if(b.dataset.mstar){const u=b.dataset.mstar,i=st.mixes.findIndex(x=>x.url===u);if(i<0){const r=MIXIDX[u]||{m:{url:u}};const m=r.m;st.mixes.push({url:u,title:m.title||'',platform:m.platform||'',by:m.by||'',posted:m.posted||'',dj:r.dj||'',at:new Date().toISOString().slice(0,10)})}else st.mixes.splice(i,1);save();renderMixes();renderGigs();renderSaved();renderAhead();toast(i<0?'Mix saved':'Mix removed');return}
+  if(b.dataset.next){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));if(!q.length)return;const x=q[QI%q.length];window.open(x.u,'_blank','noopener');QI=(QI+1)%q.length;renderSaved();return}
+  if(b.id==='copyMixes'){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));const txt=q.map((x,i)=>`${i+1}. ${x.dj?x.dj+' – ':''}${x.m.title||''}\n${x.u}`).join('\n\n');(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Mix links copied'),()=>toast('Copy not available'));return}
   if(b.dataset.star){const id=b.dataset.star,i=st.saved.indexOf(id);i<0?st.saved.push(id):st.saved.splice(i,1);save();renderGigs();renderSaved();renderAhead();toast(i<0?'Saved':'Removed');return}
   if(b.dataset.ics){const g=D.gigs.find(x=>x.id===b.dataset.ics);if(!g)return;downloadICS([gigEvent(g)],(g.artist.replace(/[^a-z0-9]+/gi,'-')||'gig')+'.ics');return}
   if(b.dataset.price){V.price=b.dataset.price;renderGigs();return}
@@ -454,6 +484,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 $('venue').onchange=()=>{V.venue=$('venue').value;if(V.venue!=='all')V.when='all';renderGigs()};
 $('q').addEventListener('input',()=>{if($('q').value.trim().length>2&&V.when!=='all'){V.when='all'}},{capture:true});
 let qt=0;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{V.q=e.target.value;if(V.q)V.when='all';renderGigs()},150)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-qi]');if(!a)return;QI=+a.dataset.qi+1;setTimeout(renderSaved,50)});
 $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if(!s.length){toast('Nothing saved yet');return}
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
