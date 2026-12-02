@@ -65,6 +65,7 @@ a{color:inherit}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--ink);display:flex;gap:2px;overflow-x:auto;padding:6px max(5vw,16px)}
 nav button{flex:none;min-height:44px;padding:0 16px;border:0;background:none;color:var(--ink);font:400 20px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;border-radius:4px}
 nav button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+nav a.navcrew{flex:none;display:inline-flex;align-items:center;min-height:40px;margin:2px 4px;padding:0 14px;border:2px solid #c8102e;border-radius:999px;color:light-dark(#a00d25,#ff8a9a);font:400 19px Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
 nav .ct{font:700 12px "Work Sans",sans-serif;background:var(--red);color:#fff;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:4px}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .panel[hidden]{display:none}
@@ -228,6 +229,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
+  <a class="navcrew" id="navCrew" href="crew/">👥 Crew</a>
   <button role="tab" data-tab="ahead" id="t-ahead">Plan ahead</button>
   <button role="tab" data-tab="mixes" id="t-mixes">DJ mixes</button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
@@ -280,12 +282,12 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
     <h2>Saved</h2><p class="lede">Star gigs and mixes to keep them here. Saved on this phone only.</p>
     <div id="savedMixes"></div>
     <h3 class="sh">Your gigs</h3>
-    <div class="tools"><span id="crewTools" style="display:contents"><a class="btn" href="crew/">Gig Crew: who's going? →</a></span><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button></div>
+    <div class="tools"><span id="crewTools" style="display:contents"><a class="btn" href="crew/">Gig Crew: who's going? →</a></span><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button><a class="btn o" href="feedback/?from=saved">Send feedback</a></div>
     <div id="lowAlert"></div>
     <div id="saved"></div>
   </div></section>
 </main>
-<footer><div class="wrap">Updated every Monday by Claude. Stories are written and narrated by Claude from checked sources. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.</div></footer>
+<footer><div class="wrap">Updated every Monday by Claude. Stories are written and narrated by Claude from checked sources. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.<p style="margin:12px 0 0"><a class="btn o" href="feedback/?from=guide">Send feedback</a></p></div></footer>
 <dialog id="reader" aria-label="Story"><div class="rbar" id="rbar"><audio id="aud" controls preload="none"></audio><button class="x" type="button" id="rclose" aria-label="Close">×</button></div><div class="rbody" id="rbody"></div></dialog>
 <div class="toast" id="toast" hidden role="status"></div>
 <script>
@@ -430,7 +432,7 @@ const renderSavedMixes=s=>{const q=savedQueue(s);if(QI>=q.length)QI=0;
 const crewGigs=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}'),P=c.posted||{},m={};(c.list||[]).forEach(x=>(Array.isArray(P[x.g])?P[x.g]:[]).forEach(p=>{if(p&&p.id)(m[p.id]=m[p.id]||[]).push({n:x.n||'My crew',s:p.s})}));return m}catch(e){return{}}};
 let CREWED=crewGigs();
 const myCrews=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}');return (c.list||[]).filter(x=>x&&/^[A-Za-z0-9]{12,40}$/.test(x.g||''))}catch(e){return[]}};
-const renderCrews=()=>{CREWED=crewGigs();const L=myCrews(),a=c=>`<a class="mbtn crew" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`;
+const renderCrews=()=>{CREWED=crewGigs();const L=myCrews();$('navCrew').href=L.length===1?`crew/?g=${L[0].g}`:'crew/';const a=c=>`<a class="mbtn crew" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`;
   $('crewLinks').innerHTML=L.slice(0,3).map(a).join('')+(L.length>3?`<a class="mbtn" href="crew/">All ${L.length} crews →</a>`:'');
   $('crewTools').innerHTML=L.length?L.map(c=>`<a class="btn" href="crew/?g=${c.g}">👥 ${esc((c.n||'My crew').slice(0,40))} →</a>`).join('')+`<a class="btn o" href="crew/">Start another crew</a>`:`<a class="btn" href="crew/">Gig Crew: who's going? →</a>`};
 const crewRefresh=()=>{const before=JSON.stringify(CREWED);renderCrews();if(D.gigs.length&&JSON.stringify(CREWED)!==before){renderGigs();renderSaved();renderAhead()}};

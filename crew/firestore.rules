@@ -4,6 +4,21 @@ service cloud.firestore {
     function signedIn() { return request.auth != null; }
     function str(v, max) { return v is string && v.size() <= max; }
 
+    // Feedback: anyone signed in can send; only the reviewer account can read or mark done.
+    function reviewer() { return signedIn() && request.auth.uid == 'REVIEWER_UID'; }
+    match /feedback/{fid} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['kind','text','name','from','uid','t','done'])
+        && request.resource.data.kind in ['bug','gig','idea','other']
+        && str(request.resource.data.text, 1000) && request.resource.data.text.size() > 0
+        && str(request.resource.data.name, 40) && str(request.resource.data.from, 40)
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.t is int && request.resource.data.done == false;
+      allow read: if reviewer();
+      allow update: if reviewer() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['done']);
+      allow delete: if false;
+    }
+
     match /groups/{gid} {
       allow get: if signedIn();
       allow list: if false;

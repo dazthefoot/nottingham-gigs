@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Send feedback · Notts Gig Guide</title>
+<meta name="description" content="Tell us what's broken, what's missing and what you'd like next on the Notts Gig Guide.">
+<meta name="theme-color" content="#0e0a0b">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#e6dfd9,#33292a);--card:light-dark(#f6f2ee,#1f191a);--red:#ff3b1f;--sun:#ffd400;--go:#1f9d55}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Work Sans",system-ui,sans-serif}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(5vw,16px)}
+.mast{position:relative;isolation:isolate;overflow:hidden;background:#0e0a0b;color:#fff;padding:110px 0 22px;min-height:260px;display:flex;align-items:flex-end}
+.mast img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,10,11,.1) 0%,rgba(14,10,11,.5) 45%,rgba(14,10,11,.95) 100%)}
+.mast .wrap{width:100%}
+.kick{display:block;font:800 12px "Work Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);margin-bottom:8px}
+.mast h1{font-size:clamp(44px,12vw,80px);line-height:.9;text-transform:uppercase}
+.mast p{margin:12px 0 0;max-width:48ch;font-weight:500;color:rgba(255,255,255,.9);border-left:3px solid var(--red);padding-left:12px}
+.back{position:absolute;top:14px;left:max(5vw,16px);font:700 13px "Work Sans",sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.45);padding:6px 12px;border-radius:999px}
+form{background:var(--card);border-radius:16px;padding:18px 16px;margin:22px 0}
+fieldset{border:0;margin:0 0 14px;padding:0}
+legend,label{display:block;font-weight:800;font-size:15px;margin:0 0 8px}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kinds label{margin:0;display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-weight:700;font-size:14px;cursor:pointer}
+.kinds input{accent-color:var(--red);width:18px;height:18px;flex:none}
+.kinds label:has(input:checked){border-color:var(--ink)}
+textarea,input[type=text]{width:100%;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:10px 12px;font:500 16px "Work Sans",sans-serif}
+textarea{min-height:150px;resize:vertical}input[type=text]{min-height:46px}
+textarea:focus,input:focus{outline:3px solid var(--sun);outline-offset:1px;border-color:var(--ink)}
+.count{text-align:right;font-size:12px;color:var(--soft);margin:4px 0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--red);background:var(--red);color:#fff;font:800 16px "Work Sans",sans-serif;cursor:pointer;width:100%;text-decoration:none}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.55;cursor:default}
+.note{color:var(--soft);font-size:13px;line-height:1.45;margin:10px 0 0}
+.done{border:3px solid var(--go);border-radius:16px;padding:18px 16px;margin:22px 0;background:color-mix(in srgb,var(--go) 10%,var(--bg))}
+.done h2{font-size:30px;text-transform:uppercase;margin-bottom:6px}
+.done .row{display:grid;gap:8px;margin-top:14px}
+.err{color:light-dark(#b3261e,#ff8a80);font-weight:700;margin:10px 0 0}
+footer{padding:24px 0 40px;font-size:13px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="mast"><img src="../img/gigs-900.webp" alt=""><a class="back" id="back" href="../">← Notts Gig Guide</a>
+<div class="wrap"><span class="kick">Notts Gig Guide · test version</span><h1>Tell us</h1><p>Something broken, a gig or venue missing, or an idea for what's next? It all goes straight to Darren.</p></div></header>
+<main class="wrap" id="main">
+<form id="f" novalidate>
+<fieldset><legend>What's it about?</legend>
+<div class="kinds">
+<label><input type="radio" name="kind" value="bug" required> Something's broken</label>
+<label><input type="radio" name="kind" value="gig"> A gig or venue</label>
+<label><input type="radio" name="kind" value="idea"> An idea</label>
+<label><input type="radio" name="kind" value="other"> Something else</label>
+</div></fieldset>
+<label for="text">Your message</label>
+<textarea id="text" maxlength="1000" placeholder="e.g. The Bodega gig on Friday says sold out but it isn't" required></textarea>
+<div class="count" id="count">0 / 1000</div>
+<label for="name">Your name <span style="font-weight:500;color:var(--soft)">(optional)</span></label>
+<input type="text" id="name" maxlength="40" autocomplete="given-name">
+<p class="note">Add your name if you'd like a reply.</p>
+<div style="margin-top:16px"><button class="btn" type="submit" id="send">Send feedback</button></div>
+<p class="err" id="err" hidden></p>
+<p class="note">Only Darren can read what you send. It's kept with the guide's crew data and never shown on the site.</p>
+</form>
+</main>
+<div class="wrap"><footer>Thanks for helping test the <a href="../">Notts Gig Guide</a>.</footer></div>
+<script src="../crew/config.js"></script>
+<script type="module">
+const $=id=>document.getElementById(id);
+const params=new URLSearchParams(location.search);
+const FROM=(params.get('from')||'guide').replace(/[^a-z-]/gi,'').slice(0,40)||'guide';
+if(FROM==='crew'&&document.referrer.includes('/crew/'))$('back').href=document.referrer,$('back').textContent='← Back to your crew';
+try{const n=JSON.parse(localStorage.getItem('notts-crews')||'{}').names||{};const first=Object.values(n)[0];if(first)$('name').value=String(first).slice(0,40)}catch(e){}
+document.querySelectorAll('input[name=kind]').forEach(r=>r.addEventListener('change',()=>{$('err').hidden=true}));
+$('text').addEventListener('input',e=>{$('err').hidden=true;$('count').textContent=e.target.value.length+' / 1000'});
+let fb=null;
+const backend=async()=>{if(fb)return fb;const cfg=window.CREW_FB;if(!cfg)throw new Error('no config');
+  const V='10.12.2',U=`https://www.gstatic.com/firebasejs/${V}/`;
+  const [{initializeApp},{getAuth,signInAnonymously,onAuthStateChanged},F]=await Promise.all([import(U+'firebase-app.js'),import(U+'firebase-auth.js'),import(U+'firebase-firestore.js')]);
+  const app=initializeApp(cfg),auth=getAuth(app),db=F.getFirestore(app);
+  const uid=await new Promise((res,rej)=>{const off=onAuthStateChanged(auth,u=>{if(u){off();res(u.uid)}});signInAnonymously(auth).catch(rej)});
+  fb={send:d=>F.addDoc(F.collection(db,'feedback'),{...d,uid,t:Date.now(),done:false})};return fb};
+const MOCK=params.has('mock');
+$('f').addEventListener('submit',async e=>{e.preventDefault();$('err').hidden=true;
+  const kind=(document.querySelector('input[name=kind]:checked')||{}).value,text=$('text').value.trim().slice(0,1000),name=$('name').value.trim().slice(0,40);
+  if(!kind){$('err').textContent="Pick what it's about first.";$('err').hidden=false;return}
+  if(!text){$('err').textContent='Write a quick message first.';$('err').hidden=false;$('text').focus();return}
+  $('send').disabled=true;$('send').textContent='Sending…';
+  try{if(MOCK){const k='fb-mock',a=JSON.parse(localStorage.getItem(k)||'[]');a.push({kind,text,name,from:FROM,t:Date.now()});localStorage.setItem(k,JSON.stringify(a))}else{const B=await backend();await B.send({kind,text,name,from:FROM})}
+    $('main').innerHTML=`<div class="done" role="status"><h2>Got it, cheers!</h2><p style="margin:0">Darren goes through feedback every week and uses it to improve the guide.</p><div class="row"><a class="btn o" href="./${MOCK?'?mock':''}">Send something else</a><a class="btn" href="../">Back to the gig guide</a></div></div>`}
+  catch(err){console.warn(err);$('send').disabled=false;$('send').textContent='Send feedback';$('err').textContent="That didn't send. Check your signal and try again.";$('err').hidden=false}});
+</script>
+</body>
+</html>
