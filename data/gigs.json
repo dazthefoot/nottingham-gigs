@@ -2451,6 +2451,19 @@
    "why": "Gorgeous, slow-building indie that suits an intimate room, with CLOTH in support."
   },
   {
+   "id": "n109",
+   "date": "2027-05-15",
+   "time": "",
+   "artist": "Transglobal Underground",
+   "support": "Filter Sequence, Steve Hardaker",
+   "venue": "The Old Cold Store",
+   "genre": "electronic",
+   "note": "Club Onion",
+   "url": "https://ehtickets.com/event/transglobal-underground-nottingham/",
+   "source": "Event Horizon Tickets",
+   "price": 20
+  },
+  {
    "id": "e14",
    "date": "2027-05-23",
    "time": "19:30",
@@ -3158,11 +3171,13 @@
   {
    "name": "The Old Cold Store",
    "url": "",
-   "area": "Next to the Vat & Fiddle, Queensbridge Road",
+   "area": "Queensbridge Road, by the Vat & Fiddle",
    "cap": "",
    "source": "",
    "kind": "small",
-   "blurb": "Warehouse-style space by the Vat & Fiddle, used for bigger independent gigs and all-dayers."
+   "blurb": "Warehouse-style space by the Vat & Fiddle, used for bigger independent gigs and all-dayers.",
+   "address": "Queensbridge Road",
+   "postcode": "NG2 1NB"
   },
   {
    "name": "Billy Bootleggers",
