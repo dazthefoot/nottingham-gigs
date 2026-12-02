@@ -98,5 +98,7 @@ $('f').addEventListener('submit',async e=>{e.preventDefault();$('err').hidden=tr
     $('main').innerHTML=`<div class="done" role="status"><h2>Got it, cheers!</h2><p style="margin:0">Darren goes through feedback every week and uses it to improve the guide.</p><div class="row"><a class="btn o" href="./${MOCK?'?mock':''}">Send something else</a><a class="btn" href="../">Back to the gig guide</a></div></div>`}
   catch(err){console.warn(err);$('send').disabled=false;$('send').textContent='Send feedback';$('err').textContent="That didn't send. Check your signal and try again.";$('err').hidden=false}});
 </script>
+<script>window.goatcounter={path:'/feedback/',title:'Send feedback'}</script>
+<script data-goatcounter="https://dazthefoot.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
