@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gig Crew · Notts Gig Guide</title>
+<meta name="description" content="Post the Nottingham gigs you fancy. When a mate fancies the same one, you'll both know. Nobody goes alone.">
+<meta name="theme-color" content="#0e0a0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join my Gig Crew">
+<meta property="og:description" content="Post the gigs you fancy. When someone else fancies the same one, you'll both know. Nobody goes alone.">
+<meta property="og:image" content="https://nottsgigs.inkroomsolutions.com/img/og-crew.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#e6dfd9,#33292a);--card:light-dark(#f6f2ee,#1f191a);--red:#ff3b1f;--sun:#ffd400;--go:#1f9d55;--keen:#e8a400}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+.mast{position:relative;isolation:isolate;overflow:hidden;background:#0e0a0b;color:#fff;padding:140px 0 24px;min-height:330px;display:flex;align-items:flex-end}
+.mast img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,10,11,.05) 0%,rgba(14,10,11,.42) 45%,rgba(14,10,11,.94) 100%),linear-gradient(90deg,rgba(14,10,11,.55),transparent 65%)}
+.mast .wrap{width:100%}
+.kick{display:block;font:800 12px "Work Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);margin-bottom:8px}
+.mast h1{font-size:clamp(46px,12vw,92px);line-height:.9;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.5);word-wrap:break-word}
+.mast p{margin:12px 0 0;max-width:50ch;font-weight:500;color:rgba(255,255,255,.9);border-left:3px solid var(--red);padding-left:12px}
+.mast .back{position:absolute;top:14px;left:max(5vw,16px);font:700 13px "Work Sans",sans-serif;color:#fff;text-decoration:none;background:rgba(0,0,0,.45);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.faces{display:flex;flex-wrap:wrap;gap:4px;margin-top:14px;align-items:center}
+.av{width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;font:800 12px "Work Sans",sans-serif;color:#fff;background:var(--fc,#555);border:2px solid #0e0a0b}
+.faces .more{font:700 13px "Work Sans",sans-serif;color:rgba(255,255,255,.8);margin-left:6px}
+section{padding:22px 0 4px}
+h2{font-size:30px;text-transform:uppercase;margin:0 0 4px}
+h2 .n{font-family:"Work Sans",sans-serif;font-weight:800;font-size:15px;background:var(--red);color:#fff;border-radius:999px;padding:2px 9px;vertical-align:middle;margin-left:6px}
+.lede{color:var(--soft);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:800 15px "Work Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;color:var(--ink)}.btn.wa{background:#25d366;border-color:#25d366;color:#08240f}.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.sm{min-height:36px;padding:0 13px;font-size:14px}
+.btn[disabled]{opacity:.5;cursor:default}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.box{background:var(--card);border-radius:16px;padding:16px;margin:16px 0}
+.box label{display:block;font-weight:700;font-size:14px;margin:0 0 4px}
+input[type=text],input[type=search]{width:100%;min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:600 16px "Work Sans",sans-serif;margin:0 0 10px}
+.note,.box small{display:block;color:var(--soft);font-size:13px;line-height:1.4}
+.alert{border:3px solid var(--sun);background:color-mix(in srgb,var(--sun) 15%,var(--bg));border-radius:16px;padding:14px 16px;margin:16px 0 0}
+.alert>b{display:block;font-size:17px;margin-bottom:6px}.alert ul{margin:0;padding-left:18px}.alert li{margin:2px 0}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.gig{display:grid;grid-template-columns:74px minmax(0,1fr);background:var(--card);border-radius:16px;overflow:hidden;border:2px solid transparent}
+.gig.on{border-color:var(--go)}.gig.solo{border-color:var(--keen)}
+.date{background:var(--c,var(--red));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;text-align:center;line-height:1}
+.date .dw{font:800 12px "Work Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.date .dd{font:400 38px Anton,Impact,sans-serif;margin:4px 0 2px}.date .dm{font:800 13px "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.date .soon{margin-top:6px;font:800 10px "Work Sans",sans-serif;background:rgba(0,0,0,.28);padding:2px 6px;border-radius:999px;letter-spacing:.06em}
+.body{padding:12px 14px 14px;min-width:0}
+.ar{font:400 26px/1.02 Anton,Impact,sans-serif;text-transform:uppercase;word-wrap:break-word}
+.sub{font-size:14px;color:var(--soft);margin-top:2px}.mt{font-size:14px;margin-top:6px}.mt b{font-weight:800}
+.flag{display:inline-block;font:800 11px "Work Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin:6px 6px 0 0;background:var(--red);color:#fff}.flag.low{background:var(--sun);color:#16120f}
+.status{font:800 14px "Work Sans",sans-serif;margin-top:10px}
+.status.on{color:var(--go)}.status.solo{color:light-dark(#9a6b00,var(--keen))}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px 3px 4px;border-radius:999px;font:700 13px "Work Sans",sans-serif;background:var(--bg);border:2px solid var(--line)}
+.chip .av{width:24px;height:24px;font-size:11px;border:0}
+.chip.going{border-color:var(--go)}.chip.keen{border-color:var(--keen);border-style:dashed}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.svc{display:inline-flex;align-items:center;min-height:32px;padding:0 11px;border-radius:999px;font:800 13px "Work Sans",sans-serif;text-decoration:none;color:#fff;background:#4a4442}
+.svc.sp{background:#1db954;color:#06210f}.svc.am{background:#fa2d48}.svc.sc{background:#ff5500}.svc.mc{background:#3a3fbf}.svc.tk{background:var(--ink);color:var(--bg)}
+.me{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.me button{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 14px "Work Sans",sans-serif;cursor:pointer;line-height:1.15;padding:4px 6px}
+.me button[data-s=going][aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff}
+.me button[data-s=keen][aria-pressed=true]{background:var(--keen);border-color:var(--keen);color:#16120f}
+.tick{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700;font-size:14px;cursor:pointer}.tick input{width:22px;height:22px;accent-color:var(--go)}
+.row2{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.lnk{border:0;background:none;color:var(--soft);font:700 13px "Work Sans",sans-serif;text-decoration:underline;cursor:pointer;padding:6px 0}
+.talk{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.talk ul{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.talk li{font-size:14px;line-height:1.35}.talk li b{font-weight:800}.talk li small{color:var(--soft);margin-left:4px}
+.talk form{display:flex;gap:6px}.talk input{margin:0;min-height:40px;font-size:15px}.talk .btn{min-height:40px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:6px;max-height:65vh;overflow:auto}
+.alist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--card)}
+.alist .t b{display:block;font-weight:800;line-height:1.25}.alist .t small{color:var(--soft);font-size:13px}
+.alist .acts{display:flex;gap:4px}.alist .acts button{min-height:36px;padding:0 10px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 13px "Work Sans",sans-serif;cursor:pointer}
+.alist .acts button[data-s=going][aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff}.alist .acts button[data-s=keen][aria-pressed=true]{background:var(--keen);border-color:var(--keen);color:#16120f}
+.alist .also{display:block;font-size:12px;font-weight:800;color:var(--go)}
+.members{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.members li{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:4px 12px 4px 4px;font-weight:700}
+.members .av{border:0}
+.empty{background:var(--card);border-radius:16px;padding:18px;color:var(--soft)}
+.crews{list-style:none;margin:0;padding:0;display:grid;gap:8px}.crews a{display:block;background:var(--card);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:800;font-size:18px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:800;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+footer{padding:30px 0 30px;color:var(--soft);font-size:13px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="mast"><img src="../img/gigs-900.webp" srcset="../img/gigs-900.webp 900w, ../img/gigs.webp 1800w" sizes="100vw" alt="">
+  <a class="back" href="../">← Notts Gig Guide</a>
+  <div class="wrap"><span class="kick" id="kick">Notts Gig Guide · Gig Crew</span><h1 id="title">Gig Crew</h1><p id="intro">Post the gigs you fancy. When someone else fancies the same one, you'll both know. Nobody goes alone.</p><div class="faces" id="faces"></div></div>
+</header>
+<main class="wrap" id="main"><section><div class="empty">Loading…</div></section></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="wrap"><footer>Gig info comes from the <a href="../">Notts Gig Guide</a>, checked every Monday. Only people with your crew link can see this board. Your name and gig posts are shared with your crew; nothing else is collected.</footer></div>
+<script src="config.js"></script>
+<script type="module">
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+const dOf=s=>new Date(s+'T12:00:00');
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const dayDiff=s=>Math.round((dOf(s)-today())/864e5-.5);
+const keyOf=g=>(g.date+'-'+norm(g.artist).slice(0,40)).replace(/[^a-z0-9-]+/g,'-');
+const fmt=(s,o)=>dOf(s).toLocaleDateString('en-GB',o);
+const shortD=s=>fmt(s,{weekday:'short',day:'numeric',month:'short'});
+const GC={indie:'#ff3b1f',electronic:'#2a3cff',jazz:'#b8452f',hiphop:'#7a1fff',folk:'#1f8a5b',heavy:'#3a3330',pop:'#ff2a8a'};
+const fcol=n=>{let h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 60% 40%)`};
+const ini=n=>String(n||'?').trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase()||'?';
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)};
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const BASE=location.origin+location.pathname;
+const params=new URLSearchParams(location.search);
+const GID=(params.get('g')||'').replace(/[^A-Za-z0-9]/g,'').slice(0,24);
+const MOCK=params.has('mock');
+const rid=n=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789',r=crypto.getRandomValues(new Uint8Array(n));return[...r].map(x=>a[x%a.length]).join('')};
+const shareOr=async d=>{try{if(navigator.share){await navigator.share(d);return}}catch(e){if(e&&e.name==='AbortError')return}try{await navigator.clipboard.writeText((d.text?d.text+'\n':'')+d.url);toast('Link copied, paste it to your mates')}catch(e){toast('Copy not available')}};
+const wa=text=>`https://wa.me/?text=${encodeURIComponent(text)}`;
+
+// ---------------- backend ----------------
+const mockBackend=()=>{const K='crew-mock';const all=()=>ld(K,{groups:{}});const put=s=>{sv(K,s);subs.forEach(f=>f())};const subs=new Set();
+  let uid=sessionStorage.getItem('crew-mock-uid');if(!uid){uid=rid(10);sessionStorage.setItem('crew-mock-uid',uid)}
+  addEventListener('storage',e=>{if(e.key===K)subs.forEach(f=>f())});
+  return{uid:async()=>uid,
+    createGroup:async name=>{const s=all(),gid=rid(16);s.groups[gid]={name,by:uid,members:{},posts:{},comments:{}};put(s);return gid},
+    getGroup:async gid=>{const g=all().groups[gid];return g?{name:g.name}:null},
+    join:async(gid,name)=>{const s=all();s.groups[gid].members[uid]={name,t:Date.now()};put(s)},
+    watch:(gid,cb)=>{const f=()=>{const g=all().groups[gid]||{members:{},posts:{},comments:{}};cb({members:g.members,posts:Object.values(g.posts),comments:Object.entries(g.comments).map(([id,c])=>({id,...c}))})};subs.add(f);f();return()=>subs.delete(f)},
+    setPost:async(gid,k,d)=>{const s=all();s.groups[gid].posts[k+'_'+uid]={...d,uid,k,t:Date.now()};put(s)},
+    delPost:async(gid,k)=>{const s=all();delete s.groups[gid].posts[k+'_'+uid];put(s)},
+    addComment:async(gid,k,text)=>{const s=all();s.groups[gid].comments[rid(12)]={uid,k,text,t:Date.now()};put(s)},
+    delComment:async(gid,id)=>{const s=all();delete s.groups[gid].comments[id];put(s)}}};
+const fbBackend=async cfg=>{const V='10.12.2',U=`https://www.gstatic.com/firebasejs/${V}/`;
+  const [{initializeApp},{getAuth,signInAnonymously,onAuthStateChanged},F]=await Promise.all([import(U+'firebase-app.js'),import(U+'firebase-auth.js'),import(U+'firebase-firestore.js')]);
+  const app=initializeApp(cfg),auth=getAuth(app),db=F.getFirestore(app);
+  const uid=await new Promise((res,rej)=>{const off=onAuthStateChanged(auth,u=>{if(u){off();res(u.uid)}});signInAnonymously(auth).catch(rej)});
+  const col=(gid,c)=>F.collection(db,'groups',gid,c);
+  return{uid:async()=>uid,
+    createGroup:async name=>{const gid=rid(16);await F.setDoc(F.doc(db,'groups',gid),{name,by:uid,t:F.serverTimestamp()});return gid},
+    getGroup:async gid=>{const s=await F.getDoc(F.doc(db,'groups',gid));return s.exists()?{name:String(s.data().name||'')}:null},
+    join:async(gid,name)=>F.setDoc(F.doc(db,'groups',gid,'members',uid),{name,t:Date.now()}),
+    watch:(gid,cb)=>{const st={members:{},posts:[],comments:[]};let ready=0;const emit=()=>{if(ready>=3)cb(st)};
+      const offs=[F.onSnapshot(col(gid,'members'),s=>{st.members={};s.forEach(d=>st.members[d.id]=d.data());if(!st._m){st._m=1;ready++}emit()},e=>console.warn(e)),
+        F.onSnapshot(col(gid,'posts'),s=>{st.posts=[];s.forEach(d=>st.posts.push(d.data()));if(!st._p){st._p=1;ready++}emit()},e=>console.warn(e)),
+        F.onSnapshot(F.query(col(gid,'comments'),F.orderBy('t','desc'),F.limit(400)),s=>{st.comments=[];s.forEach(d=>st.comments.push({id:d.id,...d.data()}));if(!st._c){st._c=1;ready++}emit()},e=>console.warn(e))];
+      return()=>offs.forEach(f=>f())},
+    setPost:async(gid,k,d)=>F.setDoc(F.doc(db,'groups',gid,'posts',k+'_'+uid),{...d,uid,k,t:Date.now()}),
+    delPost:async(gid,k)=>F.deleteDoc(F.doc(db,'groups',gid,'posts',k+'_'+uid)),
+    addComment:async(gid,k,text)=>F.addDoc(col(gid,'comments'),{uid,k,text,t:Date.now()}),
+    delComment:async(gid,id)=>F.deleteDoc(F.doc(db,'groups',gid,'comments',id))}};
+
+// ---------------- gig data ----------------
+let D={gigs:[],links:{},mixes:{}};
+const loadGigs=()=>fetch('../data/gigs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(v=>{D={gigs:Array.isArray(v.gigs)?v.gigs.filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)):[],links:v.links||{},mixes:v.mixes||{}}});
+const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||String(a.time||'').localeCompare(String(b.time||'')));
+const liveGig=(k,id)=>D.gigs.find(g=>g.id===id)||D.gigs.find(g=>keyOf(g)===k);
+const svcLinks=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),out=[];
+  keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{const u=safe(l&&l.url);if(u&&!seen.has(u)&&/spotify|apple/.test(u)&&out.length<2){seen.add(u);out.push(u)}}));
+  const X=D.mixes||{},mk=keys.find(k=>X[k]&&safe(X[k].url));
+  return out.map(u=>`<a class="svc ${/spotify/.test(u)?'sp':'am'}" href="${esc(u)}" target="_blank" rel="noopener">${/spotify/.test(u)?'Spotify':'Apple Music'}</a>`).join('')+(mk?`<a class="svc ${X[mk].platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(X[mk].url))}" target="_blank" rel="noopener">▶ Hear a mix</a>`:'')};
+const dateBlock=g=>{const n=dayDiff(g.date);return`<div class="date" style="--c:${GC[g.genre]||'#ff3b1f'}"><span class="dw">${esc(fmt(g.date,{weekday:'short'}))}</span><span class="dd">${esc(fmt(g.date,{day:'numeric'}))}</span><span class="dm">${esc(fmt(g.date,{month:'short'}))}</span>${n===0?'<span class="soon">TONIGHT</span>':n===1?'<span class="soon">TOMORROW</span>':n>1&&n<=7?`<span class="soon">IN ${n} DAYS</span>`:''}</div>`};
+const gigInfo=g=>`<div class="ar">${esc(g.artist)}</div>${g.support?`<div class="sub">${esc(/^ft/i.test(g.support)?g.support:'+ '+g.support)}</div>`:''}<div class="mt"><b>${esc(g.venue)}</b>${g.time?' · '+esc(g.time):''}${g.free===true||g.price===0?' · Free':typeof g.price==='number'?` · from £${esc(String(Math.round(g.price*100)/100))}`:''}</div>${g.soldOut?'<span class="flag">Sold out</span>':g.lowTickets?'<span class="flag low">Last few tickets</span>':''}`;
+
+// ---------------- app ----------------
+const LC='notts-crews';
+const crews=ld(LC,{list:[],seen:{},names:{}});crews.list=crews.list||[];crews.seen=crews.seen||{};crews.names=crews.names||{};
+const saveCrews=()=>sv(LC,crews);
+let FRESH=null,B=null,ME='',S={members:{},posts:[],comments:[]},GROUP=null,openTalk=new Set(),addQ='',showAdd=false,first=true,prevKeys=null;
+
+const landing=()=>{$('title').textContent='Gig Crew';$('kick').textContent='Notts Gig Guide · Gig Crew';
+  $('main').innerHTML=`<section>${crews.list.length?`<h2>Your crews</h2><ul class="crews">${crews.list.map(c=>`<li><a href="?g=${esc(c.g)}${MOCK?'&mock':''}">${esc(c.n||'My crew')} →</a></li>`).join('')}</ul>`:''}
+  <div class="box"><h2 style="font-size:24px">Start a crew</h2><p class="note" style="margin:0 0 12px">Make a board for your mates. Everyone posts the gigs they fancy, and when two or more of you fancy the same one, it lights up.</p>
+  <label for="cn">Crew name</label><input type="text" id="cn" maxlength="40" placeholder="e.g. Sneinton Gig Club">
+  <label for="yn">Your first name</label><input type="text" id="yn" maxlength="30" autocomplete="given-name" placeholder="e.g. Daz">
+  <button class="btn red" type="button" id="mk">Start the crew</button></div>
+  <p class="note">Got a crew link from a mate? Just open it and you'll join from there.</p></section>`;
+  $('mk').onclick=async()=>{const n=$('cn').value.trim().slice(0,40),y=$('yn').value.trim().slice(0,30);if(!n||!y){toast('Add a crew name and your name');return}
+    $('mk').disabled=true;try{const g=await B.createGroup(n);await B.join(g,y);crews.list.unshift({g,n});crews.names[g]=y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`}catch(e){console.warn(e);toast('Could not create the crew. Try again.');$('mk').disabled=false}}};
+
+const nameOf=uid=>String((S.members[uid]||{}).name||'Someone').slice(0,30);
+const crewLink=()=>`${BASE}?g=${GID}`;
+const invite=()=>shareOr({title:'Join my Gig Crew',text:`Join our gig crew "${GROUP.name}" 🎶 Post the Notts gigs you fancy and we'll see who's up for what. Nobody goes alone:`,url:crewLink()});
+
+const buildGigs=()=>{const by={};S.posts.forEach(p=>{if(!p||!p.k||!p.date||dayDiff(p.date)<0||!S.members[p.uid])return;(by[p.k]=by[p.k]||{k:p.k,posts:[],info:p}).posts.push(p)});
+  return Object.values(by).map(x=>{const g=liveGig(x.k,x.info.id)||{date:x.info.date,time:x.info.time,artist:x.info.artist,venue:x.info.venue,_old:true};return{...x,g,mine:x.posts.find(p=>p.uid===ME),others:x.posts.filter(p=>p.uid!==ME)}}).sort((a,b)=>a.g.date.localeCompare(b.g.date))};
+
+const card=(x,mode)=>{const g=x.g,m=x.mine,n=x.posts.length,go=x.posts.filter(p=>p.s==='going').length,cm=S.comments.filter(c=>c.k===x.k&&S.members[c.uid]).sort((a,b)=>a.t-b.t),open=openTalk.has(x.k);
+  const status=n>=2?`<div class="status on">✓ ${n} of you${go?` · ${go} going`:''}${n-go?` · ${n-go} keen`:''}</div>`:mode==='company'?`<div class="status solo">${esc(nameOf(x.posts[0].uid))} fancies this. Go with them?</div>`:mode==='waiting'?`<div class="status solo">Just you so far</div>`:'';
+  return`<li class="gig${n>=2?' on':mode==='company'?' solo':''}">${dateBlock(g)}<div class="body">${gigInfo(g)}${status}
+  <div class="who">${x.posts.sort((a,b)=>(a.s==='going'?0:1)-(b.s==='going'?0:1)).map(p=>`<span class="chip ${p.s==='going'?'going':'keen'}" title="${esc(nameOf(p.uid))}: ${p.s==='going'?'going':'keen if others go'}${p.got?', got a ticket':''}"><span class="av" style="--fc:${fcol(p.uid)}">${esc(ini(nameOf(p.uid)))}</span>${esc(p.uid===ME?'You':nameOf(p.uid))}${p.got?' 🎟️':p.s==='keen'?' ?':''}</span>`).join('')}</div>
+  <div class="links">${safe(g.url)?`<a class="svc tk" href="${esc(safe(g.url))}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}${svcLinks(g.artist)}</div>
+  <div class="me" role="group" aria-label="Are you going to ${esc(g.artist)}?"><button type="button" data-k="${esc(x.k)}" data-s="going" aria-pressed="${m&&m.s==='going'?'true':'false'}">I'm going</button><button type="button" data-k="${esc(x.k)}" data-s="keen" aria-pressed="${m&&m.s==='keen'?'true':'false'}">Keen if others go</button></div>
+  ${m?`<label class="tick"><input type="checkbox" data-got="${esc(x.k)}" ${m.got?'checked':''}> I've got my ticket</label>`:''}
+  <div class="row2">${mode==='waiting'?`<a class="btn wa sm" href="${esc(wa(`Anyone fancy ${g.artist} at ${g.venue}, ${shortD(g.date)}? I'm up for it 🙋 Say if you're in on our crew board: ${crewLink()}`))}" target="_blank" rel="noopener">Nudge the crew</a>`:n>=2?`<a class="btn wa sm" href="${esc(wa(`${n} of us fancy ${g.artist} at ${g.venue}, ${shortD(g.date)} 🎶 Who's getting tickets? ${crewLink()}`))}" target="_blank" rel="noopener">Message the crew</a>`:''}<button class="lnk" type="button" data-talk="${esc(x.k)}">💬 ${cm.length?cm.length+' comment'+(cm.length>1?'s':''):'Comment'}</button>${m?`<button class="lnk" type="button" data-unpost="${esc(x.k)}">Take me off</button>`:''}</div>
+  ${open?`<div class="talk">${cm.length?`<ul>${cm.map(c=>`<li><b>${esc(c.uid===ME?'You':nameOf(c.uid))}</b> ${esc(c.text)}<small>${esc(new Date(c.t).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</small>${c.uid===ME?` <button class="lnk" type="button" data-delc="${esc(c.id)}">delete</button>`:''}</li>`).join('')}</ul>`:''}<form data-say="${esc(x.k)}"><input type="text" maxlength="280" placeholder="Meet at the Malt Cross at 7?" aria-label="Comment"><button class="btn sm" type="submit">Post</button></form></div>`:''}
+  </div></li>`};
+
+const renderAdd=()=>{const el=$('alist');if(!el)return;const q=norm(addQ),mine=new Map(S.posts.filter(p=>p.uid===ME).map(p=>[p.k,p.s])),cnt={};S.posts.forEach(p=>{if(p.uid!==ME&&S.members[p.uid])cnt[p.k]=(cnt[p.k]||0)+1});
+  const L=upcoming().filter(g=>!q||norm(g.artist+' '+g.venue+' '+(g.support||'')).includes(q)).slice(0,q?80:40);
+  el.innerHTML=L.length?L.map(g=>{const k=keyOf(g),s=mine.get(k);return`<li><div class="t"><b>${esc(g.artist)}</b><small>${esc(shortD(g.date))} · ${esc(g.venue)}${g.time?' · '+esc(g.time):''}</small>${cnt[k]?`<span class="also">${cnt[k]} from the crew fancy this</span>`:''}</div><div class="acts"><button type="button" data-addk="${esc(k)}" data-id="${esc(g.id)}" data-s="going" aria-pressed="${s==='going'}">Going</button><button type="button" data-addk="${esc(k)}" data-id="${esc(g.id)}" data-s="keen" aria-pressed="${s==='keen'}">Keen</button></div></li>`}).join(''):'<li><div class="t"><small>No gigs match.</small></div></li>'};
+
+const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.members);
+  document.title=`${GROUP.name} · Gig Crew`;$('title').textContent=GROUP.name;$('kick').textContent='Gig Crew · Notts Gig Guide';
+  $('faces').innerHTML=ms.slice(0,12).map(([u,m])=>`<span class="av" style="--fc:${fcol(u)}" title="${esc(m.name)}">${esc(ini(m.name))}</span>`).join('')+(ms.length?`<span class="more">${ms.length} in the crew</span>`:'');
+  if(!S.members[ME]){$('main').innerHTML=`<section><div class="box"><h2 style="font-size:24px">Join ${esc(GROUP.name)}</h2><p class="note" style="margin:0 0 12px">Pop your first name in so the crew knows who's who. No sign-up, no password.</p><label for="jn">Your first name</label><input type="text" id="jn" maxlength="30" autocomplete="given-name" value="${esc(crews.names[GID]||'')}"><button class="btn red" type="button" id="jb">Join the crew</button></div></section>`;
+    $('jb').onclick=async()=>{const n=$('jn').value.trim().slice(0,30);if(!n){toast('Add your name');return}$('jb').disabled=true;try{await B.join(GID,n);crews.names[GID]=n;if(!crews.list.some(c=>c.g===GID))crews.list.unshift({g:GID,n:GROUP.name});saveCrews();toast('Welcome to the crew!')}catch(e){console.warn(e);toast('Could not join. Try again.');$('jb').disabled=false}};return}
+  const on=all.filter(x=>x.posts.length>=2),company=all.filter(x=>x.posts.length===1&&!x.mine),waiting=all.filter(x=>x.posts.length===1&&x.mine);
+  // alerts since last visit
+  const seen=crews.seen[GID]||0;const fresh=[];if(FRESH===null){
+  all.forEach(x=>x.others.forEach(p=>{if((p.t||0)>seen){if(x.mine)fresh.push(`<b>${esc(nameOf(p.uid))}</b> ${p.s==='going'?"is going to":"is keen on"} <b>${esc(x.g.artist)}</b> too (${esc(shortD(x.g.date))})`);else if(x.posts.length===1)fresh.push(`<b>${esc(nameOf(p.uid))}</b> fancies <b>${esc(x.g.artist)}</b> (${esc(shortD(x.g.date))}). Anyone keep them company?`)}}));
+  S.comments.forEach(c=>{if(c.uid!==ME&&(c.t||0)>seen&&all.some(x=>x.k===c.k&&x.mine))fresh.push(`<b>${esc(nameOf(c.uid))}</b> commented on <b>${esc((all.find(x=>x.k===c.k)||{g:{}}).g.artist||'')}</b>`)});FRESH=seen?fresh:[]}
+  const isNew=params.has('new');
+  $('main').innerHTML=`${isNew?`<div class="alert"><b>Your crew is ready 🎉</b>Send the link to your mates. Anyone with it can join.<div class="tools" style="margin:10px 0 0"><button class="btn wa" type="button" data-invite="1">Invite mates</button></div></div>`:''}
+  ${FRESH.length?`<div class="alert"><b>Since you last looked</b><ul>${FRESH.slice(0,8).map(f=>`<li>${f}</li>`).join('')}</ul><button class="lnk" type="button" data-dismiss="1">Got it</button></div>`:''}
+  <section><div class="tools"><button class="btn red" type="button" data-openadd="1">+ Post a gig</button><button class="btn o" type="button" data-invite="1">Invite mates</button></div>${(()=>{const st=ld('notts-gigs',{}),ids=Array.isArray(st.saved)?st.saved:[];const mineK=new Set(S.posts.filter(p=>p.uid===ME).map(p=>p.k));const todo=upcoming().filter(g=>ids.includes(g.id)&&!mineK.has(keyOf(g)));return todo.length?`<div class="box" style="margin-top:0"><b>You've starred ${todo.length} gig${todo.length>1?'s':''} in the Notts Gig Guide</b><small style="margin:4px 0 10px">Post them here so the crew can see what you fancy.</small><button class="btn sm" type="button" data-import="1">Post them as "keen"</button></div>`:''})()}
+  ${showAdd?`<div class="box"><h2 style="font-size:24px">Post a gig</h2><p class="note" style="margin:0 0 10px"><b>Going</b> means you're definitely going. <b>Keen</b> means you'd go if someone else does.</p><input type="search" id="aq" placeholder="Search artist or venue" value="${esc(addQ)}"><ul class="alist" id="alist"></ul><div class="tools" style="margin:10px 0 0"><button class="btn o sm" type="button" data-closeadd="1">Done</button></div></div>`:''}</section>
+  <section><h2>It's on${on.length?`<span class="n">${on.length}</span>`:''}</h2><p class="lede">Gigs two or more of you fancy. Sort the tickets and go together.</p>${on.length?`<ul class="cards">${on.map(x=>card(x,'on')).join('')}</ul>`:'<div class="empty">Nothing matched yet. Post the gigs you fancy, and they show up here as soon as someone else fancies the same one.</div>'}</section>
+  ${company.length?`<section><h2>Keep someone company<span class="n" style="background:var(--keen);color:#16120f">${company.length}</span></h2><p class="lede">One of the crew fancies these and nobody's said yes yet. Tap "I'm going" or "Keen" and it's on.</p><ul class="cards">${company.map(x=>card(x,'company')).join('')}</ul></section>`:''}
+  ${waiting.length?`<section><h2>Waiting for company</h2><p class="lede">Your gigs nobody's joined yet. Give the crew a nudge.</p><ul class="cards">${waiting.map(x=>card(x,'waiting')).join('')}</ul></section>`:''}
+  <section><h2>The crew</h2><ul class="members">${ms.sort((a,b)=>(a[1].t||0)-(b[1].t||0)).map(([u,m])=>`<li><span class="av" style="--fc:${fcol(u)}">${esc(ini(m.name))}</span>${esc(u===ME?m.name+' (you)':m.name)}</li>`).join('')}</ul>
+  <p class="note" style="margin-top:12px">Your crew is saved on this phone. Open the crew link on another phone and you'll join as a new person there.${crews.list.length>1?` · <a href="./${MOCK?'?mock':''}">Your other crews</a>`:''} · <a href="./${MOCK?'?mock':''}" data-newcrew="1">Start another crew</a></p></section>`;
+  if(showAdd){renderAdd();const a=$('aq');a.oninput=e=>{addQ=e.target.value;renderAdd()}}
+  if(first&&S.members[ME]){first=false;crews.seen[GID]=Date.now();saveCrews()}
+  if(params.has('new')&&S.members[ME]){history.replaceState(null,'',BASE+'?g='+GID+(MOCK?'&mock':''))}
+};
+
+const post=async(k,s,id)=>{const g=liveGig(k,id)||(buildGigs().find(x=>x.k===k)||{}).g;if(!g)return;const cur=S.posts.find(p=>p.uid===ME&&p.k===k);
+  if(cur&&cur.s===s){await B.delPost(GID,k);toast('Taken off');return}
+  const others=S.posts.filter(p=>p.k===k&&p.uid!==ME&&S.members[p.uid]);
+  await B.setPost(GID,k,{id:g.id||'',date:g.date,time:g.time||'',artist:String(g.artist).slice(0,120),venue:String(g.venue).slice(0,80),s,got:!!(cur&&cur.got&&s==='going')});
+  toast(others.length?`It's on! ${others.map(p=>nameOf(p.uid)).slice(0,3).join(', ')} ${others.length>1?'fancy':'fancies'} it too 🎉`:s==='going'?"Posted. We'll show the crew.":"Posted as keen. If someone else fancies it, it's on.")};
+
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  try{
+  if(b.dataset.invite){invite();return}
+  if(b.dataset.dismiss){FRESH=[];render();return}
+  if(b.dataset.openadd){showAdd=true;render();setTimeout(()=>$('aq')&&$('aq').focus(),60);return}
+  if(b.dataset.closeadd){showAdd=false;addQ='';render();return}
+  if(b.dataset.addk){await post(b.dataset.addk,b.dataset.s,b.dataset.id);return}
+  if(b.dataset.k&&b.dataset.s){await post(b.dataset.k,b.dataset.s);return}
+  if(b.dataset.unpost){await B.delPost(GID,b.dataset.unpost);toast('Taken off');return}
+  if(b.dataset.talk){const k=b.dataset.talk;openTalk.has(k)?openTalk.delete(k):openTalk.add(k);render();return}
+  if(b.dataset.delc){await B.delComment(GID,b.dataset.delc);return}
+  if(b.dataset.import){const st=ld('notts-gigs',{}),ids=Array.isArray(st.saved)?st.saved:[];const mineK=new Set(S.posts.filter(p=>p.uid===ME).map(p=>p.k));const todo=upcoming().filter(g=>ids.includes(g.id)&&!mineK.has(keyOf(g)));b.disabled=true;for(const g of todo)await B.setPost(GID,keyOf(g),{id:g.id,date:g.date,time:g.time||'',artist:String(g.artist).slice(0,120),venue:String(g.venue).slice(0,80),s:'keen',got:false});toast(`Posted ${todo.length} gig${todo.length>1?'s':''}`);return}
+  }catch(err){console.warn(err);toast('That did not save. Check your signal and try again.')}});
+document.addEventListener('change',async e=>{const c=e.target.closest('[data-got]');if(!c)return;const p=S.posts.find(x=>x.uid===ME&&x.k===c.dataset.got);if(!p)return;try{await B.setPost(GID,p.k,{id:p.id||'',date:p.date,time:p.time||'',artist:p.artist,venue:p.venue,s:c.checked?'going':p.s,got:c.checked})}catch(err){toast('That did not save. Try again.')}});
+document.addEventListener('submit',async e=>{const f=e.target.closest('form[data-say]');if(!f)return;e.preventDefault();const i=f.querySelector('input'),t=i.value.trim().slice(0,280);if(!t)return;i.disabled=true;try{await B.addComment(GID,f.dataset.say,t)}catch(err){toast('Comment did not send. Try again.')}});
+
+(async()=>{
+  await loadGigs();
+  const cfg=window.CREW_FB;
+  if(!MOCK&&!cfg){$('main').innerHTML='<section><div class="empty">Gig Crew is nearly ready. Check back soon.</div></section>';return}
+  try{B=MOCK?mockBackend():await fbBackend(cfg);ME=await B.uid()}catch(e){console.warn(e);$('main').innerHTML='<section><div class="empty">Could not connect. Check your signal and refresh.</div></section>';return}
+  if(!GID){landing();return}
+  try{GROUP=await B.getGroup(GID)}catch(e){console.warn(e)}
+  if(!GROUP){$('main').innerHTML=`<section><div class="empty">This crew link doesn't work. Ask whoever sent it for a fresh one, or <a href="./${MOCK?'?mock':''}">start your own crew</a>.</div></section>`;return}
+  crews.list=crews.list.filter(c=>c.g!==GID);crews.list.unshift({g:GID,n:GROUP.name});saveCrews();
+  const timer=setTimeout(()=>{if(first)$('main').innerHTML='<section><div class="empty">Still loading the board… check your signal.</div></section>'},10000);
+  B.watch(GID,st=>{clearTimeout(timer);if(prevKeys&&S.members[ME]){const mineK=new Set(st.posts.filter(p=>p.uid===ME).map(p=>p.k));const nw=st.posts.filter(p=>p.uid!==ME&&!prevKeys.has(p.k+'_'+p.uid)&&st.members[p.uid]);const hit=nw.find(p=>mineK.has(p.k));if(hit)toast(`${String((st.members[hit.uid]||{}).name||'Someone')} fancies ${hit.artist} too. It's on! 🎉`);else if(nw[0])toast(`${String((st.members[nw[0].uid]||{}).name||'Someone')} posted ${nw[0].artist}`)}prevKeys=new Set(st.posts.map(p=>p.k+'_'+p.uid));S=st;const y=scrollY,ae=document.activeElement,keep=ae&&ae.closest&&ae.closest('form[data-say]')?null:ae&&ae.id;render();scrollTo(0,y);if(keep&&$(keep)){const el=$(keep);el.focus();if(el.setSelectionRange){const v=el.value;el.setSelectionRange(v.length,v.length)}}});
+})();
+</script>
+</body>
+</html>
