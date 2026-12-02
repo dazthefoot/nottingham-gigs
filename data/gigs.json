@@ -1803,6 +1803,17 @@
    "source": "Songkick"
   },
   {
+   "id": "n110",
+   "date": "2027-02-06",
+   "time": "18:30",
+   "artist": "Elvana: Elvis Fronted Nirvana",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "note": "Tribute",
+   "url": "https://www.seetickets.com/event/elvana-elvis-fronted-nirvana/rock-city/3731633",
+   "source": "See Tickets"
+  },
+  {
    "id": "r10",
    "date": "2027-02-06",
    "time": "",
