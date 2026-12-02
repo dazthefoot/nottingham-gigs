@@ -164,6 +164,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n091",
+   "date": "2026-12-03",
+   "time": "",
+   "artist": "ELF Traps",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43479329-elf-traps-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
    "id": "g10",
    "date": "2026-12-04",
    "time": "18:30",
@@ -269,6 +279,16 @@
    "venue": "Rough Trade",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43472036-vona-vella-at-rough-trade-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "id": "n092",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Outriders",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43521207-outriders-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
@@ -411,6 +431,27 @@
    "support": "Eddie And The Wolves"
   },
   {
+   "id": "n093",
+   "date": "2026-12-06",
+   "time": "",
+   "artist": "The Beat Institute",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43521208-beat-institute-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
+   "id": "n094",
+   "date": "2026-12-06",
+   "time": "",
+   "artist": "Mystery Action",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43539888-mystery-action-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Clambake"
+  },
+  {
    "id": "b01",
    "date": "2026-12-07",
    "time": "",
@@ -452,6 +493,16 @@
    "genre": "indie",
    "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
    "source": "Ents24"
+  },
+  {
+   "id": "n095",
+   "date": "2026-12-08",
+   "time": "",
+   "artist": "Dog Explosion",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524846-dog-explosion-at-billy-bootleggers",
+   "source": "Songkick"
   },
   {
    "id": "g25",
@@ -525,6 +576,17 @@
    "url": "https://ra.co/events/2586236",
    "source": "Resident Advisor",
    "support": "Garage room plus a dub-to-jungle room"
+  },
+  {
+   "id": "n096",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "Slackrr",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43420333-slackrr-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Parallel States, Rhythm Eaters"
   },
   {
    "id": "c04",
@@ -793,6 +855,27 @@
    "source": "Songkick"
   },
   {
+   "id": "n097",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Papa Shango",
+   "venue": "Billy Bootleggers",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43420335-papa-shango-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Dead Happy"
+  },
+  {
+   "id": "n098",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Starscreen",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524453-starscreen-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
    "id": "t01",
    "date": "2026-12-13",
    "time": "14:30",
@@ -1046,6 +1129,26 @@
    "support": "Crystal Clear"
   },
   {
+   "id": "n099",
+   "date": "2026-12-18",
+   "time": "",
+   "artist": "Step Out",
+   "venue": "Billy Bootleggers",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43468393-step-out-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
+   "id": "n100",
+   "date": "2026-12-18",
+   "time": "",
+   "artist": "The Saving Graces",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43542144-saving-graces-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
    "id": "c06",
    "date": "2026-12-19",
    "time": "",
@@ -1066,6 +1169,48 @@
    "source": "Songkick"
   },
   {
+   "id": "n101",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Ricky",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524851-ricky-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
+   "id": "n102",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Slick",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524852-slick-at-billy-bootleggers",
+   "source": "Songkick"
+  },
+  {
+   "id": "n103",
+   "date": "2026-12-20",
+   "time": "",
+   "artist": "The Rattlesnakes",
+   "venue": "Billy Bootleggers",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43333764-rattlesnakes-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Firmament, Death Warmed Up"
+  },
+  {
+   "id": "n104",
+   "date": "2026-12-20",
+   "time": "",
+   "artist": "Ming City Rockers",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43544059-ming-city-rockers-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Howlin' Bones"
+  },
+  {
    "id": "n030",
    "date": "2026-12-22",
    "time": "",
@@ -1073,6 +1218,16 @@
    "venue": "Royal Concert Hall",
    "genre": "jazz",
    "url": "https://www.songkick.com/concerts/43061833-down-for-the-count-swing-orchestra-at-royal-concert-hall",
+   "source": "Songkick"
+  },
+  {
+   "id": "n105",
+   "date": "2026-12-22",
+   "time": "",
+   "artist": "Mr. Plow",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524847-mr-plow-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
@@ -1106,6 +1261,16 @@
    "url": "https://www.songkick.com/concerts/43368408-dj-ss-at-ngone",
    "source": "Songkick",
    "support": "Mrs Magoo, Devious D, Jumpin' Jack Frost + more"
+  },
+  {
+   "id": "n106",
+   "date": "2026-12-26",
+   "time": "",
+   "artist": "The Leeds City Stompers",
+   "venue": "Billy Bootleggers",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43533383-leeds-city-stompers-at-billy-bootleggers",
+   "source": "Songkick"
   },
   {
    "id": "n034",
@@ -1293,6 +1458,16 @@
    "venue": "Rough Trade",
    "genre": "jazz",
    "url": "https://www.songkick.com/concerts/43512133-jordan-rakei-at-rough-trade-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "id": "n107",
+   "date": "2027-01-21",
+   "time": "",
+   "artist": "Laurence Jones",
+   "venue": "Billy Bootleggers",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43208999-laurence-jones-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
@@ -1822,6 +1997,16 @@
    "venue": "The Bodega",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43535632-danny-griffiths-at-bodega-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "id": "n108",
+   "date": "2027-02-26",
+   "time": "",
+   "artist": "Shanghai Treason",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43227205-shanghai-treason-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
