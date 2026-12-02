@@ -3022,6 +3022,26 @@
    "blurb": "The city's long-running Saturday blowout across two connected venues: house, indie, garage, pop and more in one ticket.",
    "url": "https://list.co.uk/venues/the-rescue-rooms-4833",
    "source": "The List"
+  },
+  {
+   "name": "Old Nick Trading Company",
+   "when": "Every Wednesday, 8:30pm",
+   "venue": "The Lincolnshire Poacher",
+   "genre": "folk",
+   "blurb": "Free live music night at the Poacher.",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/lincolnshire-poacher",
+   "source": "Castle Rock",
+   "free": true
+  },
+  {
+   "name": "Sunday Live Music",
+   "when": "Every Sunday, 8pm",
+   "venue": "The Lincolnshire Poacher",
+   "genre": "folk",
+   "blurb": "Free entry, with a different local act each week, picked by the pub.",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/lincolnshire-poacher",
+   "source": "Castle Rock",
+   "free": true
   }
  ],
  "news": [
@@ -3623,6 +3643,17 @@
    "source": "The Grove",
    "kind": "small",
    "blurb": "Independent music venue and recording studio in Sneinton Market. Up-and-coming bands, singer-songwriters and folk nights."
+  },
+  {
+   "name": "The Lincolnshire Poacher",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/lincolnshire-poacher",
+   "area": "Mansfield Road",
+   "cap": "",
+   "source": "Castle Rock",
+   "kind": "bar",
+   "address": "161-163 Mansfield Road",
+   "postcode": "NG1 3FR",
+   "blurb": "Classic Castle Rock real-ale pub halfway up Mansfield Road, with free live music every Wednesday and Sunday."
   }
  ],
  "storyTheme": "On the bill",
