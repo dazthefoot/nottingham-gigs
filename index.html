@@ -375,7 +375,7 @@ const gigAlarms=g=>{const going=st.going.includes(g.id),days=dayDiff(g.date),A=[
   if(!going&&days>7)A.push({mins:7*1440,text:`Next week: ${g.artist} @ ${g.venue}. Still up for it? Grab tickets before they go.`});
   if(days>=1)A.push({mins:1440,text:going?`Tomorrow: ${g.artist} @ ${g.venue}. Got your ticket?`:`Tomorrow: ${g.artist} @ ${g.venue}. Still fancy it?`});
   return{alarm:120,alarms:A}};
-const gigEvent=g=>{const s=ukDate(g.date,g.time||'19:00');return{uid:'notts-'+String(g.id).replace(/[^a-z0-9-]/gi,'')+'@dazthefoot.github.io',title:g.artist+' @ '+g.venue,start:s,end:new Date(s.getTime()+(g.genre==='electronic'?5:3)*36e5),loc:g.venue+', Nottingham',desc:[g.support?'With '+g.support:'',g.time?'':'Time to be confirmed'].filter(Boolean).join('\n'),url:safe(g.url)||'https://nottsgigs.inkroomsolutions.com/',...gigAlarms(g)}};
+const gigEvent=g=>{const s=ukDate(g.date,g.time||'19:00');return{uid:'notts-'+String(g.id).replace(/[^a-z0-9-]/gi,'')+'@dazthefoot.github.io',title:g.artist+' @ '+g.venue,start:s,end:new Date(s.getTime()+(g.genre==='electronic'||g.genre==='dnb'?5:3)*36e5),loc:g.venue+', Nottingham',desc:[g.support?'With '+g.support:'',g.time?'':'Time to be confirmed'].filter(Boolean).join('\n'),url:safe(g.url)||'https://nottsgigs.inkroomsolutions.com/',...gigAlarms(g)}};
 let MAP=null,MLAYER=null,leafletP=null;
 const loadLeaflet=()=>leafletP||(leafletP=new Promise((res,rej)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';l.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';l.crossOrigin='';document.head.appendChild(l);
   const s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';s.crossOrigin='';s.onload=()=>res(window.L);s.onerror=rej;document.head.appendChild(s)}));
@@ -401,7 +401,7 @@ const renderMap=async()=>{const MW=[['tonight','Tonight'],['week','Next 7 days']
   setTimeout(()=>MAP.invalidateSize(),50);
   $('mapNote').textContent=(shown?'':'No mapped venues have gigs in this window. ')+(unmapped?`${unmapped} smaller venues aren't on the map yet. They're added as their addresses are checked each Monday.`:'')};
 
-const G={indie:['Indie & rock','#2a3cff'],electronic:['Club & DJs','#ff3b1f'],jazz:['Jazz, soul & funk','#e08a00'],hiphop:['Hip hop','#8a2be2'],folk:['Folk & roots','#0f8a5f'],reggae:['Dub & reggae','#009b3a'],heavy:['Punk & metal','#16120f'],pop:['Pop & other','#ff5fa2']};
+const G={indie:['Indie & rock','#2a3cff'],electronic:['Club & DJs','#ff3b1f'],jazz:['Jazz, soul & funk','#e08a00'],hiphop:['Hip hop','#8a2be2'],folk:['Folk & roots','#0f8a5f'],reggae:['Dub & reggae','#009b3a'],dnb:['DnB, jungle & breaks','#00a3cc'],heavy:['Punk & metal','#16120f'],pop:['Pop & other','#ff5fa2']};
 const LIGHT=new Set([]);
 const col=g=>(G[g]||G.pop)[1];
 const lab=g=>(G[g]||G.pop)[0];
@@ -430,7 +430,7 @@ const renderPosters=()=>{
 
 const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join(', ').split(/\s*(?:&|\+|,|:|\bb2b\b|\bx\b|\band\b|\bwith\b|\bft\.?\b|\bpresents?\b)\s*/i).map(norm).filter(Boolean);
   for(const k of [norm(g.artist),...parts]){if(X[k]&&safe(X[k].url))return X[k]}return null};
-const mixBtn=g=>{if(g.genre!=='electronic')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
+const mixBtn=g=>{if(g.genre!=='electronic'&&g.genre!=='dnb')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
   return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>${mstar(m,g.artist)}`};
 const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false,cw=CREWED[g.id]||[];
   return`<li class="stub${on?(st.going.includes(g.id)?' is-going':' is-saved'):''}${cw.length?' in-crew':''}" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
