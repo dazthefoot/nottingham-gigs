@@ -961,6 +961,20 @@
    "support": "GiT, Sophie Napthine"
   },
   {
+   "id": "rh01",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "artist": "Roots, Reggae & Dub Christmas Night",
+   "venue": "The Robin Hood",
+   "genre": "electronic",
+   "url": "",
+   "door": true,
+   "free": true,
+   "source": "The Robin Hood on Facebook",
+   "support": "Sharpa Tone, Stoney, Roots Rock Rory, Mista Shotta, Lion Roadshow, Colonel D",
+   "note": "Heavyweight roots, reggae and dub, 8pm till late"
+  },
+  {
    "id": "r04",
    "date": "2026-12-12",
    "time": "21:00",
