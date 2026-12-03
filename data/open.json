@@ -40,6 +40,26 @@
    "url": "https://sumac.org.uk/?p=10012031",
    "source": "Sumac Centre",
    "checked": "2026-12-03"
+  },
+  {
+   "id": "om-crafty-teller",
+   "kind": "mic",
+   "name": "Sunday Open Mic & Jam",
+   "venue": "The Crafty Teller",
+   "area": "532–534 Mansfield Road, Sherwood, NG5 2FR",
+   "rule": {
+    "type": "weekly",
+    "day": 0
+   },
+   "time": "17:00",
+   "until": "20:00",
+   "price": "Free",
+   "how": "Message the Crafty Teller on Facebook, or just turn up and sign up at the pub",
+   "kit": "Bring your own instrument",
+   "blurb": "Relaxed Sunday open mic and jam for musicians, singers and poets of every level. Sunday roast on too.",
+   "url": "",
+   "source": "Confirmed by the pub",
+   "checked": "2026-12-03"
   }
  ]
 }
