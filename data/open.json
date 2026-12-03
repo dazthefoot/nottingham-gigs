@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-03",
+ "nights": [
+  {
+   "id": "om-acoustic-rooms",
+   "kind": "mic",
+   "name": "Acoustic Rooms",
+   "venue": "Rescue Rooms",
+   "area": "Bar & patio",
+   "rule": {
+    "type": "weekly",
+    "day": 5
+   },
+   "time": "",
+   "price": "Free",
+   "how": "Speak to the host when you arrive",
+   "kit": "",
+   "blurb": "Nottingham's long-running weekly open mic, going since 2009. Open to all kinds of setups.",
+   "url": "https://www.rescuerooms.com/bar-events/",
+   "source": "Rescue Rooms",
+   "checked": "2026-12-03"
+  },
+  {
+   "id": "om-sumac",
+   "kind": "mic",
+   "name": "Sumac Open Mic",
+   "venue": "Sumac Centre",
+   "area": "Forest Fields",
+   "rule": {
+    "type": "nth",
+    "n": 1,
+    "day": 5
+   },
+   "time": "19:00",
+   "until": "22:00",
+   "price": "Free",
+   "how": "All welcome, beginners to pros",
+   "kit": "",
+   "blurb": "Friendly community open mic that usually ends in a multicultural jam session.",
+   "url": "https://sumac.org.uk/?p=10012031",
+   "source": "Sumac Centre",
+   "checked": "2026-12-03"
+  }
+ ]
+}

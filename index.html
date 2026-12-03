@@ -208,6 +208,18 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 .lposter{display:block;margin:6px 0 8px;max-width:260px}.lposter img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;border-radius:10px;border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);background:var(--bg)}
 .btn.nolink{cursor:default;border-style:dashed}
 .localtag{display:inline-block;margin:0 0 4px;padding:2px 9px;border-radius:999px;background:var(--sun);color:#16120f;font:800 11px "Work Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.olist{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.ocard{display:grid;grid-template-columns:74px 1fr;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.ocard .odate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:#7b3fe4;color:#fff;padding:10px 4px;text-transform:uppercase}
+.ocard.k-decks .odate{background:#0f8f8a}.ocard.k-jam .odate{background:#d9480f}
+.odate b{font:400 34px/1 Anton,Impact,sans-serif}.odate small{font:800 11px "Work Sans",sans-serif;letter-spacing:.1em}
+.obody{padding:12px 14px}.okind{font:800 11px "Work Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.oname{font:400 24px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:2px 0 4px}
+.ovenue{font-size:15px}.owhen{font-weight:700;font-size:14px;margin-top:2px;color:light-dark(#5b2bb5,#c9a8ff)}
+.ocard.k-decks .owhen{color:light-dark(#0b6b67,#6fe3dc)}.ocard.k-jam .owhen{color:light-dark(#a8380a,#ffab80)}
+.oblurb{margin:6px 0 0;font-size:14px}.otags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.otags span{font:700 12px "Work Sans",sans-serif;padding:3px 9px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.ohow{margin:8px 0 0;font-size:13.5px}.onext{margin:6px 0 0;font-size:12.5px;color:var(--soft)}
+.oac{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.oac .btn{min-height:40px}
 .cpick{grid-column:1/-1;margin:4px 12px 12px;padding:12px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink)}
 .cpick>b{display:block;margin-bottom:6px}.cprow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}.cprow span{flex:1 1 100%;font-weight:700}.cprow .btn{flex:1}
 .cpick .note{margin:6px 0 0;font-size:13px;opacity:.8}.btn.sm{min-height:36px;padding:0 12px;font-size:13px}
@@ -246,6 +258,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
   <button role="tab" data-tab="ahead" id="t-ahead">Plan ahead</button>
   <button role="tab" data-tab="mixes" id="t-mixes">DJ mixes</button>
   <button role="tab" data-tab="local" id="t-local">Local specials</button>
+  <button role="tab" data-tab="open" id="t-open">Open mic &amp; decks</button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="news" id="t-news">News</button>
   <button role="tab" data-tab="rising" id="t-rising">Rising</button>
@@ -280,6 +293,12 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
     <h3 class="anton" style="font-size:28px;text-transform:uppercase;margin-top:28px">On the decks</h3>
     <ul class="djs" id="djs"></ul>
   </div></section>
+  <section class="panel band" id="p-open" hidden><div class="wrap">
+    <h2>Open mic &amp; decks</h2><p class="lede">Bring your guitar, your voice or your record bag. Nottingham's open mics, open decks and jam nights, with when they run and how to get a slot.</p>
+    <div class="chips" id="openFilter" role="group" aria-label="Show"></div>
+    <div id="openList"></div>
+    <p class="note" style="margin-top:16px">Times can change, so check the venue's page before you head out. Know a night we're missing? <a href="feedback/?from=open">Tell us</a>.</p>
+  </div></section>
   <section class="panel band" id="p-stories" hidden><div class="wrap">
     <figure class="banner"><img src="img/gigs-900.webp" srcset="img/gigs-900.webp 900w, img/gigs.webp 1792w" sizes="(max-width:1240px) 92vw, 1240px" alt="" loading="lazy"><div class="bt"><span>Read or listen · new every Monday</span><h2 id="storyTitle">Stories</h2></div></figure><p class="lede">Every week, three Nottingham artists get their story told, with a narrated version you can listen to on the bus. New stories every Monday.</p>
     <div class="stories" id="stories"></div>
@@ -309,6 +328,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 <footer><div class="wrap">Updated every Monday by Claude. Stories are written and narrated by Claude from checked sources. Every link is checked before it goes up. Always confirm times and tickets with the venue. Not affiliated with any venue or ticket seller.<p style="margin:12px 0 0"><a class="btn o" href="feedback/?from=guide">Send feedback</a></p></div></footer>
 <dialog id="reader" aria-label="Story"><div class="rbar" id="rbar"><audio id="aud" controls preload="none"></audio><button class="x" type="button" id="rclose" aria-label="Close">×</button></div><div class="rbody" id="rbody"></div></dialog>
 <div class="toast" id="toast" hidden role="status"></div>
+<script src="open-lib.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -501,6 +521,32 @@ const openStory=(id,play)=>{const s=D.stories.find(x=>x.id===id);if(!s)return;co
   $('reader').showModal();$('rbody').scrollTop=0;if(play&&src)a.play().catch(()=>{})};
 $('rclose').onclick=()=>$('reader').close();
 $('reader').addEventListener('close',()=>{$('aud').pause()});
+let OPEN=null,OPENK='all',OCREW=null;
+const OK=OpenLib.KIND,openNext=OpenLib.next,openWhen=OpenLib.when,ymd=OpenLib.ymd;
+const fmt12=t=>{if(!/^\d\d:\d\d$/.test(t||''))return '';let[h,m]=t.split(':').map(Number);const ap=h>=12?'pm':'am';h=h%12||12;return h+(m?':'+String(m).padStart(2,'0'):'')+ap};
+const openCard=(n,d)=>{const k=OK[n.kind]||OK.mic,u=safe(n.url),dd=dOf(d),nx=openNext(n,3).filter(x=>x!==d).slice(0,2);
+  return`<li class="ocard k-${esc(n.kind)}"><div class="odate"><small>${dd.toLocaleDateString('en-GB',{weekday:'short'})}</small><b>${dd.getDate()}</b><small>${dd.toLocaleDateString('en-GB',{month:'short'})}</small></div>
+  <div class="obody"><div class="okind">${k[0]} ${k[1]}</div><div class="oname">${esc(n.name)}</div>
+  <div class="ovenue"><b>${esc(n.venue)}</b>${n.area?' · '+esc(n.area):''}</div>
+  <div class="owhen">${esc(openWhen(n))}${n.time?' · '+fmt12(n.time)+(n.until?'–'+fmt12(n.until):''):''}</div>
+  ${n.blurb?`<p class="oblurb">${esc(n.blurb)}</p>`:''}
+  <div class="otags">${n.price?`<span>${esc(n.price)}</span>`:''}${n.kit?`<span>${esc(n.kit)}</span>`:''}${n.slot?`<span>${esc(n.slot)} slots</span>`:''}</div>
+  ${n.how?`<p class="ohow"><b>Getting a slot:</b> ${esc(n.how)}</p>`:''}
+  ${nx.length?`<p class="onext">Next: ${nx.map(x=>dOf(x).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})).join(' · ')}</p>`:''}
+  <div class="oac">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Venue info</a>`:''}${myCrews().length?`<button class="btn o crewbtn" type="button" data-ocrew="${esc(n.id)}|${d}" aria-expanded="${OCREW===n.id+'|'+d}">👥 Add to crew</button>`:''}<button class="btn o" type="button" data-oics="${esc(n.id)}|${d}">+ Calendar</button>${u?`<span class="via">via ${esc(n.source||'venue')}</span>`:''}</div>${OCREW===n.id+'|'+d?crewPick(OpenLib.toGig(n,d)).replace(/Interested means[^<]*/,'Your crew will see it on the board, so you can go together.'):''}</div></li>`};
+const renderOpen=()=>{const el=$('openList');if(!el)return;
+  $('openFilter').innerHTML=[['all','All'],['mic','🎤 Open mic'],['decks','🎧 Open decks'],['jam','🎸 Jams']].map(([v,l])=>`<button class="chip" type="button" data-okind="${v}" aria-pressed="${OPENK===v}">${l}</button>`).join('');
+  if(OPEN===null){el.innerHTML='<div class="empty">Loading…</div>';return}
+  const items=OPEN.filter(n=>OPENK==='all'||n.kind===OPENK).map(n=>({n,d:openNext(n,1)[0]})).filter(x=>x.d).sort((a,b)=>a.d.localeCompare(b.d)||a.n.name.localeCompare(b.n.name));
+  if(!items.length){el.innerHTML=`<div class="empty">Nothing listed here yet. Know one? <a href="feedback/?from=open">Tell us</a>.</div>`;return}
+  const t=new Date();t.setHours(0,0,0,0);const wk=ymd(new Date(t.getTime()+6*864e5));
+  const a=items.filter(x=>x.d<=wk),b=items.filter(x=>x.d>wk);
+  el.innerHTML=(a.length?`<h3 class="sh">This week</h3><ul class="olist">${a.map(x=>openCard(x.n,x.d)).join('')}</ul>`:'')+(b.length?`<h3 class="sh">Coming up</h3><ul class="olist">${b.map(x=>openCard(x.n,x.d)).join('')}</ul>`:'')};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-okind],[data-oics],[data-ocrew]');if(!b)return;
+  if(b.dataset.ocrew){OCREW=OCREW===b.dataset.ocrew?null:b.dataset.ocrew;renderOpen();return}
+  if(b.dataset.okind){OPENK=b.dataset.okind;renderOpen();return}
+  const [id,d]=b.dataset.oics.split('|'),n=(OPEN||[]).find(x=>x.id===id);if(!n)return;const s=ukDate(d,n.time||'19:00');
+  downloadICS([{uid:'notts-open-'+id+'-'+d+'@dazthefoot.github.io',title:(OK[n.kind]||OK.mic)[1]+': '+n.name+' @ '+n.venue,start:s,end:n.until?ukDate(d,n.until):new Date(s.getTime()+3*36e5),loc:n.venue+', Nottingham',desc:[n.how?'Getting a slot: '+n.how:'',openWhen(n),n.time?'':'Start time to be confirmed: check the venue page'].filter(Boolean).join('\n'),url:safe(n.url)||'https://nottsgigs.inkroomsolutions.com/#open',alarm:120}],'open-'+id+'.ics');toast('Added to your calendar')});
 const renderLocal=()=>{const L=upcoming().filter(g=>g.local);
   $('localList').innerHTML=L.length?groupDays(L):`<div class="empty">No local specials coming up right now. Nottingham musicians' own events will appear here, so check back soon.</div>`;
   const t=$('t-local');if(t)t.classList.toggle('has',L.length>0)};
@@ -509,7 +555,7 @@ const renderAhead=()=>{const far=upcoming().filter(g=>dayDiff(g.date)>21);
   $('picks').innerHTML=picks.length?picks.map(g=>{const u=safe(g.url);return`<article class="card" style="--c:${col(g.genre)}"><span class="src">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}))} · ${esc(g.venue)}</span><h3>${esc(g.artist)}</h3>${g.support?`<span class="src">with ${esc(g.support)}</span>`:''}<p>${esc(g.why||'')}</p><p style="flex:0">${svc(g.artist)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${st.saved.includes(g.id)}" aria-label="Interested in ${esc(g.artist)}" title="Interested">★</button></div></article>`}).join(''):'<div class="empty">Picks land as big shows are announced.</div>';
   const months=[...new Set(far.map(g=>g.date.slice(0,7)))];
   $('months').innerHTML=months.map(m=>`<div class="day"><h3>${esc(dOf(m+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h3></div><ul class="stubs">${far.filter(g=>g.date.startsWith(m)).map(stub).join('')}</ul>`).join('')};
-const render=()=>{renderAhead();renderLocal();renderMixes();renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
+const render=()=>{renderAhead();renderLocal();renderOpen();renderMixes();renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
 
 const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let s,e;
   if(g.time){const[h,m]=g.time.split(':').map(Number);s=`DTSTART;TZID=Europe/London:${d}T${p(h)}${p(m)}00`;const eh=(h+3)%24;e=`DTEND;TZID=Europe/London:${eh<h?String(+d+1):d}T${p(eh)}${p(m)}00`}
@@ -542,13 +588,14 @@ $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
 
-const TABS=['gigs','ahead','mixes','local','stories','news','rising','venues','saved'];
+const TABS=['gigs','ahead','mixes','local','open','stories','news','rising','venues','saved'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)});if(t==='venues'&&D.venues&&D.venues.length)renderMap()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 addEventListener('hashchange',show);show();
 setupInstall();
 $('savedCal').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if(!s.length){toast('Nothing saved yet');return}downloadICS(s.map(gigEvent),'my-notts-gigs.ics')};
 
+fetch('data/open.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{OPEN=Array.isArray(v.nights)?v.nights:[];renderOpen()}).catch(()=>{OPEN=[];renderOpen()});
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
   D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),spotlight:v.spotlight&&typeof v.spotlight==='object'?v.spotlight:{},djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
