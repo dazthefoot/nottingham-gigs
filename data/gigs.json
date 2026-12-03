@@ -1360,6 +1360,18 @@
    "note": "Night two"
   },
   {
+   "id": "mp01",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "artist": "House Before Christmas: S/A/M",
+   "venue": "Mssng Pieces",
+   "genre": "electronic",
+   "url": "https://www.ents24.com/nottingham-events/missng-pieces/house-before-christmas/7549462",
+   "source": "Ents24 (tickets by Gigantic)",
+   "price": 8.96,
+   "note": "No Ceiling Music pre-Christmas house night"
+  },
+  {
    "id": "n103",
    "date": "2026-12-20",
    "time": "",
@@ -3824,6 +3836,17 @@
    "address": "Shakespeare Street",
    "postcode": "NG1 4GH",
    "blurb": "Nottingham Trent Students' Union venue on Shakespeare Street, hosting touring bands and club nights."
+  },
+  {
+   "name": "Mssng Pieces",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Mssng-Pieces/",
+   "area": "Hockley",
+   "cap": "150",
+   "source": "Skiddle",
+   "kind": "bar",
+   "address": "34 Heathcoat Street",
+   "postcode": "NG1 3AA",
+   "blurb": "Vinyl listening bar and Italian kitchen in Hockley, in the old Suede space. Big sound system, with house, disco, soul and Balearic DJ nights."
   }
  ],
  "storyTheme": "On the bill",
