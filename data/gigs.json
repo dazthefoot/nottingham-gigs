@@ -3863,6 +3863,19 @@
    "address": "34 Heathcoat Street",
    "postcode": "NG1 3AA",
    "blurb": "Vinyl listening bar and Italian kitchen in Hockley, in the old Suede space. Big sound system, with house, disco, soul and Balearic DJ nights."
+  },
+  {
+   "name": "The Robin Hood",
+   "url": "",
+   "area": "Sherwood",
+   "cap": "",
+   "source": "",
+   "kind": "small",
+   "address": "540 Mansfield Road, Sherwood",
+   "postcode": "NG5 2FR",
+   "lat": 52.980159,
+   "lon": -1.1468,
+   "blurb": "Big community pub on Mansfield Road in Sherwood. Live music at weekends, free comedy nights, a function room and a decked garden."
   }
  ],
  "storyTheme": "On the bill",
