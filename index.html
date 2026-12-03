@@ -241,9 +241,9 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
   <a class="navcrew" id="navCrew" href="crew/">👥 Crew</a>
-  <button role="tab" data-tab="local" id="t-local">Local specials</button>
   <button role="tab" data-tab="ahead" id="t-ahead">Plan ahead</button>
   <button role="tab" data-tab="mixes" id="t-mixes">DJ mixes</button>
+  <button role="tab" data-tab="local" id="t-local">Local specials</button>
   <button role="tab" data-tab="stories" id="t-stories">Stories</button>
   <button role="tab" data-tab="news" id="t-news">News</button>
   <button role="tab" data-tab="rising" id="t-rising">Rising</button>
@@ -261,7 +261,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
     <div class="reg" id="regulars"></div>
   </div></section>
   <section class="panel band" id="p-local" hidden><div class="wrap">
-    <h2>Local specials</h2><p class="lede">One-off nights put on by Nottingham's own musicians: launches, all-dayers, showcases and parties you won't find on the big listings. Every one is checked before it goes up.</p>
+    <h2>Local specials</h2><p class="lede">One-off nights put on by Nottingham's own musicians: launches, all-dayers and showcases you won't find on the big listings. Every one is checked before it goes up.</p>
     <div id="localList"></div>
   </div></section>
   <section class="panel band" id="p-ahead" hidden><div class="wrap">
@@ -540,7 +540,7 @@ $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if
   const txt='My Notts gigs\n'+s.map(g=>`${dayLabel(g.date)}${g.time?' '+g.time:''}: ${g.artist} @ ${g.venue}`).join('\n')+'\n'+location.href.split('#')[0];
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
 
-const TABS=['gigs','local','ahead','mixes','stories','news','rising','venues','saved'];
+const TABS=['gigs','ahead','mixes','local','stories','news','rising','venues','saved'];
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)});if(t==='venues'&&D.venues&&D.venues.length)renderMap()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 addEventListener('hashchange',show);show();
