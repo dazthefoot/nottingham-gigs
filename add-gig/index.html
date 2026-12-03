@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Add your gig · Notts Gig Guide</title>
+<meta name="description" content="Playing Nottingham? Send your gig details to the Notts Gig Guide.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0a0b">
+<meta property="og:title" content="Add your gig to the Notts Gig Guide">
+<meta property="og:description" content="Fill in your gig details and send them back. Takes two minutes.">
+<meta property="og:image" content="https://nottsgigs.inkroomsolutions.com/img/og-crew.jpg">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#d9d1ca,#3a2f30);--card:light-dark(#f6f2ee,#1f191a);--head:light-dark(#ece6e0,#2a2223);--red:#ff3b1f;--sun:#ffd400;--go:#1f9d55;--err:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Work Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;margin:0;text-transform:uppercase}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.mast{position:relative;isolation:isolate;overflow:hidden;background:#0e0a0b;color:#fff;padding:100px 0 22px;min-height:250px;display:flex;align-items:flex-end}
+.mast img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.mast::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,10,11,.1),rgba(14,10,11,.55) 45%,rgba(14,10,11,.96))}
+.mast .wrap{width:100%}
+.kick{display:block;font:800 12px "Work Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sun);margin-bottom:8px}
+.mast h1{font-size:clamp(44px,11vw,84px);line-height:.9}
+.mast p{margin:12px 0 0;max-width:56ch;font-weight:500;color:rgba(255,255,255,.92);border-left:3px solid var(--red);padding-left:12px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 6px;padding:0;list-style:none;counter-reset:s}
+.steps li{background:var(--card);border-radius:12px;padding:12px 12px 12px 46px;position:relative;font-size:14px;line-height:1.4}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:10px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font:800 13px/24px "Work Sans";text-align:center}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+section{margin:24px 0}
+h2{font-size:28px;margin-bottom:8px}
+.note{color:var(--soft);font-size:14px;line-height:1.45;margin:6px 0 0}
+label,.lab{display:block;font-weight:800;font-size:13px;margin:0 0 4px}
+.req{color:var(--red)}
+input,select,textarea{width:100%;min-height:42px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;font:500 15px "Work Sans",sans-serif}
+textarea{min-height:42px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--sun);outline-offset:0;border-color:var(--ink)}
+.bad{border-color:var(--err)!important;background:color-mix(in srgb,var(--err) 8%,var(--bg))}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--card);border-radius:14px;padding:14px}
+@media(max-width:640px){.who{grid-template-columns:1fr}}
+/* sheet */
+.sheet{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.shead,.row{display:grid;grid-template-columns:34px 1.5fr 128px 86px 1.3fr 1.6fr 84px 130px 1.2fr 1fr 40px;gap:0}
+.shead{background:var(--head);font:800 12px "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.shead div{padding:10px 6px;border-right:1px solid var(--line)}
+.row{border-top:1px solid var(--line);background:var(--bg)}
+.row>div{border-right:1px solid var(--line);padding:4px}
+.row input,.row select,.row textarea{border:0;border-radius:6px;min-height:38px;padding:6px 6px;font-size:14px;background:transparent}
+.row .num{display:flex;align-items:center;justify-content:center;font:800 13px "Work Sans";color:var(--soft);background:var(--head)}
+.row .lab{display:none}
+.num .g{display:none}
+.del{background:none;border:0;color:var(--soft);font-size:20px;cursor:pointer;width:100%;min-height:38px}
+.del:hover{color:var(--err)}
+@media(max-width:980px){
+  .shead{display:none}
+  .sheet{border:0;background:none;overflow:visible}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px;position:relative;background:var(--card)}
+  .row>div{border:0;padding:0}
+  .row .lab{display:block}
+  .row input,.row select,.row textarea{border:1.5px solid var(--line);background:var(--bg);min-height:44px;font-size:16px}
+  .row .num .g{display:inline}
+  .row .num{grid-column:1/-1;justify-content:flex-start;background:none;font:400 22px Anton,Impact,sans-serif;color:var(--ink);text-transform:uppercase}
+  .row .c-artist,.row .c-venue,.row .c-url,.row .c-support,.row .c-notes,.row .c-listen{grid-column:1/-1}
+  .row .c-del{position:absolute;top:8px;right:8px;width:auto}
+  .del{width:44px}
+}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 15px "Work Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.wa{background:#25d366;border-color:#25d366;color:#0b2e17}
+.btn[disabled]{opacity:.5;cursor:default}
+.errs{margin:12px 0 0;padding:10px 12px;border-radius:10px;border:2px solid var(--err);color:var(--err);font-weight:700;font-size:14px}
+.errs ul{margin:4px 0 0;padding-left:18px}
+.out{border:3px solid var(--go);border-radius:16px;padding:16px;background:color-mix(in srgb,var(--go) 8%,var(--bg))}
+.out pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;max-height:340px;overflow:auto;margin:10px 0 0}
+.tips{background:var(--card);border-radius:14px;padding:14px 16px;font-size:14px}
+.tips ul{margin:6px 0 0;padding-left:18px}.tips li{margin:4px 0}
+footer{padding:20px 0 40px;font-size:13px;color:var(--soft)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="mast"><img src="../img/gigs-900.webp" alt="">
+<div class="wrap"><span class="kick">Notts Gig Guide · for artists &amp; promoters</span><h1>Add your gig</h1>
+<p>Playing Nottingham? Pop your gigs in below, one row each, then tap <b>Send</b>. They'll go to Darren to check and add to the guide.</p></div></header>
+
+<main class="wrap">
+<ol class="steps"><li>Fill in a row for each gig. Tap <b>+ Add another gig</b> for more.</li><li>Tap <b>Get my message</b>. We check nothing's missing.</li><li>Send it back to Darren on WhatsApp, email or text.</li></ol>
+
+<section>
+<h2>About you</h2>
+<div class="who">
+<div><label for="from">Your name or band <span class="req">*</span></label><input id="from" maxlength="80" autocomplete="name" placeholder="e.g. Sam from The Hoopers"></div>
+<div><label for="contact">Best way to reach you</label><input id="contact" maxlength="120" placeholder="Phone, email or Instagram (optional)"></div>
+</div>
+<p class="note">Your contact details are only for Darren, in case he has a question. They're never shown in the guide.</p>
+</section>
+
+<section>
+<h2>Your gigs</h2>
+<div class="sheet" role="table" aria-label="Your gigs">
+<div class="shead" role="row"><div>#</div><div>Artist / band *</div><div>Date *</div><div>Start</div><div>Venue *</div><div>Ticket or event link *</div><div>Price £</div><div>Genre</div><div>Support acts</div><div>Notes</div><div></div></div>
+<div id="rows"></div>
+</div>
+<div class="tools"><button class="btn" type="button" id="addRow">+ Add another gig</button><button class="btn" type="button" id="dupRow">Copy last row</button></div>
+<datalist id="venues"></datalist>
+</section>
+
+<section>
+<div class="tips"><b>Tips so your gig goes in quickly</b>
+<ul>
+<li><b>Ticket link:</b> the venue's own page or the official seller (Gigantic, Skiddle, See Tickets, WeGotTickets, DICE, RA…). Free gig with no tickets? Link your event page or socials and put 0 in Price.</li>
+<li>No resale sites like Viagogo or StubHub, please. They can't go in the guide.</li>
+<li><b>Start</b> is the time doors open or the first act is on, whichever you know.</li>
+<li>Anything else, like age limits, a launch party or a special guest? Put it in <b>Notes</b>.</li>
+</ul></div>
+</section>
+
+<section>
+<button class="btn red" type="button" id="make" style="width:100%;font-size:17px;min-height:54px">Get my message</button>
+<div class="errs" id="errs" hidden></div>
+</section>
+
+<section id="outWrap" hidden>
+<div class="out" role="status">
+<h2 style="font-size:30px">Ready to send 🎉</h2>
+<p style="margin:4px 0 0">Send this to <b>Darren</b>, the person who gave you this link.</p>
+<div class="tools">
+<a class="btn wa" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a>
+<a class="btn" id="mail">Email it</a>
+<button class="btn" type="button" id="share" hidden>Share…</button>
+<button class="btn" type="button" id="copy">Copy text</button>
+</div>
+<pre id="msg"></pre>
+<p class="note">WhatsApp asks you to pick a chat, so choose Darren. Your rows are saved on this phone, so you can come back and add more.</p>
+</div>
+</section>
+</main>
+<div class="wrap"><footer>Part of the <a href="../">Notts Gig Guide</a>. Every gig is checked before it goes live.</footer></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GENRES=[['','Pick one'],['indie','Indie & rock'],['electronic','Club & DJs'],['jazz','Jazz, soul & funk'],['hiphop','Hip hop'],['folk','Folk & roots'],['heavy','Punk & metal'],['pop','Pop & other']];
+const KEY='notts-add-gig';
+const FIELDS=['artist','date','time','venue','url','price','genre','support','notes'];
+let rows=[],toastT;
+const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2400)};
+const blank=()=>Object.fromEntries(FIELDS.map(f=>[f,'']));
+const today=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');rows=Array.isArray(s.rows)&&s.rows.length?s.rows.map(r=>({...blank(),...r})):[blank()];$('from').value=s.from||'';$('contact').value=s.contact||''}catch(e){rows=[blank()]}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({rows,from:$('from').value,contact:$('contact').value}))}catch(e){}};
+const cell=(i,f,label,html,cls='')=>`<div class="c-${f} ${cls}"><label class="lab" for="r${i}-${f}">${label}</label>${html}</div>`;
+const render=()=>{const min=today();
+  $('rows').innerHTML=rows.map((r,i)=>`<div class="row" role="row" data-i="${i}">
+   <div class="num"><span class="g">Gig&nbsp;</span>${i+1}</div>
+   ${cell(i,'artist','Artist / band <span class="req">*</span>',`<input id="r${i}-artist" data-f="artist" maxlength="120" value="${esc(r.artist)}" placeholder="Who's playing">`)}
+   ${cell(i,'date','Date <span class="req">*</span>',`<input id="r${i}-date" data-f="date" type="date" min="${min}" value="${esc(r.date)}">`)}
+   ${cell(i,'time','Start',`<input id="r${i}-time" data-f="time" type="time" value="${esc(r.time)}">`)}
+   ${cell(i,'venue','Venue <span class="req">*</span>',`<input id="r${i}-venue" data-f="venue" maxlength="80" list="venues" value="${esc(r.venue)}" placeholder="e.g. The Bodega">`)}
+   ${cell(i,'url','Ticket or event link <span class="req">*</span>',`<input id="r${i}-url" data-f="url" type="url" inputmode="url" maxlength="400" value="${esc(r.url)}" placeholder="https://…">`)}
+   ${cell(i,'price','Price £',`<input id="r${i}-price" data-f="price" inputmode="decimal" maxlength="12" value="${esc(r.price)}" placeholder="0 = free">`)}
+   ${cell(i,'genre','Genre',`<select id="r${i}-genre" data-f="genre">${GENRES.map(([v,l])=>`<option value="${v}"${r.genre===v?' selected':''}>${esc(l)}</option>`).join('')}</select>`)}
+   ${cell(i,'support','Support acts',`<input id="r${i}-support" data-f="support" maxlength="200" value="${esc(r.support)}" placeholder="Optional">`)}
+   ${cell(i,'notes','Notes',`<input id="r${i}-notes" data-f="notes" maxlength="300" value="${esc(r.notes)}" placeholder="Optional">`)}
+   <div class="c-del">${rows.length>1?`<button class="del" type="button" data-del="${i}" aria-label="Remove gig ${i+1}" title="Remove">×</button>`:''}</div>
+  </div>`).join('')};
+$('rows').addEventListener('input',e=>{const el=e.target,row=el.closest('.row');if(!row||!el.dataset.f)return;rows[+row.dataset.i][el.dataset.f]=el.value;el.classList.remove('bad');save()});
+$('rows').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;rows.splice(+b.dataset.del,1);if(!rows.length)rows=[blank()];save();render()});
+['from','contact'].forEach(id=>$(id).addEventListener('input',e=>{e.target.classList.remove('bad');save()}));
+$('addRow').onclick=()=>{rows.push(blank());save();render();$(`r${rows.length-1}-artist`).focus()};
+$('dupRow').onclick=()=>{const l=rows[rows.length-1];rows.push({...l,date:'',url:''});save();render();$(`r${rows.length-1}-date`).focus();toast('Copied. Just change the date and link')};
+// venues from the guide
+fetch('../data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('venues').innerHTML=[...new Set((d.venues||[]).map(v=>v.name))].sort().map(n=>`<option value="${esc(n)}">`).join('')}).catch(()=>{});
+const RESALE=/(viagogo|stubhub|vividseats|seatgeek|tixel|twickets|ticombo|gigsberg|eventworld|ticketcompare)/i;
+const okUrl=u=>{try{const x=new URL(u);return /^https?:$/.test(x.protocol)&&x.hostname.includes('.')}catch(e){return false}};
+const clean=u=>{try{const x=new URL(u);[...x.searchParams.keys()].forEach(k=>{if(/^(utm_|fbclid|gclid|gbraid|wbraid|_gl|aff$|src$|inf$|tl$|mc_|igsh)/i.test(k))x.searchParams.delete(k)});return x.toString().replace(/\?$/,'')}catch(e){return u}};
+const nice=d=>{try{return new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})}catch(e){return d}};
+const gl=v=>(GENRES.find(g=>g[0]===v)||['',''])[1];
+$('make').onclick=()=>{
+  const errs=[],min=today(),used=rows.filter(r=>FIELDS.some(f=>String(r[f]).trim()));
+  document.querySelectorAll('.bad').forEach(el=>el.classList.remove('bad'));
+  const flag=(id,msg)=>{const el=$(id);if(el)el.classList.add('bad');errs.push(msg)};
+  if(!$('from').value.trim())flag('from','Add your name or band at the top.');
+  if(!used.length)errs.push('Fill in at least one gig.');
+  rows.forEach((r,i)=>{if(!used.includes(r))return;const n=`Gig ${i+1}`;
+    if(!r.artist.trim())flag(`r${i}-artist`,`${n}: who's playing?`);
+    if(!r.date)flag(`r${i}-date`,`${n}: add the date.`);else if(r.date<min)flag(`r${i}-date`,`${n}: that date has already passed.`);
+    if(!r.venue.trim())flag(`r${i}-venue`,`${n}: add the venue.`);
+    if(!r.url.trim())flag(`r${i}-url`,`${n}: add a ticket or event link.`);else if(!okUrl(r.url.trim()))flag(`r${i}-url`,`${n}: the link should start with https://`);else if(RESALE.test(r.url))flag(`r${i}-url`,`${n}: that's a resale site. Please use the venue's or official seller's link.`);
+    if(r.price.trim()&&!/^\s*£?\s*\d+(\.\d{1,2})?\s*$/.test(r.price))flag(`r${i}-price`,`${n}: price should be a number, like 12 or 12.50 (0 if free).`)});
+  if(errs.length){$('errs').innerHTML=`Nearly there, just fix these:<ul>${errs.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`;$('errs').hidden=false;$('outWrap').hidden=true;$('errs').scrollIntoView({behavior:'smooth',block:'center'});return}
+  $('errs').hidden=true;
+  const L=['NOTTS GIG GUIDE · GIG SUBMISSION',`From: ${$('from').value.trim()}`+($('contact').value.trim()?` (${$('contact').value.trim()})`:''),`Sent: ${nice(min)}`,`Gigs: ${used.length}`,''];
+  used.forEach((r,i)=>{const p=r.price.replace(/[£\s]/g,'');
+    L.push(`— GIG ${i+1} —`,`Artist: ${r.artist.trim()}`,`Date: ${nice(r.date)} (${r.date})`,`Start: ${r.time||'TBC'}`,`Venue: ${r.venue.trim()}`,`Link: ${clean(r.url.trim())}`,`Price: ${p===''?'not given':(+p===0?'Free':'£'+(+p).toFixed(2).replace(/\.00$/,''))}`);
+    if(r.genre)L.push(`Genre: ${gl(r.genre)} [${r.genre}]`);if(r.support.trim())L.push(`Support: ${r.support.trim()}`);if(r.notes.trim())L.push(`Notes: ${r.notes.trim()}`);L.push('')});
+  const msg=L.join('\n').trim();$('msg').textContent=msg;
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
+  $('mail').href='mailto:?subject='+encodeURIComponent('Gig for the Notts Gig Guide: '+used.map(r=>r.artist.trim()).slice(0,3).join(', '))+'&body='+encodeURIComponent(msg);
+  if(navigator.share){$('share').hidden=false;$('share').onclick=()=>navigator.share({text:msg}).catch(()=>{})}
+  $('outWrap').hidden=false;$('outWrap').scrollIntoView({behavior:'smooth',block:'start'})};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast('Copied. Paste it into a message to Darren')}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Text selected. Tap Copy')}};
+load();render();
+</script>
+<script>window.goatcounter={path:'/add-gig/',title:'Add your gig'}</script>
+<script data-goatcounter="https://dazthefoot.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
