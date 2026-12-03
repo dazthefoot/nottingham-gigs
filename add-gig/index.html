@@ -78,6 +78,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--sun);outline-off
 .pbtn{display:flex!important;align-items:center;gap:8px;min-height:38px;padding:4px 6px;border-radius:8px;border:1.5px dashed var(--line);cursor:pointer;font:700 13px "Work Sans",sans-serif!important;margin:0!important}
 .pbtn img{width:34px;height:44px;object-fit:cover;border-radius:4px}
 .lnk{background:none;border:0;color:var(--soft);text-decoration:underline;font:600 12px "Work Sans",sans-serif;cursor:pointer;padding:2px}
+.next{margin-top:16px;padding-top:14px;border-top:2px dashed color-mix(in srgb,var(--go) 45%,transparent)}
 .out .pthumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.out .pthumbs img{height:90px;border-radius:6px;border:1px solid var(--line)}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 15px "Work Sans",sans-serif;cursor:pointer;text-decoration:none}
@@ -150,7 +151,10 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--soft)}
 <button class="btn" type="button" id="copy">Copy text</button>
 </div>
 <p class="note" id="posternote" hidden style="font-size:15px;color:var(--ink)"></p><div class="pthumbs" id="pthumbs"></div><pre id="msg"></pre>
-<p class="note">WhatsApp asks you to pick a chat, so choose Darren. Your rows are saved on this phone, so you can come back and add more.</p>
+<p class="note">WhatsApp asks you to pick a chat, so choose Darren.</p>
+<div class="next"><b>Sent it? What next?</b>
+<div class="tools"><button class="btn red" type="button" id="newGig">+ Create another gig</button><button class="btn" type="button" id="clearAll">Clear everything</button></div>
+<p class="note" id="nextNote">"Create another gig" starts a fresh gig but keeps your name, the artist and their listen links.</p></div>
 </div>
 </section>
 </main>
@@ -242,6 +246,15 @@ $('make').onclick=()=>{
   else{$('wa').textContent='Send on WhatsApp';$('wa').className='btn wa';if(navigator.share){$('share').hidden=false;$('share').textContent='Share…';$('share').className='btn';$('share').onclick=()=>navigator.share({text:msg}).catch(()=>{})}}
   $('outWrap').hidden=false;$('outWrap').scrollIntoView({behavior:'smooth',block:'start'})};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast('Copied. Paste it into a message to Darren')}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Text selected. Tap Copy')}};
+const fresh=keep=>{POSTERS.forEach(p=>p&&URL.revokeObjectURL(p.url));POSTERS.length=0;
+  const k=keep&&rows.find(r=>r.artist.trim())||null;rows=[k?{...blank(),artist:k.artist,genre:k.genre,listen:k.listen}:blank()];
+  if(!keep){$('from').value='';$('contact').value=''}
+  save();render();$('outWrap').hidden=true;$('errs').hidden=true;$('msg').textContent='';clearArm=false;$('clearAll').textContent='Clear everything';
+  document.querySelector('.sheet').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>$(keep&&k?'r0-date':(keep?'r0-artist':'from')).focus({preventScroll:true}),350)};
+let clearArm=false,clearT;
+$('newGig').onclick=()=>{fresh(true);toast('Ready for your next gig')};
+$('clearAll').onclick=()=>{if(!clearArm){clearArm=true;$('clearAll').textContent='Tap again to clear';clearTimeout(clearT);clearT=setTimeout(()=>{clearArm=false;$('clearAll').textContent='Clear everything'},4000);return}
+  fresh(false);toast('All cleared')};
 load();render();
 </script>
 <script>window.goatcounter={path:'/add-gig/',title:'Add your gig'}</script>
