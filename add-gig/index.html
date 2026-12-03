@@ -45,7 +45,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--sun);outline-off
 @media(max-width:640px){.who{grid-template-columns:1fr}}
 /* sheet */
 .sheet{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
-.shead,.row{display:grid;grid-template-columns:34px 1.4fr 128px 86px 1.2fr 1.5fr 76px 124px 1.7fr 1.1fr 1fr 40px;gap:0;min-width:1240px}
+.shead,.row{display:grid;grid-template-columns:34px 1.4fr 128px 86px 1.2fr 1.6fr 76px 124px 1.7fr 110px 1.1fr 1fr 40px;gap:0;min-width:1360px}
 .sheet{overflow-x:auto}
 .shead{background:var(--head);font:800 12px "Work Sans",sans-serif;text-transform:uppercase;letter-spacing:.04em}
 .shead div{padding:10px 6px;border-right:1px solid var(--line)}
@@ -66,12 +66,19 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--sun);outline-off
   .row input,.row select,.row textarea{border:1.5px solid var(--line);background:var(--bg);min-height:44px;font-size:16px}
   .row .num .g{display:inline}
   .row .num{grid-column:1/-1;justify-content:flex-start;background:none;font:400 22px Anton,Impact,sans-serif;color:var(--ink);text-transform:uppercase}
-  .row .c-artist,.row .c-venue,.row .c-url,.row .c-support,.row .c-notes,.row .c-listen{grid-column:1/-1}
+  .row .c-artist,.row .c-venue,.row .c-url,.row .c-support,.row .c-notes,.row .c-listen,.row .c-poster{grid-column:1/-1}
+  .pbtn{min-height:48px}.pbtn img{width:44px;height:58px}
   .shead,.row{min-width:0}
   .row textarea[data-f=listen]{min-height:96px}
   .row .c-del{position:absolute;top:8px;right:8px;width:auto}
   .del{width:44px}
 }
+.chk{display:flex!important;align-items:center;gap:6px;font:600 12.5px "Work Sans",sans-serif!important;margin:4px 2px 0!important;color:var(--soft);cursor:pointer}.chk input{width:18px;height:18px;min-height:0;accent-color:var(--red);flex:none}
+.pfile{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.pbtn{display:flex!important;align-items:center;gap:8px;min-height:38px;padding:4px 6px;border-radius:8px;border:1.5px dashed var(--line);cursor:pointer;font:700 13px "Work Sans",sans-serif!important;margin:0!important}
+.pbtn img{width:34px;height:44px;object-fit:cover;border-radius:4px}
+.lnk{background:none;border:0;color:var(--soft);text-decoration:underline;font:600 12px "Work Sans",sans-serif;cursor:pointer;padding:2px}
+.out .pthumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.out .pthumbs img{height:90px;border-radius:6px;border:1px solid var(--line)}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 15px "Work Sans",sans-serif;cursor:pointer;text-decoration:none}
 .btn.red{background:var(--red);border-color:var(--red);color:#fff}
@@ -108,7 +115,7 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--soft)}
 <section>
 <h2>Your gigs</h2>
 <div class="sheet" role="table" aria-label="Your gigs">
-<div class="shead" role="row"><div>#</div><div>Artist / band *</div><div>Date *</div><div>Start</div><div>Venue *</div><div>Ticket or event link *</div><div>Price £</div><div>Genre</div><div>Listen links 🎧</div><div>Support acts</div><div>Notes</div><div></div></div>
+<div class="shead" role="row"><div>#</div><div>Artist / band *</div><div>Date *</div><div>Start</div><div>Venue *</div><div>Ticket / event link</div><div>Price £</div><div>Genre</div><div>Listen links 🎧</div><div>Poster</div><div>Support acts</div><div>Notes</div><div></div></div>
 <div id="rows"></div>
 </div>
 <div class="tools"><button class="btn" type="button" id="addRow">+ Add another gig</button><button class="btn" type="button" id="dupRow">Copy last row</button></div>
@@ -118,7 +125,8 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--soft)}
 <section>
 <div class="tips"><b>Tips so your gig goes in quickly</b>
 <ul>
-<li><b>Ticket link:</b> the venue's own page or the official seller (Gigantic, Skiddle, See Tickets, WeGotTickets, DICE, RA…). Free gig with no tickets? Link your event page or socials and put 0 in Price.</li>
+<li><b>Ticket link:</b> the venue's own page or the official seller (Gigantic, Skiddle, See Tickets, WeGotTickets, DICE, RA…). No tickets? Tick <b>pay on the door or free entry</b> and put the door price (or 0) in Price.</li>
+<li><b>Poster:</b> add your gig poster and it'll be shown with your gig. A clear picture or screenshot is fine.</li>
 <li>No resale sites like Viagogo or StubHub, please. They can't go in the guide.</li>
 <li><b>Listen links:</b> anywhere people can hear you before the gig: Spotify, Bandcamp, SoundCloud, Mixcloud, Apple Music, YouTube, plus your Instagram or website. Paste as many as you like, one per line. They show up next to your gig so people can have a listen.</li>
 <li><b>Start</b> is the time doors open or the first act is on, whichever you know.</li>
@@ -141,7 +149,7 @@ footer{padding:20px 0 40px;font-size:13px;color:var(--soft)}
 <button class="btn" type="button" id="share" hidden>Share…</button>
 <button class="btn" type="button" id="copy">Copy text</button>
 </div>
-<pre id="msg"></pre>
+<p class="note" id="posternote" hidden style="font-size:15px;color:var(--ink)"></p><div class="pthumbs" id="pthumbs"></div><pre id="msg"></pre>
 <p class="note">WhatsApp asks you to pick a chat, so choose Darren. Your rows are saved on this phone, so you can come back and add more.</p>
 </div>
 </section>
@@ -155,9 +163,10 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const GENRES=[['','Pick one'],['indie','Indie & rock'],['electronic','Club & DJs'],['jazz','Jazz, soul & funk'],['hiphop','Hip hop'],['folk','Folk & roots'],['heavy','Punk & metal'],['pop','Pop & other']];
 const KEY='notts-add-gig';
 const FIELDS=['artist','date','time','venue','url','price','genre','listen','support','notes'];
+const POSTERS=[];
 let rows=[],toastT;
 const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>el.classList.remove('on'),2400)};
-const blank=()=>Object.fromEntries(FIELDS.map(f=>[f,'']));
+const blank=()=>({...Object.fromEntries(FIELDS.map(f=>[f,''])),door:false});
 const today=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
 const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');rows=Array.isArray(s.rows)&&s.rows.length?s.rows.map(r=>({...blank(),...r})):[blank()];$('from').value=s.from||'';$('contact').value=s.contact||''}catch(e){rows=[blank()]}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({rows,from:$('from').value,contact:$('contact').value}))}catch(e){}};
@@ -169,19 +178,25 @@ const render=()=>{const min=today();
    ${cell(i,'date','Date <span class="req">*</span>',`<input id="r${i}-date" data-f="date" type="date" min="${min}" value="${esc(r.date)}">`)}
    ${cell(i,'time','Start',`<input id="r${i}-time" data-f="time" type="time" value="${esc(r.time)}">`)}
    ${cell(i,'venue','Venue <span class="req">*</span>',`<input id="r${i}-venue" data-f="venue" maxlength="80" list="venues" value="${esc(r.venue)}" placeholder="e.g. The Bodega">`)}
-   ${cell(i,'url','Ticket or event link <span class="req">*</span>',`<input id="r${i}-url" data-f="url" type="url" inputmode="url" maxlength="400" value="${esc(r.url)}" placeholder="https://…">`)}
+   ${cell(i,'url','Ticket or event link',`<input id="r${i}-url" data-f="url" type="url" inputmode="url" maxlength="400" value="${esc(r.url)}" placeholder="${r.door?'Optional':'https://…'}"><label class="chk"><input type="checkbox" data-door="${i}"${r.door?' checked':''}> No tickets: pay on the door or free entry</label>`)}
    ${cell(i,'price','Price £',`<input id="r${i}-price" data-f="price" inputmode="decimal" maxlength="12" value="${esc(r.price)}" placeholder="0 = free">`)}
    ${cell(i,'genre','Genre',`<select id="r${i}-genre" data-f="genre">${GENRES.map(([v,l])=>`<option value="${v}"${r.genre===v?' selected':''}>${esc(l)}</option>`).join('')}</select>`)}
    ${cell(i,'listen','Where can people hear you? 🎧',`<textarea id="r${i}-listen" data-f="listen" rows="1" maxlength="1200" placeholder="Spotify, Bandcamp, SoundCloud, Mixcloud, YouTube… one per line">${esc(r.listen)}</textarea>`)}
+   ${cell(i,'poster','Poster (optional)',`<label class="pbtn" for="r${i}-poster">${POSTERS[i]?`<img src="${POSTERS[i].url}" alt="">`:'🖼️'}<span>${POSTERS[i]?'Change poster':'Add poster'}</span></label><input id="r${i}-poster" class="pfile" type="file" accept="image/*" data-poster="${i}">${POSTERS[i]?`<button type="button" class="lnk" data-unposter="${i}">Remove</button>`:''}`)}
    ${cell(i,'support','Support acts',`<input id="r${i}-support" data-f="support" maxlength="200" value="${esc(r.support)}" placeholder="Optional">`)}
    ${cell(i,'notes','Notes',`<input id="r${i}-notes" data-f="notes" maxlength="300" value="${esc(r.notes)}" placeholder="Optional">`)}
    <div class="c-del">${rows.length>1?`<button class="del" type="button" data-del="${i}" aria-label="Remove gig ${i+1}" title="Remove">×</button>`:''}</div>
   </div>`).join('')};
 $('rows').addEventListener('input',e=>{const el=e.target,row=el.closest('.row');if(!row||!el.dataset.f)return;rows[+row.dataset.i][el.dataset.f]=el.value;el.classList.remove('bad');save()});
-$('rows').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;rows.splice(+b.dataset.del,1);if(!rows.length)rows=[blank()];save();render()});
+$('rows').addEventListener('click',e=>{const u=e.target.closest('[data-unposter]');if(u){const i=+u.dataset.unposter;if(POSTERS[i])URL.revokeObjectURL(POSTERS[i].url);POSTERS[i]=null;render();return}
+  const b=e.target.closest('[data-del]');if(!b)return;const i=+b.dataset.del;rows.splice(i,1);POSTERS.splice(i,1);if(!rows.length)rows=[blank()];save();render()});
+$('rows').addEventListener('change',e=>{const el=e.target;
+  if(el.dataset.door!=null){const i=+el.dataset.door;rows[i].door=el.checked;$(`r${i}-url`).classList.remove('bad');$(`r${i}-url`).placeholder=el.checked?'Optional':'https://…';save();return}
+  if(el.dataset.poster!=null){const i=+el.dataset.poster,f=el.files&&el.files[0];if(!f)return;if(!/^image\//.test(f.type)){toast('That isn\'t a picture');return}if(f.size>15e6){toast('That picture is too big (max 15MB)');return}
+    if(POSTERS[i])URL.revokeObjectURL(POSTERS[i].url);POSTERS[i]={file:f,url:URL.createObjectURL(f)};render();toast('Poster added')}});
 ['from','contact'].forEach(id=>$(id).addEventListener('input',e=>{e.target.classList.remove('bad');save()}));
 $('addRow').onclick=()=>{rows.push(blank());save();render();$(`r${rows.length-1}-artist`).focus()};
-$('dupRow').onclick=()=>{const l=rows[rows.length-1];rows.push({...l,date:'',url:''});save();render();$(`r${rows.length-1}-date`).focus();toast('Copied. Just change the date and link')};
+$('dupRow').onclick=()=>{const l=rows[rows.length-1];POSTERS[rows.length]=POSTERS[rows.length-1]||null;rows.push({...l,date:'',url:''});save();render();$(`r${rows.length-1}-date`).focus();toast('Copied. Just change the date and link')};
 // venues from the guide
 fetch('../data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{$('venues').innerHTML=[...new Set((d.venues||[]).map(v=>v.name))].sort().map(n=>`<option value="${esc(n)}">`).join('')}).catch(()=>{});
 const RESALE=/(viagogo|stubhub|vividseats|seatgeek|tixel|twickets|ticombo|gigsberg|eventworld|ticketcompare)/i;
@@ -201,7 +216,7 @@ $('make').onclick=()=>{
     if(!r.artist.trim())flag(`r${i}-artist`,`${n}: who's playing?`);
     if(!r.date)flag(`r${i}-date`,`${n}: add the date.`);else if(r.date<min)flag(`r${i}-date`,`${n}: that date has already passed.`);
     if(!r.venue.trim())flag(`r${i}-venue`,`${n}: add the venue.`);
-    if(!r.url.trim())flag(`r${i}-url`,`${n}: add a ticket or event link.`);else if(!okUrl(r.url.trim()))flag(`r${i}-url`,`${n}: the link should start with https://`);else if(RESALE.test(r.url))flag(`r${i}-url`,`${n}: that's a resale site. Please use the venue's or official seller's link.`);
+    if(!r.url.trim()){if(!r.door)flag(`r${i}-url`,`${n}: add a ticket or event link, or tick "No tickets" if it's pay on the door or free.`)}else if(!okUrl(r.url.trim()))flag(`r${i}-url`,`${n}: the link should start with https://`);else if(RESALE.test(r.url))flag(`r${i}-url`,`${n}: that's a resale site. Please use the venue's or official seller's link.`);
     const ls=r.listen.split(/[\s,]+/).map(x=>x.trim()).filter(Boolean);
     const badL=ls.filter(x=>!okUrl(/^https?:/i.test(x)?x:'https://'+x));if(badL.length)flag(`r${i}-listen`,`${n}: some listen links don't look right (${badL.join(' ').slice(0,50)}). Paste full links, one per line.`);
     if(r.price.trim()&&!/^\s*£?\s*\d+(\.\d{1,2})?\s*$/.test(r.price))flag(`r${i}-price`,`${n}: price should be a number, like 12 or 12.50 (0 if free).`)});
@@ -209,14 +224,22 @@ $('make').onclick=()=>{
   $('errs').hidden=true;
   const L=['NOTTS GIG GUIDE · GIG SUBMISSION',`From: ${$('from').value.trim()}`+($('contact').value.trim()?` (${$('contact').value.trim()})`:''),`Sent: ${nice(min)}`,`Gigs: ${used.length}`,''];
   used.forEach((r,i)=>{const p=r.price.replace(/[£\s]/g,'');
-    L.push(`— GIG ${i+1} —`,`Artist: ${r.artist.trim()}`,`Date: ${nice(r.date)} (${r.date})`,`Start: ${r.time||'TBC'}`,`Venue: ${r.venue.trim()}`,`Link: ${clean(r.url.trim())}`,`Price: ${p===''?'not given':(+p===0?'Free':'£'+(+p).toFixed(2).replace(/\.00$/,''))}`);
+    L.push(`— GIG ${i+1} —`,`Artist: ${r.artist.trim()}`,`Date: ${nice(r.date)} (${r.date})`,`Start: ${r.time||'TBC'}`,`Venue: ${r.venue.trim()}`,(r.url.trim()?`Link: ${clean(r.url.trim())}`:`Link: none (pay on the door / free entry)`),`Price: ${p===''?'not given':(+p===0?'Free':'£'+(+p).toFixed(2).replace(/\.00$/,''))}`);
+    if(r.url.trim()&&r.door)L.push('Entry: pay on the door / free entry');
+    if(POSTERS[rows.indexOf(r)])L.push(`Poster: attached (${POSTERS[rows.indexOf(r)].file.name})`);
     if(r.genre)L.push(`Genre: ${gl(r.genre)} [${r.genre}]`);
     const ls=[...new Set(r.listen.split(/[\s,]+/).map(x=>x.trim()).filter(Boolean).map(x=>clean(/^https?:/i.test(x)?x:'https://'+x)))];
     if(ls.length){L.push('Listen:');ls.forEach(u=>L.push(`  ${plat(u)}: ${u}`))}if(r.support.trim())L.push(`Support: ${r.support.trim()}`);if(r.notes.trim())L.push(`Notes: ${r.notes.trim()}`);L.push('')});
   const msg=L.join('\n').trim();$('msg').textContent=msg;
   $('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
   $('mail').href='mailto:?subject='+encodeURIComponent('Gig for the Notts Gig Guide: '+used.map(r=>r.artist.trim()).slice(0,3).join(', '))+'&body='+encodeURIComponent(msg);
-  if(navigator.share){$('share').hidden=false;$('share').onclick=()=>navigator.share({text:msg}).catch(()=>{})}
+  const files=[...new Set(used.map(r=>POSTERS[rows.indexOf(r)]).filter(Boolean))].map(p=>p.file);
+  $('pthumbs').innerHTML=files.length?used.map(r=>POSTERS[rows.indexOf(r)]).filter(Boolean).filter((p,k,a)=>a.indexOf(p)===k).map(p=>`<img src="${p.url}" alt="">`).join(''):'';
+  const canFiles=files.length&&navigator.canShare&&navigator.canShare({files});
+  $('posternote').innerHTML=files.length?(canFiles?`Tap <b>Send with poster${files.length>1?'s':''}</b>, then pick WhatsApp (or any app) and choose Darren. The poster goes with your message.`:`Your poster${files.length>1?'s':''} can't be attached automatically on this device. Send the message, then send the poster${files.length>1?'s':''} to Darren in the same chat or email.`):'';
+  $('posternote').hidden=!files.length;
+  if(canFiles){$('share').hidden=false;$('share').textContent=`Send with poster${files.length>1?'s':''}`;$('share').className='btn wa';$('share').onclick=()=>navigator.share({text:msg,files}).catch(()=>{});$('wa').textContent='WhatsApp (text only)';$('wa').className='btn'}
+  else{$('wa').textContent='Send on WhatsApp';$('wa').className='btn wa';if(navigator.share){$('share').hidden=false;$('share').textContent='Share…';$('share').className='btn';$('share').onclick=()=>navigator.share({text:msg}).catch(()=>{})}}
   $('outWrap').hidden=false;$('outWrap').scrollIntoView({behavior:'smooth',block:'start'})};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast('Copied. Paste it into a message to Darren')}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Text selected. Tap Copy')}};
 load();render();
