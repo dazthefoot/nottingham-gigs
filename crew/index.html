@@ -118,7 +118,7 @@ const dayDiff=s=>Math.round((dOf(s)-today())/864e5-.5);
 const keyOf=g=>(g.date+'-'+norm(g.artist).slice(0,40)).replace(/[^a-z0-9-]+/g,'-');
 const fmt=(s,o)=>dOf(s).toLocaleDateString('en-GB',o);
 const shortD=s=>fmt(s,{weekday:'short',day:'numeric',month:'short'});
-const GC={indie:'#ff3b1f',electronic:'#2a3cff',jazz:'#b8452f',hiphop:'#7a1fff',folk:'#1f8a5b',heavy:'#3a3330',pop:'#ff2a8a'};
+const GC={indie:'#ff3b1f',electronic:'#2a3cff',jazz:'#b8452f',hiphop:'#7a1fff',folk:'#1f8a5b',reggae:'#009b3a',heavy:'#3a3330',pop:'#ff2a8a'};
 const fcol=n=>{let h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 60% 40%)`};
 const ini=n=>String(n||'?').trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase()||'?';
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)};

@@ -401,7 +401,7 @@ const renderMap=async()=>{const MW=[['tonight','Tonight'],['week','Next 7 days']
   setTimeout(()=>MAP.invalidateSize(),50);
   $('mapNote').textContent=(shown?'':'No mapped venues have gigs in this window. ')+(unmapped?`${unmapped} smaller venues aren't on the map yet. They're added as their addresses are checked each Monday.`:'')};
 
-const G={indie:['Indie & rock','#2a3cff'],electronic:['Club & DJs','#ff3b1f'],jazz:['Jazz, soul & funk','#e08a00'],hiphop:['Hip hop','#8a2be2'],folk:['Folk & roots','#0f8a5f'],heavy:['Punk & metal','#16120f'],pop:['Pop & other','#ff5fa2']};
+const G={indie:['Indie & rock','#2a3cff'],electronic:['Club & DJs','#ff3b1f'],jazz:['Jazz, soul & funk','#e08a00'],hiphop:['Hip hop','#8a2be2'],folk:['Folk & roots','#0f8a5f'],reggae:['Dub & reggae','#009b3a'],heavy:['Punk & metal','#16120f'],pop:['Pop & other','#ff5fa2']};
 const LIGHT=new Set([]);
 const col=g=>(G[g]||G.pop)[1];
 const lab=g=>(G[g]||G.pop)[0];
