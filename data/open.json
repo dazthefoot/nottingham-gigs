@@ -60,6 +60,28 @@
    "url": "https://www.facebook.com/share/1Cdo7A61jT/",
    "source": "Crafty Teller on Facebook",
    "checked": "2026-12-03"
+  },
+  {
+   "id": "om-heart-ruddington",
+   "kind": "mic",
+   "name": "Open Mic Night",
+   "venue": "The Heart at Ruddington",
+   "area": "Easthorpe Street, Ruddington, NG11 6LB",
+   "rule": {
+    "type": "nth",
+    "n": 3,
+    "day": 5
+   },
+   "time": "20:00",
+   "until": "22:30",
+   "price": "Free",
+   "how": "Just sign up on the night",
+   "kit": "Amplified set-up provided",
+   "host": "Emma Bladon Jones",
+   "blurb": "Monthly village open mic hosted by Emma Bladon Jones, 8pm till about 10:30.",
+   "url": "https://theheartruddington.com/",
+   "source": "The Heart at Ruddington (confirmed by the pub)",
+   "checked": "2026-12-03"
   }
  ]
 }
