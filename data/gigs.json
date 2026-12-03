@@ -982,7 +982,9 @@
    "venue": "Nottingham Secret Garden",
    "genre": "electronic",
    "url": "https://ra.co/events/2593749",
-   "source": "Resident Advisor"
+   "source": "Resident Advisor",
+   "support": "TITAN, NORTY, MJOI, 5X, T28, DEL, JESSTA, JAMELIA, DUTTY ADDO, MOUTH",
+   "note": "Drum & bass from Hooked Sounds x Distinct, 9pm–3am, last entry 12:30am, 18+"
   },
   {
    "id": "n018",
@@ -3890,6 +3892,19 @@
    "lat": 52.980159,
    "lon": -1.1468,
    "blurb": "Big community pub on Mansfield Road in Sherwood. Live music at weekends, free comedy nights, a function room and a decked garden."
+  },
+  {
+   "name": "Nottingham Secret Garden",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Nottingham-Secret-Garden/",
+   "area": "Trinity Walk",
+   "cap": "",
+   "source": "Skiddle",
+   "kind": "club",
+   "address": "17 Trinity Walk",
+   "postcode": "NG1 2AN",
+   "lat": 52.955482,
+   "lon": -1.149072,
+   "blurb": "City-centre garden bar and club off Trinity Square, with beer-garden raves, cocktails and late drum & bass and house nights."
   }
  ],
  "storyTheme": "On the bill",
