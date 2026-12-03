@@ -49,6 +49,16 @@
    "soldOut": true
   },
   {
+   "id": "n003",
+   "date": "2026-12-02",
+   "time": "",
+   "artist": "The Molotovs",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43495803-molotovs-at-rough-trade-nottingham",
+   "source": "Songkick"
+  },
+  {
    "id": "g03",
    "date": "2026-12-02",
    "time": "19:00",
@@ -89,58 +99,6 @@
    "venue": "Peggy's Skylight",
    "genre": "jazz",
    "url": "https://www.songkick.com/concerts/43208516-mamas-gun-at-peggys-skylight",
-   "source": "Songkick"
-  },
-  {
-   "id": "n003",
-   "date": "2026-12-02",
-   "time": "",
-   "artist": "The Molotovs",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43495803-molotovs-at-rough-trade-nottingham",
-   "source": "Songkick"
-  },
-  {
-   "id": "g06",
-   "date": "2026-12-03",
-   "time": "18:30",
-   "artist": "Fat Dog",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://rock-city.co.uk/gigs/fat-dog-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City",
-   "support": "Lemonsuckr, GANS"
-  },
-  {
-   "id": "g07",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "artist": "Wings of Desire",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43221257-wings-of-desire-at-bodega",
-   "source": "Songkick"
-  },
-  {
-   "id": "n113",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "artist": "Chloe Rodgers",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/chloe-rodgers-tickets/nottingham-the-grove/2026-12-03-19-00",
-   "source": "Gigantic",
-   "note": "Full band show"
-  },
-  {
-   "id": "n002",
-   "date": "2026-12-03",
-   "time": "19:30",
-   "artist": "Mamas Gun",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43208524-mamas-gun-at-peggys-skylight",
    "source": "Songkick"
   },
   {
@@ -185,48 +143,46 @@
    "source": "Songkick"
   },
   {
-   "id": "g10",
-   "date": "2026-12-04",
+   "id": "g06",
+   "date": "2026-12-03",
    "time": "18:30",
-   "artist": "Gaz Brookfield & The Company of Thieves",
-   "venue": "Rescue Rooms",
-   "genre": "folk",
-   "url": "https://www.songkick.com/venues/67917-rescue-rooms/calendar",
+   "artist": "Fat Dog",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/fat-dog-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City",
+   "support": "Lemonsuckr, GANS"
+  },
+  {
+   "id": "g07",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "artist": "Wings of Desire",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43221257-wings-of-desire-at-bodega",
    "source": "Songkick"
   },
   {
-   "id": "c01",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "artist": "Getdown Services",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://beta.ents24.com/nottingham-events/rock-city",
-   "source": "Ents24"
-  },
-  {
-   "id": "g09",
-   "date": "2026-12-04",
+   "id": "n113",
+   "date": "2026-12-03",
    "time": "19:00",
-   "artist": "Déjà Vega",
-   "venue": "The Bodega",
+   "artist": "Chloe Rodgers",
+   "venue": "The Grove",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/deja-vega/7493567",
-   "source": "Ents24",
-   "note": "Psychedelic rock trio"
+   "url": "https://gigantic.com/chloe-rodgers-tickets/nottingham-the-grove/2026-12-03-19-00",
+   "source": "Gigantic",
+   "note": "Full band show"
   },
   {
-   "id": "g11",
-   "date": "2026-12-04",
-   "time": "22:00",
-   "artist": "Hospital30 x Critical Sound",
-   "support": "Fred V, Hoax, Simula, SMG",
-   "title": "Square One: two-room takeover",
-   "venue": "Stealth & Rescue Rooms",
-   "genre": "electronic",
-   "url": "https://www.skiddle.com/e/42649167",
-   "source": "Skiddle",
-   "note": "Hospital Records' 30th birthday, 10pm to 4am"
+   "id": "n002",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "artist": "Mamas Gun",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43208524-mamas-gun-at-peggys-skylight",
+   "source": "Songkick"
   },
   {
    "id": "g12",
@@ -303,25 +259,48 @@
    "source": "Songkick"
   },
   {
-   "id": "c02",
-   "date": "2026-12-05",
+   "id": "g10",
+   "date": "2026-12-04",
    "time": "18:30",
-   "artist": "The Hunna: Farewell Tour",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://rock-city.co.uk/gig-guide/",
-   "source": "Rock City"
+   "artist": "Gaz Brookfield & The Company of Thieves",
+   "venue": "Rescue Rooms",
+   "genre": "folk",
+   "url": "https://www.songkick.com/venues/67917-rescue-rooms/calendar",
+   "source": "Songkick"
   },
   {
-   "id": "n114",
-   "date": "2026-12-05",
-   "time": "19:00",
-   "artist": "Bucko",
-   "venue": "The Grove",
+   "id": "c01",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "artist": "Getdown Services",
+   "venue": "Rock City",
    "genre": "indie",
-   "url": "https://gigantic.com/bucko-uk-tickets/nottingham-the-grove/2026-12-05-19-00",
-   "source": "Gigantic",
-   "note": "Christmas Bash & EP launch"
+   "url": "https://beta.ents24.com/nottingham-events/rock-city",
+   "source": "Ents24"
+  },
+  {
+   "id": "g09",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "artist": "Déjà Vega",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/deja-vega/7493567",
+   "source": "Ents24",
+   "note": "Psychedelic rock trio"
+  },
+  {
+   "id": "g11",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "artist": "Hospital30 x Critical Sound",
+   "support": "Fred V, Hoax, Simula, SMG",
+   "title": "Square One: two-room takeover",
+   "venue": "Stealth & Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/e/42649167",
+   "source": "Skiddle",
+   "note": "Hospital Records' 30th birthday, 10pm to 4am"
   },
   {
    "id": "g16",
@@ -419,37 +398,25 @@
    "note": "Old Bus Depot"
   },
   {
-   "id": "n115",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "artist": "Keane Baldwin",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/keane-baldwin-matinee-show-tickets/nottingham-the-grove/2026-12-06-13-00",
-   "source": "Gigantic",
-   "note": "Matinee show"
-  },
-  {
-   "id": "g20",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "artist": "Paint By Numbers",
-   "title": "All-day show",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.planomato.com/en/nottingham/p/paint-by-numbers-nottingham",
-   "source": "Planomato",
-   "note": "Doors 2pm, 16+"
-  },
-  {
-   "id": "c03",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "artist": "Ash: 1977 30th Anniversary",
+   "id": "c02",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "artist": "The Hunna: Farewell Tour",
    "venue": "Rock City",
    "genre": "indie",
-   "url": "https://rock-city.co.uk/gigs/ash-2-rock-city-nottingham-tickets-2026/",
+   "url": "https://rock-city.co.uk/gig-guide/",
    "source": "Rock City"
+  },
+  {
+   "id": "n114",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "artist": "Bucko",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/bucko-uk-tickets/nottingham-the-grove/2026-12-05-19-00",
+   "source": "Gigantic",
+   "note": "Christmas Bash & EP launch"
   },
   {
    "id": "g21",
@@ -485,6 +452,49 @@
    "support": "Clambake"
   },
   {
+   "id": "n115",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "artist": "Keane Baldwin",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/keane-baldwin-matinee-show-tickets/nottingham-the-grove/2026-12-06-13-00",
+   "source": "Gigantic",
+   "note": "Matinee show"
+  },
+  {
+   "id": "g20",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "artist": "Paint By Numbers",
+   "title": "All-day show",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.planomato.com/en/nottingham/p/paint-by-numbers-nottingham",
+   "source": "Planomato",
+   "note": "Doors 2pm, 16+"
+  },
+  {
+   "id": "c03",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "artist": "Ash: 1977 30th Anniversary",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://rock-city.co.uk/gigs/ash-2-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City"
+  },
+  {
+   "id": "b01",
+   "date": "2026-12-07",
+   "time": "",
+   "artist": "Green Star",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43408544-green-star-at-bodega",
+   "source": "Songkick"
+  },
+  {
    "id": "n116",
    "date": "2026-12-07",
    "time": "18:30",
@@ -495,13 +505,23 @@
    "source": "Gigantic"
   },
   {
-   "id": "b01",
-   "date": "2026-12-07",
+   "id": "g23",
+   "date": "2026-12-08",
    "time": "",
-   "artist": "Green Star",
-   "venue": "The Bodega",
+   "artist": "Andrew Cushin",
+   "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43408544-green-star-at-bodega",
+   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
+   "source": "Ents24"
+  },
+  {
+   "id": "n095",
+   "date": "2026-12-08",
+   "time": "",
+   "artist": "Dog Explosion",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524846-dog-explosion-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
@@ -538,26 +558,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "g23",
-   "date": "2026-12-08",
-   "time": "",
-   "artist": "Andrew Cushin",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
-  },
-  {
-   "id": "n095",
-   "date": "2026-12-08",
-   "time": "",
-   "artist": "Dog Explosion",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524846-dog-explosion-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
    "id": "n118",
    "date": "2026-12-09",
    "time": "19:00",
@@ -588,6 +588,17 @@
    "genre": "folk",
    "url": "https://www.countrymusic.co.uk/event/demi-marriner-blossoming-tour-2026-10/",
    "source": "Country Music"
+  },
+  {
+   "id": "n096",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "Slackrr",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43420333-slackrr-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Parallel States, Rhythm Eaters"
   },
   {
    "id": "g26",
@@ -653,15 +664,69 @@
    "support": "Garage room plus a dub-to-jungle room"
   },
   {
-   "id": "n096",
-   "date": "2026-12-10",
+   "id": "g29",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Slackrr",
-   "venue": "Billy Bootleggers",
+   "artist": "Slift",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.rescuerooms.com/gigs/slift-rescue-rooms-nottingham-tickets-2026/",
+   "source": "Rescue Rooms",
+   "note": "French space-rock heavyweights",
+   "support": "Hey Colossus"
+  },
+  {
+   "id": "h03",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Thistle",
+   "venue": "The Chapel at The Angel",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43420333-slackrr-at-billy-bootleggers",
+   "url": "https://www.stereoboard.com/thistle-tickets/nottingham/2026-12-11",
+   "source": "Stereoboard"
+  },
+  {
+   "id": "n010",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "As December Falls",
+   "venue": "Rough Trade",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43492536-as-december-falls-at-rough-trade-nottingham",
+   "source": "Songkick"
+  },
+  {
+   "id": "n011",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Downtown Boys",
+   "venue": "Fisher Gate Point",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43295478-downtown-boys-at-old-bus-depot",
    "source": "Songkick",
-   "support": "Parallel States, Rhythm Eaters"
+   "support": "Blind Eye, Big Break",
+   "note": "Old Bus Depot"
+  },
+  {
+   "id": "n012",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Verb T",
+   "venue": "Billy Bootleggers",
+   "genre": "hiphop",
+   "url": "https://www.songkick.com/concerts/43421270-verb-t-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Heavy Links"
+  },
+  {
+   "id": "n013",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Scott Steer",
+   "venue": "Stealth",
+   "genre": "electronic",
+   "url": "https://www.songkick.com/concerts/43483744-scott-steer-at-stealth",
+   "source": "Songkick"
   },
   {
    "id": "c04",
@@ -740,68 +805,85 @@
    "source": "Resident Advisor"
   },
   {
-   "id": "g29",
-   "date": "2026-12-11",
+   "id": "g34",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Slift",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://www.rescuerooms.com/gigs/slift-rescue-rooms-nottingham-tickets-2026/",
-   "source": "Rescue Rooms",
-   "note": "French space-rock heavyweights",
-   "support": "Hey Colossus"
+   "artist": "Rossettis",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/rough-trade",
+   "source": "Ents24"
   },
   {
-   "id": "h03",
-   "date": "2026-12-11",
+   "id": "e02",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Thistle",
-   "venue": "The Chapel at The Angel",
+   "artist": "Marseille",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
+   "source": "Ents24"
+  },
+  {
+   "id": "p02",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "The Clause",
+   "venue": "The Palais",
    "genre": "indie",
-   "url": "https://www.stereoboard.com/thistle-tickets/nottingham/2026-12-11",
+   "url": "https://www.stereoboard.com/venues/nottingham/palais",
    "source": "Stereoboard"
   },
   {
-   "id": "n010",
-   "date": "2026-12-11",
+   "id": "n015",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "As December Falls",
-   "venue": "Rough Trade",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43492536-as-december-falls-at-rough-trade-nottingham",
+   "artist": "Amanda Whiting",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43471453-amanda-whiting-at-peggys-skylight",
    "source": "Songkick"
   },
   {
-   "id": "n011",
-   "date": "2026-12-11",
+   "id": "n016",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Downtown Boys",
-   "venue": "Fisher Gate Point",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43295478-downtown-boys-at-old-bus-depot",
-   "source": "Songkick",
-   "support": "Blind Eye, Big Break",
-   "note": "Old Bus Depot"
-  },
-  {
-   "id": "n012",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Verb T",
-   "venue": "Billy Bootleggers",
-   "genre": "hiphop",
-   "url": "https://www.songkick.com/concerts/43421270-verb-t-at-billy-bootleggers",
-   "source": "Songkick",
-   "support": "Heavy Links"
-  },
-  {
-   "id": "n013",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Scott Steer",
-   "venue": "Stealth",
+   "artist": "Denon Reed",
+   "venue": "Unit 13",
    "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43483744-scott-steer-at-stealth",
+   "url": "https://www.songkick.com/concerts/43424936-denon-reed-at-unit-13",
+   "source": "Songkick",
+   "support": "Danny Bond, JTJ Productions"
+  },
+  {
+   "id": "n017",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Spike",
+   "venue": "The Model",
+   "genre": "electronic",
+   "url": "https://www.songkick.com/concerts/43499732-spike-at-model",
+   "source": "Songkick"
+  },
+  {
+   "id": "n097",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Papa Shango",
+   "venue": "Billy Bootleggers",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43420335-papa-shango-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Dead Happy"
+  },
+  {
+   "id": "n098",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Starscreen",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43524453-starscreen-at-billy-bootleggers",
    "source": "Songkick"
   },
   {
@@ -889,86 +971,25 @@
    "source": "Resident Advisor"
   },
   {
-   "id": "g34",
-   "date": "2026-12-12",
+   "id": "n018",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "Rossettis",
-   "venue": "Rough Trade",
+   "artist": "cowboyy",
+   "venue": "The Chapel at The Angel",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/rough-trade",
-   "source": "Ents24"
+   "url": "https://www.songkick.com/concerts/43395783-cowboyy-at-chapel-at-the-angel-microbrewery",
+   "source": "Songkick"
   },
   {
-   "id": "e02",
-   "date": "2026-12-12",
+   "id": "n019",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "Marseille",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
-  },
-  {
-   "id": "p02",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "The Clause",
-   "venue": "The Palais",
-   "genre": "indie",
-   "url": "https://www.stereoboard.com/venues/nottingham/palais",
-   "source": "Stereoboard"
-  },
-  {
-   "id": "n015",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Amanda Whiting",
+   "artist": "Kirsty Merryn",
    "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43471453-amanda-whiting-at-peggys-skylight",
-   "source": "Songkick"
-  },
-  {
-   "id": "n016",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Denon Reed",
-   "venue": "Unit 13",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43424936-denon-reed-at-unit-13",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43460603-kirsty-merryn-at-peggys-skylight",
    "source": "Songkick",
-   "support": "Danny Bond, JTJ Productions"
-  },
-  {
-   "id": "n017",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Spike",
-   "venue": "The Model",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43499732-spike-at-model",
-   "source": "Songkick"
-  },
-  {
-   "id": "n097",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Papa Shango",
-   "venue": "Billy Bootleggers",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43420335-papa-shango-at-billy-bootleggers",
-   "source": "Songkick",
-   "support": "Dead Happy"
-  },
-  {
-   "id": "n098",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Starscreen",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524453-starscreen-at-billy-bootleggers",
-   "source": "Songkick"
+   "support": "Chris Avery"
   },
   {
    "id": "t01",
@@ -1024,27 +1045,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "n018",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "cowboyy",
-   "venue": "The Chapel at The Angel",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43395783-cowboyy-at-chapel-at-the-angel-microbrewery",
-   "source": "Songkick"
-  },
-  {
-   "id": "n019",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Kirsty Merryn",
-   "venue": "Peggy's Skylight",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43460603-kirsty-merryn-at-peggys-skylight",
-   "source": "Songkick",
-   "support": "Chris Avery"
-  },
-  {
    "id": "n020",
    "date": "2026-12-14",
    "time": "",
@@ -1096,6 +1096,26 @@
    "source": "Gigantic"
   },
   {
+   "id": "n021",
+   "date": "2026-12-17",
+   "time": "",
+   "artist": "John Otway",
+   "venue": "Rock City",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43117439-john-otway-at-nottingham-rock-city",
+   "source": "Songkick"
+  },
+  {
+   "id": "n022",
+   "date": "2026-12-17",
+   "time": "",
+   "artist": "Divorce",
+   "venue": "Movers",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43513874-divorce-uk-at-movers",
+   "source": "Songkick"
+  },
+  {
    "id": "g40",
    "date": "2026-12-17",
    "time": "19:00",
@@ -1117,94 +1137,6 @@
    "url": "https://gigantic.com/mallory-chipman-/-lily-monaghan-tickets/nottingham-the-grove/2026-12-17-19-00",
    "source": "Gigantic",
    "support": "Lily Monaghan"
-  },
-  {
-   "id": "n021",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "John Otway",
-   "venue": "Rock City",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43117439-john-otway-at-nottingham-rock-city",
-   "source": "Songkick"
-  },
-  {
-   "id": "n022",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "Divorce",
-   "venue": "Movers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43513874-divorce-uk-at-movers",
-   "source": "Songkick"
-  },
-  {
-   "id": "e04",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "artist": "Sharp Class",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.rescuerooms.com/gigs/sharp-class-rescue-rooms-nottingham-tickets-2026/",
-   "source": "Rescue Rooms",
-   "support": "Cian Downing, The Last Orders"
-  },
-  {
-   "id": "g41",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "The Dunwells",
-   "venue": "Rough Trade",
-   "genre": "folk",
-   "url": "https://www.ents24.com/nottingham-events/rough-trade/the-dunwells/7532218",
-   "source": "Ents24",
-   "note": "Rescheduled from September"
-  },
-  {
-   "id": "n024",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "Vordermann",
-   "venue": "JT Soar",
-   "genre": "indie",
-   "url": "https://wegottickets.com/f/28012",
-   "source": "WeGotTickets",
-   "support": "Oh Doom!, Haints"
-  },
-  {
-   "id": "n112",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "Eat Static",
-   "support": "Filter Sequence, Steve Hardaker",
-   "venue": "The Old Cold Store",
-   "genre": "electronic",
-   "note": "Club Onion",
-   "url": "https://ehtickets.com/event/eat-static-nottingham/",
-   "source": "Event Horizon Tickets",
-   "price": 22.4
-  },
-  {
-   "id": "n126",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "Soft Serve Presents Grove Actually",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-18-19-00",
-   "source": "Gigantic",
-   "note": "Night one"
-  },
-  {
-   "id": "r08",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "artist": "RUFFGROOVE x Starz21 Mad Friday",
-   "venue": "Starz 21, Mansfield",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2594661",
-   "source": "Resident Advisor",
-   "support": "Mister Speaker, Paul Daws"
   },
   {
    "id": "r06",
@@ -1309,15 +1241,72 @@
    "source": "Songkick"
   },
   {
-   "id": "n127",
-   "date": "2026-12-19",
+   "id": "e04",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "artist": "Sharp Class",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/gigs/sharp-class-rescue-rooms-nottingham-tickets-2026/",
+   "source": "Rescue Rooms",
+   "support": "Cian Downing, The Last Orders"
+  },
+  {
+   "id": "g41",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "The Dunwells",
+   "venue": "Rough Trade",
+   "genre": "folk",
+   "url": "https://www.ents24.com/nottingham-events/rough-trade/the-dunwells/7532218",
+   "source": "Ents24",
+   "note": "Rescheduled from September"
+  },
+  {
+   "id": "n024",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "Vordermann",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/28012",
+   "source": "WeGotTickets",
+   "support": "Oh Doom!, Haints"
+  },
+  {
+   "id": "n112",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "Eat Static",
+   "support": "Filter Sequence, Steve Hardaker",
+   "venue": "The Old Cold Store",
+   "genre": "electronic",
+   "note": "Club Onion",
+   "url": "https://ehtickets.com/event/eat-static-nottingham/",
+   "source": "Event Horizon Tickets",
+   "price": 22.4
+  },
+  {
+   "id": "n126",
+   "date": "2026-12-18",
    "time": "19:00",
    "artist": "Soft Serve Presents Grove Actually",
    "venue": "The Grove",
    "genre": "indie",
-   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-19-19-00",
+   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-18-19-00",
    "source": "Gigantic",
-   "note": "Night two"
+   "note": "Night one"
+  },
+  {
+   "id": "r08",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "RUFFGROOVE x Starz21 Mad Friday",
+   "venue": "Starz 21, Mansfield",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2594661",
+   "source": "Resident Advisor",
+   "support": "Mister Speaker, Paul Daws"
   },
   {
    "id": "c06",
@@ -1358,6 +1347,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43524852-slick-at-billy-bootleggers",
    "source": "Songkick"
+  },
+  {
+   "id": "n127",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "artist": "Soft Serve Presents Grove Actually",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/soft-serve-presents-grove-actually-tickets/nottingham-the-grove/2026-12-19-19-00",
+   "source": "Gigantic",
+   "note": "Night two"
   },
   {
    "id": "n103",
@@ -1412,17 +1412,6 @@
    "source": "Songkick"
   },
   {
-   "id": "r09",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "artist": "RUFFGROOVE Boxing Day",
-   "venue": "Ye Olde Ramme Inne, Mansfield",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2594662",
-   "source": "Resident Advisor",
-   "support": "B3Z, Mister Speaker, Paul Daws and more"
-  },
-  {
    "id": "n032",
    "date": "2026-12-26",
    "time": "",
@@ -1444,15 +1433,15 @@
    "source": "Songkick"
   },
   {
-   "id": "n034",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "artist": "Stuart Pearce + Friends",
-   "venue": "JT Soar",
-   "genre": "indie",
-   "url": "https://wegottickets.com/f/30847",
-   "source": "WeGotTickets",
-   "support": "Dog Explosion"
+   "id": "r09",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "artist": "RUFFGROOVE Boxing Day",
+   "venue": "Ye Olde Ramme Inne, Mansfield",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2594662",
+   "source": "Resident Advisor",
+   "support": "B3Z, Mister Speaker, Paul Daws and more"
   },
   {
    "id": "c07",
@@ -1494,6 +1483,17 @@
    "genre": "electronic",
    "url": "https://www.songkick.com/concerts/43551956-zero-at-brickworks",
    "source": "Songkick"
+  },
+  {
+   "id": "n034",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "artist": "Stuart Pearce + Friends",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/30847",
+   "source": "WeGotTickets",
+   "support": "Dog Explosion"
   },
   {
    "id": "n036",
@@ -1589,16 +1589,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "n129",
-   "date": "2027-01-16",
-   "time": "19:00",
-   "artist": "Calaveras",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/calaveras-live-at-the-grove-nottingham-tickets/nottingham-the-grove/2027-01-16-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "c08",
    "date": "2027-01-16",
    "time": "",
@@ -1607,6 +1597,16 @@
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43413471-evil-scarecrow-at-nottingham-rock-city",
    "source": "Songkick"
+  },
+  {
+   "id": "n129",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "artist": "Calaveras",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/calaveras-live-at-the-grove-nottingham-tickets/nottingham-the-grove/2027-01-16-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "n130",
@@ -1712,14 +1712,16 @@
    "source": "Songkick"
   },
   {
-   "id": "n131",
-   "date": "2027-01-23",
+   "id": "met01",
+   "date": "2027-01-22",
    "time": "19:00",
-   "artist": "Davoli",
-   "venue": "The Grove",
+   "artist": "The Specials Ltd",
+   "venue": "Metronome",
    "genre": "indie",
-   "url": "https://gigantic.com/davoli-tickets/nottingham-the-grove/2027-01-23-19-00",
-   "source": "Gigantic"
+   "url": "https://metronome.uk.com/events/the-specials-ltd/",
+   "source": "Metronome",
+   "price": 25.0,
+   "note": "Tribute to The Specials"
   },
   {
    "id": "n051",
@@ -1752,16 +1754,14 @@
    "source": "Songkick"
   },
   {
-   "id": "a01",
-   "date": "2027-01-24",
-   "time": "18:00",
-   "artist": "Electric Callboy",
-   "venue": "Motorpoint Arena",
-   "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/electric-callboy/7498490",
-   "source": "Ents24",
-   "pick": true,
-   "why": "Germany's maddest metalcore party band in an arena. Expect costumes, pyro and a crowd dancing like it's a wedding."
+   "id": "n131",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "artist": "Davoli",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/davoli-tickets/nottingham-the-grove/2027-01-23-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "n054",
@@ -1774,14 +1774,16 @@
    "source": "Songkick"
   },
   {
-   "id": "n132",
-   "date": "2027-01-25",
-   "time": "19:00",
-   "artist": "Conrad Ellis",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/conrad-ellis-tickets/nottingham-the-grove/2027-01-25-19-00",
-   "source": "Gigantic"
+   "id": "a01",
+   "date": "2027-01-24",
+   "time": "18:00",
+   "artist": "Electric Callboy",
+   "venue": "Motorpoint Arena",
+   "genre": "heavy",
+   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/electric-callboy/7498490",
+   "source": "Ents24",
+   "pick": true,
+   "why": "Germany's maddest metalcore party band in an arena. Expect costumes, pyro and a crowd dancing like it's a wedding."
   },
   {
    "id": "e06",
@@ -1815,6 +1817,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n132",
+   "date": "2027-01-25",
+   "time": "19:00",
+   "artist": "Conrad Ellis",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/conrad-ellis-tickets/nottingham-the-grove/2027-01-25-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "a24",
    "date": "2027-01-26",
    "time": "",
@@ -1837,16 +1849,6 @@
    "source": "Songkick"
   },
   {
-   "id": "n133",
-   "date": "2027-01-27",
-   "time": "19:00",
-   "artist": "EEVAH",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/eevah-tickets/nottingham-the-grove/2027-01-27-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "n057",
    "date": "2027-01-27",
    "time": "",
@@ -1867,6 +1869,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n133",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "artist": "EEVAH",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/eevah-tickets/nottingham-the-grove/2027-01-27-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n059",
    "date": "2027-01-28",
    "time": "",
@@ -1885,6 +1897,26 @@
    "venue": "Rescue Rooms",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43434364-nightmare-of-you-at-rescue-rooms",
+   "source": "Songkick"
+  },
+  {
+   "id": "n061",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "The Bug Club",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43531264-bug-club-at-bodega",
+   "source": "Songkick"
+  },
+  {
+   "id": "n062",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "Pigeon",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43244213-pigeon-at-bodega",
    "source": "Songkick"
   },
   {
@@ -1909,34 +1941,16 @@
    "source": "Gigantic"
   },
   {
-   "id": "n061",
+   "id": "met02",
    "date": "2027-01-29",
-   "time": "",
-   "artist": "The Bug Club",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43531264-bug-club-at-bodega",
-   "source": "Songkick"
-  },
-  {
-   "id": "n062",
-   "date": "2027-01-29",
-   "time": "",
-   "artist": "Pigeon",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43244213-pigeon-at-bodega",
-   "source": "Songkick"
-  },
-  {
-   "id": "n135",
-   "date": "2027-01-30",
    "time": "19:00",
-   "artist": "Evening Plans",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/evening-plans-tickets/nottingham-the-grove/2027-01-30-19-00",
-   "source": "Gigantic"
+   "artist": "NTU Big Band Live",
+   "venue": "Metronome",
+   "genre": "jazz",
+   "url": "https://metronome.uk.com/events/ntu-big-band-live-27/",
+   "source": "Metronome",
+   "price": 10.0,
+   "note": "Swing and jazz from Miles Davis to Sinatra"
   },
   {
    "id": "e07",
@@ -2003,6 +2017,16 @@
    "note": "Late night"
   },
   {
+   "id": "n135",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "artist": "Evening Plans",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/evening-plans-tickets/nottingham-the-grove/2027-01-30-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n068",
    "date": "2027-02-02",
    "time": "",
@@ -2054,17 +2078,6 @@
    "source": "Songkick"
   },
   {
-   "id": "n110",
-   "date": "2027-02-06",
-   "time": "18:30",
-   "artist": "Elvana: Elvis Fronted Nirvana",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "note": "Tribute",
-   "url": "https://www.seetickets.com/event/elvana-elvis-fronted-nirvana/rock-city/3731633",
-   "source": "See Tickets"
-  },
-  {
    "id": "r10",
    "date": "2027-02-06",
    "time": "",
@@ -2083,6 +2096,17 @@
    "genre": "pop",
    "url": "https://www.songkick.com/concerts/43527287-brooke-combe-at-rough-trade-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n110",
+   "date": "2027-02-06",
+   "time": "18:30",
+   "artist": "Elvana: Elvis Fronted Nirvana",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "note": "Tribute",
+   "url": "https://www.seetickets.com/event/elvana-elvis-fronted-nirvana/rock-city/3731633",
+   "source": "See Tickets"
   },
   {
    "id": "g43",
@@ -2108,16 +2132,6 @@
    "source": "Ents24"
   },
   {
-   "id": "n136",
-   "date": "2027-02-11",
-   "time": "19:00",
-   "artist": "Kitty O'Neal",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/kitty-o-neal-tickets/nottingham-the-grove/2027-02-11-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "m03",
    "date": "2027-02-11",
    "time": "",
@@ -2126,6 +2140,16 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/amelia-coburn/",
    "source": "Metronome"
+  },
+  {
+   "id": "n136",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "artist": "Kitty O'Neal",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/kitty-o-neal-tickets/nottingham-the-grove/2027-02-11-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "g44",
@@ -2158,14 +2182,25 @@
    "source": "Gigantic"
   },
   {
+   "id": "t03",
+   "date": "2027-02-17",
+   "time": "",
+   "artist": "The Velveteers",
+   "venue": "Rough Trade",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43421265-velveteers-at-rough-trade-nottingham",
+   "source": "Songkick",
+   "support": "Flame Parade"
+  },
+  {
    "id": "m04",
    "date": "2027-02-17",
    "time": "19:00",
    "artist": "Jon Boden",
    "venue": "Metronome",
    "genre": "folk",
-   "url": "https://www.gigantic.com/jon-boden-tickets/nottingham-metronome-nottingham/2027-02-17-19-00",
-   "source": "Gigantic"
+   "url": "https://metronome.uk.com/events/jon-boden/",
+   "source": "Metronome"
   },
   {
    "id": "n138",
@@ -2176,17 +2211,6 @@
    "genre": "folk",
    "url": "https://gigantic.com/ben-mcelroy-tickets/nottingham-the-grove/2027-02-17-19-00",
    "source": "Gigantic"
-  },
-  {
-   "id": "t03",
-   "date": "2027-02-17",
-   "time": "",
-   "artist": "The Velveteers",
-   "venue": "Rough Trade",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43421265-velveteers-at-rough-trade-nottingham",
-   "source": "Songkick",
-   "support": "Flame Parade"
   },
   {
    "id": "e08",
@@ -2210,16 +2234,6 @@
    "source": "Songkick"
   },
   {
-   "id": "n139",
-   "date": "2027-02-19",
-   "time": "19:00",
-   "artist": "Dekker",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/dekker-tickets/nottingham-the-grove/2027-02-19-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "o03",
    "date": "2027-02-19",
    "time": "",
@@ -2228,6 +2242,16 @@
    "genre": "pop",
    "url": "https://www.songkick.com/concerts/43399155-emeli-sande-at-royal-concert-hall",
    "source": "Songkick"
+  },
+  {
+   "id": "n139",
+   "date": "2027-02-19",
+   "time": "19:00",
+   "artist": "Dekker",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/dekker-tickets/nottingham-the-grove/2027-02-19-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "e09",
@@ -2288,8 +2312,8 @@
    "artist": "Scientist",
    "venue": "Metronome",
    "genre": "electronic",
-   "url": "https://www.concertarchives.org/venues/metronome",
-   "source": "Concert Archives"
+   "url": "https://metronome.uk.com/events/scientist/",
+   "source": "Metronome"
   },
   {
    "id": "n075",
@@ -2300,6 +2324,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43535632-danny-griffiths-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "met03",
+   "date": "2027-02-25",
+   "time": "19:00",
+   "artist": "Skinny Living",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/skinny-living/",
+   "source": "Metronome",
+   "price": 25.0
   },
   {
    "id": "n108",
@@ -2391,8 +2426,8 @@
    "artist": "Eli 'Paperboy' Reed",
    "venue": "Metronome",
    "genre": "jazz",
-   "url": "https://www.concertarchives.org/venues/metronome",
-   "source": "Concert Archives"
+   "url": "https://metronome.uk.com/events/eli-paperboy-reed/",
+   "source": "Metronome"
   },
   {
    "id": "e11",
@@ -2463,8 +2498,8 @@
    "artist": "Nouvelle Vague: A Date With Depeche Mode",
    "venue": "Metronome",
    "genre": "pop",
-   "url": "https://www.gigantic.com/nouvelle-vague-tickets/nottingham-metronome-nottingham/2027-03-17-19-00",
-   "source": "Gigantic"
+   "url": "https://metronome.uk.com/events/nouvelle-vague/",
+   "source": "Metronome"
   },
   {
    "id": "n081",
@@ -2475,6 +2510,18 @@
    "genre": "hiphop",
    "url": "https://www.songkick.com/concerts/43514112-kojaque-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "met04",
+   "date": "2027-03-18",
+   "time": "19:00",
+   "artist": "Seth Lakeman",
+   "venue": "Metronome",
+   "genre": "folk",
+   "url": "https://metronome.uk.com/events/seth-lakeman-2/",
+   "source": "Metronome",
+   "price": 30.0,
+   "support": "Benji Kirkpatrick"
   },
   {
    "id": "b07",
@@ -2529,16 +2576,6 @@
    "support": "Tiffany"
   },
   {
-   "id": "n142",
-   "date": "2027-03-28",
-   "time": "19:00",
-   "artist": "Vehicle",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/vehicle-tickets/nottingham-the-grove/2027-03-28-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "c10",
    "date": "2027-03-28",
    "time": "",
@@ -2547,6 +2584,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43406905-clone-roses-at-nottingham-rock-city",
    "source": "Songkick"
+  },
+  {
+   "id": "n142",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "artist": "Vehicle",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/vehicle-tickets/nottingham-the-grove/2027-03-28-19-00",
+   "source": "Gigantic"
   },
   {
    "id": "e12",
@@ -2565,8 +2612,18 @@
    "artist": "Martin Stephenson & The Daintees",
    "venue": "Metronome",
    "genre": "folk",
-   "url": "https://www.concertarchives.org/venues/metronome",
-   "source": "Concert Archives"
+   "url": "https://metronome.uk.com/events/martin-stephenson-and-the-daintees/",
+   "source": "Metronome"
+  },
+  {
+   "id": "n083",
+   "date": "2027-04-06",
+   "time": "",
+   "artist": "Hamish Hawk",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43438445-hamish-hawk-at-rough-trade-nottingham",
+   "source": "Songkick"
   },
   {
    "id": "n143",
@@ -2579,14 +2636,16 @@
    "source": "Gigantic"
   },
   {
-   "id": "n083",
-   "date": "2027-04-06",
-   "time": "",
-   "artist": "Hamish Hawk",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43438445-hamish-hawk-at-rough-trade-nottingham",
-   "source": "Songkick"
+   "id": "met05",
+   "date": "2027-04-07",
+   "time": "19:00",
+   "artist": "The Ruts",
+   "venue": "Metronome",
+   "genre": "heavy",
+   "url": "https://metronome.uk.com/events/the-ruts/",
+   "source": "Metronome",
+   "price": 27.5,
+   "note": "50 Years of Ruts music 1977–2027"
   },
   {
    "id": "a09",
@@ -2612,16 +2671,6 @@
    "source": "Songkick"
   },
   {
-   "id": "n144",
-   "date": "2027-04-11",
-   "time": "19:00",
-   "artist": "Pons Aelius",
-   "venue": "The Grove",
-   "genre": "folk",
-   "url": "https://gigantic.com/pons-aelius-tickets/nottingham-the-grove/2027-04-11-19-00",
-   "source": "Gigantic"
-  },
-  {
    "id": "a10",
    "date": "2027-04-11",
    "time": "",
@@ -2642,6 +2691,16 @@
    "source": "Songkick"
   },
   {
+   "id": "n144",
+   "date": "2027-04-11",
+   "time": "19:00",
+   "artist": "Pons Aelius",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://gigantic.com/pons-aelius-tickets/nottingham-the-grove/2027-04-11-19-00",
+   "source": "Gigantic"
+  },
+  {
    "id": "n085",
    "date": "2027-04-14",
    "time": "",
@@ -2650,16 +2709,6 @@
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43535706-projector-at-rough-trade-nottingham",
    "source": "Songkick"
-  },
-  {
-   "id": "n111",
-   "date": "2027-04-16",
-   "time": "18:30",
-   "artist": "Orbital",
-   "venue": "Rock City",
-   "genre": "electronic",
-   "url": "https://www.seetickets.com/event/orbital/rock-city/3739726",
-   "source": "See Tickets"
   },
   {
    "id": "a11",
@@ -2682,6 +2731,28 @@
    "source": "Songkick"
   },
   {
+   "id": "n111",
+   "date": "2027-04-16",
+   "time": "18:30",
+   "artist": "Orbital",
+   "venue": "Rock City",
+   "genre": "electronic",
+   "url": "https://www.seetickets.com/event/orbital/rock-city/3739726",
+   "source": "See Tickets"
+  },
+  {
+   "id": "met06",
+   "date": "2027-04-16",
+   "time": "19:00",
+   "artist": "The Style Councillors",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/the-style-councillors/",
+   "source": "Metronome",
+   "price": 22.5,
+   "note": "Tribute to The Style Council, playing Café Bleu"
+  },
+  {
    "id": "e13",
    "date": "2027-04-21",
    "time": "18:30",
@@ -2690,6 +2761,18 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/ghostkid/7536231",
    "source": "Ents24"
+  },
+  {
+   "id": "met07",
+   "date": "2027-04-22",
+   "time": "19:00",
+   "artist": "Halina Rice",
+   "venue": "Metronome",
+   "genre": "electronic",
+   "url": "https://metronome.uk.com/events/halina-rice/",
+   "source": "Metronome",
+   "price": 20.0,
+   "note": "Immersive live set and AV"
   },
   {
    "id": "a12",
@@ -2704,15 +2787,16 @@
    "why": "Drone-metal volume you feel in your ribcage, from a duo who've spent more than 25 years perfecting it. One for the brave."
   },
   {
-   "id": "n145",
-   "date": "2027-04-30",
+   "id": "met08",
+   "date": "2027-04-29",
    "time": "19:00",
-   "artist": "Cheap Dirty Horse",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-04-30-19-00",
-   "source": "Gigantic",
-   "note": "Night one"
+   "artist": "Jake Vaadeland & The Sturgeon River Boys",
+   "venue": "Metronome",
+   "genre": "folk",
+   "url": "https://metronome.uk.com/events/jake-vaadeland-and-the-sturgeon-river-boys/",
+   "source": "Metronome",
+   "price": 28.0,
+   "note": "Bluegrass, rockabilly and traditional country"
   },
   {
    "id": "m09",
@@ -2721,8 +2805,8 @@
    "artist": "Frost*",
    "venue": "Metronome",
    "genre": "heavy",
-   "url": "https://www.gigantic.com/venue-guide-metronome-nottingham",
-   "source": "Gigantic"
+   "url": "https://metronome.uk.com/events/frost/",
+   "source": "Metronome"
   },
   {
    "id": "c11",
@@ -2743,6 +2827,17 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43395289-bec-omalley-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n145",
+   "date": "2027-04-30",
+   "time": "19:00",
+   "artist": "Cheap Dirty Horse",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-04-30-19-00",
+   "source": "Gigantic",
+   "note": "Night one"
   },
   {
    "id": "n146",
@@ -2781,14 +2876,16 @@
    "why": "Synth-pop royalty, with electro cult heroes Ladytron in support."
   },
   {
-   "id": "n088",
-   "date": "2027-05-08",
-   "time": "19:30",
-   "artist": "Quivers",
-   "venue": "JT Soar",
-   "genre": "indie",
-   "url": "https://wegottickets.com/f/31507",
-   "source": "WeGotTickets"
+   "id": "met09",
+   "date": "2027-05-06",
+   "time": "19:00",
+   "artist": "Fred Wesley and The New J.B.'s",
+   "venue": "Metronome",
+   "genre": "jazz",
+   "url": "https://metronome.uk.com/events/fred-wesley-and-the-new-jbs/",
+   "source": "Metronome",
+   "price": 32.5,
+   "note": "Funk"
   },
   {
    "id": "n087",
@@ -2799,6 +2896,16 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43521863-miki-berenyi-trio-at-bodega-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "n088",
+   "date": "2027-05-08",
+   "time": "19:30",
+   "artist": "Quivers",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/31507",
+   "source": "WeGotTickets"
   },
   {
    "id": "a15",
@@ -2822,6 +2929,16 @@
    "source": "Gigantic"
   },
   {
+   "id": "a16",
+   "date": "2027-05-12",
+   "time": "",
+   "artist": "Glasvegas",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/glasvegas/7553726",
+   "source": "Ents24"
+  },
+  {
    "id": "n148",
    "date": "2027-05-12",
    "time": "19:00",
@@ -2832,14 +2949,16 @@
    "source": "Gigantic"
   },
   {
-   "id": "a16",
+   "id": "met10",
    "date": "2027-05-12",
-   "time": "",
-   "artist": "Glasvegas",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/glasvegas/7553726",
-   "source": "Ents24"
+   "time": "19:00",
+   "artist": "Albert Lee + Band",
+   "venue": "Metronome",
+   "genre": "folk",
+   "url": "https://metronome.uk.com/events/albert-lee-and-band/",
+   "source": "Metronome",
+   "price": 27.5,
+   "note": "Country-rock guitar"
   },
   {
    "id": "a17",
@@ -2855,6 +2974,17 @@
    "why": "Gorgeous, slow-building indie that suits an intimate room, with CLOTH in support."
   },
   {
+   "id": "met11",
+   "date": "2027-05-14",
+   "time": "19:00",
+   "artist": "NTU Big Band Live with Nathan Bray",
+   "venue": "Metronome",
+   "genre": "jazz",
+   "url": "https://metronome.uk.com/events/ntu-big-band-live-2027-may/",
+   "source": "Metronome",
+   "price": 12.0
+  },
+  {
    "id": "n109",
    "date": "2027-05-15",
    "time": "",
@@ -2866,6 +2996,18 @@
    "url": "https://ehtickets.com/event/transglobal-underground-nottingham/",
    "source": "Event Horizon Tickets",
    "price": 20
+  },
+  {
+   "id": "met12",
+   "date": "2027-05-20",
+   "time": "19:00",
+   "artist": "The Fabulous Thunderbirds",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/the-fabulous-thunderbirds/",
+   "source": "Metronome",
+   "price": 35.0,
+   "note": "Rescheduled date"
   },
   {
    "id": "e14",
@@ -2945,17 +3087,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "n150",
-   "date": "2027-06-11",
-   "time": "19:00",
-   "artist": "Toots and the Maytals",
-   "venue": "The Level",
-   "genre": "jazz",
-   "note": "featuring Leba Hibbert · 18+",
-   "url": "https://www.seetickets.com/event/toots-and-the-maytals/the-level/3744057",
-   "source": "See Tickets"
-  },
-  {
    "id": "r13",
    "date": "2027-06-11",
    "time": "",
@@ -2967,6 +3098,30 @@
    "support": "Fabio, Grooverider",
    "pick": true,
    "why": "The Mercury Prize-winning drum and bass classic, thirty years on. Read their story in the Stories tab."
+  },
+  {
+   "id": "n150",
+   "date": "2027-06-11",
+   "time": "19:00",
+   "artist": "Toots and the Maytals",
+   "venue": "The Level",
+   "genre": "jazz",
+   "note": "featuring Leba Hibbert · 18+",
+   "url": "https://www.seetickets.com/event/toots-and-the-maytals/the-level/3744057",
+   "source": "See Tickets"
+  },
+  {
+   "id": "met13",
+   "date": "2027-06-18",
+   "time": "19:00",
+   "artist": "Nic Cage Against The Machine",
+   "venue": "Metronome",
+   "genre": "heavy",
+   "url": "https://metronome.uk.com/events/nic-cage-against-the-machine/",
+   "source": "Metronome",
+   "price": 15.0,
+   "note": "Comedy tribute: Nicolas Cage characters play Rage Against The Machine",
+   "support": "TV Party Tonight!"
   },
   {
    "id": "a20",
@@ -2996,8 +3151,8 @@
    "artist": "Nine Below Zero",
    "venue": "Metronome",
    "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43413597-nine-below-zero-at-metronome",
-   "source": "Songkick",
+   "url": "https://metronome.uk.com/events/9-below-zero/",
+   "source": "Metronome",
    "support": "Ben Waters"
   },
   {
@@ -3011,6 +3166,18 @@
    "source": "Ents24"
   },
   {
+   "id": "met14",
+   "date": "2027-11-25",
+   "time": "19:00",
+   "artist": "Clearwater Creedence Revival",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/clearwater-creedence-revival/",
+   "source": "Metronome",
+   "price": 32.5,
+   "note": "Tribute: 60th anniversary of C.C.R"
+  },
+  {
    "id": "a23",
    "date": "2027-12-04",
    "time": "",
@@ -3022,6 +3189,18 @@
    "support": "Marc Almond, Haircut One Hundred",
    "pick": true,
    "why": "Three eighties pop institutions on one bill, a year ahead of time. Book early."
+  },
+  {
+   "id": "met15",
+   "date": "2028-02-18",
+   "time": "19:00",
+   "artist": "The Rezillos",
+   "venue": "Metronome",
+   "genre": "heavy",
+   "url": "https://metronome.uk.com/events/the-rezillos-2/",
+   "source": "Metronome",
+   "price": 27.5,
+   "note": "Touring new album Psycho Tornado"
   }
  ],
  "regulars": [
