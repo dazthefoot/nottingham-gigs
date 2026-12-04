@@ -4833,6 +4833,13 @@
     "url": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo",
     "checked": "2026-12-04"
    }
+  ],
+  "friendly fires": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3mZqziCJj4pq3P2VBpmK6p",
+    "checked": "2026-12-04"
+   }
   ]
  },
  "raGuide": "https://ra.co/clubs/uk/nottingham",
