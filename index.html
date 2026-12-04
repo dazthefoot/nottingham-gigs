@@ -446,6 +446,7 @@ const liveSummary=()=>{
 };
 const inWhen=g=>{const n=dayDiff(g.date);if(V.when==='tonight')return n===0;if(V.when==='weekend'){const t=today(),dow=(t.getDay()+6)%7,fri=4-dow,sun=6-dow;return n>=Math.max(0,fri)&&n<=sun}if(V.when==='week')return n<=6;return true};
 
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-pgig]');if(!a)return;e.preventDefault();V.q=a.dataset.pgig;V.venue='all';V.when='all';V.genre='all';const qi=$('q');if(qi)qi.value=V.q;location.hash='gigs';show();renderGigs();scrollTo({top:$('p-gigs').offsetTop-60})});
 const renderPosters=()=>{
   const pick=upcoming().filter(g=>dayDiff(g.date)<=13);
   const kinds={};D.venues.forEach(v=>kinds[v.name]=v.kind);
@@ -458,7 +459,7 @@ const renderPosters=()=>{
   big.sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||''));
   const rot=[-2.2,1.6,-1.1,2.4,-1.8,1.2],pal=['#ff3b1f','#2a3cff','#ffd400','#16120f','#ff5fa2','#0f8a5f'];
   $('posters').innerHTML=big.map((g,i)=>{const u=safe(g.url),bg=pal[i%pal.length],light=bg==='#ffd400';
-    return`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="${esc(u)}" target="_blank" rel="noopener"><span class="d">${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' · '+esc(g.time):''}</span><span class="n" style="--L:${Math.max(4,...String(g.artist).split(/\s+/).map(w=>w.length))}">${esc(g.artist)}</span><span class="v">${esc(g.venue)}</span></a>`}).join('')||'<p style="color:#fff">New listings land on Monday.</p>';
+    return`${u?`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="${esc(u)}" target="_blank" rel="noopener">`:`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="#gigs" data-pgig="${esc(g.artist)}">`}<span class="d">${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' · '+esc(g.time):''}</span><span class="n" style="--L:${Math.max(4,...String(g.artist).split(/\s+/).map(w=>w.length))}">${esc(g.artist)}</span><span class="v">${esc(g.venue)}</span></a>`}).join('')||'<p style="color:#fff">New listings land on Monday.</p>';
 };
 
 const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join(', ').split(/\s*(?:&|\+|,|:|\bb2b\b|\bx\b|\band\b|\bwith\b|\bft\.?\b|\bpresents?\b)\s*/i).map(norm).filter(Boolean);
