@@ -259,6 +259,19 @@
    "source": "Songkick"
   },
   {
+   "venue": "FAC1968",
+   "url": "",
+   "door": true,
+   "free": true,
+   "source": "FAC1968 (in-store DJs, via Darren)",
+   "id": "fac01",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "artist": "Old School Emo (in-store DJ set)",
+   "genre": "heavy",
+   "note": "First-weekend in-store DJs at the record shop, 5pm–9pm. Free, come and dig for records"
+  },
+  {
    "id": "g10",
    "date": "2026-12-04",
    "time": "18:30",
@@ -398,6 +411,19 @@
    "note": "Old Bus Depot"
   },
   {
+   "venue": "FAC1968",
+   "url": "",
+   "door": true,
+   "free": true,
+   "source": "FAC1968 (in-store DJs, via Darren)",
+   "id": "fac02",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "artist": "mid.life.dj (in-store DJ set)",
+   "genre": "electronic",
+   "note": "First-weekend in-store DJs at the record shop, 2pm–6pm. Free, come and dig for records"
+  },
+  {
    "id": "c02",
    "date": "2026-12-05",
    "time": "18:30",
@@ -461,6 +487,19 @@
    "url": "https://gigantic.com/keane-baldwin-matinee-show-tickets/nottingham-the-grove/2026-12-06-13-00",
    "source": "Gigantic",
    "note": "Matinee show"
+  },
+  {
+   "venue": "FAC1968",
+   "url": "",
+   "door": true,
+   "free": true,
+   "source": "FAC1968 (in-store DJs, via Darren)",
+   "id": "fac03",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "artist": "Edward Garrie (in-store DJ set)",
+   "genre": "electronic",
+   "note": "First-weekend in-store DJs at the record shop, 1pm–5pm. Free, come and dig for records"
   },
   {
    "id": "g20",
@@ -3904,6 +3943,19 @@
    "lat": 52.955482,
    "lon": -1.149072,
    "blurb": "City-centre garden bar and club off Trinity Square, with beer-garden raves, cocktails and late drum & bass and house nights."
+  },
+  {
+   "name": "FAC1968",
+   "url": "",
+   "area": "Hockley",
+   "cap": "",
+   "source": "",
+   "kind": "small",
+   "address": "11-13 Hockley",
+   "postcode": "NG1 1FH",
+   "lat": 52.953865,
+   "lon": -1.14056,
+   "blurb": "Retro record and clothing shop named after Factory Records. Free in-store DJ sets on the first weekend of every month while you dig for vinyl, CDs and tapes."
   }
  ],
  "storyTheme": "On the bill",
