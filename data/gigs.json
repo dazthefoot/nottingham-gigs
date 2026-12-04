@@ -370,12 +370,13 @@
   {
    "id": "p01",
    "date": "2026-12-05",
-   "time": "",
+   "time": "18:00",
    "artist": "The Publics",
    "venue": "The Palais",
    "genre": "indie",
-   "url": "https://www.stereoboard.com/venues/nottingham/palais",
-   "source": "Stereoboard"
+   "url": "https://www.thepalais.co.uk/events",
+   "source": "The Palais",
+   "support": "The Harbours, Archy & The Astronauts"
   },
   {
    "id": "h01",
@@ -690,8 +691,9 @@
    "artist": "CVC",
    "venue": "Rough Trade",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/rough-trade/cvc/7543487",
-   "source": "Ents24"
+   "url": "https://dice.fm/event/8edmg5-cvc-10th-dec-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE",
+   "support": "Leah Wilcox"
   },
   {
    "id": "m02",
@@ -761,12 +763,12 @@
   {
    "id": "n010",
    "date": "2026-12-11",
-   "time": "",
+   "time": "19:00",
    "artist": "As December Falls",
    "venue": "Rough Trade",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43492536-as-december-falls-at-rough-trade-nottingham",
-   "source": "Songkick"
+   "url": "https://dice.fm/event/5wo3vy-an-evening-with-as-december-falls-11th-dec-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE"
   },
   {
    "id": "n011",
@@ -889,12 +891,13 @@
   {
    "id": "p02",
    "date": "2026-12-12",
-   "time": "",
+   "time": "18:30",
    "artist": "The Clause",
    "venue": "The Palais",
    "genre": "indie",
-   "url": "https://www.stereoboard.com/venues/nottingham/palais",
-   "source": "Stereoboard"
+   "url": "https://www.thepalais.co.uk/events",
+   "source": "The Palais",
+   "support": "The Cases, The Mercians"
   },
   {
    "id": "n015",
@@ -1074,12 +1077,13 @@
   {
    "id": "t01",
    "date": "2026-12-13",
-   "time": "14:30",
+   "time": "14:00",
    "artist": "Kuntford and Sons",
    "venue": "Rough Trade",
    "genre": "folk",
-   "url": "https://www.ents24.com/nottingham-events/rough-trade/kuntford-and-sons/7473206",
-   "source": "Ents24"
+   "url": "https://dice.fm/event/oed22g-kuntford-and-sons-kunt-and-the-gang-acoustic-13th-dec-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE",
+   "support": "A Wedding Band"
   },
   {
    "id": "g35",
