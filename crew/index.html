@@ -327,10 +327,11 @@ document.addEventListener('submit',async e=>{const f=e.target.closest('form[data
   if(!MOCK&&!cfg){$('main').innerHTML='<section><div class="empty">Gig Crew is nearly ready. Check back soon.</div></section>';return}
   try{B=MOCK?mockBackend():await fbBackend(cfg);ME=await B.uid()}catch(e){console.warn(e);$('main').innerHTML='<section><div class="empty">Could not connect. Check your signal and refresh.</div></section>';return}
   try{MYEMAIL=await B.email()}catch(e){}
-  if(!GID&&B.isLink()){const pend=ld('crew-pending',null);let em=pend&&pend.e;if(!em)em=prompt('To finish signing in, type the email address you used:','');
+  if(!GID&&B.isLink()&&MYEMAIL){history.replaceState(null,'',BASE+(MOCK?'?mock':''))}
+  else if(!GID&&B.isLink()){const pend=ld('crew-pending',null);let em=pend&&pend.e;if(!em)em=prompt('To finish signing in, type the email address you used:','');
     if(em){try{await B.finishEmail(em);ME=await B.uid();MYEMAIL=em;history.replaceState(null,'',BASE+(MOCK?'?mock':''));
       if(pend&&pend.n){localStorage.removeItem('crew-pending');const g=await B.createGroup(pend.n);await B.join(g,pend.y);crews.list.unshift({g,n:pend.n});crews.names[g]=pend.y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`;return}}
-      catch(e){console.warn(e);const c=String((e&&(e.code||e.message))||'');toast(MYEMAIL&&!/auth\//.test(c)?`Signed in, but the crew wasn't made (${c}). Fill in the form and tap Start the crew.`:`That link didn't work (${c}). Try again.`)}}}
+      catch(e){console.warn(e);history.replaceState(null,'',BASE+(MOCK?'?mock':''));const c=String((e&&(e.code||e.message))||'');toast(MYEMAIL&&!/auth\//.test(c)?`Signed in, but the crew wasn't made (${c}). Fill in the form and tap Start the crew.`:`That link didn't work (${c}). Try again.`)}}}
   if(!GID){landing();return}
   try{GROUP=await B.getGroup(GID)}catch(e){console.warn(e)}
   if(!GROUP){$('main').innerHTML=`<section><div class="empty">This crew link doesn't work. Ask whoever sent it for a fresh one, or <a href="./${MOCK?'?mock':''}">start your own crew</a>.</div></section>`;return}
