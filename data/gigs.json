@@ -269,7 +269,8 @@
    "time": "17:00",
    "artist": "Old School Emo (in-store DJ set)",
    "genre": "heavy",
-   "note": "First-weekend in-store DJs at the record shop, 5pm–9pm. Free, come and dig for records"
+   "note": "First-weekend in-store DJs at the record shop, 5pm–9pm. Free, come and dig for records",
+   "local": true
   },
   {
    "id": "g10",
@@ -421,7 +422,8 @@
    "time": "14:00",
    "artist": "mid.life.dj (in-store DJ set)",
    "genre": "electronic",
-   "note": "First-weekend in-store DJs at the record shop, 2pm–6pm. Free, come and dig for records"
+   "note": "First-weekend in-store DJs at the record shop, 2pm–6pm. Free, come and dig for records",
+   "local": true
   },
   {
    "id": "c02",
@@ -499,7 +501,8 @@
    "time": "13:00",
    "artist": "Edward Garrie (in-store DJ set)",
    "genre": "electronic",
-   "note": "First-weekend in-store DJs at the record shop, 1pm–5pm. Free, come and dig for records"
+   "note": "First-weekend in-store DJs at the record shop, 1pm–5pm. Free, come and dig for records",
+   "local": true
   },
   {
    "id": "g20",
