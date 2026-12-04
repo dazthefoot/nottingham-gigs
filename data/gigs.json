@@ -4528,6 +4528,11 @@
   ],
   "spiritualized": [
    {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0kfT6lwFmXyepSvoItP4sa",
+    "checked": "2026-12-04"
+   },
+   {
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/spiritualized/459702",
     "checked": "2026-11-30"
@@ -4725,6 +4730,48 @@
    {
     "label": "Spotify",
     "url": "https://open.spotify.com/album/2Vf4gBjpmwu7zkygUGgxk8",
+    "checked": "2026-12-04"
+   }
+  ],
+  "andrew cushin": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0mUufv9jrIi9BPpN9VHduc",
+    "checked": "2026-12-04"
+   }
+  ],
+  "pete tong": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6n1t55WMsSIUFHrAL4mUsB",
+    "checked": "2026-12-04"
+   }
+  ],
+  "keyside": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5MeZ5u4TlMBV5juRYYqVVo",
+    "checked": "2026-12-04"
+   }
+  ],
+  "slift": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/13eFPkUHYAhYQ7uSSm9It3",
+    "checked": "2026-12-04"
+   }
+  ],
+  "cvc": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4UVp2DRjYXq2ZWQwA5QLuD",
+    "checked": "2026-12-04"
+   }
+  ],
+  "milo korbenski": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6AcfbTxwwz9q4dxJP9sZTI",
     "checked": "2026-12-04"
    }
   ]
