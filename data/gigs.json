@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:00:00Z",
+ "generated": "2026-12-04T22:00:00Z",
  "weekOf": "2026-11-30",
  "summary": "Tonight it's Razorlight at Rock City and Parker Barrow at Metronome. This week brings Fat Dog, The Hunna's farewell and Ash's 1977 anniversary show, and Belle & Sebastian play Tigermilk on the 11th.",
  "gigs": [
@@ -193,7 +193,8 @@
    "venue": "The Nest",
    "genre": "dnb",
    "url": "https://ra.co/events/2527796",
-   "source": "Resident Advisor"
+   "source": "Resident Advisor",
+   "price": 33
   },
   {
    "id": "g13",
@@ -203,7 +204,8 @@
    "venue": "The Model",
    "genre": "electronic",
    "url": "https://ra.co/events/2553227",
-   "source": "Resident Advisor"
+   "source": "Resident Advisor",
+   "price": 5
   },
   {
    "id": "g14",
@@ -306,7 +308,8 @@
    "url": "https://www.bodeganottingham.com/gigs/deja-vega-4/",
    "source": "The Bodega",
    "note": "Psychedelic rock trio",
-   "support": "KEZ, In Chimera"
+   "support": "KEZ, In Chimera",
+   "price": 15.4
   },
   {
    "id": "g11",
@@ -341,7 +344,8 @@
    "venue": "The Nest",
    "genre": "electronic",
    "url": "https://ra.co/events/2555489",
-   "source": "Resident Advisor"
+   "source": "Resident Advisor",
+   "price": 17.5
   },
   {
    "id": "g18",
@@ -363,9 +367,10 @@
    "artist": "Good Health Good Wealth",
    "venue": "Rescue Rooms",
    "genre": "pop",
-   "url": "https://www.songkick.com/venues/67917-rescue-rooms/calendar",
+   "url": "https://www.songkick.com/concerts/43235561-good-health-good-wealth-at-rescue-rooms",
    "source": "Songkick",
-   "support": "Your Mates Ex, BÆNCH"
+   "support": "Your Mates Ex, BÆNCH",
+   "price": 16.5
   },
   {
    "id": "p01",
@@ -456,7 +461,8 @@
    "venue": "Rock City",
    "genre": "indie",
    "url": "https://rock-city.co.uk/gig-guide/",
-   "source": "Rock City"
+   "source": "Rock City",
+   "price": 30
   },
   {
    "id": "n114",
@@ -476,10 +482,11 @@
    "artist": "When Rivers Meet",
    "venue": "Rescue Rooms",
    "genre": "heavy",
-   "url": "https://beta.ents24.com/uk/tour-dates/when-rivers-meet",
+   "url": "https://whenriversmeet.co.uk/the-backbone-tour",
    "source": "Ents24",
    "note": "Blues rock duo",
-   "support": "Eddie And The Wolves"
+   "support": "Eddie And The Wolves",
+   "price": 30.25
   },
   {
    "id": "n093",
@@ -551,7 +558,8 @@
    "venue": "Rock City",
    "genre": "indie",
    "url": "https://rock-city.co.uk/gigs/ash-2-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City"
+   "source": "Rock City",
+   "price": 30
   },
   {
    "id": "b01",
