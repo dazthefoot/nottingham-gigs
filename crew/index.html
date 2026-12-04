@@ -225,7 +225,7 @@ const landing=()=>{$('title').textContent='Gig Crew';$('kick').textContent='Nott
   $('mk').onclick=async()=>{const n=$('cn').value.trim().slice(0,40),y=$('yn').value.trim().slice(0,30);if(!n||!y){toast('Add a crew name and your name');return}if(!$('ma').checked){toast('Gig Crew is for over-18s only');return}
     if(!MYEMAIL){const em=$('em').value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){toast('Add your email');return}$('mk').disabled=true;sv('crew-pending',{n,y,e:em});
       try{await B.startEmail(em);$('main').innerHTML=`<section><div class="box"><h2 style="font-size:24px">Check your email</h2><p class="note" style="margin:0">We've sent a link to <b>${esc(em)}</b>. Open it on this phone, in this browser, and your crew "${esc(n)}" will be made. It can take a minute, and check your junk folder.</p>${MOCK?'<a class="btn" href="?mock&finish=1">Pretend to tap the email link</a>':''}</div></section>`}catch(e){console.warn(e);toast('Could not send the email. Check the address and try again.');$('mk').disabled=false}return}
-    $('mk').disabled=true;try{const g=await B.createGroup(n);await B.join(g,y);crews.list.unshift({g,n});crews.names[g]=y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`}catch(e){console.warn(e);toast('Could not create the crew. Try again.');$('mk').disabled=false}};
+    $('mk').disabled=true;try{const g=await B.createGroup(n);await B.join(g,y);crews.list.unshift({g,n});crews.names[g]=y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`}catch(e){console.warn(e);toast('Could not create the crew ('+String((e&&(e.code||e.message))||'')+'). Try again.');$('mk').disabled=false}};
   const nm=Object.values(crews.names||{})[0];if(nm)$('yn').value=String(nm).slice(0,30);
   if(location.hash==='#new')setTimeout(()=>{$('new').scrollIntoView({block:'start'});$('cn').focus()},60)};
 
@@ -330,7 +330,7 @@ document.addEventListener('submit',async e=>{const f=e.target.closest('form[data
   if(!GID&&B.isLink()){const pend=ld('crew-pending',null);let em=pend&&pend.e;if(!em)em=prompt('To finish signing in, type the email address you used:','');
     if(em){try{await B.finishEmail(em);ME=await B.uid();MYEMAIL=em;history.replaceState(null,'',BASE+(MOCK?'?mock':''));
       if(pend&&pend.n){localStorage.removeItem('crew-pending');const g=await B.createGroup(pend.n);await B.join(g,pend.y);crews.list.unshift({g,n:pend.n});crews.names[g]=pend.y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`;return}}
-      catch(e){console.warn(e);toast("That link didn't work. It may have expired, so try again.")}}}
+      catch(e){console.warn(e);const c=String((e&&(e.code||e.message))||'');toast(MYEMAIL&&!/auth\//.test(c)?`Signed in, but the crew wasn't made (${c}). Fill in the form and tap Start the crew.`:`That link didn't work (${c}). Try again.`)}}}
   if(!GID){landing();return}
   try{GROUP=await B.getGroup(GID)}catch(e){console.warn(e)}
   if(!GROUP){$('main').innerHTML=`<section><div class="empty">This crew link doesn't work. Ask whoever sent it for a fresh one, or <a href="./${MOCK?'?mock':''}">start your own crew</a>.</div></section>`;return}
