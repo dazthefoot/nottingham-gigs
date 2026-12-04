@@ -418,6 +418,32 @@ const tmins=t=>{if(!t)return 2000;const[h,m]=t.split(':').map(Number);return(h<6
 let tt=0;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2600)};
 
 const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||tmins(a.time)-tmins(b.time));
+// Live "what's on" line for the masthead, rebuilt from the gig list every time the page opens (no AI, no network)
+const VW={'Motorpoint Arena':60,'Royal Concert Hall':50,'Rock City':50,'Albert Hall':45,'The Level':45,'Wollaton Park':45,'Binks Yard':40,'Rescue Rooms':30,'Metronome':30,'Stealth':25,'The Palais':25,'The Bodega':20,'Rough Trade':20};
+const liveSummary=()=>{
+  const kinds={};D.venues.forEach(v=>kinds[v.name]=v.kind);
+  const told=new Set(D.stories.map(s=>norm(s.name)));
+  const short=a=>String(a).replace(/\s*\(.*?\)/g,'').split(':')[0].trim();
+  const score=g=>(g.pick?100:0)+(told.has(norm(g.artist))||told.has(norm(short(g.artist)))?40:0)+(VW[g.venue]??({big:40,club:15,small:8,bar:5}[kinds[g.venue]]||10))+(g.soldOut?10:0)+(/in-store/i.test(g.artist)?-30:0);
+  const up=upcoming();
+  const top=(from,to,n,skip)=>{const seen=new Set();return up.filter(g=>{const d=dayDiff(g.date),k=norm(short(g.artist));if(d<from||d>to||skip.has(g.id)||seen.has(k))return false;seen.add(k);return true}).sort((a,b)=>score(b)-score(a)).slice(0,n)};
+  const list=xs=>xs.length<2?xs.join(''):xs.slice(0,-1).join(', ')+' and '+xs[xs.length-1];
+  const at=gs=>list(gs.map(g=>`${short(g.artist)} at ${g.venue}`)),names=gs=>list(gs.map(g=>short(g.artist)));
+  const used=new Set(),take=gs=>{gs.forEach(g=>used.add(g.id));return gs};
+  const wd=today().getDay(),out=[];
+  const t=take(top(0,0,2,used));out.push(t.length?`Tonight it's ${at(t)}.`:'Nothing big on tonight.');
+  if(wd===5){const s=take(top(1,1,3,used)),u=take(top(2,2,2,used));
+    if(s.length)out.push(`Saturday brings ${names(s)}${u.length?`, and on Sunday it's ${names(u)}`:''}.`);else if(u.length)out.push(`On Sunday it's ${names(u)}.`)}
+  else if(wd===6){const u=take(top(1,1,2,used)),w=take(top(2,5,3,used));
+    if(u.length)out.push(`Tomorrow it's ${at(u)}.`);if(w.length)out.push(`Next week brings ${names(w)}.`)}
+  else if(wd===0){const w=take(top(1,4,3,used)),e=take(top(5,7,3,used));
+    if(w.length)out.push(`This week brings ${names(w)}.`);if(e.length)out.push(`Next weekend: ${names(e)}.`)}
+  else{const m=take(top(1,1,2,used)),e=take(top(wd===4?2:5-wd,7-wd,3,used));
+    if(m.length)out.push(`Tomorrow it's ${at(m)}.`);if(e.length)out.push(`${wd===4?'The weekend':'This weekend'} brings ${names(e)}.`)}
+  const n=up.filter(g=>!used.has(g.id)&&dayDiff(g.date)>2&&dayDiff(g.date)<=21).sort((a,b)=>score(b)-score(a))[0];
+  if(n&&score(n)>=50)out.push(`Coming up: ${short(n.artist)} at ${n.venue} on ${dOf(n.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}.`);
+  return out.join(' ');
+};
 const inWhen=g=>{const n=dayDiff(g.date);if(V.when==='tonight')return n===0;if(V.when==='weekend'){const t=today(),dow=(t.getDay()+6)%7,fri=4-dow,sun=6-dow;return n>=Math.max(0,fri)&&n<=sun}if(V.when==='week')return n<=6;return true};
 
 const renderPosters=()=>{
@@ -599,8 +625,8 @@ fetch('data/open.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{OPEN=Array
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
   D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),spotlight:v.spotlight&&typeof v.spotlight==='object'?v.spotlight:{},djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
-  if(v.summary)$('summary').textContent=v.summary;
-  if(v.generated){const d=new Date(v.generated);$('upd').textContent='Updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+  {let t='';try{t=liveSummary()}catch(e){}$('summary').textContent=t&&!/^Nothing big on tonight\.$/.test(t)?t:(v.summary||$('summary').textContent)}
+  if(v.generated){const d=new Date(v.generated);$('upd').textContent='Listings updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';
   render();
   if(location.hash==='#venues')renderMap();
