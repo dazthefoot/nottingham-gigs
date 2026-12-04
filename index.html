@@ -625,6 +625,7 @@ fetch('data/open.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{OPEN=Array
 fetch('data/gigs.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
   const A=x=>Array.isArray(x)?x:[];
   D={gigs:A(v.gigs).filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)),news:A(v.news),rising:A(v.rising),venues:A(v.venues),regulars:A(v.regulars),stories:A(v.stories),links:v.links&&typeof v.links==='object'?v.links:{},mixes:v.mixes&&typeof v.mixes==='object'?v.mixes:{},djs:A(v.djs),spotlight:v.spotlight&&typeof v.spotlight==='object'?v.spotlight:{},djStoryTheme:v.djStoryTheme||'',storyTheme:v.storyTheme||''};
+  fetch('data/pinned.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(p=>{const ps=A(p.stories).filter(s=>s&&s.id&&s.pinUntil&&dOf(s.pinUntil)>=today()&&!D.stories.some(x=>x.id===s.id));if(ps.length){D.stories=[...ps,...D.stories];renderStories();cacheAudio(ps.map(s=>s.audio))}}).catch(()=>{});
   {let t='';try{t=liveSummary()}catch(e){}$('summary').textContent=t&&!/^Nothing big on tonight\.$/.test(t)?t:(v.summary||$('summary').textContent)}
   if(v.generated){const d=new Date(v.generated);$('upd').textContent='Listings updated '+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
   if(!upcoming().some(g=>dayDiff(g.date)<=6))V.when='all';

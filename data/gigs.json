@@ -3988,68 +3988,6 @@
  "storyTheme": "On the bill",
  "stories": [
   {
-   "id": "2026-12-04-filter-sequence",
-   "week": "2026-11-30",
-   "name": "Filter Sequence",
-   "kind": "Producer / Live",
-   "genre": "electronic",
-   "pinUntil": "2026-12-31",
-   "headline": "Back to the fields, one acid line at a time",
-   "standfirst": "A Nottingham producer bottling the rave years of 1988 to 1994, with a debut album out this year and his own club night. Catch him live at FAC1968 on Saturday 5 December.",
-   "paras": [
-    "Filter Sequence is the name Nottingham producer Steve makes music under, and his tracks look back to the rave and club years between 1988 and 1994: the music he heard in fields and clubs at the time. Across his records you'll hear indietronica, acid house, rave, balearic beats and dub.",
-    "His love of synths goes back further. He has said Sparks' album No. 1 in Heaven set him on the path, alongside Kraftwerk, Visage and New Order's Blue Monday, plus bands like The Fall and Pop Will Eat Itself that threw rock and electronics together. The Mega Dog nights in London, with Orbital, Underworld and Transglobal Underground, did the rest.",
-    "Like plenty of East Midlands musicians, he cut his teeth at open mic nights in Nottingham, Derby and Stoke. One of his first big sets came at Nottingham Contemporary during an Ableton workshop, followed by The Chameleon's open mic. He has since taken his sets to Manchester and even an unusual venue near Wrexham.",
-    "In March 2026 he released his debut album, Infiltration. Its eight tracks include Life Matters, Pockets, Derby Ravers and the lead track More Acid, built partly on samples of a fan called Dave and lines from films. Pressing problems held the vinyl back until May, and it came out as a limited edition. His Bandcamp now holds more than thirty releases, from remixes for Nottingham shoegaze band TR^NKS to I Am Not A Goth, which grew out of his remix of Bloodworm's Cemetery Dancing. He says the next album is largely written.",
-    "He puts nights on too. With Steve Hardaker of Twisted Onion promotions he runs Club Onion, which has brought TR^NKS and Banco de Gaia to the city. On Saturday 5 December he plays two live sets at FAC1968, straight after a DJ set from Kev Lawson, with free entry from 6pm and merch on sale."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Nottingham"
-    },
-    {
-     "k": "Sound",
-     "v": "Acid house, rave, balearic, dub, indietronica"
-    },
-    {
-     "k": "Debut album",
-     "v": "Infiltration (March 2026)"
-    },
-    {
-     "k": "Club night",
-     "v": "Club Onion, with Twisted Onion promotions"
-    }
-   ],
-   "local": "Filter Sequence plays two live sets at FAC1968 on Saturday 5 December, after Kev Lawson's DJ set. Free entry from 6pm, on until 10pm.",
-   "listen": [
-    {
-     "label": "Bandcamp: Infiltration",
-     "url": "https://filtersequence.bandcamp.com/album/infiltration"
-    },
-    {
-     "label": "Bandcamp: all releases",
-     "url": "https://filtersequence.bandcamp.com/music"
-    }
-   ],
-   "sources": [
-    {
-     "label": "The Mic Magazine: Interview with Filter Sequence",
-     "url": "https://www.themicmagazine.uk/post/interview-filter-sequence"
-    },
-    {
-     "label": "Filter Sequence on Bandcamp",
-     "url": "https://filtersequence.bandcamp.com/music"
-    },
-    {
-     "label": "Bandcamp: Infiltration",
-     "url": "https://filtersequence.bandcamp.com/album/infiltration"
-    }
-   ],
-   "audio": "audio/2026-12-04-filter-sequence.mp3",
-   "audioSecs": 140
-  },
-  {
    "id": "2026-11-30-fat-dog",
    "week": "2026-11-30",
    "name": "Fat Dog",
