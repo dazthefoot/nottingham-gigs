@@ -4650,6 +4650,13 @@
     "url": "https://open.spotify.com/track/0PdMKgALb0tw0cX3zEuktg",
     "checked": "2026-12-01"
    }
+  ],
+  "filter sequence": [
+   {
+    "label": "Bandcamp",
+    "url": "https://filtersequence.bandcamp.com/album/infiltration",
+    "checked": "2026-12-04"
+   }
   ]
  },
  "raGuide": "https://ra.co/clubs/uk/nottingham",
