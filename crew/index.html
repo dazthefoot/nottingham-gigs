@@ -199,7 +199,7 @@ const loadGigs=()=>Promise.all([fetch('../data/gigs.json',{cache:'no-cache'}).th
   D={gigs:(Array.isArray(v.gigs)?v.gigs.filter(g=>g&&g.artist&&/^\d{4}-\d\d-\d\d$/.test(g.date)):[]).concat(open),links:v.links||{},mixes:v.mixes||{}}});
 const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||String(a.time||'').localeCompare(String(b.time||'')));
 const liveGig=(k,id)=>D.gigs.find(g=>g.id===id)||D.gigs.find(g=>keyOf(g)===k);
-const svcLinks=name=>{const L=D.links||{},keys=[norm(name),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),out=[];
+const svcLinks=name=>{const L=D.links||{},keys=[norm(name),norm(String(name).split(':')[0]),...String(name).split(/\s*(?:&|\+|,|\bb2b\b|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),seen=new Set(),out=[];
   keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{const u=safe(l&&l.url);if(u&&!seen.has(u)&&/spotify|apple/.test(u)&&out.length<2){seen.add(u);out.push(u)}}));
   const X=D.mixes||{},mk=keys.find(k=>X[k]&&safe(X[k].url));
   return out.map(u=>`<a class="svc ${/spotify/.test(u)?'sp':'am'}" href="${esc(u)}" target="_blank" rel="noopener">${/spotify/.test(u)?'Spotify':'Apple Music'}</a>`).join('')+(mk?`<a class="svc ${X[mk].platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(X[mk].url))}" target="_blank" rel="noopener">▶ Hear a mix</a>`:'')};
