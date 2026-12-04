@@ -279,8 +279,10 @@
    "artist": "Gaz Brookfield & The Company of Thieves",
    "venue": "Rescue Rooms",
    "genre": "folk",
-   "url": "https://www.songkick.com/venues/67917-rescue-rooms/calendar",
-   "source": "Songkick"
+   "url": "https://www.rescuerooms.com/gigs/gaz-brookfield-and-the-company-of-thieves/",
+   "source": "Rescue Rooms",
+   "price": 17,
+   "support": "Dan Ottewell"
   },
   {
    "id": "c01",
@@ -289,8 +291,10 @@
    "artist": "Getdown Services",
    "venue": "Rock City",
    "genre": "indie",
-   "url": "https://beta.ents24.com/nottingham-events/rock-city",
-   "source": "Ents24"
+   "url": "https://rock-city.co.uk/gigs/getdown-services-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City",
+   "price": 22,
+   "support": "Shelf Lives"
   },
   {
    "id": "g09",
@@ -299,9 +303,10 @@
    "artist": "Déjà Vega",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/deja-vega/7493567",
-   "source": "Ents24",
-   "note": "Psychedelic rock trio"
+   "url": "https://www.bodeganottingham.com/gigs/deja-vega-4/",
+   "source": "The Bodega",
+   "note": "Psychedelic rock trio",
+   "support": "KEZ, In Chimera"
   },
   {
    "id": "g11",
@@ -346,8 +351,10 @@
    "title": "In Your Neck Of The Woods tour",
    "venue": "The Bodega",
    "genre": "folk",
-   "url": "https://www.stereoboard.com/beans-on-toast-tickets/nottingham/2026-12-05",
-   "source": "Stereoboard"
+   "url": "https://www.bodeganottingham.com/gigs/beans-on-toast-2/",
+   "source": "The Bodega",
+   "soldOut": true,
+   "support": "Gecko"
   },
   {
    "id": "g19",
@@ -475,24 +482,28 @@
   },
   {
    "id": "n093",
-   "date": "2026-12-06",
-   "time": "",
+   "date": "2026-12-05",
+   "time": "17:00",
    "artist": "The Beat Institute",
    "venue": "Billy Bootleggers",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43521208-beat-institute-at-billy-bootleggers",
-   "source": "Songkick"
+   "url": "https://www.fatsoma.com/e/5489k55f/the-beat-institute-live-billy-s",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0
   },
   {
    "id": "n094",
    "date": "2026-12-06",
-   "time": "",
+   "time": "13:00",
    "artist": "Mystery Action",
    "venue": "Billy Bootleggers",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43539888-mystery-action-at-billy-bootleggers",
-   "source": "Songkick",
-   "support": "Clambake"
+   "url": "https://www.fatsoma.com/e/5qp084pm/mystery-action-clambake",
+   "source": "Fatsoma",
+   "support": "Clambake",
+   "free": true,
+   "price": 0
   },
   {
    "id": "n115",
@@ -527,8 +538,8 @@
    "title": "All-day show",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.planomato.com/en/nottingham/p/paint-by-numbers-nottingham",
-   "source": "Planomato",
+   "url": "https://www.bodeganottingham.com/gigs/paint-by-numbers-3/",
+   "source": "The Bodega",
    "note": "Doors 2pm, 16+"
   },
   {
@@ -548,8 +559,9 @@
    "artist": "Green Star",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43408544-green-star-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/green-star/",
+   "source": "The Bodega",
+   "support": "Orazio"
   },
   {
    "id": "n116",
@@ -574,12 +586,14 @@
   {
    "id": "n095",
    "date": "2026-12-08",
-   "time": "",
-   "artist": "Dog Explosion",
+   "time": "19:00",
+   "artist": "Ruby Tuesday Live: Feign56, Dum Supplement, Dog Explosion, Wrecks",
    "venue": "Billy Bootleggers",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524846-dog-explosion-at-billy-bootleggers",
-   "source": "Songkick"
+   "url": "https://www.fatsoma.com/e/s9c5l3mk/ruby-tuesday-live-ft-feign56-dum-supplement-dog-explosion-wrecks",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0
   },
   {
    "id": "g22",
@@ -601,8 +615,9 @@
    "artist": "mustbejohn",
    "venue": "The Bodega",
    "genre": "pop",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/mustbejohn/7499382",
-   "source": "Ents24"
+   "url": "https://www.bodeganottingham.com/gigs/mustbejohn-2/",
+   "source": "The Bodega",
+   "support": "Talia Rae"
   },
   {
    "id": "n117",
@@ -664,8 +679,8 @@
    "artist": "Pete Tong presents Ibiza Classics",
    "venue": "Motorpoint Arena",
    "genre": "electronic",
-   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/pete-tong-presents-ibiza-classics/7413873",
-   "source": "Ents24",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=PETOMP26",
+   "source": "Motorpoint Arena",
    "note": "Orchestral house anthems"
   },
   {
@@ -695,8 +710,9 @@
    "artist": "Cherryholt",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/cherryholt/7498570",
-   "source": "Ents24"
+   "url": "https://www.bodeganottingham.com/gigs/cherryholt/",
+   "source": "The Bodega",
+   "soldOut": true
   },
   {
    "id": "n119",
@@ -794,17 +810,6 @@
    "genre": "indie",
    "url": "https://rock-city.co.uk/gigs/belle-sebastian/",
    "source": "Rock City"
-  },
-  {
-   "id": "g28",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "artist": "Michael Head & The Red Elastic Band",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/michael-head-and-the-red-elastic-band/7538508",
-   "source": "Ents24",
-   "note": "Scouse songwriting royalty"
   },
   {
    "id": "n120",
@@ -951,8 +956,8 @@
    "title": "Fenian tour",
    "venue": "Motorpoint Arena",
    "genre": "hiphop",
-   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/kneecap/7527528",
-   "source": "Ents24",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=KNEEMP26",
+   "source": "Motorpoint Arena",
    "note": "The Belfast trio's biggest Notts show yet"
   },
   {
@@ -983,8 +988,9 @@
    "artist": "Desperate Journalist",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-bodega/desperate-journalist/7524637",
-   "source": "Ents24"
+   "url": "https://www.bodeganottingham.com/gigs/desperate-journalist-4/",
+   "source": "The Bodega",
+   "support": "Sundress"
   },
   {
    "id": "n121",
@@ -1105,8 +1111,9 @@
    "title": "'Fever Daydream' 10-year anniversary tour",
    "venue": "The Bodega",
    "genre": "electronic",
-   "url": "https://www.stereoboard.com/the-black-queen-tickets/nottingham/2026-12-13",
-   "source": "Stereoboard"
+   "url": "https://www.bodeganottingham.com/gigs/the-black-queen/",
+   "source": "The Bodega",
+   "soldOut": true
   },
   {
    "id": "n122",
@@ -1125,8 +1132,8 @@
    "artist": "Worry Club",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43431862-worry-club-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/worry-club/",
+   "source": "The Bodega"
   },
   {
    "id": "n123",
@@ -1168,16 +1175,6 @@
    "genre": "indie",
    "url": "https://gigantic.com/fem-frequencies-tickets/nottingham-the-grove/2026-12-16-19-00",
    "source": "Gigantic"
-  },
-  {
-   "id": "n021",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "John Otway",
-   "venue": "Rock City",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43117439-john-otway-at-nottingham-rock-city",
-   "source": "Songkick"
   },
   {
    "id": "n022",
@@ -1246,12 +1243,12 @@
   {
    "id": "n023",
    "date": "2026-12-18",
-   "time": "",
+   "time": "19:00",
    "artist": "Kate Rusby",
    "venue": "Royal Concert Hall",
    "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43302459-kate-rusby-at-royal-concert-hall",
-   "source": "Songkick"
+   "url": "https://www.trch.co.uk/whats-on/kate-rusby-26-nj9f",
+   "source": "Royal Concert Hall"
   },
   {
    "id": "n025",
@@ -1260,8 +1257,8 @@
    "artist": "People Laughing",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43378148-people-laughing-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/people-laughing/",
+   "source": "The Bodega"
   },
   {
    "id": "n026",
@@ -1471,12 +1468,12 @@
   {
    "id": "n030",
    "date": "2026-12-22",
-   "time": "",
+   "time": "19:00",
    "artist": "Down for the Count Swing Orchestra",
    "venue": "Royal Concert Hall",
    "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43061833-down-for-the-count-swing-orchestra-at-royal-concert-hall",
-   "source": "Songkick"
+   "url": "https://trch.co.uk/whats-on/swing-into-christmas-r3s7",
+   "source": "Royal Concert Hall"
   },
   {
    "id": "n105",
