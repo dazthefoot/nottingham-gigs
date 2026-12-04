@@ -5,7 +5,7 @@ service cloud.firestore {
     function str(v, max) { return v is string && v.size() <= max; }
 
     // Feedback: anyone signed in can send; only the reviewer account can read or mark done.
-    function reviewer() { return signedIn() && request.auth.uid == 'nCbhwOV5Xmg5G2ab2udLv52o2OI2'; }
+    function reviewer() { return signedIn() && (request.auth.uid == 'nCbhwOV5Xmg5G2ab2udLv52o2OI2' || (request.auth.token.email == 'dazthefoot@gmail.com' && request.auth.token.email_verified == true)); }
     match /feedback/{fid} {
       allow create: if signedIn()
         && request.resource.data.keys().hasOnly(['kind','text','name','from','uid','t','done'])
