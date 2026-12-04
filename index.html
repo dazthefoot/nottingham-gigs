@@ -448,7 +448,12 @@ const inWhen=g=>{const n=dayDiff(g.date);if(V.when==='tonight')return n===0;if(V
 
 const renderPosters=()=>{
   const pick=upcoming().filter(g=>dayDiff(g.date)<=13);
-  const big=[...pick.filter(g=>g.note),...pick.filter(g=>!g.note)].slice(0,6).sort((a,b)=>a.date.localeCompare(b.date));
+  const kinds={};D.venues.forEach(v=>kinds[v.name]=v.kind);
+  const sc=g=>(g.pick?100:0)+(g.note?60:0)+(VW[g.venue]??({big:40,club:15,small:8,bar:5}[kinds[g.venue]]||10))+(g.soldOut?10:0)+(/in-store/i.test(g.artist)?-40:0)-dayDiff(g.date);
+  const big=[],vs=new Set(),ds={};
+  for(const g of pick.slice().sort((a,b)=>sc(b)-sc(a))){if(big.length>=6)break;if(vs.has(g.venue)||(ds[g.date]||0)>=2)continue;big.push(g);vs.add(g.venue);ds[g.date]=(ds[g.date]||0)+1}
+  for(const g of pick.slice().sort((a,b)=>sc(b)-sc(a))){if(big.length>=6)break;if(!big.includes(g)&&!vs.has(g.venue)){big.push(g);vs.add(g.venue)}}
+  big.sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||''));
   const rot=[-2.2,1.6,-1.1,2.4,-1.8,1.2],pal=['#ff3b1f','#2a3cff','#ffd400','#16120f','#ff5fa2','#0f8a5f'];
   $('posters').innerHTML=big.map((g,i)=>{const u=safe(g.url),bg=pal[i%pal.length],light=bg==='#ffd400';
     return`<a class="poster${light?' t':''}" style="background:${bg};--r:${rot[i]}deg" href="${esc(u)}" target="_blank" rel="noopener"><span class="d">${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))}${g.time?' · '+esc(g.time):''}</span><span class="n" style="--L:${Math.max(4,...String(g.artist).split(/\s+/).map(w=>w.length))}">${esc(g.artist)}</span><span class="v">${esc(g.venue)}</span></a>`}).join('')||'<p style="color:#fff">New listings land on Monday.</p>';
