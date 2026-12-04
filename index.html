@@ -449,7 +449,9 @@ const inWhen=g=>{const n=dayDiff(g.date);if(V.when==='tonight')return n===0;if(V
 const renderPosters=()=>{
   const pick=upcoming().filter(g=>dayDiff(g.date)<=13);
   const kinds={};D.venues.forEach(v=>kinds[v.name]=v.kind);
-  const sc=g=>(g.pick?100:0)+(g.note?60:0)+(VW[g.venue]??({big:40,club:15,small:8,bar:5}[kinds[g.venue]]||10))+(g.soldOut?10:0)+(/in-store/i.test(g.artist)?-40:0)-dayDiff(g.date);
+  // Favour the smaller, lesser-known nights: local specials, free gigs, small rooms and bars first; arenas and big halls last.
+  const BIG=new Set(['Motorpoint Arena','Royal Concert Hall','Albert Hall','Rock City','The Level','Binks Yard','Wollaton Park','The Palais']);
+  const sc=g=>(g.local?80:0)+(g.free||g.door?30:0)+(BIG.has(g.venue)||kinds[g.venue]==='big'?-60:({small:40,bar:40,club:25}[kinds[g.venue]]||15))+(g.pick?10:0)+(g.soldOut?-30:0)+(/in-store/i.test(g.artist)?-10:0)-dayDiff(g.date);
   const big=[],vs=new Set(),ds={};
   for(const g of pick.slice().sort((a,b)=>sc(b)-sc(a))){if(big.length>=6)break;if(vs.has(g.venue)||(ds[g.date]||0)>=2)continue;big.push(g);vs.add(g.venue);ds[g.date]=(ds[g.date]||0)+1}
   for(const g of pick.slice().sort((a,b)=>sc(b)-sc(a))){if(big.length>=6)break;if(!big.includes(g)&&!vs.has(g.venue)){big.push(g);vs.add(g.venue)}}
