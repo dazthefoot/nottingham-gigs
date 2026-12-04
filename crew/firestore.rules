@@ -20,43 +20,73 @@ service cloud.firestore {
     }
 
     match /groups/{gid} {
-      allow get: if signedIn();
-      allow list: if false;
-      allow create: if signedIn() && gid.size() >= 12
-        && str(request.resource.data.name, 40) && request.resource.data.name.size() > 0
-        && request.resource.data.by == request.auth.uid;
-      allow update, delete: if false;
-
+      function grp() { return get(/databases/$(database)/documents/groups/$(gid)).data; }
+      function owner() { return signedIn() && grp().by == request.auth.uid; }
       function member() {
         return exists(/databases/$(database)/documents/groups/$(gid)/members/$(request.auth.uid));
       }
+      function removed() {
+        return exists(/databases/$(database)/documents/groups/$(gid)/banned/$(request.auth.uid));
+      }
+      // Removed people can't see the board; once a crew is locked, only its members can.
+      function canView() { return signedIn() && !removed() && (member() || grp().get('locked', false) != true); }
+
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && gid.size() >= 12
+        && request.resource.data.keys().hasOnly(['name','by','t','locked'])
+        && str(request.resource.data.name, 40) && request.resource.data.name.size() > 0
+        && request.resource.data.by == request.auth.uid
+        && request.resource.data.get('locked', false) == false;
+      // Only the person who started the crew can lock or unlock it.
+      allow update: if signedIn() && resource.data.by == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['locked'])
+        && request.resource.data.locked is bool;
+      allow delete: if false;
+
+      // People the crew's owner has removed. They can't rejoin from the same phone.
+      match /banned/{uid} {
+        allow get: if signedIn() && (request.auth.uid == uid || owner());
+        allow list: if owner();
+        allow create, update: if owner() && uid != request.auth.uid;
+        allow delete: if owner();
+      }
 
       match /members/{uid} {
-        allow read: if signedIn();
-        allow create, update: if signedIn() && request.auth.uid == uid
+        allow get: if signedIn() && request.auth.uid == uid;
+        allow read: if canView();
+        // Joining: must confirm 18+, not be removed, and the crew must not be locked.
+        allow create: if signedIn() && request.auth.uid == uid
           && str(request.resource.data.name, 30) && request.resource.data.name.size() > 0
-          && exists(/databases/$(database)/documents/groups/$(gid));
-        allow delete: if signedIn() && request.auth.uid == uid;
+          && request.resource.data.adult == true
+          && exists(/databases/$(database)/documents/groups/$(gid))
+          && grp().get('locked', false) != true
+          && !exists(/databases/$(database)/documents/groups/$(gid)/banned/$(uid));
+        allow update: if signedIn() && request.auth.uid == uid
+          && str(request.resource.data.name, 30) && request.resource.data.name.size() > 0;
+        allow delete: if signedIn() && (request.auth.uid == uid || owner());
       }
 
       match /posts/{pid} {
-        allow read: if signedIn();
+        allow read: if canView();
+        // Posts must carry a guide gig id; the board only shows posts that match a gig in the guide.
         allow create, update: if signedIn() && member()
           && request.resource.data.uid == request.auth.uid
           && pid.matches('.*_' + request.auth.uid)
           && request.resource.data.s in ['going', 'keen']
+          && str(request.resource.data.id, 60) && request.resource.data.id.size() > 0
           && str(request.resource.data.artist, 120)
           && str(request.resource.data.venue, 80)
           && str(request.resource.data.date, 10);
-        allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || owner());
       }
 
       match /comments/{cid} {
-        allow read: if signedIn();
+        allow read: if canView();
         allow create: if signedIn() && member()
           && request.resource.data.uid == request.auth.uid
           && str(request.resource.data.text, 280) && request.resource.data.text.size() > 0;
-        allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || owner());
       }
     }
   }

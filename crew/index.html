@@ -95,6 +95,9 @@ input[type=text],input[type=search]{width:100%;min-height:46px;border-radius:12p
 .toast.on{opacity:1}
 footer{padding:30px 0 30px;color:var(--soft);font-size:13px}
 [hidden]{display:none!important}
+.safe{background:var(--card);border-left:4px solid var(--keen);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:14px;line-height:1.45}.safe b{display:block;font-weight:800;margin-bottom:4px}.safe ul{margin:4px 0 0;padding-left:18px}
+.adult{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:700;font-size:15px;cursor:pointer}.adult input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--go)}
+.members li .lnk{padding:0 0 0 4px;font-size:12px}.lockt{font-weight:800;color:var(--soft);font-size:13px}
 </style>
 </head>
 <body>
@@ -104,7 +107,7 @@ footer{padding:30px 0 30px;color:var(--soft);font-size:13px}
 </header>
 <main class="wrap" id="main"><section><div class="empty">Loading…</div></section></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="wrap"><footer><a href="../feedback/?from=crew">Send feedback</a> · Gig info comes from the <a href="../">Notts Gig Guide</a>, checked every Monday. Only people with your crew link can see this board. Your name and gig posts are shared with your crew; nothing else is collected.</footer></div>
+<div class="wrap"><footer><a href="../feedback/?from=crew">Send feedback</a> · Gig info comes from the <a href="../">Notts Gig Guide</a>, checked every Monday. Only people with your crew link can see this board. Your name and gig posts are shared with your crew; nothing else is collected. Gig Crew is for over-18s. Only gigs listed in the guide can be posted here.</footer></div>
 <script src="config.js"></script>
 <script src="../open-lib.js"></script>
 <script type="module">
@@ -139,8 +142,13 @@ const mockBackend=()=>{const K='crew-mock';const all=()=>ld(K,{groups:{}});const
   addEventListener('storage',e=>{if(e.key===K)subs.forEach(f=>f())});
   return{uid:async()=>uid,
     createGroup:async name=>{const s=all(),gid=rid(16);s.groups[gid]={name,by:uid,members:{},posts:{},comments:{}};put(s);return gid},
-    getGroup:async gid=>{const g=all().groups[gid];return g?{name:g.name}:null},
-    join:async(gid,name)=>{const s=all();s.groups[gid].members[uid]={name,t:Date.now()};put(s)},
+    getGroup:async gid=>{const g=all().groups[gid];return g?{name:g.name,by:g.by,locked:!!g.locked}:null},
+    join:async(gid,name)=>{const s=all(),g=s.groups[gid];if((g.banned||{})[uid]||(g.locked&&!g.members[uid]))throw new Error('denied');g.members[uid]={name,t:Date.now(),adult:true};put(s)},
+    banned:async gid=>!!((all().groups[gid]||{}).banned||{})[uid],
+    isMember:async gid=>!!((all().groups[gid]||{}).members||{})[uid],
+    setLock:async(gid,v)=>{const s=all(),g=s.groups[gid];if(g.by!==uid)throw new Error('denied');g.locked=v;put(s)},
+    remove:async(gid,u)=>{const s=all(),g=s.groups[gid];if(g.by!==uid)throw new Error('denied');g.banned=g.banned||{};g.banned[u]={t:Date.now(),name:(g.members[u]||{}).name||''};delete g.members[u];for(const k of Object.keys(g.posts))if(g.posts[k].uid===u)delete g.posts[k];for(const k of Object.keys(g.comments))if(g.comments[k].uid===u)delete g.comments[k];put(s)},
+    report:async d=>{const a=ld('crew-mock-reports',[]);a.push({...d,uid,t:Date.now()});sv('crew-mock-reports',a)},
     watch:(gid,cb)=>{const f=()=>{const g=all().groups[gid]||{members:{},posts:{},comments:{}};cb({members:g.members,posts:Object.values(g.posts),comments:Object.entries(g.comments).map(([id,c])=>({id,...c}))})};subs.add(f);f();return()=>subs.delete(f)},
     setPost:async(gid,k,d)=>{const s=all();s.groups[gid].posts[k+'_'+uid]={...d,uid,k,t:Date.now()};put(s)},
     delPost:async(gid,k)=>{const s=all();delete s.groups[gid].posts[k+'_'+uid];put(s)},
@@ -154,8 +162,13 @@ const fbBackend=async cfg=>{const V='10.12.2',U=`https://www.gstatic.com/firebas
   const col=(gid,c)=>F.collection(db,'groups',gid,c);
   return{uid:async()=>uid,
     createGroup:async name=>{const gid=rid(16);await F.setDoc(F.doc(db,'groups',gid),{name,by:uid,t:F.serverTimestamp()});return gid},
-    getGroup:async gid=>{const s=await F.getDoc(F.doc(db,'groups',gid));return s.exists()?{name:String(s.data().name||'')}:null},
-    join:async(gid,name)=>F.setDoc(F.doc(db,'groups',gid,'members',uid),{name,t:Date.now()}),
+    getGroup:async gid=>{const s=await F.getDoc(F.doc(db,'groups',gid));return s.exists()?{name:String(s.data().name||''),by:String(s.data().by||''),locked:s.data().locked===true}:null},
+    join:async(gid,name)=>F.setDoc(F.doc(db,'groups',gid,'members',uid),{name,t:Date.now(),adult:true}),
+    banned:async gid=>{try{return(await F.getDoc(F.doc(db,'groups',gid,'banned',uid))).exists()}catch(e){return false}},
+    isMember:async gid=>{try{return(await F.getDoc(F.doc(db,'groups',gid,'members',uid))).exists()}catch(e){return false}},
+    setLock:async(gid,v)=>F.updateDoc(F.doc(db,'groups',gid),{locked:v}),
+    remove:async(gid,u)=>{await F.setDoc(F.doc(db,'groups',gid,'banned',u),{t:Date.now()});for(const c of ['posts','comments']){const q=await F.getDocs(F.query(col(gid,c),F.where('uid','==',u)));await Promise.all(q.docs.map(d=>F.deleteDoc(d.ref)))}await F.deleteDoc(F.doc(db,'groups',gid,'members',u))},
+    report:async d=>F.addDoc(F.collection(db,'feedback'),{kind:'other',text:d.text,name:'',from:'crew-report',uid,t:Date.now(),done:false}),
     watch:(gid,cb)=>{const st={members:{},posts:[],comments:[]};let ready=0;const emit=()=>{if(ready>=3)cb(st)};
       const offs=[F.onSnapshot(col(gid,'members'),s=>{st.members={};s.forEach(d=>st.members[d.id]=d.data());if(!st._m){st._m=1;ready++}emit()},e=>console.warn(e)),
         F.onSnapshot(col(gid,'posts'),s=>{st.posts=[];s.forEach(d=>st.posts.push(d.data()));if(!st._p){st._p=1;ready++}emit()},e=>console.warn(e)),
@@ -192,19 +205,21 @@ const landing=()=>{$('title').textContent='Gig Crew';$('kick').textContent='Nott
   <div class="box" id="new"><h2 style="font-size:24px">Start a crew</h2><p class="note" style="margin:0 0 12px">Make a board for your mates. Everyone posts the gigs they fancy, and when two or more of you fancy the same one, it lights up.</p>
   <label for="cn">Crew name</label><input type="text" id="cn" maxlength="40" placeholder="e.g. Sneinton Gig Club">
   <label for="yn">Your first name</label><input type="text" id="yn" maxlength="30" autocomplete="given-name" placeholder="e.g. Daz">
-  <button class="btn red" type="button" id="mk">Start the crew</button></div>
+  ${ADULT('ma')}<button class="btn red" type="button" id="mk">Start the crew</button></div>${SAFETY}
   <p class="note">Got a crew link from a mate? Just open it and you'll join from there.</p></section>`;
-  $('mk').onclick=async()=>{const n=$('cn').value.trim().slice(0,40),y=$('yn').value.trim().slice(0,30);if(!n||!y){toast('Add a crew name and your name');return}
+  $('mk').onclick=async()=>{const n=$('cn').value.trim().slice(0,40),y=$('yn').value.trim().slice(0,30);if(!n||!y){toast('Add a crew name and your name');return}if(!$('ma').checked){toast('Gig Crew is for over-18s only');return}
     $('mk').disabled=true;try{const g=await B.createGroup(n);await B.join(g,y);crews.list.unshift({g,n});crews.names[g]=y;saveCrews();location.href=`?g=${g}${MOCK?'&mock':''}&new=1`}catch(e){console.warn(e);toast('Could not create the crew. Try again.');$('mk').disabled=false}};
   const nm=Object.values(crews.names||{})[0];if(nm)$('yn').value=String(nm).slice(0,30);
   if(location.hash==='#new')setTimeout(()=>{$('new').scrollIntoView({block:'start'});$('cn').focus()},60)};
 
+const SAFETY=`<div class="safe"><b>Stay safe</b><ul><li>Only join crews run by people you actually know.</li><li>Meet inside or right outside the venue, not somewhere else.</li><li>Tell a friend where you're going and who with.</li><li>Never share your address, bank details or travel plans in comments.</li><li>If anything feels off, tap <b>Report</b> and leave the crew.</li></ul></div>`;
+const ADULT=id=>`<label class="adult"><input type="checkbox" id="${id}"> I'm 18 or over, and I'll only join crews run by people I know.</label>`;
 const nameOf=uid=>String((S.members[uid]||{}).name||'Someone').slice(0,30);
 const crewLink=()=>`${BASE}?g=${GID}`;
 const invite=()=>shareOr({title:'Join my Gig Crew',text:`Join our gig crew "${GROUP.name}" 🎶 Post the Notts gigs you fancy and we'll see who's up for what. Nobody goes alone:`,url:crewLink()});
 
 const buildGigs=()=>{const by={};S.posts.forEach(p=>{if(!p||!p.k||!p.date||dayDiff(p.date)<0||!S.members[p.uid])return;(by[p.k]=by[p.k]||{k:p.k,posts:[],info:p}).posts.push(p)});
-  return Object.values(by).map(x=>{const g=liveGig(x.k,x.info.id)||{date:x.info.date,time:x.info.time,artist:x.info.artist,venue:x.info.venue,_old:true};return{...x,g,mine:x.posts.find(p=>p.uid===ME),others:x.posts.filter(p=>p.uid!==ME)}}).sort((a,b)=>a.g.date.localeCompare(b.g.date))};
+  return Object.values(by).map(x=>{const g=liveGig(x.k,x.info.id);if(!g)return null;return{...x,g,mine:x.posts.find(p=>p.uid===ME),others:x.posts.filter(p=>p.uid!==ME)}}).filter(Boolean).sort((a,b)=>a.g.date.localeCompare(b.g.date))};
 
 const card=(x,mode)=>{const g=x.g,m=x.mine,n=x.posts.length,go=x.posts.filter(p=>p.s==='going').length,cm=S.comments.filter(c=>c.k===x.k&&S.members[c.uid]).sort((a,b)=>a.t-b.t),open=openTalk.has(x.k);
   const status=n>=2?`<div class="status on">✓ ${n} of you${go?` · ${go} going`:''}${n-go?` · ${n-go} interested`:''}</div>`:mode==='company'?`<div class="status solo">${esc(nameOf(x.posts[0].uid))} fancies this. Go with them?</div>`:mode==='waiting'?`<div class="status solo">Just you so far</div>`:'';
@@ -214,32 +229,35 @@ const card=(x,mode)=>{const g=x.g,m=x.mine,n=x.posts.length,go=x.posts.filter(p=
   <div class="me" role="group" aria-label="Are you going to ${esc(g.artist)}?"><button type="button" data-k="${esc(x.k)}" data-s="going" aria-pressed="${m&&m.s==='going'?'true':'false'}">I'm going</button><button type="button" data-k="${esc(x.k)}" data-s="keen" aria-pressed="${m&&m.s==='keen'?'true':'false'}">Interested</button></div>
   ${m?`<label class="tick"><input type="checkbox" data-got="${esc(x.k)}" ${m.got?'checked':''}> I've got my ticket</label>`:''}
   <div class="row2">${mode==='waiting'?`<a class="btn wa sm" href="${esc(wa(`Anyone fancy ${g.artist} at ${g.venue}, ${shortD(g.date)}? I'm up for it 🙋 Say if you're in on our crew board: ${crewLink()}`))}" target="_blank" rel="noopener">Nudge the crew</a>`:n>=2?`<a class="btn wa sm" href="${esc(wa(`${n} of us fancy ${g.artist} at ${g.venue}, ${shortD(g.date)} 🎶 Who's getting tickets? ${crewLink()}`))}" target="_blank" rel="noopener">Message the crew</a>`:''}<button class="lnk" type="button" data-talk="${esc(x.k)}">💬 ${cm.length?cm.length+' comment'+(cm.length>1?'s':''):'Comment'}</button>${m?`<button class="lnk" type="button" data-unpost="${esc(x.k)}">Take me off</button>`:''}</div>
-  ${open?`<div class="talk">${cm.length?`<ul>${cm.map(c=>`<li><b>${esc(c.uid===ME?'You':nameOf(c.uid))}</b> ${esc(c.text)}<small>${esc(new Date(c.t).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</small>${c.uid===ME?` <button class="lnk" type="button" data-delc="${esc(c.id)}">delete</button>`:''}</li>`).join('')}</ul>`:''}<form data-say="${esc(x.k)}"><input type="text" maxlength="280" placeholder="Meet at the Malt Cross at 7?" aria-label="Comment"><button class="btn sm" type="submit">Post</button></form></div>`:''}
+  ${open?`<div class="talk">${cm.length?`<ul>${cm.map(c=>`<li><b>${esc(c.uid===ME?'You':nameOf(c.uid))}</b> ${esc(c.text)}<small>${esc(new Date(c.t).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</small>${c.uid===ME?` <button class="lnk" type="button" data-delc="${esc(c.id)}">delete</button>`:` <button class="lnk" type="button" data-rep="c" data-u="${esc(c.uid)}" data-cid="${esc(c.id)}">report</button>${OWNER?` <button class="lnk" type="button" data-delc="${esc(c.id)}">remove</button>`:''}`}</li>`).join('')}</ul>`:''}<form data-say="${esc(x.k)}"><input type="text" maxlength="280" placeholder="Meet at the Malt Cross at 7?" aria-label="Comment"><button class="btn sm" type="submit">Post</button></form></div>`:''}
   </div></li>`};
 
 const renderAdd=()=>{const el=$('alist');if(!el)return;const q=norm(addQ),mine=new Map(S.posts.filter(p=>p.uid===ME).map(p=>[p.k,p.s])),cnt={};S.posts.forEach(p=>{if(p.uid!==ME&&S.members[p.uid])cnt[p.k]=(cnt[p.k]||0)+1});
   const L=upcoming().filter(g=>!q||norm(g.artist+' '+g.venue+' '+(g.support||'')).includes(q)).slice(0,q?80:40);
   el.innerHTML=L.length?L.map(g=>{const k=keyOf(g),s=mine.get(k);return`<li><div class="t"><b>${esc(g.artist)}</b><small>${esc(shortD(g.date))} · ${esc(g.venue)}${g.time?' · '+esc(g.time):''}</small>${cnt[k]?`<span class="also">${cnt[k]} from the crew fancy this</span>`:''}</div><div class="acts"><button type="button" data-addk="${esc(k)}" data-id="${esc(g.id)}" data-s="going" aria-pressed="${s==='going'}">Going</button><button type="button" data-addk="${esc(k)}" data-id="${esc(g.id)}" data-s="keen" aria-pressed="${s==='keen'}">Interested</button></div></li>`}).join(''):'<li><div class="t"><small>No gigs match.</small></div></li>'};
 
-const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.members);
+const render=()=>{if(!GROUP)return;OWNER=!!ME&&GROUP.by===ME;const all=buildGigs(),ms=Object.entries(S.members);
   document.title=`${GROUP.name} · Gig Crew`;$('title').textContent=GROUP.name;$('kick').textContent='Gig Crew · Notts Gig Guide';
   $('faces').innerHTML=ms.slice(0,12).map(([u,m])=>`<span class="av" style="--fc:${fcol(u)}" title="${esc(m.name)}">${esc(ini(m.name))}</span>`).join('')+(ms.length?`<span class="more">${ms.length} in the crew</span>`:'');
-  if(!S.members[ME]){$('main').innerHTML=`<section><div class="box"><h2 style="font-size:24px">Join ${esc(GROUP.name)}</h2><p class="note" style="margin:0 0 12px">Pop your first name in so the crew knows who's who. No sign-up, no password.</p><label for="jn">Your first name</label><input type="text" id="jn" maxlength="30" autocomplete="given-name" value="${esc(crews.names[GID]||'')}"><button class="btn red" type="button" id="jb">Join the crew</button></div></section>`;
-    $('jb').onclick=async()=>{const n=$('jn').value.trim().slice(0,30);if(!n){toast('Add your name');return}$('jb').disabled=true;try{await B.join(GID,n);crews.names[GID]=n;if(!crews.list.some(c=>c.g===GID))crews.list.unshift({g:GID,n:GROUP.name});saveCrews();toast('Welcome to the crew!')}catch(e){console.warn(e);toast('Could not join. Try again.');$('jb').disabled=false}};return}
+  if(!S.members[ME]&&(BANNED||GROUP.locked)){$('main').innerHTML=`<section><div class="empty">${BANNED?"You can't join this crew.":'This crew is locked, so no one new can join right now. Ask whoever runs it to unlock it.'} <a href="./${MOCK?'?mock':''}">Start your own crew</a>.</div></section>`;return}
+  if(!S.members[ME]){$('main').innerHTML=`<section><div class="box"><h2 style="font-size:24px">Join ${esc(GROUP.name)}</h2><p class="note" style="margin:0 0 12px">Pop your first name in so the crew knows who's who. No sign-up, no password.</p><label for="jn">Your first name</label><input type="text" id="jn" maxlength="30" autocomplete="given-name" value="${esc(crews.names[GID]||'')}">${ADULT('ja')}<button class="btn red" type="button" id="jb">Join the crew</button></div>${SAFETY}</section>`;
+    $('jb').onclick=async()=>{const n=$('jn').value.trim().slice(0,30);if(!n){toast('Add your name');return}if(!$('ja').checked){toast('Gig Crew is for over-18s only');return}$('jb').disabled=true;try{await B.join(GID,n);crews.names[GID]=n;if(!crews.list.some(c=>c.g===GID))crews.list.unshift({g:GID,n:GROUP.name});saveCrews();toast('Welcome to the crew!')}catch(e){console.warn(e);toast(GROUP.locked?'This crew is locked.':'Could not join. Try again.');$('jb').disabled=false}};return}
   const on=all.filter(x=>x.posts.length>=2),company=all.filter(x=>x.posts.length===1&&!x.mine),waiting=all.filter(x=>x.posts.length===1&&x.mine);
   // alerts since last visit
   const seen=crews.seen[GID]||0;const fresh=[];if(FRESH===null){
   all.forEach(x=>x.others.forEach(p=>{if((p.t||0)>seen){if(x.mine)fresh.push(`<b>${esc(nameOf(p.uid))}</b> ${p.s==='going'?"is going to":"is interested in"} <b>${esc(x.g.artist)}</b> too (${esc(shortD(x.g.date))})`);else if(x.posts.length===1)fresh.push(`<b>${esc(nameOf(p.uid))}</b> fancies <b>${esc(x.g.artist)}</b> (${esc(shortD(x.g.date))}). Anyone keep them company?`)}}));
   S.comments.forEach(c=>{if(c.uid!==ME&&(c.t||0)>seen&&all.some(x=>x.k===c.k&&x.mine))fresh.push(`<b>${esc(nameOf(c.uid))}</b> commented on <b>${esc((all.find(x=>x.k===c.k)||{g:{}}).g.artist||'')}</b>`)});FRESH=seen?fresh:[]}
   const isNew=params.has('new');
-  $('main').innerHTML=`${isNew?`<div class="alert"><b>Your crew is ready 🎉</b>Send the link to your mates. Anyone with it can join.<div class="tools" style="margin:10px 0 0"><button class="btn wa" type="button" data-invite="1">Invite mates</button></div></div>`:''}
+  $('main').innerHTML=`${isNew?`<div class="alert"><b>Your crew is ready 🎉</b>Send the link to your mates. Anyone with it can join, so only send it to people you know. Once everyone's in, you can lock the crew at the bottom of the page.<div class="tools" style="margin:10px 0 0"><button class="btn wa" type="button" data-invite="1">Invite mates</button></div></div>`:''}
   ${FRESH.length?`<div class="alert"><b>Since you last looked</b><ul>${FRESH.slice(0,8).map(f=>`<li>${f}</li>`).join('')}</ul><button class="lnk" type="button" data-dismiss="1">Got it</button></div>`:''}
   <section><div class="tools"><button class="btn red" type="button" data-openadd="1">+ Post a gig</button><button class="btn o" type="button" data-invite="1">Invite mates</button><a class="btn o" href="./${MOCK?'?mock':''}#new">+ New crew</a>${crews.list.length>1?`<a class="btn o" href="./${MOCK?'?mock':''}">Your crews</a>`:''}</div>${(()=>{const st=ld('notts-gigs',{}),ids=Array.isArray(st.saved)?st.saved:[];const mineK=new Set(S.posts.filter(p=>p.uid===ME).map(p=>p.k));const todo=upcoming().filter(g=>ids.includes(g.id)&&!mineK.has(keyOf(g)));return todo.length?`<div class="box" style="margin-top:0"><b>You've marked ${todo.length} gig${todo.length>1?'s':''} as Interested or Going in the Notts Gig Guide</b><small style="margin:4px 0 10px">Post them here so the crew can see what you fancy.</small><button class="btn sm" type="button" data-import="1">Post them to the crew</button></div>`:''})()}
   ${showAdd?`<div class="box"><h2 style="font-size:24px">Post a gig</h2><p class="note" style="margin:0 0 10px"><b>Going</b> means you're definitely going. <b>Interested</b> means you fancy it but haven't decided yet.</p><input type="search" id="aq" placeholder="Search artist or venue" value="${esc(addQ)}"><ul class="alist" id="alist"></ul><div class="tools" style="margin:10px 0 0"><button class="btn o sm" type="button" data-closeadd="1">Done</button></div></div>`:''}</section>
   <section><h2>It's on${on.length?`<span class="n">${on.length}</span>`:''}</h2><p class="lede">Gigs two or more of you fancy. Sort the tickets and go together.</p>${on.length?`<ul class="cards">${on.map(x=>card(x,'on')).join('')}</ul>`:'<div class="empty">Nothing matched yet. Post the gigs you fancy, and they show up here as soon as someone else fancies the same one.</div>'}</section>
   ${company.length?`<section><h2>Keep someone company<span class="n" style="background:var(--keen);color:#16120f">${company.length}</span></h2><p class="lede">One of the crew fancies these and nobody's said yes yet. Tap "I'm going" or "Interested" and it's on.</p><ul class="cards">${company.map(x=>card(x,'company')).join('')}</ul></section>`:''}
   ${waiting.length?`<section><h2>Waiting for company</h2><p class="lede">Your gigs nobody's joined yet. Give the crew a nudge.</p><ul class="cards">${waiting.map(x=>card(x,'waiting')).join('')}</ul></section>`:''}
-  <section><h2>The crew</h2><ul class="members">${ms.sort((a,b)=>(a[1].t||0)-(b[1].t||0)).map(([u,m])=>`<li><span class="av" style="--fc:${fcol(u)}">${esc(ini(m.name))}</span>${esc(u===ME?m.name+' (you)':m.name)}</li>`).join('')}</ul>
+  <section><h2>The crew</h2><ul class="members">${ms.sort((a,b)=>(a[1].t||0)-(b[1].t||0)).map(([u,m])=>`<li><span class="av" style="--fc:${fcol(u)}">${esc(ini(m.name))}</span>${esc(u===ME?m.name+' (you)':m.name)}${u===GROUP.by?' <span class="lockt">· runs the crew</span>':''}${u!==ME?` <button class="lnk" type="button" data-rep="m" data-u="${esc(u)}">report</button>${OWNER?(rmAsk===u?` <button class="lnk" type="button" data-rm="${esc(u)}" style="color:var(--red)">confirm remove</button>`:` <button class="lnk" type="button" data-rmask="${esc(u)}">remove</button>`):''}`:''}</li>`).join('')}</ul>
+  ${OWNER?`<div class="box" style="margin-top:12px"><b>You run this crew</b><small style="display:block;margin:4px 0 10px">${GROUP.locked?'Locked: nobody new can join, even with the link.':'Open: anyone with the link can join. Lock it once your mates are in.'} Removing someone takes their posts and comments off and stops them rejoining from that phone.</small><button class="btn sm ${GROUP.locked?'o':'red'}" type="button" data-lock="${GROUP.locked?'0':'1'}">${GROUP.locked?'Unlock the crew':'Lock the crew'}</button></div>`:GROUP.locked?'<p class="note">🔒 This crew is locked to new joiners.</p>':''}
+  <details style="margin-top:12px"><summary style="font-weight:800;cursor:pointer">Staying safe</summary>${SAFETY}</details>
   <p class="note" style="margin-top:12px">Your crew is saved on this phone. Open the crew link on another phone and you'll join as a new person there.${crews.list.length>1?` · <a href="./${MOCK?'?mock':''}">Your other crews</a>`:''} · <a href="./${MOCK?'?mock':''}" data-newcrew="1">Start another crew</a></p>
   <div class="tools"><button class="btn o sm" type="button" data-copylink="1">Copy crew link</button>${leaveAsk?`<button class="btn red sm" type="button" data-leave="2">Yes, leave ${esc(GROUP.name)}</button><button class="btn o sm" type="button" data-leave="0">Cancel</button>`:`<button class="btn o sm" type="button" data-leave="1">Leave this crew</button>`}</div>
   ${leaveAsk?`<p class="note">Leaving takes your name, your gigs and your comments off this crew's board. You can rejoin later with the link.</p>`:''}</section>`;
@@ -252,7 +270,8 @@ const render=()=>{if(!GROUP)return;const all=buildGigs(),ms=Object.entries(S.mem
       if(cur&&cur.s===x.s)toast(`${g.artist} is already on the board`);else post(k,x.s,g.id).catch(e=>{console.warn(e);toast('That did not save. Try again.')})}}
 };
 
-let leaveAsk=false;
+let leaveAsk=false,rmAsk='',BANNED=false;
+let OWNER=false;
 const post=async(k,s,id)=>{const g=liveGig(k,id)||(buildGigs().find(x=>x.k===k)||{}).g;if(!g)return;const cur=S.posts.find(p=>p.uid===ME&&p.k===k);
   if(cur&&cur.s===s){await B.delPost(GID,k);toast('Taken off');return}
   const others=S.posts.filter(p=>p.k===k&&p.uid!==ME&&S.members[p.uid]);
@@ -261,7 +280,12 @@ const post=async(k,s,id)=>{const g=liveGig(k,id)||(buildGigs().find(x=>x.k===k)|
 
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
   try{
-  if(b.dataset.invite){invite();return}
+  if(b.dataset.invite){if(GROUP&&GROUP.locked){toast('Unlock the crew first so people can join');return}invite();return}
+  if(b.dataset.rep){const u=b.dataset.u,who=nameOf(u),c=b.dataset.cid?S.comments.find(x=>x.id===b.dataset.cid):null;const why=prompt(`Report ${who} to Darren, who runs the guide? Say what's worrying you (optional):`,'');if(why===null)return;
+    await B.report({text:`SAFETY REPORT from Gig Crew\nCrew: ${GROUP.name} (${GID})\nReported: ${who} (id ${u})${c?`\nComment: "${String(c.text).slice(0,280)}"`:''}\nReason: ${String(why).slice(0,400)||'(none given)'}`.slice(0,1000)});toast('Reported. Thanks, Darren will look at it.');return}
+  if(b.dataset.rmask){rmAsk=b.dataset.rmask;render();return}
+  if(b.dataset.rm){b.disabled=true;await B.remove(GID,b.dataset.rm);rmAsk='';toast('Removed from the crew');return}
+  if(b.dataset.lock){const v=b.dataset.lock==='1';await B.setLock(GID,v);GROUP.locked=v;render();toast(v?'Crew locked. Nobody new can join.':'Crew unlocked.');return}
   if(b.dataset.copylink){const u=BASE+'?g='+GID+(MOCK?'&mock':'');try{await navigator.clipboard.writeText(u);toast('Crew link copied. Keep it somewhere safe.')}catch(_){prompt('Copy this link',u)}return}
   if(b.dataset.leave==='1'){leaveAsk=true;render();return}
   if(b.dataset.leave==='0'){leaveAsk=false;render();return}
@@ -287,6 +311,8 @@ document.addEventListener('submit',async e=>{const f=e.target.closest('form[data
   if(!GID){landing();return}
   try{GROUP=await B.getGroup(GID)}catch(e){console.warn(e)}
   if(!GROUP){$('main').innerHTML=`<section><div class="empty">This crew link doesn't work. Ask whoever sent it for a fresh one, or <a href="./${MOCK?'?mock':''}">start your own crew</a>.</div></section>`;return}
+  try{BANNED=await B.banned(GID)}catch(e){}
+  if(BANNED||GROUP.locked){let mem=false;try{mem=await B.isMember(GID)}catch(e){}if(!mem||BANNED){$('title').textContent=GROUP.name;$('main').innerHTML=`<section><div class="empty">${BANNED?"You can't join this crew.":'This crew is locked, so no one new can join right now. Ask whoever runs it to unlock it.'} <a href="./${MOCK?'?mock':''}">Start your own crew</a>.</div></section>`;return}}
   if(crews.list.some(c=>c.g===GID)){crews.list=crews.list.filter(c=>c.g!==GID);crews.list.unshift({g:GID,n:GROUP.name});saveCrews()}
   const timer=setTimeout(()=>{if(first)$('main').innerHTML='<section><div class="empty">Still loading the board… check your signal.</div></section>'},10000);
   B.watch(GID,st=>{clearTimeout(timer);if(prevKeys&&S.members[ME]){const mineK=new Set(st.posts.filter(p=>p.uid===ME).map(p=>p.k));const nw=st.posts.filter(p=>p.uid!==ME&&!prevKeys.has(p.k+'_'+p.uid)&&st.members[p.uid]);const hit=nw.find(p=>mineK.has(p.k));if(hit)toast(`${String((st.members[hit.uid]||{}).name||'Someone')} fancies ${hit.artist} too. It's on! 🎉`);else if(nw[0])toast(`${String((st.members[nw[0].uid]||{}).name||'Someone')} posted ${nw[0].artist}`)}prevKeys=new Set(st.posts.map(p=>p.k+'_'+p.uid));S=st;const y=scrollY,ae=document.activeElement,keep=ae&&ae.closest&&ae.closest('form[data-say]')?null:ae&&ae.id;render();scrollTo(0,y);if(keep&&$(keep)){const el=$(keep);el.focus();if(el.setSelectionRange){const v=el.value;el.setSelectionRange(v.length,v.length)}}});
