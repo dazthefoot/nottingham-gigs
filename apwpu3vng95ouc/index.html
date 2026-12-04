@@ -26,7 +26,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const when=t=>{const d=typeof t==='number'?new Date(t):t&&t.toDate?t.toDate():null;return d?d.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''};
 const V='10.12.2',U=`https://www.gstatic.com/firebasejs/${V}/`;
 const [{initializeApp},A,F]=await Promise.all([import(U+'firebase-app.js'),import(U+'firebase-auth.js'),import(U+'firebase-firestore.js')]);
-const app=initializeApp(window.CREW_FB),auth=A.getAuth(app),db=F.getFirestore(app);
+const app=initializeApp(window.CREW_FB),auth=A.getAuth(app),db=F.initializeFirestore(app,{experimentalForceLongPolling:true});
 const BASE=location.origin+location.pathname;let showDone=false;
 
 const signIn=()=>{$('who').textContent='Not signed in';
@@ -40,10 +40,10 @@ const signIn=()=>{$('who').textContent='Not signed in';
 const load=async()=>{const u=auth.currentUser;$('who').innerHTML=`Signed in as ${esc(u.email||'(no email)')} · <a href="#" id="out">sign out</a>`;$('out').onclick=e=>{e.preventDefault();A.signOut(auth).then(()=>location.reload())};
   if(u.uid!==ADMIN&&!(u.email==='dazthefoot@gmail.com'&&u.emailVerified)){$('main').innerHTML=`<div class="card rep"><b>This account isn't set up as the admin.</b><p class="meta">Send Claude this ID so the rules can be updated: <code>${esc(u.uid)}</code></p></div>`;return}
   $('main').innerHTML='<p class="empty">Loading…</p>';
-  const [fb,gs,os]=await Promise.all([F.getDocs(F.query(F.collection(db,'feedback'),F.orderBy('t','desc'),F.limit(300))),F.getDocs(F.collection(db,'groups')),F.getDocs(F.collection(db,'owners')).catch(()=>({docs:[]}))]);
+  const [fb,gs,os]=await Promise.all([F.getDocsFromServer(F.query(F.collection(db,'feedback'),F.orderBy('t','desc'),F.limit(300))),F.getDocsFromServer(F.collection(db,'groups')),F.getDocsFromServer(F.collection(db,'owners')).catch(()=>({docs:[]}))]);
   const items=fb.docs.map(d=>({id:d.id,...d.data()}));const isRep=x=>x.from==='crew-report'||/^SAFETY REPORT/.test(x.text||'');
   const reps=items.filter(isRep),rest=items.filter(x=>!isRep(x));const own={};os.docs.forEach(d=>own[d.id]=d.data());
-  const crews=await Promise.all(gs.docs.map(async d=>{const g={id:d.id,...d.data()};try{const m=await F.getDocs(F.collection(db,'groups',d.id,'members'));g.members=m.docs.map(x=>({uid:x.id,...x.data()}))}catch(e){g.members=[]}return g}));
+  const crews=await Promise.all(gs.docs.map(async d=>{const g={id:d.id,...d.data()};try{const m=await F.getDocsFromServer(F.collection(db,'groups',d.id,'members'));g.members=m.docs.map(x=>({uid:x.id,...x.data()}))}catch(e){g.members=[]}return g}));
   crews.sort((a,b)=>((b.t&&b.t.seconds)||0)-((a.t&&a.t.seconds)||0));
   const fcard=x=>`<div class="card${isRep(x)?' rep':''}${x.done?' done':''}"><div class="meta">${esc(when(x.t))} · ${esc(x.kind||'')}${x.from?' · from '+esc(x.from):''}${x.name?' · '+esc(x.name):''}</div><div class="txt">${esc(x.text)}</div>${x.done?'<span class="meta">Done</span>':`<button class="o" data-done="${esc(x.id)}">Mark done</button>`}</div>`;
   const vis=a=>a.filter(x=>showDone||!x.done);
