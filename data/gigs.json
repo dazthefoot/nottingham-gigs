@@ -3907,12 +3907,16 @@
   },
   {
    "name": "The Chapel at The Angel",
-   "url": "",
-   "area": "Lace Market",
-   "cap": "",
-   "source": "",
+   "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+   "area": "7 Stoney Street, Lace Market",
+   "cap": "110",
+   "source": "The Angel Microbrewery",
    "kind": "small",
-   "blurb": "Small gig room in an old chapel above the Angel Microbrewery. Up-and-coming indie and folk acts."
+   "blurb": "Small gig room in an old chapel above The Angel Microbrewery in the Lace Market. Up-and-coming indie, folk and Americana, plus the odd punk night. Entrance is through the pub.",
+   "address": "7 Stoney Street",
+   "postcode": "NG1 1LG",
+   "lat": 52.953412,
+   "lon": -1.143739
   },
   {
    "name": "The Old Cold Store",
