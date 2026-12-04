@@ -18,6 +18,7 @@ input{font:16px system-ui;width:100%;padding:10px 12px;border:2px solid var(--li
 <div id="main"></div>
 </div>
 <script src="../crew/config.js"></script>
+<script>window.addEventListener('error',e=>{var m=document.getElementById('who');if(m)m.textContent='Error: '+(e.message||e);});window.addEventListener('unhandledrejection',e=>{var m=document.getElementById('who');if(m)m.textContent='Error: '+((e.reason&&(e.reason.code||e.reason.message))||e.reason);});setTimeout(function(){var m=document.getElementById('who');if(m&&m.textContent==='Loading…')m.textContent='Still loading after 15 seconds. Check your signal and refresh.';},15000);</script>
 <script type="module">
 const ADMIN='nCbhwOV5Xmg5G2ab2udLv52o2OI2';
 const $=id=>document.getElementById(id);
@@ -60,7 +61,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
   else if(b.dataset.lock){b.disabled=true;await F.updateDoc(F.doc(db,'groups',b.dataset.lock),{locked:b.dataset.v==='1'});load()}
   else if(b.id==='tog'){showDone=!showDone;load()}}catch(err){alert('That didn\'t save: '+(err.code||err.message))}});
 
-if(A.isSignInWithEmailLink(auth,location.href)){let e=localStorage.getItem('admin-email')||prompt('Type your admin email to finish signing in:');
-  try{await A.signInWithEmailLink(auth,e,location.href)}catch(err){console.warn(err)}history.replaceState(null,'',BASE)}
+if(A.isSignInWithEmailLink(auth,location.href)){$('who').textContent='Finishing sign-in…';let e=localStorage.getItem('admin-email')||prompt('Type your admin email to finish signing in:');
+  try{await A.signInWithEmailLink(auth,e,location.href)}catch(err){console.warn(err);$('who').textContent='Sign-in link problem: '+(err.code||err.message)}history.replaceState(null,'',BASE)}
 A.onAuthStateChanged(auth,u=>{if(u&&u.email)load().catch(err=>{$('main').innerHTML=`<p class="empty">Couldn't load (${esc(err.code||err.message)}). Have the new rules been published?</p>`});else signIn()});
 </script></body></html>
