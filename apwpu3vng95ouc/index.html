@@ -47,7 +47,11 @@ const load=async()=>{const u=auth.currentUser;$('who').innerHTML=`Signed in as $
   crews.sort((a,b)=>((b.t&&b.t.seconds)||0)-((a.t&&a.t.seconds)||0));
   const fcard=x=>`<div class="card${isRep(x)?' rep':''}${x.done?' done':''}"><div class="meta">${esc(when(x.t))} · ${esc(x.kind||'')}${x.from?' · from '+esc(x.from):''}${x.name?' · '+esc(x.name):''}</div><div class="txt">${esc(x.text)}</div>${x.done?'<span class="meta">Done</span>':`<button class="o" data-done="${esc(x.id)}">Mark done</button>`}</div>`;
   const vis=a=>a.filter(x=>showDone||!x.done);
+  const GC='https://dazthefoot.goatcounter.com',pages=[['TOTAL','Whole site'],['/','Gig guide'],['/crew/','Gig Crew'],['/feedback/','Feedback form']];
+  const hits=await Promise.all(pages.map(([pth,l])=>fetch(`${GC}/counter/${encodeURIComponent(pth)}.json`).then(r=>r.ok?r.json():null).then(j=>[l,j&&j.count]).catch(()=>[l,null])));
+  const hitHtml=hits.some(h=>h[1]!=null)?`<div class="card"><div class="row" style="gap:18px">${hits.map(([l,c])=>`<div><div style="font-size:24px;font-weight:800">${esc(c??'–')}</div><div class="meta">${esc(l)}</div></div>`).join('')}</div><p class="meta" style="margin:8px 0 0">Visits since counting began. <a href="${GC}" target="_blank" rel="noopener">Full stats on GoatCounter</a></p></div>`:`<div class="card"><p class="meta" style="margin:0">Visit counts aren't available yet. In <a href="${GC}" target="_blank" rel="noopener">GoatCounter</a>, go to Settings and tick "Allow adding visitor counts on your website", then refresh this page.</p></div>`;
   $('main').innerHTML=`
+  <h2>Visits</h2>${hitHtml}
   <h2>Safety reports <span class="n ${reps.some(x=>!x.done)?'red':''}">${reps.filter(x=>!x.done).length}</span></h2>${vis(reps).map(fcard).join('')||'<p class="empty">None 🎉</p>'}
   <h2>Feedback <span class="n">${rest.filter(x=>!x.done).length}</span></h2>${vis(rest).map(fcard).join('')||'<p class="empty">Nothing new.</p>'}
   <p><button class="o" id="tog">${showDone?'Hide':'Show'} done items</button></p>
