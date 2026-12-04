@@ -33,7 +33,9 @@ service cloud.firestore {
 
       allow get: if signedIn();
       allow list: if false;
+      // Only someone signed in with a confirmed email can start a crew, so every crew has a traceable owner.
       allow create: if signedIn() && gid.size() >= 12
+        && request.auth.token.email != null && request.auth.token.email_verified == true
         && request.resource.data.keys().hasOnly(['name','by','t','locked'])
         && str(request.resource.data.name, 40) && request.resource.data.name.size() > 0
         && request.resource.data.by == request.auth.uid
@@ -52,6 +54,17 @@ service cloud.firestore {
         allow delete: if owner();
       }
 
+      // Places in the crew, numbered 1 to 20: each member holds one, which caps a crew at 20 people.
+      match /slots/{n} {
+        allow read: if canView();
+        allow create: if signedIn()
+          && n in ['1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20']
+          && request.resource.data.keys().hasOnly(['uid'])
+          && request.resource.data.uid == request.auth.uid
+          && getAfter(/databases/$(database)/documents/groups/$(gid)/members/$(request.auth.uid)).data.slot == n;
+        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || owner());
+      }
+
       match /members/{uid} {
         allow get: if signedIn() && request.auth.uid == uid;
         allow read: if canView();
@@ -59,6 +72,8 @@ service cloud.firestore {
         allow create: if signedIn() && request.auth.uid == uid
           && str(request.resource.data.name, 30) && request.resource.data.name.size() > 0
           && request.resource.data.adult == true
+          && request.resource.data.slot is string
+          && getAfter(/databases/$(database)/documents/groups/$(gid)/slots/$(request.resource.data.slot)).data.uid == uid
           && exists(/databases/$(database)/documents/groups/$(gid))
           && grp().get('locked', false) != true
           && !exists(/databases/$(database)/documents/groups/$(gid)/banned/$(uid));
@@ -83,9 +98,10 @@ service cloud.firestore {
 
       match /comments/{cid} {
         allow read: if canView();
+        // Quick replies only: no free text, so the board can't be used to arrange meeting anywhere but the venue.
         allow create: if signedIn() && member()
           && request.resource.data.uid == request.auth.uid
-          && str(request.resource.data.text, 280) && request.resource.data.text.size() > 0;
+          && request.resource.data.text in ["I'm in", "Meet inside the venue", "See you at the bar", "Got my ticket", "Running late", "Can't make it now"];
         allow delete: if signedIn() && (resource.data.uid == request.auth.uid || owner());
       }
     }
