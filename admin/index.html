@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Admin · Notts Gig Guide</title>
+<style>
+:root{--bg:#faf6ef;--card:#fff;--ink:#16120f;--soft:#6b625c;--red:#d63a1f;--go:#1f8a5b;--line:#e4dcd2}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 60px}h1{font-size:26px;margin:4px 0 2px}h2{font-size:19px;margin:28px 0 8px;display:flex;gap:8px;align-items:center}
+.n{background:var(--ink);color:#fff;border-radius:999px;font-size:13px;padding:1px 9px}.n.red{background:var(--red)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}.card.rep{border:2px solid var(--red)}.card.done{opacity:.55}
+.meta{color:var(--soft);font-size:13px}.txt{white-space:pre-wrap;margin:6px 0}
+button{font:700 14px system-ui;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:7px 14px;cursor:pointer}button.o{background:transparent;color:var(--ink)}button:disabled{opacity:.5}
+input{font:16px system-ui;width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:10px;margin:6px 0 10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.tag{font-size:12px;font-weight:800;border-radius:999px;padding:2px 8px;background:#eee}.tag.lock{background:#ffe6a6}
+.empty{color:var(--soft)}a{color:var(--red)}
+</style></head><body><div class="wrap">
+<p class="meta"><a href="../">← Notts Gig Guide</a></p>
+<h1>Admin</h1><p class="meta" id="who">Loading…</p>
+<div id="main"></div>
+</div>
+<script src="../crew/config.js"></script>
+<script type="module">
+const ADMIN='nCbhwOV5Xmg5G2ab2udLv52o2OI2';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const when=t=>{const d=typeof t==='number'?new Date(t):t&&t.toDate?t.toDate():null;return d?d.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''};
+const V='10.12.2',U=`https://www.gstatic.com/firebasejs/${V}/`;
+const [{initializeApp},A,F]=await Promise.all([import(U+'firebase-app.js'),import(U+'firebase-auth.js'),import(U+'firebase-firestore.js')]);
+const app=initializeApp(window.CREW_FB),auth=A.getAuth(app),db=F.getFirestore(app);
+const BASE=location.origin+location.pathname;let showDone=false;
+
+const signIn=()=>{$('who').textContent='Not signed in';
+  $('main').innerHTML=`<div class="card"><b>Sign in</b><p class="meta">Use the email address of your admin account. We'll email you a sign-in link (open it in this browser), or type your password if you set one.</p>
+  <input id="em" type="email" autocomplete="email" placeholder="you@example.com" value="${esc(localStorage.getItem('admin-email')||'')}"><input id="pw" type="password" autocomplete="current-password" placeholder="Password (optional)">
+  <div class="row"><button id="go">Sign in</button></div><p class="meta" id="msg"></p></div>`;
+  $('go').onclick=async()=>{const e=$('em').value.trim(),p=$('pw').value;if(!e)return;localStorage.setItem('admin-email',e);$('go').disabled=true;
+    try{if(p){await A.signInWithEmailAndPassword(auth,e,p)}else{await A.sendSignInLinkToEmail(auth,e,{url:BASE,handleCodeInApp:true});$('msg').textContent='Check your email for the sign-in link.'}}
+    catch(err){$('msg').textContent='That didn\'t work ('+(err.code||err.message)+').'}$('go').disabled=false}};
+
+const load=async()=>{const u=auth.currentUser;$('who').innerHTML=`Signed in as ${esc(u.email||'(no email)')} · <a href="#" id="out">sign out</a>`;$('out').onclick=e=>{e.preventDefault();A.signOut(auth).then(()=>location.reload())};
+  if(u.uid!==ADMIN){$('main').innerHTML=`<div class="card rep"><b>This account isn't set up as the admin.</b><p class="meta">Send Claude this ID so the rules can be updated: <code>${esc(u.uid)}</code></p></div>`;return}
+  $('main').innerHTML='<p class="empty">Loading…</p>';
+  const [fb,gs,os]=await Promise.all([F.getDocs(F.query(F.collection(db,'feedback'),F.orderBy('t','desc'),F.limit(300))),F.getDocs(F.collection(db,'groups')),F.getDocs(F.collection(db,'owners')).catch(()=>({docs:[]}))]);
+  const items=fb.docs.map(d=>({id:d.id,...d.data()}));const isRep=x=>x.from==='crew-report'||/^SAFETY REPORT/.test(x.text||'');
+  const reps=items.filter(isRep),rest=items.filter(x=>!isRep(x));const own={};os.docs.forEach(d=>own[d.id]=d.data());
+  const crews=await Promise.all(gs.docs.map(async d=>{const g={id:d.id,...d.data()};try{const m=await F.getDocs(F.collection(db,'groups',d.id,'members'));g.members=m.docs.map(x=>({uid:x.id,...x.data()}))}catch(e){g.members=[]}return g}));
+  crews.sort((a,b)=>((b.t&&b.t.seconds)||0)-((a.t&&a.t.seconds)||0));
+  const fcard=x=>`<div class="card${isRep(x)?' rep':''}${x.done?' done':''}"><div class="meta">${esc(when(x.t))} · ${esc(x.kind||'')}${x.from?' · from '+esc(x.from):''}${x.name?' · '+esc(x.name):''}</div><div class="txt">${esc(x.text)}</div>${x.done?'<span class="meta">Done</span>':`<button class="o" data-done="${esc(x.id)}">Mark done</button>`}</div>`;
+  const vis=a=>a.filter(x=>showDone||!x.done);
+  $('main').innerHTML=`
+  <h2>Safety reports <span class="n ${reps.some(x=>!x.done)?'red':''}">${reps.filter(x=>!x.done).length}</span></h2>${vis(reps).map(fcard).join('')||'<p class="empty">None 🎉</p>'}
+  <h2>Feedback <span class="n">${rest.filter(x=>!x.done).length}</span></h2>${vis(rest).map(fcard).join('')||'<p class="empty">Nothing new.</p>'}
+  <p><button class="o" id="tog">${showDone?'Hide':'Show'} done items</button></p>
+  <h2>Crews <span class="n">${crews.length}</span></h2>${crews.map(g=>{const o=own[g.id],ownerM=g.members.find(m=>m.uid===g.by);return`<div class="card"><div class="row"><b>${esc(g.name)}</b>${g.locked?'<span class="tag lock">Locked</span>':''}<span class="tag">${g.members.length} member${g.members.length===1?'':'s'}</span></div>
+    <div class="meta">Started ${esc(when(g.t))} by ${esc(ownerM?ownerM.name:'(left)')}${o&&o.email?` · <a href="mailto:${esc(o.email)}">${esc(o.email)}</a>`:' · no email on record (made before sign-in was required)'}</div>
+    <div class="meta">Members: ${g.members.map(m=>esc(m.name)).join(', ')||'none'}</div><div class="meta">Crew ID ${esc(g.id)} · owner ID ${esc(g.by)}</div>
+    <div class="row" style="margin-top:8px"><button class="o" data-lock="${esc(g.id)}" data-v="${g.locked?'0':'1'}">${g.locked?'Unlock':'Lock'} crew</button><a href="../crew/?g=${esc(g.id)}" target="_blank">Open board</a></div></div>`}).join('')||'<p class="empty">No crews yet.</p>'}`;
+};
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  try{if(b.dataset.done){b.disabled=true;await F.updateDoc(F.doc(db,'feedback',b.dataset.done),{done:true});load()}
+  else if(b.dataset.lock){b.disabled=true;await F.updateDoc(F.doc(db,'groups',b.dataset.lock),{locked:b.dataset.v==='1'});load()}
+  else if(b.id==='tog'){showDone=!showDone;load()}}catch(err){alert('That didn\'t save: '+(err.code||err.message))}});
+
+if(A.isSignInWithEmailLink(auth,location.href)){let e=localStorage.getItem('admin-email')||prompt('Type your admin email to finish signing in:');
+  try{await A.signInWithEmailLink(auth,e,location.href)}catch(err){console.warn(err)}history.replaceState(null,'',BASE)}
+A.onAuthStateChanged(auth,u=>{if(u&&u.email)load().catch(err=>{$('main').innerHTML=`<p class="empty">Couldn't load (${esc(err.code||err.message)}). Have the new rules been published?</p>`});else signIn()});
+</script></body></html>

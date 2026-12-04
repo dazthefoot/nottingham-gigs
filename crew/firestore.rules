@@ -19,6 +19,17 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // Who started each crew, with their confirmed email. Only the admin (reviewer) can read it.
+    match /owners/{gid} {
+      allow create: if signedIn() && request.auth.token.email_verified == true
+        && request.resource.data.keys().hasOnly(['uid','email','crew','t'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.email == request.auth.token.email
+        && str(request.resource.data.crew, 40);
+      allow read: if reviewer();
+      allow update, delete: if false;
+    }
+
     match /groups/{gid} {
       function grp() { return get(/databases/$(database)/documents/groups/$(gid)).data; }
       function owner() { return signedIn() && grp().by == request.auth.uid; }
@@ -29,10 +40,10 @@ service cloud.firestore {
         return exists(/databases/$(database)/documents/groups/$(gid)/banned/$(request.auth.uid));
       }
       // Removed people can't see the board; once a crew is locked, only its members can.
-      function canView() { return signedIn() && !removed() && (member() || grp().get('locked', false) != true); }
+      function canView() { return reviewer() || (signedIn() && !removed() && (member() || grp().get('locked', false) != true)); }
 
       allow get: if signedIn();
-      allow list: if false;
+      allow list: if reviewer();
       // Only someone signed in with a confirmed email can start a crew, so every crew has a traceable owner.
       allow create: if signedIn() && gid.size() >= 12
         && request.auth.token.email != null && request.auth.token.email_verified == true
@@ -41,7 +52,7 @@ service cloud.firestore {
         && request.resource.data.by == request.auth.uid
         && request.resource.data.get('locked', false) == false;
       // Only the person who started the crew can lock or unlock it.
-      allow update: if signedIn() && resource.data.by == request.auth.uid
+      allow update: if (reviewer() || (signedIn() && resource.data.by == request.auth.uid))
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['locked'])
         && request.resource.data.locked is bool;
       allow delete: if false;

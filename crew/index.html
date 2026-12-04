@@ -169,7 +169,7 @@ const fbBackend=async cfg=>{const V='10.12.2',U=`https://www.gstatic.com/firebas
     startEmail:async e=>sendSignInLinkToEmail(auth,e,{url:BASE+'?finish=1',handleCodeInApp:true}),
     isLink:()=>isSignInWithEmailLink(auth,location.href),
     finishEmail:async e=>{const cred=EmailAuthProvider.credentialWithLink(e,location.href);try{await linkWithCredential(auth.currentUser,cred)}catch(err){if(/already-in-use|provider-already-linked/.test(err.code||'')){await signInWithEmailLink(auth,e,location.href)}else throw err}uid=auth.currentUser.uid;await auth.currentUser.getIdToken(true);return uid},
-    createGroup:async name=>{const gid=rid(16);await F.setDoc(F.doc(db,'groups',gid),{name,by:uid,t:F.serverTimestamp()});return gid},
+    createGroup:async name=>{const gid=rid(16);await F.setDoc(F.doc(db,'groups',gid),{name,by:uid,t:F.serverTimestamp()});try{await F.setDoc(F.doc(db,'owners',gid),{uid,email:auth.currentUser.email||'',crew:name,t:Date.now()})}catch(e){console.warn(e)}return gid},
     getGroup:async gid=>{const s=await F.getDoc(F.doc(db,'groups',gid));return s.exists()?{name:String(s.data().name||''),by:String(s.data().by||''),locked:s.data().locked===true}:null},
     join:async(gid,name)=>{const me=F.doc(db,'groups',gid,'members',uid);let ex=null;try{ex=await F.getDoc(me)}catch(e){}
       if(ex&&ex.exists())return F.updateDoc(me,{name});
