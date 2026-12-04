@@ -1395,12 +1395,13 @@
   {
    "id": "n029",
    "date": "2026-12-19",
-   "time": "",
-   "artist": "Jamie Fielding",
+   "time": "22:30",
+   "artist": "Afta Dark: Jamie Fielding",
    "venue": "Secret Vault",
    "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43352307-jamie-fielding-at-secret-vault",
-   "source": "Songkick"
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-Nottingham---w-Jamie-Fielding/42624430/",
+   "source": "Skiddle",
+   "support": "Jamie Fielding"
   },
   {
    "id": "n101",
@@ -3326,6 +3327,27 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "Touring new album Psycho Tornado"
+  },
+  {
+   "id": "av01",
+   "date": "2026-12-05",
+   "time": "22:30",
+   "artist": "Afta Dark: Tre Reynolds",
+   "venue": "Secret Vault",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-Nottingham---w-Tre-Reynolds/42624372/",
+   "source": "Skiddle",
+   "support": "Tre Reynolds"
+  },
+  {
+   "id": "av02",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "artist": "Afta Dark x Cru2: Bassline Take Over",
+   "venue": "Secret Vault",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-x-Cru2---Bassline-Take-Over-Nottingham/42624429/",
+   "source": "Skiddle"
   }
  ],
  "regulars": [
