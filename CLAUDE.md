@@ -4,4 +4,4 @@
 - Pinned stories don't count towards the 3 weekly main stories, and their acts can still get a story later.
 - Narration voice (user's choice, 4 Dec 2026): kokoro voice `bf_emma`, lang `en-gb`, speed 0.97. Use it for every new recording.
 - The randomly named folder holding the user's private admin page (Firebase-protected). Leave it alone and never link to it.
-- Gigs the user adds personally use source "Darren (IRS)" (cards show "via Darren (IRS)"). Keep that source on them.
+- Gigs the user adds personally use source "Darren (Inkroom)" (cards show "via Darren (Inkroom)"). Keep that source on them.
