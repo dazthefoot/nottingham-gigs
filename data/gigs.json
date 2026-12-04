@@ -426,6 +426,21 @@
    "local": true
   },
   {
+   "id": "fac04",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "artist": "Filter Sequence (live) + Kev Lawson (DJ)",
+   "venue": "FAC1968",
+   "genre": "electronic",
+   "url": "",
+   "door": true,
+   "free": true,
+   "local": true,
+   "support": "Kev Lawson",
+   "source": "FAC1968 (via Darren)",
+   "note": "Straight after mid.life.dj: a DJ set from Kev Lawson and two live sets from Filter Sequence, on until 10pm. Filter Sequence merch on sale, and the shop has a drinks licence this weekend"
+  },
+  {
    "id": "c02",
    "date": "2026-12-05",
    "time": "18:30",
