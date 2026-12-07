@@ -82,6 +82,28 @@
    "url": "https://theheartruddington.com/",
    "source": "The Heart at Ruddington (confirmed by the pub)",
    "checked": "2026-12-03"
+  },
+  {
+   "id": "om-the-pit-newstead",
+   "kind": "mic",
+   "name": "Open Mic & Jam Night",
+   "venue": "The Pit @ Newstead",
+   "area": "Newstead",
+   "rule": {
+    "type": "nth",
+    "n": 2,
+    "day": 4
+   },
+   "time": "19:00",
+   "until": "22:00",
+   "price": "",
+   "how": "Just drop in",
+   "kit": "PA, guitar and drum kit provided",
+   "slot": "",
+   "blurb": "Monthly open mic and jam for players at every level, with a full backline so you can plug in and play with others.",
+   "url": "",
+   "source": "Flyer sent by Darren (Inkroom)",
+   "checked": "2026-12-07"
   }
  ]
 }
