@@ -119,7 +119,8 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .story .btn.o{background:none;color:#fff}
 .mix{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:13px;margin:4px 6px 0 0;background:#16120f}
 .mix.sc{background:#e85a00}.mix.mc{background:#3a3fbf}
-.newb{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:4px;background:var(--sun);color:#16120f;animation:pulse 1.6s ease-in-out infinite}
+.mix.fresh{box-shadow:0 0 0 3px var(--sun)}
+.newb{display:inline-block;flex:none;white-space:nowrap;line-height:1.4;font-size:11px;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:4px;background:var(--sun);color:#16120f;animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.55}}@media (prefers-reduced-motion:reduce){.newb{animation:none}}
 .djs{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .dj{background:var(--card,#fff);border:3px solid var(--ink);border-radius:14px;padding:14px 16px;box-shadow:4px 4px 0 var(--ink)}
@@ -465,7 +466,7 @@ const renderPosters=()=>{
 const mixFor=g=>{const X=D.mixes||{};const parts=[g.artist,g.support||''].join(', ').split(/\s*(?:&|\+|,|:|\bb2b\b|\bx\b|\band\b|\bwith\b|\bft\.?\b|\bpresents?\b)\s*/i).map(norm).filter(Boolean);
   for(const k of [norm(g.artist),...parts]){if(X[k]&&safe(X[k].url))return X[k]}return null};
 const mixBtn=g=>{if(g.genre!=='electronic'&&g.genre!=='dnb')return'';const m=mixFor(g);if(!m)return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();
-  return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>${mstar(m,g.artist)}`};
+  return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}${fresh?' fresh':''}" href="${esc(safe(m.url))}" target="_blank" rel="noopener" title="${esc(m.title)} · ${esc(m.by)}">▶ Latest mix · ${esc(m.platform)}${fresh?' <span class="newb">NEW</span>':''}</a>${mstar(m,g.artist)}`};
 const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),light=false,cw=CREWED[g.id]||[];
   return`<li class="stub${on?(st.going.includes(g.id)?' is-going':' is-saved'):''}${cw.length?' in-crew':''}" style="--c:${c}"><div class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></div>
   <div class="bd"><div class="ar">${esc(g.artist)}${g.soldOut?'<span class="sold">Sold out</span>':g.lowTickets?'<span class="sold low">Last few tickets</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}</div>
@@ -529,7 +530,7 @@ const MIXIDX={};
 const mixOn=u=>st.mixes.some(x=>x.url===u);
 const mstar=(m,dj)=>{const u=safe(m&&m.url);if(!u)return'';MIXIDX[u]={m,dj:dj||''};const on=mixOn(u);return`<button class="mstar" type="button" data-mstar="${esc(u)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} mix: ${esc(m.title||'')}">★</button>`};
 const mixRow=(m,dj)=>safe(m&&m.url)?`<div class="mrow">${mixLink(m)}${mstar(m,dj)}</div>`:'';
-const mixLink=m=>{if(!m||!safe(m.url))return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}" href="${esc(safe(m.url))}" target="_blank" rel="noopener">▶ ${esc(m.title)}${m.posted?' · '+esc(m.posted.slice(0,4)):''}${fresh?' <span class="newb">NEW</span>':''}</a>`};
+const mixLink=m=>{if(!m||!safe(m.url))return'';const fresh=m.newUntil&&dOf(m.newUntil)>=today();return`<a class="mix ${m.platform==='Mixcloud'?'mc':'sc'}${fresh?' fresh':''}" href="${esc(safe(m.url))}" target="_blank" rel="noopener">▶ ${esc(m.title)}${m.posted?' · '+esc(m.posted.slice(0,4)):''}${fresh?' <span class="newb">NEW</span>':''}</a>`};
 const renderSpot=()=>{const sp=D.spotlight||{};const s=D.stories.find(x=>x.id===sp.story);if(!s){$('spot').innerHTML='';return}
   const X=D.mixes||{};const dj=(D.djs||[]).find(x=>x.key===sp.key)||{};const mm=[...new Set((dj.mixes||[]).map(k=>X[k]).filter(Boolean))];const m=Math.max(1,Math.round((+s.audioSecs||0)/60));
   $('spot').innerHTML=`<article class="gold" aria-label="Rising DJ spotlight"><span class="tagg">★ Rising DJ spotlight</span><h3>${esc(s.name)}</h3><span class="hl">${esc(s.headline)}</span><p>${esc(s.standfirst)}</p><p class="nx">${esc(s.local||'')}</p>
