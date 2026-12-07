@@ -1,577 +1,8 @@
 {
- "generated": "2026-12-04T22:00:00Z",
- "weekOf": "2026-11-30",
- "summary": "Tonight it's Razorlight at Rock City and Parker Barrow at Metronome. This week brings Fat Dog, The Hunna's farewell and Ash's 1977 anniversary show, and Belle & Sebastian play Tigermilk on the 11th.",
+ "generated": "2026-12-07T12:00:00Z",
+ "weekOf": "2026-12-07",
+ "summary": "This week: Pete Tong's Ibiza Classics at the Arena on Thursday, Belle & Sebastian at Rock City on Friday, and a weekend of free rock'n'roll at Billy Bootleggers. Looking further ahead, Pigeon have been upgraded to Rescue Rooms and Beat the Streets returns on 31 January.",
  "gigs": [
-  {
-   "id": "g02",
-   "date": "2026-12-01",
-   "time": "18:00",
-   "artist": "Julia Jacklin",
-   "venue": "Rough Trade",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43273832-julia-jacklin-at-rough-trade-nottingham",
-   "source": "Songkick",
-   "soldOut": true
-  },
-  {
-   "id": "g01",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "artist": "Razorlight",
-   "support": "The Molotovs",
-   "title": "'America' 20th anniversary tour",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43269214-razorlight-at-nottingham-rock-city",
-   "source": "Songkick",
-   "note": "Low availability"
-  },
-  {
-   "id": "m01",
-   "date": "2026-12-01",
-   "time": "19:00",
-   "artist": "Parker Barrow",
-   "venue": "Metronome",
-   "genre": "heavy",
-   "url": "https://metronome.uk.com/events/parker-barrow/",
-   "source": "Metronome"
-  },
-  {
-   "id": "o01",
-   "date": "2026-12-01",
-   "time": "19:30",
-   "artist": "The Australian Pink Floyd Show",
-   "venue": "Royal Concert Hall",
-   "genre": "pop",
-   "url": "https://www.trch.co.uk/whats-on/music",
-   "source": "Royal Concert Hall",
-   "soldOut": true
-  },
-  {
-   "id": "g03",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "artist": "Cory Wong",
-   "venue": "Rock City",
-   "genre": "jazz",
-   "url": "https://www.gigantic.com/cory-wong-tickets/nottingham-rock-city/2026-12-02-19-00",
-   "source": "Gigantic",
-   "note": "Vulfpeck's funk guitar wizard"
-  },
-  {
-   "id": "g04",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "artist": "Daydreamers",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.songkick.com/venues/67917-rescue-rooms/calendar",
-   "source": "Songkick"
-  },
-  {
-   "id": "g05",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "artist": "Level 42",
-   "support": "Uncle Frank",
-   "venue": "Royal Concert Hall",
-   "genre": "jazz",
-   "url": "https://www.trch.co.uk/whats-on/level-42-tz6c",
-   "source": "Royal Concert Hall",
-   "note": "Limited availability"
-  },
-  {
-   "id": "n001",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "artist": "Mamas Gun",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43208516-mamas-gun-at-peggys-skylight",
-   "source": "Songkick"
-  },
-  {
-   "id": "n003",
-   "date": "2026-12-02",
-   "time": "",
-   "artist": "The Molotovs",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43495803-molotovs-at-rough-trade-nottingham",
-   "source": "Songkick"
-  },
-  {
-   "id": "g06",
-   "date": "2026-12-03",
-   "time": "18:30",
-   "artist": "Fat Dog",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://rock-city.co.uk/gigs/fat-dog-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City",
-   "support": "Lemonsuckr, GANS"
-  },
-  {
-   "id": "g07",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "artist": "Wings of Desire",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43221257-wings-of-desire-at-bodega",
-   "source": "Songkick"
-  },
-  {
-   "id": "n113",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "artist": "Chloe Rodgers",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/chloe-rodgers-tickets/nottingham-the-grove/2026-12-03-19-00",
-   "source": "Gigantic",
-   "note": "Full band show"
-  },
-  {
-   "id": "n002",
-   "date": "2026-12-03",
-   "time": "19:30",
-   "artist": "Mamas Gun",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43208524-mamas-gun-at-peggys-skylight",
-   "source": "Songkick"
-  },
-  {
-   "id": "g08",
-   "date": "2026-12-03",
-   "time": "",
-   "artist": "Honey Dips",
-   "title": "Bedazzle Workshop + Party",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2561366",
-   "source": "Resident Advisor"
-  },
-  {
-   "id": "e01",
-   "date": "2026-12-03",
-   "time": "",
-   "artist": "Conan",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
-  },
-  {
-   "id": "n004",
-   "date": "2026-12-03",
-   "time": "",
-   "artist": "Little Quirks",
-   "venue": "The Chapel at The Angel",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43362812-little-quirks-at-chapel-at-the-angel-microbrewery",
-   "source": "Songkick"
-  },
-  {
-   "id": "n091",
-   "date": "2026-12-03",
-   "time": "",
-   "artist": "ELF Traps",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43479329-elf-traps-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
-   "venue": "FAC1968",
-   "url": "",
-   "door": true,
-   "free": true,
-   "source": "Darren (Inkroom)",
-   "id": "fac01",
-   "date": "2026-12-04",
-   "time": "17:00",
-   "artist": "Old School Emo (in-store DJ set)",
-   "genre": "heavy",
-   "note": "First-weekend in-store DJs at the record shop, 5pm–9pm. Free, come and dig for records",
-   "local": true
-  },
-  {
-   "id": "g10",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "artist": "Gaz Brookfield & The Company of Thieves",
-   "venue": "Rescue Rooms",
-   "genre": "folk",
-   "url": "https://www.rescuerooms.com/gigs/gaz-brookfield-and-the-company-of-thieves/",
-   "source": "Rescue Rooms",
-   "price": 17,
-   "support": "Dan Ottewell"
-  },
-  {
-   "id": "c01",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "artist": "Getdown Services",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://rock-city.co.uk/gigs/getdown-services-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City",
-   "price": 22,
-   "support": "Shelf Lives"
-  },
-  {
-   "id": "g09",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "artist": "Déjà Vega",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/deja-vega-4/",
-   "source": "The Bodega",
-   "note": "Psychedelic rock trio",
-   "support": "KEZ, In Chimera",
-   "price": 15.4
-  },
-  {
-   "id": "g11",
-   "date": "2026-12-04",
-   "time": "22:00",
-   "artist": "Hospital30 x Critical Sound",
-   "support": "Fred V, Hoax, Simula, SMG",
-   "title": "Square One: two-room takeover",
-   "venue": "Stealth & Rescue Rooms",
-   "genre": "dnb",
-   "url": "https://www.skiddle.com/e/42649167",
-   "source": "Skiddle",
-   "note": "Hospital Records' 30th birthday, 10pm to 4am"
-  },
-  {
-   "id": "g12",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Wilkinson & MORE",
-   "title": "Groovebox x Submerged",
-   "venue": "The Nest",
-   "genre": "dnb",
-   "url": "https://ra.co/events/2527796",
-   "source": "Resident Advisor",
-   "price": 33
-  },
-  {
-   "id": "g13",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Duty Free #6",
-   "venue": "The Model",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2553227",
-   "source": "Resident Advisor",
-   "price": 5
-  },
-  {
-   "id": "g14",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "disko kix",
-   "title": "Disco, funk, house, soul & leftfield",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2536640",
-   "source": "Resident Advisor"
-  },
-  {
-   "id": "g15",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Chico Rose",
-   "title": "Concord presents",
-   "venue": "Calluna",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2594124",
-   "source": "Resident Advisor"
-  },
-  {
-   "id": "n005",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "So Solid Crew's Romeo",
-   "venue": "Secret Vault",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43521501-so-solid-crews-romeo-at-secret-vault",
-   "source": "Songkick",
-   "support": "Dan Da Man, DJ Domin8"
-  },
-  {
-   "id": "n006",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "vona vella",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43472036-vona-vella-at-rough-trade-nottingham",
-   "source": "Songkick"
-  },
-  {
-   "id": "n092",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Outriders",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43521207-outriders-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
-   "venue": "FAC1968",
-   "url": "",
-   "door": true,
-   "free": true,
-   "source": "Darren (Inkroom)",
-   "id": "fac02",
-   "date": "2026-12-05",
-   "time": "14:00",
-   "artist": "mid.life.dj (in-store DJ set)",
-   "genre": "electronic",
-   "note": "First-weekend in-store DJs at the record shop, 2pm–6pm. Free, come and dig for records",
-   "local": true
-  },
-  {
-   "id": "n093",
-   "date": "2026-12-05",
-   "time": "17:00",
-   "artist": "The Beat Institute",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/5489k55f/the-beat-institute-live-billy-s",
-   "source": "Fatsoma",
-   "free": true,
-   "price": 0
-  },
-  {
-   "id": "p01",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "artist": "The Publics",
-   "venue": "The Palais",
-   "genre": "indie",
-   "url": "https://www.thepalais.co.uk/events",
-   "source": "The Palais",
-   "support": "The Harbours, Archy & The Astronauts"
-  },
-  {
-   "id": "fac04",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "artist": "Filter Sequence (live) + Kev Lawson (DJ)",
-   "venue": "FAC1968",
-   "genre": "electronic",
-   "url": "",
-   "door": true,
-   "free": true,
-   "local": true,
-   "support": "Kev Lawson",
-   "source": "Darren (Inkroom)",
-   "note": "Straight after mid.life.dj: a DJ set from Kev Lawson and two live sets from Filter Sequence, on until 10pm. Filter Sequence merch on sale, and the shop has a drinks licence this weekend"
-  },
-  {
-   "id": "c02",
-   "date": "2026-12-05",
-   "time": "18:30",
-   "artist": "The Hunna: Farewell Tour",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://rock-city.co.uk/gig-guide/",
-   "source": "Rock City",
-   "price": 30
-  },
-  {
-   "id": "n114",
-   "date": "2026-12-05",
-   "time": "19:00",
-   "artist": "Bucko",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/bucko-uk-tickets/nottingham-the-grove/2026-12-05-19-00",
-   "source": "Gigantic",
-   "note": "Christmas Bash & EP launch"
-  },
-  {
-   "id": "av01",
-   "date": "2026-12-05",
-   "time": "22:30",
-   "artist": "Afta Dark: Tre Reynolds",
-   "venue": "Secret Vault",
-   "genre": "electronic",
-   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-Nottingham---w-Tre-Reynolds/42624372/",
-   "source": "Skiddle",
-   "support": "Tre Reynolds"
-  },
-  {
-   "id": "g16",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Ordinary People",
-   "title": "Deep house & jazz",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2516685",
-   "source": "Resident Advisor"
-  },
-  {
-   "id": "g17",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Kitty Hall",
-   "title": "Groovebox",
-   "venue": "The Nest",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2555489",
-   "source": "Resident Advisor",
-   "price": 17.5
-  },
-  {
-   "id": "g18",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Beans On Toast",
-   "title": "In Your Neck Of The Woods tour",
-   "venue": "The Bodega",
-   "genre": "folk",
-   "url": "https://www.bodeganottingham.com/gigs/beans-on-toast-2/",
-   "source": "The Bodega",
-   "soldOut": true,
-   "support": "Gecko"
-  },
-  {
-   "id": "g19",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Good Health Good Wealth",
-   "venue": "Rescue Rooms",
-   "genre": "pop",
-   "url": "https://www.songkick.com/concerts/43235561-good-health-good-wealth-at-rescue-rooms",
-   "source": "Songkick",
-   "support": "Your Mates Ex, BÆNCH",
-   "price": 16.5
-  },
-  {
-   "id": "h01",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Milo Korbenski",
-   "venue": "The Chapel at The Angel",
-   "genre": "folk",
-   "url": "https://www.stereoboard.com/venues/nottingham/chapel-at-the-angel",
-   "source": "Stereoboard"
-  },
-  {
-   "id": "n007",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Andy C",
-   "venue": "Unit 13",
-   "genre": "dnb",
-   "url": "https://www.songkick.com/concerts/43374997-andy-c-at-unit-13",
-   "source": "Songkick"
-  },
-  {
-   "id": "n008",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Et al.",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43324531-et-al-at-rough-trade-nottingham",
-   "source": "Songkick"
-  },
-  {
-   "id": "n009",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Dead Mint",
-   "venue": "Fisher Gate Point",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43389954-dead-mint-at-old-bus-depot-at-fisher-gate-point",
-   "source": "Songkick",
-   "note": "Old Bus Depot"
-  },
-  {
-   "id": "n094",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "artist": "Mystery Action",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/5qp084pm/mystery-action-clambake",
-   "source": "Fatsoma",
-   "support": "Clambake",
-   "free": true,
-   "price": 0
-  },
-  {
-   "id": "n115",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "artist": "Keane Baldwin",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/keane-baldwin-matinee-show-tickets/nottingham-the-grove/2026-12-06-13-00",
-   "source": "Gigantic",
-   "note": "Matinee show"
-  },
-  {
-   "venue": "FAC1968",
-   "url": "",
-   "door": true,
-   "free": true,
-   "source": "Darren (Inkroom)",
-   "id": "fac03",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "artist": "Edward Garrie (in-store DJ set)",
-   "genre": "electronic",
-   "note": "First-weekend in-store DJs at the record shop, 1pm–5pm. Free, come and dig for records",
-   "local": true
-  },
-  {
-   "id": "g20",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "artist": "Paint By Numbers",
-   "title": "All-day show",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/paint-by-numbers-3/",
-   "source": "The Bodega",
-   "note": "Doors 2pm, 16+"
-  },
-  {
-   "id": "c03",
-   "date": "2026-12-06",
-   "time": "19:00",
-   "artist": "Ash: 1977 30th Anniversary",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://rock-city.co.uk/gigs/ash-2-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City",
-   "price": 30
-  },
-  {
-   "id": "g21",
-   "date": "2026-12-06",
-   "time": "",
-   "artist": "When Rivers Meet",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://whenriversmeet.co.uk/the-backbone-tour",
-   "source": "Ents24",
-   "note": "Blues rock duo",
-   "support": "Eddie And The Wolves",
-   "price": 30.25
-  },
   {
    "id": "n116",
    "date": "2026-12-07",
@@ -580,7 +11,8 @@
    "venue": "The Grove",
    "genre": "folk",
    "url": "https://gigantic.com/nottingham-folk-night-tickets/nottingham-the-grove/2026-12-07-18-30",
-   "source": "Gigantic"
+   "source": "Gigantic",
+   "price": 5.5
   },
   {
    "id": "b01",
@@ -600,8 +32,8 @@
    "artist": "Ruby Tuesday Live: Feign56, Dum Supplement, Dog Explosion, Wrecks",
    "venue": "Billy Bootleggers",
    "genre": "indie",
-   "url": "https://www.fatsoma.com/e/s9c5l3mk/ruby-tuesday-live-ft-feign56-dum-supplement-dog-explosion-wrecks",
-   "source": "Fatsoma",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/Ruby-Tuesday-ft-Feign56-Dum-Supplement-Dog-Explosion--Wrecks/43195017/",
+   "source": "Skiddle",
    "free": true,
    "price": 0
   },
@@ -627,7 +59,8 @@
    "genre": "pop",
    "url": "https://www.bodeganottingham.com/gigs/mustbejohn-2/",
    "source": "The Bodega",
-   "support": "Talia Rae"
+   "support": "Talia Rae",
+   "price": 19.04
   },
   {
    "id": "n117",
@@ -637,17 +70,19 @@
    "venue": "The Grove",
    "genre": "indie",
    "url": "https://gigantic.com/canvas-tile-tickets/nottingham-the-grove/2026-12-08-19-00",
-   "source": "Gigantic"
+   "source": "Gigantic",
+   "price": 6.6
   },
   {
    "id": "g23",
    "date": "2026-12-08",
-   "time": "",
+   "time": "19:30",
    "artist": "Andrew Cushin",
    "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/andrew-cushin/7492372",
+   "source": "Ents24",
+   "price": 22.4
   },
   {
    "id": "n118",
@@ -658,18 +93,20 @@
    "genre": "indie",
    "url": "https://gigantic.com/soot-sprite-tickets/nottingham-the-grove/2026-12-09-19-00",
    "source": "Gigantic",
-   "note": "Solo"
+   "note": "Solo",
+   "price": 11
   },
   {
    "id": "g25",
    "date": "2026-12-09",
-   "time": "19:30",
+   "time": "19:00",
    "artist": "Keyside",
    "support": "STRATA",
    "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/keyside/7517734",
+   "source": "Ents24",
+   "price": 16.5
   },
   {
    "id": "h02",
@@ -679,7 +116,8 @@
    "venue": "The Chapel at The Angel",
    "genre": "folk",
    "url": "https://www.countrymusic.co.uk/event/demi-marriner-blossoming-tour-2026-10/",
-   "source": "Country Music"
+   "source": "Country Music",
+   "price": 22.4
   },
   {
    "id": "g26",
@@ -690,7 +128,8 @@
    "genre": "electronic",
    "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=PETOMP26",
    "source": "Motorpoint Arena",
-   "note": "Orchestral house anthems"
+   "note": "Orchestral house anthems",
+   "support": "The Essential Orchestra"
   },
   {
    "id": "g27",
@@ -711,7 +150,8 @@
    "venue": "Metronome",
    "genre": "indie",
    "url": "https://metronome.uk.com/events/the-entitled-sons/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 16
   },
   {
    "id": "b02",
@@ -736,26 +176,38 @@
    "support": "Pillow Fort, Little Bribes, Sustinere"
   },
   {
-   "id": "r01",
+   "id": "w702",
    "date": "2026-12-10",
-   "time": "22:00",
-   "artist": "NottsGotSoul x DubFat: Wookie",
-   "venue": "Fisher Gate Point",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2586236",
-   "source": "Resident Advisor",
-   "support": "Garage room plus a dub-to-jungle room"
+   "time": "19:30",
+   "artist": "G4 Christmas",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-10T19:30:00-g4-christmas",
+   "source": "Albert Hall"
   },
   {
    "id": "n096",
    "date": "2026-12-10",
-   "time": "",
+   "time": "20:00",
    "artist": "Slackrr",
    "venue": "Billy Bootleggers",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43420333-slackrr-at-billy-bootleggers",
    "source": "Songkick",
-   "support": "Parallel States, Rhythm Eaters"
+   "support": "Parallel States, Rhythm Eaters",
+   "price": 8
+  },
+  {
+   "id": "r01",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "artist": "NottsGotSoul x DubFat: Wookie",
+   "venue": "Fisher Gate Point",
+   "genre": "electronic",
+   "url": "https://ra.co/events/2586236",
+   "source": "RA",
+   "support": "Jimmy Rocket, ThreadTheNeedle Takeover, Whistler, Dratta, Wobbo (garage room); Scoopy Doo Soundsystem, King Kai, Ranga, Selecta Ash-Tray, Mol Shum ft. Whitty (dub to jungle room)",
+   "price": 7
   },
   {
    "id": "c04",
@@ -765,7 +217,21 @@
    "venue": "Rock City",
    "genre": "indie",
    "url": "https://rock-city.co.uk/gigs/belle-sebastian/",
-   "source": "Rock City"
+   "source": "Rock City",
+   "price": 45
+  },
+  {
+   "id": "g29",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "artist": "Slift",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.rescuerooms.com/gigs/slift-rescue-rooms-nottingham-tickets-2026/",
+   "source": "Rescue Rooms",
+   "note": "French space-rock heavyweights",
+   "support": "Hey Colossus",
+   "price": 20
   },
   {
    "id": "n010",
@@ -784,8 +250,34 @@
    "artist": "Full Blast Extravaganza",
    "venue": "The Grove",
    "genre": "indie",
-   "url": "https://gigantic.com/full-blast-extravaganza-tickets/nottingham-the-grove/2026-12-11-19-00",
-   "source": "Gigantic"
+   "url": "https://www.ents24.com/nottingham-events/the-grove/full-blast-all-stars/7534378",
+   "source": "Ents24",
+   "support": "ronnietoldus, Lexus & the Vice Collective, Hot Juice",
+   "price": 6.6
+  },
+  {
+   "id": "n012",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "artist": "Verb T",
+   "venue": "Billy Bootleggers",
+   "genre": "hiphop",
+   "url": "https://www.songkick.com/concerts/43421270-verb-t-at-billy-bootleggers",
+   "source": "Songkick",
+   "support": "Heavy Links",
+   "price": 8
+  },
+  {
+   "id": "w706",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "artist": "Bedrock Bullets",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/psvc0af0/bedrock-bullets-live-billy-s",
+   "source": "Fatsoma",
+   "price": 0,
+   "free": true
   },
   {
    "id": "g31",
@@ -807,7 +299,7 @@
    "venue": "The Model",
    "genre": "electronic",
    "url": "https://ra.co/events/2535446",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "Wes Baggaley, No Caller ID"
   },
   {
@@ -823,6 +315,17 @@
    "note": "Notts house heroes on home turf"
   },
   {
+   "id": "n013",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "artist": "Scott Steer",
+   "venue": "Stealth",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Stealth/TAST-presents-Joey-London-Style--Scott-Steer/43016146/",
+   "source": "Skiddle",
+   "support": "Joey London Style"
+  },
+  {
    "id": "r03",
    "date": "2026-12-11",
    "time": "23:00",
@@ -830,19 +333,7 @@
    "venue": "Movers",
    "genre": "electronic",
    "url": "https://ra.co/events/2581710",
-   "source": "Resident Advisor"
-  },
-  {
-   "id": "g29",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Slift",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://www.rescuerooms.com/gigs/slift-rescue-rooms-nottingham-tickets-2026/",
-   "source": "Rescue Rooms",
-   "note": "French space-rock heavyweights",
-   "support": "Hey Colossus"
+   "source": "RA"
   },
   {
    "id": "h03",
@@ -867,25 +358,40 @@
    "note": "Old Bus Depot"
   },
   {
-   "id": "n012",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Verb T",
+   "id": "w705",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "artist": "Invicters 59",
    "venue": "Billy Bootleggers",
-   "genre": "hiphop",
-   "url": "https://www.songkick.com/concerts/43421270-verb-t-at-billy-bootleggers",
-   "source": "Songkick",
-   "support": "Heavy Links"
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/eb1tcb7q/invicters-59-live-billy-s",
+   "source": "Fatsoma",
+   "price": 0,
+   "free": true
   },
   {
-   "id": "n013",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Scott Steer",
-   "venue": "Stealth",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43483744-scott-steer-at-stealth",
-   "source": "Songkick"
+   "id": "n017",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "artist": "Spike",
+   "venue": "The Model",
+   "genre": "pop",
+   "url": "https://wegottickets.com/f/31546",
+   "source": "WeGotTickets",
+   "support": "Plastic Cowboy Builder, Hannah Banannah",
+   "price": 10
+  },
+  {
+   "id": "n098",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "artist": "Starscreen",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/2i9jifo4/starscreen-live-billy-s",
+   "source": "Fatsoma",
+   "price": 0,
+   "free": true
   },
   {
    "id": "g32",
@@ -907,7 +413,7 @@
    "venue": "The Brickworks",
    "genre": "reggae",
    "url": "https://ra.co/events/2584755",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "Lvndlxrd, M75, Aurelias"
   },
   {
@@ -929,7 +435,19 @@
    "venue": "Rock City",
    "genre": "heavy",
    "url": "https://rock-city.co.uk/gigs/new-model-army-7-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City"
+   "source": "Rock City",
+   "price": 32.5
+  },
+  {
+   "id": "e02",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "artist": "Marseille",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/gigs/marseille-rescue-rooms-nottingham-tickets-2026/",
+   "source": "Rescue Rooms",
+   "price": 12
   },
   {
    "id": "g33",
@@ -940,7 +458,8 @@
    "genre": "indie",
    "url": "https://www.bodeganottingham.com/gigs/desperate-journalist-4/",
    "source": "The Bodega",
-   "support": "Sundress"
+   "support": "Sundress",
+   "price": 22.4
   },
   {
    "id": "n121",
@@ -949,8 +468,9 @@
    "artist": "Itch?",
    "venue": "The Grove",
    "genre": "indie",
-   "url": "https://gigantic.com/itch-tickets/nottingham-the-grove/2026-12-12-19-00",
-   "source": "Gigantic"
+   "url": "https://www.ents24.com/nottingham-events/the-grove/itch/7541796",
+   "source": "Ents24",
+   "support": "Upturns"
   },
   {
    "id": "o02",
@@ -971,7 +491,8 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/30957",
    "source": "WeGotTickets",
-   "support": "GiT, Sophie Napthine"
+   "support": "GiT, Sophie Napthine",
+   "soldOut": true
   },
   {
    "id": "rh01",
@@ -989,6 +510,18 @@
    "local": true
   },
   {
+   "id": "w704",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "artist": "The Overdrives",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/id0fqxwv/the-overdrives-live-billy-s",
+   "source": "Fatsoma",
+   "price": 0,
+   "free": true
+  },
+  {
    "id": "r04",
    "date": "2026-12-12",
    "time": "21:00",
@@ -996,7 +529,7 @@
    "venue": "Nottingham Secret Garden",
    "genre": "dnb",
    "url": "https://ra.co/events/2593749",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "TITAN, NORTY, MJOI, 5X, T28, DEL, JESSTA, JAMELIA, DUTTY ADDO, MOUTH",
    "note": "Drum & bass from Hooked Sounds x Distinct, 9pm–3am, last entry 12:30am, 18+"
   },
@@ -1021,16 +554,6 @@
    "source": "Ents24"
   },
   {
-   "id": "e02",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Marseille",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://beta.ents24.com/nottingham-events/the-rescue-rooms",
-   "source": "Ents24"
-  },
-  {
    "id": "n015",
    "date": "2026-12-12",
    "time": "",
@@ -1052,37 +575,6 @@
    "support": "Danny Bond, JTJ Productions"
   },
   {
-   "id": "n017",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Spike",
-   "venue": "The Model",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43499732-spike-at-model",
-   "source": "Songkick"
-  },
-  {
-   "id": "n097",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Papa Shango",
-   "venue": "Billy Bootleggers",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43420335-papa-shango-at-billy-bootleggers",
-   "source": "Songkick",
-   "support": "Dead Happy"
-  },
-  {
-   "id": "n098",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Starscreen",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524453-starscreen-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
    "id": "t01",
    "date": "2026-12-13",
    "time": "14:00",
@@ -1091,7 +583,8 @@
    "genre": "folk",
    "url": "https://dice.fm/event/oed22g-kuntford-and-sons-kunt-and-the-gang-acoustic-13th-dec-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
-   "support": "A Wedding Band"
+   "support": "A Wedding Band",
+   "price": 15
   },
   {
    "id": "g35",
@@ -1113,7 +606,8 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/gigs/from-the-jam-2026-tickets/",
    "source": "Rescue Rooms",
-   "support": "Nicky Weller"
+   "support": "Nicky Weller",
+   "price": 35
   },
   {
    "id": "g37",
@@ -1179,16 +673,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "g39",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "artist": "Cruel Season",
-   "venue": "Rough Trade",
-   "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/rough-trade",
-   "source": "Ents24"
-  },
-  {
    "id": "r05",
    "date": "2026-12-16",
    "time": "19:00",
@@ -1196,7 +680,7 @@
    "venue": "Movers",
    "genre": "electronic",
    "url": "https://ra.co/events/2587373",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "Spicy Velvet, Meg.Mog"
   },
   {
@@ -1212,14 +696,15 @@
   {
    "id": "g40",
    "date": "2026-12-17",
-   "time": "19:00",
+   "time": "18:30",
    "artist": "Sweet",
    "support": "John Otway",
    "venue": "Rock City",
    "genre": "heavy",
-   "url": "https://beta.ents24.com/nottingham-events/rock-city",
-   "source": "Ents24",
-   "note": "Glam rock legends"
+   "url": "https://rock-city.co.uk/gigs/sweet-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City",
+   "note": "Glam rock legends",
+   "price": 32.5
   },
   {
    "id": "n125",
@@ -1231,6 +716,16 @@
    "url": "https://gigantic.com/mallory-chipman-/-lily-monaghan-tickets/nottingham-the-grove/2026-12-17-19-00",
    "source": "Gigantic",
    "support": "Lily Monaghan"
+  },
+  {
+   "id": "w703",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "Christmas with Carly Paoli",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-17T19:00:00-christmas-with-carly-paoli",
+   "source": "Albert Hall"
   },
   {
    "id": "n022",
@@ -1251,7 +746,8 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/gigs/sharp-class-rescue-rooms-nottingham-tickets-2026/",
    "source": "Rescue Rooms",
-   "support": "Cian Downing, The Last Orders"
+   "support": "Cian Downing, The Last Orders",
+   "price": 13
   },
   {
    "id": "n023",
@@ -1261,7 +757,8 @@
    "venue": "Royal Concert Hall",
    "genre": "folk",
    "url": "https://www.trch.co.uk/whats-on/kate-rusby-26-nj9f",
-   "source": "Royal Concert Hall"
+   "source": "Royal Concert Hall",
+   "price": 43
   },
   {
    "id": "g41",
@@ -1283,7 +780,8 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/28012",
    "source": "WeGotTickets",
-   "support": "Oh Doom!, Haints"
+   "support": "Oh Doom!, Haints",
+   "price": 10
   },
   {
    "id": "n112",
@@ -1310,17 +808,6 @@
    "note": "Night one"
   },
   {
-   "id": "r08",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "artist": "RUFFGROOVE x Starz21 Mad Friday",
-   "venue": "Starz 21, Mansfield",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2594661",
-   "source": "Resident Advisor",
-   "support": "Mister Speaker, Paul Daws"
-  },
-  {
    "id": "r06",
    "date": "2026-12-18",
    "time": "",
@@ -1328,7 +815,7 @@
    "venue": "The Nest",
    "genre": "electronic",
    "url": "https://ra.co/dj/marsolo/tour-dates",
-   "source": "Resident Advisor"
+   "source": "RA"
   },
   {
    "id": "r07",
@@ -1338,18 +825,8 @@
    "venue": "The Model",
    "genre": "electronic",
    "url": "https://ra.co/dj/tomo-uk/tour-dates",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "Markos, Tom O, Dylan Whicher"
-  },
-  {
-   "id": "h04",
-   "date": "2026-12-18",
-   "time": "",
-   "artist": "No Violet",
-   "venue": "JT Soar",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43412036-no-violet-at-jt-soar",
-   "source": "Songkick"
   },
   {
    "id": "n025",
@@ -1413,6 +890,17 @@
    "source": "Songkick"
   },
   {
+   "id": "c06",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "artist": "Day Fever: December",
+   "venue": "Rock City",
+   "genre": "electronic",
+   "url": "https://rock-city.co.uk/gigs/day-fever-december/",
+   "source": "Rock City",
+   "price": 12
+  },
+  {
    "id": "n127",
    "date": "2026-12-19",
    "time": "19:00",
@@ -1436,6 +924,28 @@
    "note": "No Ceiling Music pre-Christmas house night"
   },
   {
+   "id": "w701",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "artist": "The UK Strokes",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/gigs/the-uk-strokes-rescue-rooms-nottingham-tickets-2026/",
+   "source": "Rescue Rooms",
+   "price": 12.5
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:30",
+   "artist": "24th Annual Christmas Covers Party",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/24th-annual-christmas-covers-party/",
+   "source": "The Bodega",
+   "support": "Alex Hale & The Private Sector, Cheap Dirty Horse, flöat, Full Blast All Stars, Hunch Power, Hurtsfall and more",
+   "id": "w731"
+  },
+  {
    "id": "n029",
    "date": "2026-12-19",
    "time": "22:30",
@@ -1445,16 +955,6 @@
    "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-Nottingham---w-Jamie-Fielding/42624430/",
    "source": "Skiddle",
    "support": "Jamie Fielding"
-  },
-  {
-   "id": "c06",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "Day Fever: December",
-   "venue": "Rock City",
-   "genre": "electronic",
-   "url": "https://rock-city.co.uk/gig-guide/",
-   "source": "Rock City"
   },
   {
    "id": "n101",
@@ -1479,13 +979,14 @@
   {
    "id": "n103",
    "date": "2026-12-20",
-   "time": "",
+   "time": "16:00",
    "artist": "The Rattlesnakes",
    "venue": "Billy Bootleggers",
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43333764-rattlesnakes-at-billy-bootleggers",
    "source": "Songkick",
-   "support": "Firmament, Death Warmed Up"
+   "support": "Firmament, Death Warmed Up",
+   "price": 10
   },
   {
    "id": "n104",
@@ -1506,7 +1007,8 @@
    "venue": "Royal Concert Hall",
    "genre": "jazz",
    "url": "https://trch.co.uk/whats-on/swing-into-christmas-r3s7",
-   "source": "Royal Concert Hall"
+   "source": "Royal Concert Hall",
+   "price": 27.5
   },
   {
    "id": "n105",
@@ -1527,17 +1029,6 @@
    "genre": "jazz",
    "url": "https://www.songkick.com/concerts/43474578-filthy-six-at-peggys-skylight",
    "source": "Songkick"
-  },
-  {
-   "id": "r09",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "artist": "RUFFGROOVE Boxing Day",
-   "venue": "Ye Olde Ramme Inne, Mansfield",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2594662",
-   "source": "Resident Advisor",
-   "support": "B3Z, Mister Speaker, Paul Daws and more"
   },
   {
    "id": "n032",
@@ -1562,6 +1053,17 @@
    "source": "Songkick"
   },
   {
+   "id": "c07",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "artist": "Day Fever: New Year's Eve",
+   "venue": "Rock City",
+   "genre": "electronic",
+   "url": "https://rock-city.co.uk/gigs/day-fever-new-years-eve/",
+   "source": "Rock City",
+   "price": 16
+  },
+  {
    "id": "n034",
    "date": "2026-12-31",
    "time": "19:00",
@@ -1573,24 +1075,14 @@
    "support": "Dog Explosion"
   },
   {
-   "id": "c07",
-   "date": "2026-12-31",
-   "time": "",
-   "artist": "Day Fever: New Year's Eve",
-   "venue": "Rock City",
-   "genre": "electronic",
-   "url": "https://rock-city.co.uk/gig-guide/",
-   "source": "Rock City"
-  },
-  {
    "id": "e05",
    "date": "2026-12-31",
    "time": "",
    "artist": "ZOOprint: New Year's Eve",
-   "venue": "Stealth & Rescue Rooms",
+   "venue": "Rescue Rooms",
    "genre": "electronic",
-   "url": "https://www.rescuerooms.com/",
-   "source": "Rescue Rooms"
+   "url": "https://fixr.co/event/blueprint-new-years-eve-2026-five-stages-two-clubs-tickets-456074623",
+   "source": "Fixr"
   },
   {
    "id": "n033",
@@ -1642,12 +1134,12 @@
   {
    "id": "n037",
    "date": "2027-01-07",
-   "time": "",
+   "time": "19:00",
    "artist": "Girlband",
    "venue": "The Bodega",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43480597-girlband-at-bodega",
-   "source": "Songkick"
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/girlband-2/",
+   "source": "The Bodega"
   },
   {
    "id": "n038",
@@ -1683,22 +1175,12 @@
   {
    "id": "n041",
    "date": "2027-01-12",
-   "time": "",
+   "time": "19:00",
    "artist": "Vinnie Caruana & Matt Embree",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43499511-vinnie-caruana-at-bodega",
-   "source": "Songkick"
-  },
-  {
-   "id": "n042",
-   "date": "2027-01-13",
-   "time": "",
-   "artist": "The Steepwater Band",
-   "venue": "The Bodega",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43453727-steepwater-band-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/matt-embree-vinnie-caruana/7557571",
+   "source": "Ents24"
   },
   {
    "id": "n043",
@@ -1722,6 +1204,18 @@
    "source": "Gigantic"
   },
   {
+   "id": "c08",
+   "date": "2027-01-16",
+   "time": "18:30",
+   "artist": "Evil Scarecrow",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/evil-scarecrow-3/",
+   "source": "Rock City",
+   "support": "Haggard Cat, Mother Vulture",
+   "price": 15
+  },
+  {
    "id": "n129",
    "date": "2027-01-16",
    "time": "19:00",
@@ -1732,16 +1226,6 @@
    "source": "Gigantic"
   },
   {
-   "id": "c08",
-   "date": "2027-01-16",
-   "time": "",
-   "artist": "Evil Scarecrow",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43413471-evil-scarecrow-at-nottingham-rock-city",
-   "source": "Songkick"
-  },
-  {
    "id": "n130",
    "date": "2027-01-17",
    "time": "19:00",
@@ -1749,17 +1233,19 @@
    "venue": "The Grove",
    "genre": "indie",
    "url": "https://gigantic.com/the-royal-deficiency-tickets/nottingham-the-grove/2027-01-17-19-00",
-   "source": "Gigantic"
+   "source": "Gigantic",
+   "support": "The Missing Piece, Terminal Fever",
+   "price": 11
   },
   {
    "id": "n044",
    "date": "2027-01-18",
-   "time": "",
+   "time": "19:00",
    "artist": "Cowboy Hunters",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43444483-cowboy-hunters-at-bodega",
-   "source": "Songkick",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/cowboy-hunters/7542017",
+   "source": "Ents24",
    "support": "Bad Gravy"
   },
   {
@@ -1775,14 +1261,14 @@
   {
    "id": "g42",
    "date": "2027-01-21",
-   "time": "",
+   "time": "19:00",
    "artist": "The Loveless ft Marc Almond",
-   "support": "ft Marc Almond",
    "venue": "Metronome",
    "genre": "indie",
    "url": "https://metronome.uk.com/events/the-loveless/",
    "source": "Metronome",
-   "note": "Garage rock and 60s R&B"
+   "note": "Garage rock and 60s R&B",
+   "price": 30
   },
   {
    "id": "n046",
@@ -1805,6 +1291,17 @@
    "source": "Songkick"
   },
   {
+   "id": "n048",
+   "date": "2027-01-22",
+   "time": "18:30",
+   "artist": "Half Man Half Biscuit",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://rock-city.co.uk/gigs/half-man-half-biscuit-2-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City",
+   "price": 25
+  },
+  {
    "id": "met01",
    "date": "2027-01-22",
    "time": "19:00",
@@ -1819,22 +1316,13 @@
   {
    "id": "n047",
    "date": "2027-01-22",
-   "time": "",
+   "time": "19:30",
    "artist": "Friendly Fires",
    "venue": "Rescue Rooms",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43434693-friendly-fires-at-rescue-rooms",
-   "source": "Songkick"
-  },
-  {
-   "id": "n048",
-   "date": "2027-01-22",
-   "time": "",
-   "artist": "Half Man Half Biscuit",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/42627055-half-man-half-biscuit-at-nottingham-rock-city",
-   "source": "Songkick"
+   "source": "Songkick",
+   "price": 26
   },
   {
    "id": "n049",
@@ -1864,7 +1352,8 @@
    "venue": "The Grove",
    "genre": "indie",
    "url": "https://gigantic.com/davoli-tickets/nottingham-the-grove/2027-01-23-19-00",
-   "source": "Gigantic"
+   "source": "Gigantic",
+   "price": 11
   },
   {
    "id": "n051",
@@ -1903,20 +1392,32 @@
    "artist": "Electric Callboy",
    "venue": "Motorpoint Arena",
    "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/electric-callboy/7498490",
-   "source": "Ents24",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=ELECTMP27",
+   "source": "Motorpoint Arena",
    "pick": true,
    "why": "Germany's maddest metalcore party band in an arena. Expect costumes, pyro and a crowd dancing like it's a wedding."
   },
   {
    "id": "n054",
    "date": "2027-01-24",
-   "time": "",
+   "time": "19:00",
    "artist": "Tummyache",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43464607-tummyache-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/tummyache/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "e06",
+   "date": "2027-01-25",
+   "time": "18:30",
+   "artist": "Big Ass Truck I.E.",
+   "venue": "Rescue Rooms",
+   "genre": "hiphop",
+   "url": "https://www.rescuerooms.com/gigs/big-ass-truck/",
+   "source": "Rescue Rooms",
+   "support": "Pintglass, Skitz",
+   "price": 17
   },
   {
    "id": "n132",
@@ -1926,28 +1427,18 @@
    "venue": "The Grove",
    "genre": "indie",
    "url": "https://gigantic.com/conrad-ellis-tickets/nottingham-the-grove/2027-01-25-19-00",
-   "source": "Gigantic"
-  },
-  {
-   "id": "e06",
-   "date": "2027-01-25",
-   "time": "",
-   "artist": "Big Ass Truck I.E.",
-   "venue": "Rescue Rooms",
-   "genre": "hiphop",
-   "url": "https://www.songkick.com/concerts/43392981-big-ass-truck-ie-at-rescue-rooms",
-   "source": "Songkick",
-   "support": "Pintglass, Skitz"
+   "source": "Gigantic",
+   "price": 13.2
   },
   {
    "id": "b03",
    "date": "2027-01-25",
-   "time": "",
+   "time": "19:00",
    "artist": "Walt Disco",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43406775-walt-disco-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/walt-disco-3/",
+   "source": "The Bodega"
   },
   {
    "id": "n055",
@@ -1962,13 +1453,12 @@
   {
    "id": "a24",
    "date": "2027-01-26",
-   "time": "",
+   "time": "19:00",
    "artist": "Black Stone Cherry",
    "venue": "Rock City",
    "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/rock-city/black-stone-cherry/7496693",
-   "source": "Ents24",
-   "soldOut": true,
+   "url": "https://rock-city.co.uk/gigs/black-stone-cherry-3/",
+   "source": "Rock City",
    "pick": false
   },
   {
@@ -1994,12 +1484,14 @@
   {
    "id": "n057",
    "date": "2027-01-27",
-   "time": "",
+   "time": "19:00",
    "artist": "unpeople",
    "venue": "The Bodega",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43319853-unpeople-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/unpeople/",
+   "source": "The Bodega",
+   "support": "Native James",
+   "soldOut": true
   },
   {
    "id": "n058",
@@ -2014,23 +1506,24 @@
   {
    "id": "n059",
    "date": "2027-01-28",
-   "time": "",
+   "time": "18:30",
    "artist": "Alestorm",
    "venue": "Rock City",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43337969-alestorm-at-nottingham-rock-city",
-   "source": "Songkick",
-   "support": "Battle Beast, Wizardthrone"
+   "url": "https://rock-city.co.uk/gigs/alestorm-rock-city-nottingham-tickets-2026/",
+   "source": "Rock City",
+   "support": "Battle Beast, Wizardthrone",
+   "price": 32.5
   },
   {
    "id": "n060",
    "date": "2027-01-28",
-   "time": "",
+   "time": "19:30",
    "artist": "Nightmare of You",
    "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43434364-nightmare-of-you-at-rescue-rooms",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/nightmare-of-you/7539218",
+   "source": "Ents24"
   },
   {
    "id": "n063",
@@ -2041,7 +1534,8 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/31915",
    "source": "WeGotTickets",
-   "support": "Mercury's Well, Yeah Maybe"
+   "support": "Mercury's Well, Yeah Maybe",
+   "price": 10
   },
   {
    "id": "n134",
@@ -2068,22 +1562,33 @@
   {
    "id": "n061",
    "date": "2027-01-29",
-   "time": "",
+   "time": "19:00",
    "artist": "The Bug Club",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43531264-bug-club-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/the-bug-club-2/",
+   "source": "The Bodega"
   },
   {
    "id": "n062",
    "date": "2027-01-29",
-   "time": "",
+   "time": "19:00",
    "artist": "Pigeon",
-   "venue": "The Bodega",
+   "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43244213-pigeon-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.alttickets.com/pigeon-tickets/nottingham-rescue-rooms/2027-01-29-19-00",
+   "source": "Alt Tickets"
+  },
+  {
+   "id": "w730",
+   "date": "2027-01-29",
+   "time": "22:30",
+   "artist": "Hoa Hoa Hoa Rave - Night 2",
+   "venue": "Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/rescuerooms/promotions/97bk10ry/hoa-hoa-hoa-rave-night-2-nottingham",
+   "source": "Fatsoma",
+   "price": 8
   },
   {
    "id": "bb01",
@@ -2099,6 +1604,29 @@
    "note": "Americana and alt-country with blues and rock 'n' roll; on stage 6pm, more live music later, 18+"
   },
   {
+   "id": "n064",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "artist": "Massive Wagons, Terrorvision",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/terrorvision-massive-wagons-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City",
+   "support": "The Virginmarys",
+   "price": 33
+  },
+  {
+   "id": "e07",
+   "date": "2027-01-30",
+   "time": "18:30",
+   "artist": "Do Nothing",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/gigs/do-nothing-2/",
+   "source": "Rescue Rooms",
+   "price": 15
+  },
+  {
    "id": "n135",
    "date": "2027-01-30",
    "time": "19:00",
@@ -2109,36 +1637,27 @@
    "source": "Gigantic"
   },
   {
-   "id": "e07",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Do Nothing",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43413380-do-nothing-at-rescue-rooms",
-   "source": "Songkick"
-  },
-  {
    "id": "b04",
    "date": "2027-01-30",
-   "time": "",
+   "time": "19:00",
    "artist": "Modern Woman",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43406367-modern-woman-at-bodega",
-   "source": "Songkick",
+   "url": "https://www.bodeganottingham.com/gigs/modern-woman/",
+   "source": "The Bodega",
    "support": "Oscar Browne"
   },
   {
-   "id": "n064",
+   "id": "n067",
    "date": "2027-01-30",
-   "time": "",
-   "artist": "Massive Wagons, Terrorvision",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43295407-massive-wagons-at-nottingham-rock-city",
-   "source": "Songkick",
-   "support": "The Virginmarys"
+   "time": "22:30",
+   "artist": "Romance: Dopamine Chamber",
+   "venue": "Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.rescuerooms.com/late-night-events/romance-dopamine-chamber/",
+   "source": "Rescue Rooms",
+   "note": "Late night",
+   "price": 5
   },
   {
    "id": "n065",
@@ -2156,32 +1675,33 @@
    "time": "",
    "artist": "Tsuki",
    "venue": "Stealth",
-   "genre": "electronic",
+   "genre": "dnb",
    "url": "https://www.songkick.com/concerts/43516432-tsuki-at-stealth",
    "source": "Songkick",
-   "support": "Captain Bass"
+   "support": "Captain Bass",
+   "price": 10
   },
   {
-   "id": "n067",
-   "date": "2027-01-30",
+   "id": "w714",
+   "date": "2027-01-31",
    "time": "",
-   "artist": "Romance: Dopamine Chamber",
-   "venue": "Rescue Rooms",
-   "genre": "electronic",
-   "url": "https://www.rescuerooms.com/late-night-events/romance-dopamine-chamber/",
-   "source": "Rescue Rooms",
-   "note": "Late night"
+   "artist": "Beat the Streets 2027",
+   "venue": "Rock City",
+   "genre": "pop",
+   "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City"
   },
   {
    "id": "n068",
    "date": "2027-02-02",
-   "time": "",
+   "time": "18:00",
    "artist": "RØRY",
    "venue": "Rock City",
    "genre": "pop",
-   "url": "https://www.songkick.com/concerts/43273894-rory-uk-at-nottingham-rock-city",
-   "source": "Songkick",
-   "support": "Delilah Bon, Mothica"
+   "url": "https://rock-city.co.uk/gigs/rory-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City",
+   "support": "Mothica, Delilah Bon",
+   "price": 30
   },
   {
    "id": "n069",
@@ -2210,18 +1730,40 @@
    "artist": "Nothing But Thieves",
    "venue": "Motorpoint Arena",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/motorpoint-arena-nottingham/nothing-but-thieves/7489514",
-   "source": "Ents24"
+   "url": "https://www.livenation.co.uk/event/nothing-but-thieves-the-stray-dogs-world-tour-nottingham-tickets-edp1677267",
+   "source": "Live Nation",
+   "support": "grandson, Tom A. Smith"
   },
   {
    "id": "b05",
    "date": "2027-02-05",
-   "time": "",
+   "time": "19:00",
    "artist": "Afflecks Palace",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43409289-afflecks-palace-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/afflecks-palace-3/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "w707",
+   "date": "2027-02-05",
+   "time": "",
+   "artist": "Theory of a Deadman",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/theory-of-a-deadman-3-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City",
+   "support": "Eddie and the Getaway"
+  },
+  {
+   "id": "w726",
+   "date": "2027-02-05",
+   "time": "",
+   "artist": "Nubiyan Twist",
+   "venue": "Rescue Rooms",
+   "genre": "jazz",
+   "url": "https://www.rescuerooms.com/gigs/nubiyan-twist-february-2027/",
+   "source": "Rescue Rooms"
   },
   {
    "id": "n110",
@@ -2232,7 +1774,8 @@
    "genre": "heavy",
    "note": "Tribute",
    "url": "https://www.seetickets.com/event/elvana-elvis-fronted-nirvana/rock-city/3731633",
-   "source": "See Tickets"
+   "source": "See Tickets",
+   "price": 30.5
   },
   {
    "id": "r10",
@@ -2242,7 +1785,7 @@
    "venue": "The Cell",
    "genre": "electronic",
    "url": "https://ra.co/clubs/180955",
-   "source": "Resident Advisor"
+   "source": "RA"
   },
   {
    "id": "n070",
@@ -2255,9 +1798,29 @@
    "source": "Songkick"
   },
   {
+   "id": "w715",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Jamie Lenman",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.bodeganottingham.com/gigs/jamie-lenman/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "w716",
+   "date": "2027-02-09",
+   "time": "",
+   "artist": "onelinedrawing (Jonah Matranga)",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/onelinedrawing-jonah-matranga-2/",
+   "source": "The Bodega"
+  },
+  {
    "id": "g43",
    "date": "2027-02-10",
-   "time": "",
+   "time": "19:00",
    "artist": "Tom Browne + The Brit Funk Association",
    "venue": "Metronome",
    "genre": "jazz",
@@ -2265,17 +1828,28 @@
    "source": "Metronome",
    "note": "Jazz-funk royalty",
    "pick": true,
-   "why": "Jazz-funk trumpet legend Tom Browne, backed by The Brit Funk Association."
+   "why": "Jazz-funk trumpet legend Tom Browne, backed by The Brit Funk Association.",
+   "price": 30
   },
   {
    "id": "a04",
    "date": "2027-02-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Seafret",
    "venue": "Rescue Rooms",
    "genre": "folk",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/seafret/7553092",
    "source": "Ents24"
+  },
+  {
+   "id": "w717",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Dessie Magee",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.bodeganottingham.com/gigs/dessie-magee/",
+   "source": "The Bodega"
   },
   {
    "id": "n136",
@@ -2290,22 +1864,56 @@
   {
    "id": "m03",
    "date": "2027-02-11",
-   "time": "",
+   "time": "19:00",
    "artist": "Amelia Coburn",
    "venue": "Metronome",
    "genre": "folk",
    "url": "https://metronome.uk.com/events/amelia-coburn/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "support": "Katacombs",
+   "price": 15
   },
   {
    "id": "g44",
    "date": "2027-02-12",
-   "time": "",
+   "time": "19:00",
    "artist": "Shovel Dance Collective",
    "venue": "Metronome",
    "genre": "folk",
    "url": "https://metronome.uk.com/events/shovel-dance-collective/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 18
+  },
+  {
+   "id": "w708",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Malevolence",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/malevolence/",
+   "source": "Rock City",
+   "support": "Guilt Trip, Bodyweb"
+  },
+  {
+   "id": "w718",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Meatdripper",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.bodeganottingham.com/gigs/meatdripper/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "w728",
+   "date": "2027-02-13",
+   "time": "18:00",
+   "artist": "ADMT",
+   "venue": "Rescue Rooms",
+   "genre": "pop",
+   "url": "https://www.alttickets.com/admt-tickets/nottingham-rescue-rooms/2027-02-13-18-00",
+   "source": "Alt Tickets"
   },
   {
    "id": "b06",
@@ -2314,8 +1922,9 @@
    "artist": "Big Truck",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43406143-big-truck-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/big-truck/",
+   "source": "The Bodega",
+   "support": "Ashaine White"
   },
   {
    "id": "n137",
@@ -2328,6 +1937,16 @@
    "source": "Gigantic"
   },
   {
+   "id": "w727",
+   "date": "2027-02-16",
+   "time": "",
+   "artist": "Bodega",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/gigs/bodega/",
+   "source": "Rescue Rooms"
+  },
+  {
    "id": "m04",
    "date": "2027-02-17",
    "time": "19:00",
@@ -2335,7 +1954,8 @@
    "venue": "Metronome",
    "genre": "folk",
    "url": "https://metronome.uk.com/events/jon-boden/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 22
   },
   {
    "id": "n138",
@@ -2359,9 +1979,20 @@
    "support": "Flame Parade"
   },
   {
+   "id": "w719",
+   "date": "2027-02-17",
+   "time": "",
+   "artist": "The Last Internationale",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/the-last-internationale/",
+   "source": "The Bodega",
+   "support": "Yerra Yerra, Carissa Johnson"
+  },
+  {
    "id": "e08",
    "date": "2027-02-18",
-   "time": "",
+   "time": "19:30",
    "artist": "Esprit D'Air",
    "venue": "Rescue Rooms",
    "genre": "heavy",
@@ -2378,6 +2009,47 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43525366-inspiral-carpets-at-rough-trade-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "w709",
+   "date": "2027-02-18",
+   "time": "",
+   "artist": "South Arcade",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://rock-city.co.uk/gigs/south-arcade-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City"
+  },
+  {
+   "id": "w720",
+   "date": "2027-02-18",
+   "time": "",
+   "artist": "Bathing Suits",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/bathing-suits/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "w710",
+   "date": "2027-02-19",
+   "time": "18:30",
+   "artist": "Bury Tomorrow",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/bury-tomorrow-3-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City",
+   "support": "Stick To Your Guns, Windwaker, Elwood Stray"
+  },
+  {
+   "id": "w729",
+   "date": "2027-02-19",
+   "time": "18:30",
+   "artist": "The Felice Brothers",
+   "venue": "Rescue Rooms",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/the-felice-brothers-tickets/nottingham-rescue-rooms/2027-02-19-18-30",
+   "source": "Alt Tickets"
   },
   {
    "id": "n139",
@@ -2400,14 +2072,56 @@
    "source": "Songkick"
   },
   {
+   "id": "w721",
+   "date": "2027-02-19",
+   "time": "",
+   "artist": "BEX",
+   "venue": "The Bodega",
+   "genre": "pop",
+   "url": "https://www.bodeganottingham.com/gigs/bex/",
+   "source": "The Bodega"
+  },
+  {
    "id": "e09",
    "date": "2027-02-20",
-   "time": "",
+   "time": "18:30",
    "artist": "Split Dogs",
    "venue": "Rescue Rooms",
    "genre": "heavy",
-   "url": "https://www.rescuerooms.com/",
-   "source": "Rescue Rooms"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/split-dogs/7540118",
+   "source": "Ents24",
+   "support": "Bruise Control"
+  },
+  {
+   "id": "w711",
+   "date": "2027-02-20",
+   "time": "",
+   "artist": "KEO",
+   "venue": "Rock City",
+   "genre": "pop",
+   "url": "https://rock-city.co.uk/gigs/keo/",
+   "source": "Rock City"
+  },
+  {
+   "id": "w722",
+   "date": "2027-02-20",
+   "time": "",
+   "artist": "DARGZ",
+   "venue": "The Bodega",
+   "genre": "pop",
+   "url": "https://www.bodeganottingham.com/gigs/dargz/",
+   "source": "The Bodega",
+   "support": "NORY"
+  },
+  {
+   "id": "w712",
+   "date": "2027-02-21",
+   "time": "19:00",
+   "artist": "KEO (Night 2)",
+   "venue": "Rock City",
+   "genre": "pop",
+   "url": "https://rock-city.co.uk/gigs/keo-night-2/",
+   "source": "Rock City"
   },
   {
    "id": "n072",
@@ -2452,14 +2166,25 @@
    "source": "Songkick"
   },
   {
+   "id": "w713",
+   "date": "2027-02-24",
+   "time": "18:30",
+   "artist": "Florence Black",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://rock-city.co.uk/gigs/florence-black/",
+   "source": "Rock City"
+  },
+  {
    "id": "m05",
    "date": "2027-02-24",
-   "time": "",
+   "time": "19:00",
    "artist": "Scientist",
    "venue": "Metronome",
    "genre": "reggae",
    "url": "https://metronome.uk.com/events/scientist/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 25
   },
   {
    "id": "n075",
@@ -2468,8 +2193,8 @@
    "artist": "Danny Griffiths",
    "venue": "The Bodega",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43535632-danny-griffiths-at-bodega-nottingham",
-   "source": "Songkick"
+   "url": "https://www.bodeganottingham.com/gigs/danny-griffiths/",
+   "source": "The Bodega"
   },
   {
    "id": "met03",
@@ -2483,6 +2208,16 @@
    "price": 25.0
   },
   {
+   "id": "w723",
+   "date": "2027-02-25",
+   "time": "",
+   "artist": "Love Rarely",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/love-rarely/",
+   "source": "The Bodega"
+  },
+  {
    "id": "n108",
    "date": "2027-02-26",
    "time": "",
@@ -2491,6 +2226,27 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43227205-shanghai-treason-at-billy-bootleggers",
    "source": "Songkick"
+  },
+  {
+   "id": "w724",
+   "date": "2027-02-26",
+   "time": "",
+   "artist": "The Slow Country",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/the-slow-country/",
+   "source": "The Bodega"
+  },
+  {
+   "id": "w725",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "The Spook School",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.bodeganottingham.com/gigs/the-spook-school/",
+   "source": "The Bodega",
+   "support": "Evening Plans, Make Strangers"
   },
   {
    "id": "n140",
@@ -2525,12 +2281,13 @@
   {
    "id": "e10",
    "date": "2027-03-05",
-   "time": "",
+   "time": "17:30",
    "artist": "Signs of the Swarm",
    "venue": "Rescue Rooms",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43403934-signs-of-the-swarm-at-rescue-rooms",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/signs-of-the-swarm/7531228",
+   "source": "Ents24",
+   "support": "ten56., Oceans Ate Alaska, Face Yourself"
   },
   {
    "id": "n077",
@@ -2545,12 +2302,12 @@
   {
    "id": "a05",
    "date": "2027-03-08",
-   "time": "",
+   "time": "19:00",
    "artist": "Editors",
    "venue": "Rock City",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/rock-city/editors/7477615",
-   "source": "Ents24",
+   "url": "https://www.alttickets.com/editors-tickets/nottingham-rock-city/2027-03-08-19-00",
+   "source": "Alt Tickets",
    "pick": true,
    "why": "Big, brooding, dancefloor indie, and Rock City is exactly the right size for it.",
    "support": "World News"
@@ -2558,42 +2315,43 @@
   {
    "id": "n078",
    "date": "2027-03-08",
-   "time": "",
+   "time": "19:00",
    "artist": "Penetration",
    "venue": "The Bodega",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43509340-penetration-at-bodega-nottingham",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/penetration/7560303",
+   "source": "Ents24"
   },
   {
    "id": "m06",
    "date": "2027-03-10",
-   "time": "",
+   "time": "19:00",
    "artist": "Eli 'Paperboy' Reed",
    "venue": "Metronome",
    "genre": "jazz",
    "url": "https://metronome.uk.com/events/eli-paperboy-reed/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 25
   },
   {
    "id": "e11",
    "date": "2027-03-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Eliza Carthy & The Restitution",
    "venue": "Rescue Rooms",
    "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43422673-eliza-carthy-and-the-restitution-at-rescue-rooms",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/eliza-carthy-and-the-restitution/7536201",
+   "source": "Ents24"
   },
   {
    "id": "r11",
    "date": "2027-03-11",
-   "time": "",
+   "time": "19:00",
    "artist": "4am Kru: From The Ground Up Tour",
    "venue": "The Level",
    "genre": "dnb",
-   "url": "https://ra.co/dj/4amkru",
-   "source": "Resident Advisor"
+   "url": "https://www.koobit.com/4am-kru-from-the-ground-up-tour-e263935",
+   "source": "Koobit"
   },
   {
    "id": "c09",
@@ -2645,7 +2403,8 @@
    "venue": "Metronome",
    "genre": "pop",
    "url": "https://metronome.uk.com/events/nouvelle-vague/",
-   "source": "Metronome"
+   "source": "Metronome",
+   "price": 32.5
   },
   {
    "id": "met04",
@@ -2656,28 +2415,27 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/seth-lakeman-2/",
    "source": "Metronome",
-   "price": 30.0,
-   "support": "Benji Kirkpatrick"
+   "price": 30.0
   },
   {
    "id": "n081",
    "date": "2027-03-18",
-   "time": "",
+   "time": "19:00",
    "artist": "Kojaque",
    "venue": "The Bodega",
    "genre": "hiphop",
-   "url": "https://www.songkick.com/concerts/43514112-kojaque-at-bodega-nottingham",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/kojaque/7561528",
+   "source": "Ents24"
   },
   {
    "id": "b07",
    "date": "2027-03-19",
-   "time": "",
+   "time": "19:00",
    "artist": "The Intersphere",
    "venue": "The Bodega",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43422674-intersphere-at-bodega",
-   "source": "Songkick"
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/the-intersphere/7536158",
+   "source": "Ents24"
   },
   {
    "id": "n082",
@@ -2807,25 +2565,26 @@
   {
    "id": "a09",
    "date": "2027-04-09",
-   "time": "",
+   "time": "18:00",
    "artist": "Ministry",
    "venue": "Rock City",
    "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/rock-city/ministry/7514647",
-   "source": "Ents24",
+   "url": "https://rock-city.co.uk/gigs/ministry-2-rock-city-nottingham-tickets-2027/",
+   "source": "Rock City",
    "support": "Die Krupps",
    "pick": true,
-   "why": "Industrial-metal pioneers with German industrial legends in support. A proper double bill."
+   "why": "Industrial-metal pioneers with German industrial legends in support. A proper double bill.",
+   "price": 45
   },
   {
    "id": "n084",
    "date": "2027-04-09",
-   "time": "",
+   "time": "19:00",
    "artist": "Mansur Brown",
    "venue": "The Bodega",
    "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43235955-mansur-brown-at-bodega-nottingham",
-   "source": "Songkick"
+   "url": "https://www.alttickets.com/mansur-brown-tickets/nottingham-the-bodega/2027-04-09-19-00",
+   "source": "Alt Tickets"
   },
   {
    "id": "n144",
@@ -2838,6 +2597,16 @@
    "source": "Gigantic"
   },
   {
+   "id": "b08",
+   "date": "2027-04-11",
+   "time": "19:00",
+   "artist": "Gen and the Degenerates",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.ents24.com/nottingham-events/the-bodega/gen-and-the-degenerates/7531747",
+   "source": "Ents24"
+  },
+  {
    "id": "a10",
    "date": "2027-04-11",
    "time": "",
@@ -2846,16 +2615,6 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/brass-against/7551022",
    "source": "Ents24"
-  },
-  {
-   "id": "b08",
-   "date": "2027-04-11",
-   "time": "",
-   "artist": "Gen and the Degenerates",
-   "venue": "The Bodega",
-   "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43406387-gen-and-the-degenerates-at-bodega",
-   "source": "Songkick"
   },
   {
    "id": "n085",
@@ -2890,24 +2649,24 @@
    "note": "Tribute to The Style Council, playing Café Bleu"
   },
   {
+   "id": "o05",
+   "date": "2027-04-16",
+   "time": "19:00",
+   "artist": "The Sherlocks",
+   "venue": "The Level",
+   "genre": "indie",
+   "url": "https://www.thelevelnottingham.co.uk/listings/thesherlocks",
+   "source": "The Level"
+  },
+  {
    "id": "a11",
    "date": "2027-04-16",
-   "time": "",
+   "time": "20:00",
    "artist": "Senser",
    "venue": "Rescue Rooms",
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/senser/7547424",
    "source": "Ents24"
-  },
-  {
-   "id": "o05",
-   "date": "2027-04-16",
-   "time": "",
-   "artist": "The Sherlocks",
-   "venue": "The Level",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43395603-sherlocks-at-level",
-   "source": "Songkick"
   },
   {
    "id": "e13",
@@ -2916,8 +2675,10 @@
    "artist": "Ghøstkid",
    "venue": "Rescue Rooms",
    "genre": "heavy",
-   "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/ghostkid/7536231",
-   "source": "Ents24"
+   "url": "https://www.songkick.com/concerts/43285365-ghostkid-at-rescue-rooms",
+   "source": "Songkick",
+   "support": "Dropout Kings, Stain The Canvas, Seven Blood",
+   "price": 22
   },
   {
    "id": "met07",
@@ -2932,16 +2693,27 @@
    "note": "Immersive live set and AV"
   },
   {
+   "date": "2027-04-23",
+   "time": "",
+   "artist": "Cherryholt",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.rescuerooms.com/blog/just-announced-ist-ist-slomosa-cherryholt-more/",
+   "source": "Rescue Rooms",
+   "id": "w732"
+  },
+  {
    "id": "a12",
    "date": "2027-04-28",
-   "time": "",
+   "time": "18:30",
    "artist": "Sunn O)))",
    "venue": "Rock City",
    "genre": "heavy",
-   "url": "https://www.songkick.com/artists/360302-sunn-o",
+   "url": "https://www.songkick.com/concerts/43519006-sunn-o-at-nottingham-rock-city",
    "source": "Songkick",
    "pick": true,
-   "why": "Drone-metal volume you feel in your ribcage, from a duo who've spent more than 25 years perfecting it. One for the brave."
+   "why": "Drone-metal volume you feel in your ribcage, from a duo who've spent more than 25 years perfecting it. One for the brave.",
+   "price": 37.5
   },
   {
    "id": "met08",
@@ -2954,6 +2726,26 @@
    "source": "Metronome",
    "price": 28.0,
    "note": "Bluegrass, rockabilly and traditional country"
+  },
+  {
+   "id": "c11",
+   "date": "2027-04-30",
+   "time": "18:30",
+   "artist": "Overpass",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43397790-overpass-at-nottingham-rock-city",
+   "source": "Songkick"
+  },
+  {
+   "id": "n086",
+   "date": "2027-04-30",
+   "time": "18:30",
+   "artist": "Bec O'Malley",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43395289-bec-omalley-at-bodega-nottingham",
+   "source": "Songkick"
   },
   {
    "id": "n145",
@@ -2975,26 +2767,6 @@
    "genre": "heavy",
    "url": "https://metronome.uk.com/events/frost/",
    "source": "Metronome"
-  },
-  {
-   "id": "c11",
-   "date": "2027-04-30",
-   "time": "",
-   "artist": "Overpass",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43397790-overpass-at-nottingham-rock-city",
-   "source": "Songkick"
-  },
-  {
-   "id": "n086",
-   "date": "2027-04-30",
-   "time": "",
-   "artist": "Bec O'Malley",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43395289-bec-omalley-at-bodega-nottingham",
-   "source": "Songkick"
   },
   {
    "id": "n146",
@@ -3027,8 +2799,8 @@
    "artist": "Supergrass",
    "venue": "Rock City",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43388030-supergrass-at-nottingham-rock-city",
-   "source": "Songkick",
+   "url": "https://www.livenation.co.uk/event/supergrass-nottingham-tickets-edp1693390",
+   "source": "Live Nation",
    "pick": true,
    "why": "Britpop's most joyful band at Rock City. Alright will raise the roof."
   },
@@ -3065,7 +2837,8 @@
    "venue": "JT Soar",
    "genre": "indie",
    "url": "https://wegottickets.com/f/31507",
-   "source": "WeGotTickets"
+   "source": "WeGotTickets",
+   "price": 12
   },
   {
    "id": "n087",
@@ -3133,7 +2906,7 @@
   {
    "id": "a17",
    "date": "2027-05-13",
-   "time": "",
+   "time": "19:30",
    "artist": "Lanterns on the Lake",
    "venue": "Rescue Rooms",
    "genre": "indie",
@@ -3197,7 +2970,8 @@
    "venue": "Albert Hall",
    "genre": "folk",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-28T19:30:00-red-hot-chilli-pipers-live-in-concert",
-   "source": "Albert Hall"
+   "source": "Albert Hall",
+   "price": 38.09
   },
   {
    "id": "a18",
@@ -3221,7 +2995,7 @@
    "genre": "folk",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-06-02T19:00:00-music-of-the-mystics-sufi-qawwali-night-with-fanna-fi-allah",
    "source": "Albert Hall",
-   "support": "Sufi qawwali"
+   "price": 32
   },
   {
    "id": "a19",
@@ -3241,7 +3015,7 @@
    "venue": "Wollaton Park",
    "genre": "electronic",
    "url": "https://ra.co/events/2562334",
-   "source": "Resident Advisor",
+   "source": "RA",
    "support": "Hedex, Anil Aras, Laura De Greef, Kepler and more",
    "pick": true,
    "why": "A full day of house, techno and drum and bass at Wollaton Hall, after last year's debut sold out."
@@ -3257,28 +3031,30 @@
    "source": "Gigantic"
   },
   {
+   "id": "r13",
+   "date": "2027-06-11",
+   "time": "18:30",
+   "artist": "Roni Size & Reprazent: New Forms 30th Anniversary",
+   "venue": "Rock City",
+   "genre": "dnb",
+   "url": "https://www.alttickets.com/roni-size-reprazent-tickets/nottingham-rock-city/2027-06-11-18-30",
+   "source": "Alt Tickets",
+   "support": "Fabio & Grooverider",
+   "pick": true,
+   "why": "The Mercury Prize-winning drum and bass classic, thirty years on. Read their story in the Stories tab.",
+   "price": 39.5
+  },
+  {
    "id": "n150",
    "date": "2027-06-11",
    "time": "19:00",
    "artist": "Toots and the Maytals",
    "venue": "The Level",
-   "genre": "jazz",
+   "genre": "reggae",
    "note": "featuring Leba Hibbert · 18+",
    "url": "https://www.seetickets.com/event/toots-and-the-maytals/the-level/3744057",
-   "source": "See Tickets"
-  },
-  {
-   "id": "r13",
-   "date": "2027-06-11",
-   "time": "",
-   "artist": "Roni Size & Reprazent: New Forms 30th Anniversary",
-   "venue": "Rock City",
-   "genre": "dnb",
-   "url": "https://ra.co/dj/grooverider/tour-dates",
-   "source": "Resident Advisor",
-   "support": "Fabio, Grooverider",
-   "pick": true,
-   "why": "The Mercury Prize-winning drum and bass classic, thirty years on. Read their story in the Stories tab."
+   "source": "See Tickets",
+   "support": "LEBA"
   },
   {
    "id": "met13",
@@ -3311,16 +3087,16 @@
    "date": "2027-08-21",
    "time": "",
    "artist": "Wonderland Festival 2027",
-   "venue": "Nottingham",
+   "venue": "Wollaton Park",
    "genre": "electronic",
-   "url": "https://www.skiddle.com/news/all/Wonderland-festival-first-look-at-lineup-ahead-of-ticket-release/62224/",
-   "source": "Skiddle",
-   "support": "Groove Armada, Sophie Ellis-Bextor and more"
+   "url": "https://www.ents24.com/festival/wonderland-festival-2027/7565210",
+   "source": "Ents24",
+   "support": "Groove Armada (DJ set), Sophie Ellis-Bextor, Sam Divine, Gok Wan, Horse Meat Disco, Junior Jack, K-Klass, Shapeshifters"
   },
   {
    "id": "o06",
    "date": "2027-10-13",
-   "time": "",
+   "time": "18:00",
    "artist": "Deacon Blue",
    "venue": "Motorpoint Arena",
    "genre": "pop",
@@ -3357,8 +3133,8 @@
    "artist": "The Lightning Seeds",
    "venue": "Rock City",
    "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/rock-city/lightning-seeds/7553037",
-   "source": "Ents24"
+   "url": "https://www.ticketmaster.co.uk/the-lightning-seeds-greatest-hits-tour-nottingham-25-11-2027/event/1F006557BE2C6A13",
+   "source": "Ticketmaster"
   },
   {
    "id": "a23",
@@ -3399,97 +3175,97 @@
  ],
  "news": [
   {
-   "id": "n-fac1968",
-   "date": "2026-12-04",
-   "title": "FAC1968 has moved to Hockley, with free in-store DJs this weekend",
-   "source": "Notts Happening",
-   "url": "https://www.tiktok.com/@nottshappening/video/7572632768048418070",
-   "summary": "The second-hand vinyl and vintage clothing shop run by Gary Prail and Cheryl Marshall, named after Manchester's Factory Records, has left St James's Street for the bigger three-storey former City Arts building at 11-13 Hockley. It's open Tuesday to Sunday, and on the first weekend of every month DJs play while you dig. This weekend: Old School Emo (Fri 5-9pm), mid.life.dj (Sat 2-6pm) then Kev Lawson and two live sets from Filter Sequence until 10pm, and Edward Garrie (Sun 1-5pm). Free entry, with a temporary drinks licence."
+   "id": "n-leftlion-awards-2026-mwc",
+   "date": "2026-11-30",
+   "title": "Man/Woman/Chainsaw's Rescue Rooms show wins LeftLion's Medium-Sized Gig of the Year",
+   "source": "Rescue Rooms",
+   "url": "https://www.rescuerooms.com/blog/the-leftlion-music-awards-2026-winners/",
+   "summary": "Man/Woman/Chainsaw's October show at Rescue Rooms won Medium-Sized Gig of the Year at the LeftLion Music Awards 2026. The London six-piece played songs from their debut album Cannonball. KYTES at The Bodega and Madra Salach and Lime Garden at Rescue Rooms got honourable mentions."
   },
   {
-   "id": "n1",
-   "date": "2026-11-03",
-   "title": "Eyre Llew talk their second album and their show at The Nest",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/?show=music",
-   "summary": "The Notts ambient rockers sat down with LeftLion ahead of a homecoming show at The Nest."
+   "id": "n-rescue-rooms-ist-ist-cherryholt",
+   "date": "2026-11-20",
+   "title": "Rescue Rooms adds Ist Ist, Slomosa, Cherryholt and Lanterns on the Lake for 2027",
+   "source": "Rescue Rooms",
+   "url": "https://www.rescuerooms.com/blog/just-announced-ist-ist-slomosa-cherryholt-more/",
+   "summary": "Rescue Rooms has added a batch of 2027 shows. Viscera play 14 March, Ist Ist 26 March, The Kairos 14 April and Slomosa 18 April. Stamford indie-pop band Cherryholt follow on 23 April, then extreme-metal band Revocation on 7 May and Mercury-nominated Lanterns on the Lake on 13 May."
   },
   {
-   "id": "n2",
-   "date": "2026-11-01",
-   "title": "Hockley Hustle 2026 reviewed",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/?show=music",
-   "summary": "LeftLion's verdict on this year's edition of the city's sprawling one-day, multi-venue charity music festival."
+   "id": "n-michael-head-bodega-cancelled",
+   "date": "2026-11-26",
+   "title": "Michael Head & The Red Elastic Band cancel tour, including The Bodega date",
+   "source": "The Bodega",
+   "url": "https://www.bodeganottingham.com/gigs/michael-head-and-the-red-elastic-band/",
+   "summary": "Michael Head & The Red Elastic Band have called off their tour 'due to unforeseen circumstances'. That includes their show at The Bodega on Friday 11 December. For tickets, call the venue's ticket line on 0115 896 4456."
   },
   {
-   "id": "n3",
-   "date": "2026-12-04",
-   "title": "Hospital Records turns 30 with a two-room Notts takeover",
-   "source": "Skiddle",
-   "url": "https://www.skiddle.com/e/42649167",
-   "summary": "Hospitality and Critical Sound take over both Stealth and Rescue Rooms. The promoters are calling it one of the biggest multi-room drum and bass line-ups the city has seen in years."
+   "id": "n-pigeon-upgraded-rescue-rooms",
+   "date": "2026-12-07",
+   "title": "Pigeon's January show moves up from The Bodega to Rescue Rooms",
+   "source": "The Bodega",
+   "url": "https://www.bodeganottingham.com/gigs/pigeon/",
+   "summary": "Demand for Pigeon's gig on Friday 29 January has moved it from The Bodega to the bigger Rescue Rooms, and original tickets are still valid. Fronted by Guinean singer Falle Nioke, the band mix Afro-disco with electro, rock and synth-pop."
   },
   {
-   "id": "n4",
-   "date": "2026-07-01",
-   "title": "Splendour bows out after its final edition",
-   "source": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Splendour_in_Nottingham",
-   "summary": "The organisers announced in June that July 2026 at Wollaton Park would be the last Splendour, ending a run that began in 2008."
+   "id": "n-bodega-christmas-covers-party-2026",
+   "date": "2026-12-07",
+   "title": "The Bodega's 24th Christmas Covers Party lines up eight Nottingham bands",
+   "source": "The Bodega",
+   "url": "https://www.bodeganottingham.com/gigs/24th-annual-christmas-covers-party/",
+   "summary": "The Bodega's yearly Christmas Covers Party is on Saturday 19 December. Eight local bands play cover versions, including Alex Hale & The Private Sector, Cheap Dirty Horse, flöat, Full Blast All Stars, Hunch Power and Hurtsfall. This year the money goes to Nottinghamshire Hospice and Zephyr's."
   },
   {
-   "id": "n5",
-   "date": "2026-09-04",
-   "title": "Latest Listens #51: Amantes, People Laughing and more",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-51-stone-black-witches-amantes-people-laughing-revenge-of-calculon",
-   "summary": "LeftLion's music team on the best new local releases, from soulful indie upstarts Amantes to People Laughing's darker fourth release."
+   "id": "n-beat-the-streets-2027",
+   "date": "2026-12-07",
+   "title": "Beat the Streets returns on 31 January across Rock City, Rescue Rooms and The Bodega",
+   "source": "Rock City",
+   "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
+   "summary": "Nottingham's all-day charity festival Beat the Streets is back on Sunday 31 January 2027. It runs from 1pm across all three DHP venues, with tickets at £15 and an age limit of 14+. Every penny goes to the homelessness charity Framework: since 2018 the festival has raised over £320,000, and the line-up is still to be announced."
   },
   {
-   "id": "n6",
-   "date": "2026-07-06",
-   "title": "Kneecap's Fenian arena tour lands in Nottingham on 12 December",
-   "source": "NME",
-   "url": "https://nme.com/news/music/kneecap-announce-fenian-world-tour-2026-uk-ireland-arena-dates-3966329",
-   "summary": "The Belfast trio's winter arena run calls at Motorpoint Arena before wrapping up in Dublin."
+   "id": "n-fratellis-rock-city-postponed",
+   "date": "2026-12-06",
+   "title": "The Fratellis' Rock City show postponed",
+   "source": "Rock City",
+   "url": "https://rock-city.co.uk/gigs/the-fratellis-3/",
+   "summary": "Rock City now marks The Fratellis' Nottingham show, listed for Thursday 4 February 2027, as postponed. No new date has been given yet, so hold on to tickets and keep an eye on the venue for updates."
   }
  ],
  "rising": [
   {
-   "name": "Amantes",
+   "name": "People Laughing",
    "genre": "indie",
-   "blurb": "A Nottingham three-piece whose soulful indie has taken off fast since they formed last year.",
-   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-51-stone-black-witches-amantes-people-laughing-revenge-of-calculon",
-   "source": "LeftLion"
+   "blurb": "Nottingham rock three-piece formed in late 2025 around frontman Matt Grocott, with hook-heavy, emotionally direct songs and a reputation for lively shows. Their newest single 'Three Eyes' is their loudest, darkest track yet, and they headline The Bodega on 18 December.",
+   "url": "https://www.bodeganottingham.com/gigs/people-laughing/",
+   "source": "The Bodega"
   },
   {
-   "name": "Willow Bay",
-   "genre": "folk",
-   "blurb": "Folk trio whose seven-track debut EP Evangeline launched to a packed room at The Carousel in February.",
-   "url": "https://leftlion.co.uk/features/2026/03/new-music-reviews-41-willow-bay-drivelheads-local-loser-firmament/",
-   "source": "LeftLion"
+   "name": "Cherryholt",
+   "genre": "indie",
+   "blurb": "Teenage indie-pop five-piece from Stamford, Lincolnshire, who took off when their track 'Irresistable' went viral, then signed to Regal Records and recorded with producer Rich Turvey. Their Bodega show on 10 December has sold out, and they've already been booked for Rescue Rooms on 23 April 2027.",
+   "url": "https://www.bodeganottingham.com/gigs/cherryholt/",
+   "source": "The Bodega / Rescue Rooms"
   },
   {
-   "name": "ronnietoldus",
-   "genre": "electronic",
-   "blurb": "Aaron Price's blurry-eyed electronic project. Mash Up, from the I told ya so EP, is built for Friday nights.",
-   "url": "https://leftlion.co.uk/features/2026/08/new-music-reviews-50-di-mal-wayne-banks-rainbow-frog-biscuits-laura-williams-ronnietoldus/",
-   "source": "LeftLion"
+   "name": "Cheap Dirty Horse",
+   "genre": "indie",
+   "blurb": "A Nottingham band on the bill for The Bodega's 24th Christmas Covers Party on 19 December, where eight local bands raise money for Nottinghamshire Hospice and Zephyr's. They then headline two nights of their own at The Grove at the end of April and start of May.",
+   "url": "https://www.bodeganottingham.com/gigs/24th-annual-christmas-covers-party/",
+   "source": "The Bodega"
   },
   {
-   "name": "Leah Wilcox",
-   "genre": "pop",
-   "blurb": "Maximalist, 70s-drenched folk-pop. Her single Hollywood throws glam guitars, ukulele and marching drums into one song.",
-   "url": "https://leftlion.co.uk/features/2026/03/new-music-reviews-42-leah-wilcox-eyre-llew-origin-one-snowy/",
-   "source": "LeftLion"
+   "name": "NTU Big Band Live",
+   "genre": "jazz",
+   "blurb": "Nottingham Trent University's award-winning student big band plays swing and jazz, from Miles Davis to Sinatra. They're at Metronome on 29 January, and NTU students get in for £5.",
+   "url": "https://metronome.uk.com/events/ntu-big-band-live-27/",
+   "source": "Metronome"
   },
   {
-   "name": "Firmament",
-   "genre": "heavy",
-   "blurb": "Local band who launched their nationwide tour at the Saltbox, and who keep turning up in LeftLion's picks.",
-   "url": "https://leftlion.co.uk/features/2026/04/new-music-reviews-43-book-of-churches-dusty4track-firmament-jj-lovegrove/",
-   "source": "LeftLion"
+   "name": "Baddy Issues",
+   "genre": "indie",
+   "blurb": "Rescue Rooms calls this rowdy, punk-schooled band 'local legends'. Songwriter Helaina leads a line-up that includes Matt (Heck, Haggard Cat) and Posh (Palm Reader), and they've supported SNAYX at The Bodega.",
+   "url": "https://www.rescuerooms.com/blog/in-the-rooms-an-interview-with-baddy-issues/",
+   "source": "Rescue Rooms"
   }
  ],
  "venues": [
@@ -4050,73 +3826,46 @@
  "storyTheme": "On the bill",
  "stories": [
   {
-   "id": "2026-11-30-fat-dog",
-   "week": "2026-11-30",
-   "name": "Fat Dog",
-   "kind": "Band",
-   "genre": "heavy",
-   "headline": "The lockdown project that learned to bark",
-   "standfirst": "One man, a laptop and a lot of pent-up energy. Now one of the wildest live bands in Britain, at Rock City on Thursday.",
+   "id": "2026-12-07-hang-massive",
+   "week": "2026-12-07",
+   "name": "Hang Massive",
+   "kind": "Live act",
+   "genre": "folk",
+   "headline": "Hang Massive bring their handpan show back to Rescue Rooms",
+   "standfirst": "The handpan act are working on a new album and a new live show, and their 2027 world tour stops at Rescue Rooms on Sunday 23 May 2027.",
    "paras": [
-    "Fat Dog started with one person. During the 2020 lockdowns, Joe Love sat in his South London bedroom making intense electronic tracks on a laptop. He had played in a post-punk band before, but he wanted to make something louder, stranger and more danceable.",
-    "When small, socially distanced gigs were allowed again, Love played those tracks live over a backing track to seated crowds. By his own account it didn't feel great. So he built a band to turn the bedroom tracks into something people could move to, with synths, saxophone, guitars and drums. The name was a last-minute idea, made up before a show when they realised they didn't have one.",
-    "The thing that changed everything was a crowd allowed to stand up. Fat Dog's gigs turned into mosh pits, with a drummer in a latex dog mask, and word spread fast. NME called them the wildest live band of 2023. That same year, before they had released much music at all, they signed to Domino, the label behind Arctic Monkeys and Wet Leg.",
-    "Their first single, King of the Slugs, ran to about seven minutes and mashed techno, punk and even klezmer together. Love has said some of that klezmer flavour came from video game music. The debut album, WOOF., arrived in September 2024, made with producer James Ford.",
-    "In October 2026 came album two, Cancel Me (I'm Tired). Apple Music's editors said it shows off the songwriting that the chaos of the live shows can hide. The line-up has shifted over the years, but the idea is the same: a rave, a punk gig and a party all at once. Rock City should be ready for it."
+    "Hang Massive build their music around the handpan, the steel instrument played with the hands that rings out in soft, bell-like tones. Their own tour page describes the sound as handpan mixed with electronic soundscapes, live instruments and visuals.",
+    "The group say they are making a new album and putting together a new live show for 2027, with a world tour that takes in the UK, Europe, North America, Australia and India. They pitch the gigs as a shared experience rather than a straight concert, and promise more news as the tour gets closer.",
+    "The Nottingham date is at Rescue Rooms on Sunday 23 May 2027, 7.30pm to 11pm, with tickets through the band's own Ticket Tailor page. There's also a limited pre-show meet and greet upgrade, which includes a look at the soundcheck, a private performance and a chance to try the handpans and jam with the band."
    ],
    "facts": [
     {
-     "k": "From",
-     "v": "South London, formed 2020"
+     "k": "Instrument",
+     "v": "Handpan"
     },
     {
-     "k": "Founder",
-     "v": "Joe Love"
+     "k": "Sound",
+     "v": "Handpan with electronic soundscapes, live instruments and visuals"
     },
     {
-     "k": "Label",
-     "v": "Domino"
+     "k": "2027",
+     "v": "New album and new live show in the works; world tour"
     },
     {
-     "k": "Albums",
-     "v": "WOOF. (2024), Cancel Me (I'm Tired) (2026)"
+     "k": "Extra",
+     "v": "Optional pre-show meet and greet with handpan jam"
     }
    ],
-   "local": "Fat Dog play Rock City on Thursday 3 December, with GANS and LEMONSUCKR in support.",
-   "listen": [
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
-    },
-    {
-     "label": "Apple Music: Cancel Me (I'm Tired)",
-     "url": "https://music.apple.com/us/album/cancel-me-im-tired/6774692705"
-    }
-   ],
+   "local": "Rescue Rooms, Sun 23 May 2027 (7.30pm)",
+   "listen": [],
    "sources": [
     {
-     "label": "Wikipedia: Fat Dog",
-     "url": "https://en.wikipedia.org/wiki/Fat_Dog_(band)"
-    },
-    {
-     "label": "Music Week: On The Radar",
-     "url": "https://www.musicweek.com/public_html/index.php/radar/read/on-the-radar-fat-dog/089286"
-    },
-    {
-     "label": "DIY: Class of 2024",
-     "url": "https://diymag.com/interview/fat-dog-class-of-2024"
-    },
-    {
-     "label": "Apple Music: Cancel Me (I'm Tired)",
-     "url": "https://music.apple.com/us/album/cancel-me-im-tired/6774692705"
-    },
-    {
-     "label": "Spotify: tour dates",
-     "url": "https://open.spotify.com/artist/4DLjEphXbW7qIhX4iwmNEe"
+     "label": "Ticket Tailor: Hang Massive in Nottingham",
+     "url": "https://www.tickettailor.com/events/hangmassive/2311604"
     }
    ],
-   "audio": "audio/2026-11-30-fat-dog.mp3",
-   "audioSecs": 115
+   "audio": "audio/2026-12-07-hang-massive.mp3",
+   "audioSecs": 67
   },
   {
    "id": "2026-11-30-inland-knights",
@@ -4314,72 +4063,6 @@
    ],
    "audio": "audio/2026-11-30-dj-wookie.mp3",
    "audioSecs": 112
-  },
-  {
-   "id": "2026-11-30-dj-chico-rose",
-   "week": "2026-11-30",
-   "section": "dj",
-   "name": "Chico Rose",
-   "kind": "DJ",
-   "genre": "electronic",
-   "headline": "From festival main stages to a label of his own",
-   "standfirst": "Rotterdam's Chico Rose made big-room hits with Afrojack. Now he's on a new path in tech house, and he plays Calluna on 4 December.",
-   "paras": [
-    "Chico Rose is a DJ and producer from Rotterdam in the Netherlands. He grew up in a house full of music, with parents who played a lot of house, and around 2010 his father gave him his first set of DJ decks. Producing soon became his real passion.",
-    "Early on he released music on Nicky Romero's Protocol Recordings, then caught the ear of Afrojack, who played his tracks and brought him into his team. That opened doors to festivals such as Tomorrowland and Ultra.",
-    "His biggest hit came in 2019. Sad, featuring Afrojack, was a poppy future-house track on Spinnin' Records that became an international success. He followed it with tracks like Somebody's Watching Me and a dance version of TLC's No Scrubs, and teamed up with Afrojack again on You Got The Love in 2021.",
-    "Then he changed direction. Since 2023 he has been releasing slicker, groovier tech house on his own label, Story Starters Records, with tracks like Tiki Tiki and So Groovy. Talking to 1001Tracklists, he described finding his stride by making the music he truly loves, and how his parents and time living in Ibiza shaped this new chapter.",
-    "Calluna on Forman Street is an intimate room for a DJ used to festival crowds. Press play on his Story Starters spotlight mix to hear where his head is at now."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Rotterdam, Netherlands"
-    },
-    {
-     "k": "Sound",
-     "v": "Tech house, house"
-    },
-    {
-     "k": "Big hit",
-     "v": "Sad, feat. Afrojack (2019)"
-    },
-    {
-     "k": "Label",
-     "v": "Story Starters Records"
-    }
-   ],
-   "local": "Chico Rose plays Calluna on Friday 4 December.",
-   "listen": [
-    {
-     "label": "Mixcloud: 1001Tracklists Spotlight Mix",
-     "url": "https://www.mixcloud.com/1001Tracklists/chico-rose-1001tracklists-story-starters-spotlight-mix/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Last.fm biography",
-     "url": "https://last.fm/music/Chico+Rose/+wiki"
-    },
-    {
-     "label": "Image-Line interview",
-     "url": "https://www.image-line.com/?p=20538"
-    },
-    {
-     "label": "Qobuz: Chico Rose",
-     "url": "https://www.qobuz.com/fi-en/interpreter/chicorose-10003850853/3850853?page=1"
-    },
-    {
-     "label": "1001Tracklists spotlight",
-     "url": "https://www.mixcloud.com/1001Tracklists/chico-rose-1001tracklists-story-starters-spotlight-mix/"
-    },
-    {
-     "label": "RA: the Nottingham event",
-     "url": "https://ra.co/events/2594124"
-    }
-   ],
-   "audio": "audio/2026-11-30-dj-chico-rose.mp3",
-   "audioSecs": 99
   },
   {
    "id": "2026-11-30-dj-marsolo",
@@ -4958,6 +4641,20 @@
     "url": "https://open.spotify.com/track/7MXbwmUZwLeRoOLOMtxroO",
     "checked": "2026-12-04"
    }
+  ],
+  "people laughing": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6BTPqSV25fOl27cZZo089v",
+    "checked": "2026-12-07"
+   }
+  ],
+  "cherryholt": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1WBHF5t4j9ytpgcNhFWGwW",
+    "checked": "2026-12-07"
+   }
   ]
  },
  "raGuide": "https://ra.co/clubs/uk/nottingham",
@@ -5109,80 +4806,6 @@
  },
  "djs": [
   {
-   "name": "Chico Rose",
-   "key": "chico rose",
-   "sound": "Tech house from Rotterdam",
-   "gigs": [
-    "g15"
-   ],
-   "mixes": [
-    "chico rose"
-   ],
-   "profiles": []
-  },
-  {
-   "name": "Wilkinson",
-   "key": "wilkinson",
-   "sound": "Melodic drum and bass",
-   "gigs": [
-    "g12"
-   ],
-   "mixes": [],
-   "profiles": [
-    {
-     "label": "SoundCloud",
-     "url": "https://soundcloud.com/wilkinsonuk"
-    }
-   ]
-  },
-  {
-   "name": "Fred V",
-   "key": "fred v",
-   "sound": "Drum and bass, Hospital Records",
-   "gigs": [
-    "g11"
-   ],
-   "mixes": [
-    "fred v"
-   ],
-   "profiles": []
-  },
-  {
-   "name": "Simula",
-   "key": "simula",
-   "sound": "Jump-up drum and bass",
-   "gigs": [
-    "g11"
-   ],
-   "mixes": [],
-   "profiles": [
-    {
-     "label": "SoundCloud",
-     "url": "https://soundcloud.com/simula"
-    }
-   ]
-  },
-  {
-   "name": "Hoax",
-   "key": "hoax",
-   "sound": "Drum and bass",
-   "gigs": [
-    "g11"
-   ],
-   "mixes": [],
-   "profiles": []
-  },
-  {
-   "name": "SMG",
-   "key": "smg",
-   "sound": "Drum and bass",
-   "gigs": [
-    "g11"
-   ],
-   "mixes": [],
-   "profiles": []
-  },
-  {
    "name": "Pete Tong",
    "key": "pete tong",
    "sound": "Ibiza classics with an orchestra",
@@ -5210,33 +4833,71 @@
    "profiles": []
   },
   {
-   "name": "Inland Knights",
-   "key": "inland knights",
-   "sound": "Notts house heroes",
+   "name": "Jimmy Rocket",
+   "key": "jimmy rocket",
+   "sound": "",
    "gigs": [
-    "g30"
+    "r01"
    ],
-   "mixes": [
-    "inland knights"
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Whistler",
+   "key": "whistler",
+   "sound": "",
+   "gigs": [
+    "r01"
    ],
-   "profiles": [
-    {
-     "label": "SoundCloud",
-     "url": "https://soundcloud.com/inland-knights"
-    },
-    {
-     "label": "Mixcloud",
-     "url": "https://www.mixcloud.com/andrew-riley/"
-    }
-   ]
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Dratta",
+   "key": "dratta",
+   "sound": "",
+   "gigs": [
+    "r01"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "King Kai",
+   "key": "king kai",
+   "sound": "",
+   "gigs": [
+    "r01"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Ranga",
+   "key": "ranga",
+   "sound": "",
+   "gigs": [
+    "r01"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Selecta Ash-Tray",
+   "key": "selecta ash tray",
+   "sound": "",
+   "gigs": [
+    "r01"
+   ],
+   "mixes": [],
+   "profiles": []
   },
   {
    "name": "M75",
    "key": "m75",
    "sound": "Bass, grime, garage and techno. Runs Cold Brewed",
    "gigs": [
-    "g31",
-    "r14"
+    "g31"
    ],
    "mixes": [
     "m75",
@@ -5283,6 +4944,59 @@
    "gigs": [
     "r02"
    ],
+   "mixes": [
+    "wes baggaley"
+   ],
+   "profiles": []
+  },
+  {
+   "name": "No Caller ID",
+   "key": "no caller id",
+   "sound": "",
+   "gigs": [
+    "r02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Inland Knights",
+   "key": "inland knights",
+   "sound": "Notts house heroes",
+   "gigs": [
+    "g30"
+   ],
+   "mixes": [
+    "inland knights"
+   ],
+   "profiles": [
+    {
+     "label": "SoundCloud",
+     "url": "https://soundcloud.com/inland-knights"
+    },
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/andrew-riley/"
+    }
+   ]
+  },
+  {
+   "name": "Scott Steer",
+   "key": "scott steer",
+   "sound": "",
+   "gigs": [
+    "n013"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Joey London Style",
+   "key": "joey london style",
+   "sound": "",
+   "gigs": [
+    "n013"
+   ],
    "mixes": [],
    "profiles": []
   },
@@ -5317,6 +5031,116 @@
    "profiles": []
   },
   {
+   "name": "MJOI",
+   "key": "mjoi",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "5X",
+   "key": "5x",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "T28",
+   "key": "t28",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DEL",
+   "key": "del",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "JESSTA",
+   "key": "jessta",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "JAMELIA",
+   "key": "jamelia",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DUTTY ADDO",
+   "key": "dutty addo",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "MOUTH",
+   "key": "mouth",
+   "sound": "",
+   "gigs": [
+    "r04"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Denon Reed",
+   "key": "denon reed",
+   "sound": "",
+   "gigs": [
+    "n016"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Danny Bond",
+   "key": "danny bond",
+   "sound": "",
+   "gigs": [
+    "n016"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "The Black Queen",
+   "key": "the black queen",
+   "sound": "",
+   "gigs": [
+    "g37"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
    "name": "Spicy Velvet",
    "key": "spicy velvet",
    "sound": "",
@@ -5332,6 +5156,38 @@
    "sound": "",
    "gigs": [
     "r05"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Eat Static",
+   "key": "eat static",
+   "sound": "",
+   "gigs": [
+    "n112"
+   ],
+   "mixes": [
+    "eat static"
+   ],
+   "profiles": []
+  },
+  {
+   "name": "Filter Sequence",
+   "key": "filter sequence",
+   "sound": "",
+   "gigs": [
+    "n112"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Steve Hardaker",
+   "key": "steve hardaker",
+   "sound": "",
+   "gigs": [
+    "n112"
    ],
    "mixes": [],
    "profiles": []
@@ -5374,33 +5230,405 @@
    "profiles": []
   },
   {
-   "name": "Mister Speaker",
-   "key": "mister speaker",
+   "name": "Dylan Whicher",
+   "key": "dylan whicher",
    "sound": "",
    "gigs": [
-    "r08",
-    "r09"
+    "r07"
    ],
    "mixes": [],
    "profiles": []
   },
   {
-   "name": "Paul Daws",
-   "key": "paul daws",
+   "name": "Chad Harrison",
+   "key": "chad harrison",
    "sound": "",
    "gigs": [
-    "r08",
-    "r09"
+    "n026"
    ],
    "mixes": [],
    "profiles": []
   },
   {
-   "name": "Mala",
-   "key": "mala",
-   "sound": "Dubstep pioneer, Digital Mystikz and DMZ",
+   "name": "Crystal Clear",
+   "key": "crystal clear",
+   "sound": "",
    "gigs": [
-    "r14"
+    "n028"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "S/A/M",
+   "key": "s a m",
+   "sound": "",
+   "gigs": [
+    "mp01"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Jamie Fielding",
+   "key": "jamie fielding",
+   "sound": "",
+   "gigs": [
+    "n029"
+   ],
+   "mixes": [
+    "jamie fielding"
+   ],
+   "profiles": []
+  },
+  {
+   "name": "Grooverider",
+   "key": "grooverider",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [
+    "grooverider"
+   ],
+   "profiles": []
+  },
+  {
+   "name": "Jumpin Jack Frost",
+   "key": "jumpin jack frost",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Benny Page",
+   "key": "benny page",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DJ SS",
+   "key": "dj ss",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DJ Ron",
+   "key": "dj ron",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Devious D",
+   "key": "devious d",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Mrs Magoo",
+   "key": "mrs magoo",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Miss Represent",
+   "key": "miss represent",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Mistik",
+   "key": "mistik",
+   "sound": "",
+   "gigs": [
+    "n032"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Gaskin DJ",
+   "key": "gaskin dj",
+   "sound": "",
+   "gigs": [
+    "n033"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Boss Priester",
+   "key": "boss priester",
+   "sound": "",
+   "gigs": [
+    "n033"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Micah Baxter",
+   "key": "micah baxter",
+   "sound": "",
+   "gigs": [
+    "n033"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Ellia Jaya",
+   "key": "ellia jaya",
+   "sound": "",
+   "gigs": [
+    "n033"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Benji 303",
+   "key": "benji 303",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Doji Dan",
+   "key": "doji dan",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Mark Allen",
+   "key": "mark allen",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DJ D2",
+   "key": "dj d2",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "NG Roots",
+   "key": "ng roots",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Chris Goss",
+   "key": "chris goss",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Nod",
+   "key": "nod",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Alice & Ella",
+   "key": "alice ella",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Phasix",
+   "key": "phasix",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "DJ Stoney",
+   "key": "dj stoney",
+   "sound": "",
+   "gigs": [
+    "rh02"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "The Thrillseekers",
+   "key": "the thrillseekers",
+   "sound": "",
+   "gigs": [
+    "n036"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Lisa Pin-up",
+   "key": "lisa pin up",
+   "sound": "",
+   "gigs": [
+    "n036"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Anne Savage",
+   "key": "anne savage",
+   "sound": "",
+   "gigs": [
+    "n036"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "JFK",
+   "key": "jfk",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Lange",
+   "key": "lange",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Agnelli & Nelson",
+   "key": "agnelli nelson",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Rank 1",
+   "key": "rank 1",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "The Space Brothers",
+   "key": "the space brothers",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Factor B",
+   "key": "factor b",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Marc West",
+   "key": "marc west",
+   "sound": "",
+   "gigs": [
+    "n039"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Tsuki",
+   "key": "tsuki",
+   "sound": "",
+   "gigs": [
+    "n066"
+   ],
+   "mixes": [],
+   "profiles": []
+  },
+  {
+   "name": "Captain Bass",
+   "key": "captain bass",
+   "sound": "",
+   "gigs": [
+    "n066"
    ],
    "mixes": [],
    "profiles": []
