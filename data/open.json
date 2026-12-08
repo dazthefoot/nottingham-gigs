@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "nights": [
   {
    "id": "om-acoustic-rooms",
@@ -37,9 +37,9 @@
    "how": "All welcome, beginners to pros",
    "kit": "",
    "blurb": "Friendly community open mic that usually ends in a multicultural jam session.",
-   "url": "https://sumac.org.uk/?p=10012031",
+   "url": "https://sumac.org.uk/series/sumac-open-mic/",
    "source": "Sumac Centre",
-   "checked": "2026-12-03"
+   "checked": "2026-12-08"
   },
   {
    "id": "om-crafty-teller",
@@ -81,7 +81,7 @@
    "blurb": "Monthly village open mic hosted by Emma Bladon Jones, 8pm till about 10:30.",
    "url": "https://theheartruddington.com/",
    "source": "The Heart at Ruddington (confirmed by the pub)",
-   "checked": "2026-12-03"
+   "checked": "2026-12-08"
   },
   {
    "id": "om-the-pit-newstead",
@@ -104,6 +104,27 @@
    "url": "",
    "source": "Flyer sent by Darren (Inkroom)",
    "checked": "2026-12-07"
+  },
+  {
+   "id": "om-billy-bootleggers-jam",
+   "kind": "jam",
+   "name": "A Musical Open Jam Night – Open To All",
+   "venue": "Billy Bootleggers",
+   "area": "Lace Market",
+   "rule": {
+    "type": "weekly",
+    "day": 3
+   },
+   "time": "20:00",
+   "until": "23:00",
+   "price": "Free",
+   "how": "Turn up, bring an instrument or use the house kit and hop on stage",
+   "kit": "House drum kit and keyboard, plus odd other bits",
+   "slot": "",
+   "blurb": "Free midweek jamming and improvising session in the Lace Market. Grab a guitar or bass, or use the house drums and keys, and join in.",
+   "url": "https://www.fatsoma.com/e/9mzxux72/a-musical-open-jam-night-open-to-all",
+   "source": "Fatsoma (Billy Bootleggers)",
+   "checked": "2026-12-08"
   }
  ]
 }
