@@ -2820,12 +2820,13 @@
   {
    "id": "w765",
    "date": "2027-03-31",
-   "time": "",
+   "time": "19:00",
    "artist": "Hannah Grace",
    "venue": "The Chapel at The Angel",
    "genre": "pop",
-   "url": "https://www.songkick.com/concerts/43478060-hannah-grace-at-chapel-at-the-angel-microbrewery",
-   "source": "Songkick"
+   "url": "https://www.eventbrite.co.uk/e/hannah-grace-nottingham-show-tickets-2003147089869",
+   "source": "Eventbrite",
+   "verified": "2026-12-10"
   },
   {
    "id": "e12",
