@@ -3578,7 +3578,9 @@
    "venue": "Rock City",
    "genre": "electronic",
    "url": "https://www.seetickets.com/event/orbital/rock-city/3739726",
-   "source": "See Tickets"
+   "source": "See Tickets",
+   "pick": true,
+   "why": "Rave royalty. The Hartnoll brothers' live show is one of electronic music's great nights out, and Rock City is the perfect room for it."
   },
   {
    "id": "met06",
@@ -5970,6 +5972,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0ZUyFEafMwocvApBjTXvdo",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/this-is-the-kit/163944323",
+    "checked": "2026-12-12"
    }
   ],
   "friendly fires": [
@@ -5991,6 +5998,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3bQOdXdA0JLHAVHavCMqs8",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/desperate-journalist/652963277",
+    "checked": "2026-12-12"
    }
   ],
   "the clause": [
@@ -5998,6 +6010,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7KpYPnMoADYtIMt1XPvmzZ",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/the-clause/1080747114",
+    "checked": "2026-12-12"
    }
   ],
   "sevendust": [
@@ -6005,6 +6022,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/3CMKNAUoer9LhVbc5pc7a3",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/sevendust/13125174",
+    "checked": "2026-12-12"
    }
   ],
   "kate rusby": [
@@ -6012,6 +6034,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/2RqzGr5REeTjUOYbT0Pds7",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/kate-rusby/32307847",
+    "checked": "2026-12-12"
    }
   ],
   "getdown services": [
@@ -6026,6 +6053,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7Fkc1Q81Zy25eZ5dmnURGl",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/worry-club/1489877520",
+    "checked": "2026-12-12"
    }
   ],
   "sweet": [
@@ -6033,6 +6065,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/track/7MXbwmUZwLeRoOLOMtxroO",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/sweet/492548",
+    "checked": "2026-12-12"
    }
   ],
   "people laughing": [
@@ -6206,6 +6243,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/40qcwxBUuHFgwPVu8hY8ha",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/new-model-army/5644196",
+    "checked": "2026-12-12"
    }
   ],
   "amanda whiting": [
@@ -6213,6 +6255,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6PGBkPJLeNHQQTM3wvlVv5",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/amanda-whiting/777216662",
+    "checked": "2026-12-12"
    }
   ],
   "denon reed": [
@@ -6220,6 +6267,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/2UbVsj5g4weEAUhYFv5Igv",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/denon-reed/1400529979",
+    "checked": "2026-12-12"
    }
   ],
   "from the jam": [
@@ -6227,6 +6279,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/track/4mYYBDur3UWToWHa1AzdE1",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/from-the-jam/292165981",
+    "checked": "2026-12-12"
    }
   ],
   "the black queen": [
@@ -6234,6 +6291,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3j2DZTwQle72CWyB19B5Mq",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/no/artist/the-black-queen/998761928",
+    "checked": "2026-12-12"
    }
   ],
   "harrison rimmer": [
@@ -6253,6 +6315,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/65TVwNWUoKyfvlaxLLJQGh",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/cowboyy/1639916976",
+    "checked": "2026-12-12"
    }
   ],
   "kirsty merryn": [
@@ -6260,6 +6327,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/60uX12Ng6Y4FnEkJslVYOK",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/kirsty-merryn/657544888",
+    "checked": "2026-12-12"
    }
   ],
   "dusty 4 track": [
@@ -6281,6 +6353,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/2PR8YWOi5bKlEGglEGqybo",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/carly-paoli/1114738913",
+    "checked": "2026-12-12"
    }
   ],
   "divorce": [
@@ -6288,6 +6365,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/1j5F5ZhLcFAL7tM5w6rw2k",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/divorce/1608076649",
+    "checked": "2026-12-12"
    }
   ],
   "sharp class": [
@@ -6302,6 +6384,599 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/4lt5wksp2DocT11hKjPbHS",
     "checked": "2026-12-07"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/the-dunwells/477805343",
+    "checked": "2026-12-12"
+   }
+  ],
+  "charles webster": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0L7pdNctindHlIVYVtq2Hi",
+    "checked": "2026-12-12"
+   }
+  ],
+  "geiom": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5oc4lS1eH3H3CSjkbReZAb",
+    "checked": "2026-12-12"
+   }
+  ],
+  "marsolo": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2t1DUvrRJXYfWqEmmRBMnk",
+    "checked": "2026-12-12"
+   }
+  ],
+  "eat static": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6VZNOpurjtMNd7oKKnOZ81",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/eat-static/80608296",
+    "checked": "2026-12-12"
+   }
+  ],
+  "davide giovannini": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/3LWG9UjMNQn2LbpJdI8Z1H",
+    "checked": "2026-12-12"
+   }
+  ],
+  "unglued": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3AXcevvp1Kd1KEyHiUEsrC",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jamie fielding": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4vGZvBKumnAgz82tNuAnlh",
+    "checked": "2026-12-12"
+   }
+  ],
+  "ming city rockers": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2CoNu2YOVoVXTnLYYfMLY8",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/ming-city-rockers/676749992",
+    "checked": "2026-12-12"
+   }
+  ],
+  "down for the count swing orchestra": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/7M9rFQ1BBhPoSHygSop8yK",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the filthy six": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1AiQK5vJEjhf6pFcWs5nWp",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/the-filthy-six/332734297",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the leeds city stompers": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/7r3rtaECmYTCXQi2b0gAWk",
+    "checked": "2026-12-12"
+   }
+  ],
+  "grooverider": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/4NLFDmUXPejJmnSUsTgIl4",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jumpin jack frost": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4ATb2sOmVCBIURq5P3Fkn8",
+    "checked": "2026-12-12"
+   }
+  ],
+  "benny page": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/7GEj7OFYyRdKNH4q61QqgK",
+    "checked": "2026-12-12"
+   }
+  ],
+  "dj ss": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6hCo4lPE8hHJydoluW7luI",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the thrillseekers": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/40FjILzRvfgSP8Y70c5G6j",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/the-thrillseekers/4614303",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jfk": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/6EGoF9j0XfFwk2epKY0yuP",
+    "checked": "2026-12-12"
+   }
+  ],
+  "lange": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0zgmzl8NLEOsqYNOQcSmAA",
+    "checked": "2026-12-12"
+   }
+  ],
+  "agnelli nelson": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2Uxdu2VRsTj2AIUI38VNfD",
+    "checked": "2026-12-12"
+   }
+  ],
+  "shed seven": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3iejrAcqxYoVgyxp6zkWgs",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/au/artist/shed-seven/13129550",
+    "checked": "2026-12-12"
+   }
+  ],
+  "vinnie caruana": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5l93whap9W6kk2wl9spGm2",
+    "checked": "2026-12-12"
+   }
+  ],
+  "matt embree": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4S79C1dxaWnPAJYi6cfiJT",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the steepwater band": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2TgTMg8jrIQjJ3uWkLw93J",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/the-steepwater-band/7432278",
+    "checked": "2026-12-12"
+   }
+  ],
+  "evil scarecrow": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1SxULWBMeC87rRdPznDSYm",
+    "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/za/artist/evil-scarecrow/316333112",
+    "checked": "2026-12-12"
+   }
+  ],
+  "cowboy hunters": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/62V5yNNUirACiRWOXe4ydI",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jordan rakei": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6ChpVLf5APqbBBmgAyXMvO",
+    "checked": "2026-12-12"
+   }
+  ],
+  "laurence jones": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2vX8hKHgReZ15YguZe3Zxj",
+    "checked": "2026-12-12"
+   }
+  ],
+  "half man half biscuit": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/1BUUmjNB3NaN7R5eB5S6KH",
+    "checked": "2026-12-12"
+   }
+  ],
+  "madra salach": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6oZmZb6MX4lhYPN6v3sD2S",
+    "checked": "2026-12-12"
+   }
+  ],
+  "david ramirez": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4MBIFx8pthemIVuEJSgAxb",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the twang": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/19t4krGrwyr10giUMdv8BK",
+    "checked": "2026-12-12"
+   }
+  ],
+  "conrad ellis": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1cMCWn5kqKoBOLtn6EbNDJ",
+    "checked": "2026-12-12"
+   }
+  ],
+  "walt disco": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5Id5Ig1KgNJoLjLFskZ18I",
+    "checked": "2026-12-12"
+   }
+  ],
+  "little grandad": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/0iJ5EGf57rB4IEzKNXa2OF",
+    "checked": "2026-12-12"
+   }
+  ],
+  "black stone cherry": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6u0wKwjtR1sMN96z5aRfZ8",
+    "checked": "2026-12-12"
+   }
+  ],
+  "kate nash": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/1wi4ti9BYUbwoGJ1EBUVtv",
+    "checked": "2026-12-12"
+   }
+  ],
+  "eevah": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2kjmzk7GRJR06Qs5W9D7g9",
+    "checked": "2026-12-12"
+   }
+  ],
+  "unpeople": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/515JoZzxBrdm0TxOhHa2n2",
+    "checked": "2026-12-12"
+   }
+  ],
+  "donny osmond": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5ZEAzHE2TzAwUcOj6jMIgf",
+    "checked": "2026-12-12"
+   }
+  ],
+  "alestorm": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6YaM548rN9XZXxSBipL4QE",
+    "checked": "2026-12-12"
+   }
+  ],
+  "nightmare of you": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6k0ji2eoZH49ysnY3IgLWc",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the bug club": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/4qUjtEX9NnEe38lOLa8GJg",
+    "checked": "2026-12-12"
+   }
+  ],
+  "massive wagons": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/7xytG2E40s4GeukvZCGqGP",
+    "checked": "2026-12-12"
+   }
+  ],
+  "terrorvision": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2T2gnU3aZiNgAQvUsnhM8P",
+    "checked": "2026-12-12"
+   }
+  ],
+  "do nothing": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/73N7cGNNww6Uod1d3IiBKP",
+    "checked": "2026-12-12"
+   }
+  ],
+  "modern woman": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5ZJ5w2QxNb3b6hDxVo7mAE",
+    "checked": "2026-12-12"
+   }
+  ],
+  "john otway": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5mZKLC3FRZvGaM4QxXHnN8",
+    "checked": "2026-12-12"
+   }
+  ],
+  "r ry": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2RuqF2YyZ5gDfOZ5kmU7J5",
+    "checked": "2026-12-12"
+   }
+  ],
+  "chinchilla": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/0bXercxmjXUaHpVhzY5uF4",
+    "checked": "2026-12-12"
+   }
+  ],
+  "anthony gomes": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0aBEiafPqEJ3o0yp6gFsHg",
+    "checked": "2026-12-12"
+   }
+  ],
+  "ady suleiman": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5LuLeXlnT2jFxbx7Cg7j88",
+    "checked": "2026-12-12"
+   }
+  ],
+  "pure reason revolution": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/18QmmOwcTZugATzOCDCmv8",
+    "checked": "2026-12-12"
+   }
+  ],
+  "theory of a deadman": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/1c8z1CNCKZJ8yo6sbG7f9u",
+    "checked": "2026-12-12"
+   }
+  ],
+  "afflecks palace": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/4hwok2s20Z5nGAyX2OkC6L",
+    "checked": "2026-12-12"
+   }
+  ],
+  "nubiyan twist": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/575wbFbWx3ZRnvqr7lTFbR",
+    "checked": "2026-12-12"
+   }
+  ],
+  "franky rizardo": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/4X9F65LdAKpWWsGLEHXzNB",
+    "checked": "2026-12-12"
+   }
+  ],
+  "moscow death brigade": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/08Gts505UISYZ4pt9sNl3c",
+    "checked": "2026-12-12"
+   }
+  ],
+  "the boom yeh": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/track/07mxQQPCIMsbBO7YAOiwdO",
+    "checked": "2026-12-12"
+   }
+  ],
+  "elvana": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/68Fdj4OzXUr99WdhDjJulJ",
+    "checked": "2026-12-12"
+   }
+  ],
+  "brooke combe": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0JXwYf8x27ZfMO2gGuh6HO",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jamie lenman": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6TKSQWBrlXifkLPGUrbKW6",
+    "checked": "2026-12-12"
+   }
+  ],
+  "peter doherty": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0ikiOZC4SDG6OrgHLESydg",
+    "checked": "2026-12-12"
+   }
+  ],
+  "onelinedrawing": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/5egnrkdC6on6Pf6rNIyYuc",
+    "checked": "2026-12-12"
+   }
+  ],
+  "seafret": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4Ly0KABsxlx4fNj63zJTrF",
+    "checked": "2026-12-12"
+   }
+  ],
+  "dessie magee": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1NtRrH5c8GMEcD62fUD8Fm",
+    "checked": "2026-12-12"
+   }
+  ],
+  "amelia coburn": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/744nDyt58V4ZO8WS5GkI20",
+    "checked": "2026-12-12"
+   }
+  ],
+  "ingested": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/0EziqO4Mehje1x6hA1Fg2m",
+    "checked": "2026-12-12"
+   }
+  ],
+  "shovel dance collective": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/1etlSexyJijLqtLBRK3nxi",
+    "checked": "2026-12-12"
+   }
+  ],
+  "malevolence": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk",
+    "checked": "2026-12-12"
+   }
+  ],
+  "meatdripper": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/1Td51VtEX4K2HiJdFyUAxr",
+    "checked": "2026-12-12"
+   }
+  ],
+  "as everything unfolds": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/6isj0Hqo95H2vYzkEEoWvO",
+    "checked": "2026-12-12"
+   }
+  ],
+  "admt": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/7AF8UxAKHt77J9j8ZBpH7J",
+    "checked": "2026-12-12"
+   }
+  ],
+  "big truck": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4QsQMsjCxFnwbNa2qA259I",
+    "checked": "2026-12-12"
+   }
+  ],
+  "quinn oulton": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2lqAPLmP9BsHPymfa6UFO7",
+    "checked": "2026-12-12"
+   }
+  ],
+  "patrick topping": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/07EHEKqpc5xHak2NhneCGk",
+    "checked": "2026-12-12"
+   }
+  ],
+  "noah gundersen": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/34482S5nfxR441wcnVfrHi",
+    "checked": "2026-12-12"
+   }
+  ],
+  "bodega": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3lnWfdMG9U0oVMC15SEbB5",
+    "checked": "2026-12-12"
+   }
+  ],
+  "spanish love songs": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/5DaZV3qmFT3aS57df8KPkV",
+    "checked": "2026-12-12"
+   }
+  ],
+  "jon boden": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/album/2vDY2Yryh9xnmbfpbxpcL0",
+    "checked": "2026-12-12"
    }
   ]
  },
