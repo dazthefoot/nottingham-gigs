@@ -1,632 +1,8 @@
 {
- "generated": "2026-12-07T15:00:00Z",
- "weekOf": "2026-12-07",
- "summary": "This week: Pete Tong's Ibiza Classics at the Arena on Thursday, Belle & Sebastian at Rock City on Friday, and a weekend of free rock'n'roll at Billy Bootleggers. Looking further ahead, Pigeon have been upgraded to Rescue Rooms and Beat the Streets returns on 31 January.",
+ "generated": "2026-12-14T07:00:00Z",
+ "weekOf": "2026-12-14",
+ "summary": "This week: Kate Rusby's 21st Christmas show at the Royal Concert Hall on Friday, bassline from Chad Harrison at Stealth, and Bush Doctor's Boxing Day jungle bash at NG-ONE. Plan ahead for Davoli at The Grove on 23 January and Sunn O))) at Rock City on 28 April.",
  "gigs": [
-  {
-   "id": "g26",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "artist": "Pete Tong presents Ibiza Classics",
-   "venue": "Motorpoint Arena",
-   "genre": "electronic",
-   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=PETOMP26",
-   "source": "Motorpoint Arena",
-   "note": "Orchestral house anthems",
-   "support": "The Essential Orchestra",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "g27",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "CVC",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://dice.fm/event/8edmg5-cvc-10th-dec-rough-trade-nottingham-nottingham-tickets",
-   "source": "DICE",
-   "support": "Leah Wilcox",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "m02",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "The Entitled Sons",
-   "venue": "Metronome",
-   "genre": "indie",
-   "url": "https://metronome.uk.com/events/the-entitled-sons/",
-   "source": "Metronome",
-   "price": 16,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "b02",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "Cherryholt",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/cherryholt/",
-   "source": "The Bodega",
-   "soldOut": true,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n119",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "Campfire Social",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/campfire-social-pillow-fort-little-bribes-sustinere-tickets/nottingham-the-grove/2026-12-10-19-00",
-   "source": "Gigantic",
-   "support": "Pillow Fort, Little Bribes, Sustinere"
-  },
-  {
-   "id": "tu2",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "Phabian's Xmas House Party",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2564757",
-   "source": "RA",
-   "support": "Phabian",
-   "note": "RA lists cost 0-5",
-   "verified": "2026-12-08"
-  },
-  {
-   "id": "w702",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "artist": "G4 Christmas",
-   "venue": "Albert Hall",
-   "genre": "pop",
-   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-10T19:30:00-g4-christmas",
-   "source": "Albert Hall"
-  },
-  {
-   "id": "n096",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "artist": "Slackrr",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://dice.fm/event/693xb8-slackrr-10th-dec-billy-bootleggers-nottingham-tickets",
-   "source": "DICE",
-   "support": "Parallel States, Rhythm Eaters",
-   "price": 8,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "r01",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "artist": "NottsGotSoul x DubFat: Wookie",
-   "venue": "Fisher Gate Point",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2586236",
-   "source": "RA",
-   "support": "Jimmy Rocket, ThreadTheNeedle Takeover, Whistler, Dratta, Wobbo (garage room); Scoopy Doo Soundsystem, King Kai, Ranga, Selecta Ash-Tray, Mol Shum ft. Whitty (dub to jungle room)",
-   "price": 7,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "h03",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Thistle",
-   "venue": "The Chapel at The Angel",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43427652-thistle-at-chapel-at-the-angel-microbrewery",
-   "source": "Songkick",
-   "support": "Tough Cookie"
-  },
-  {
-   "id": "c04",
-   "date": "2026-12-11",
-   "time": "18:30",
-   "artist": "Belle & Sebastian",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://rock-city.co.uk/gigs/belle-sebastian/",
-   "source": "Rock City",
-   "price": 45,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "g29",
-   "date": "2026-12-11",
-   "time": "18:30",
-   "artist": "Slift",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://www.rescuerooms.com/gigs/slift-rescue-rooms-nottingham-tickets-2026/",
-   "source": "Rescue Rooms",
-   "note": "French space-rock heavyweights",
-   "support": "Hey Colossus",
-   "price": 20,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n010",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "artist": "As December Falls",
-   "venue": "Rough Trade",
-   "genre": "heavy",
-   "url": "https://dice.fm/event/5wo3vy-an-evening-with-as-december-falls-11th-dec-rough-trade-nottingham-nottingham-tickets",
-   "source": "DICE",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n120",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "artist": "Full Blast Extravaganza",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-grove/full-blast-all-stars/7534378",
-   "source": "Ents24",
-   "support": "ronnietoldus, Lexus & the Vice Collective, Hot Juice",
-   "price": 6.6,
-   "soldOut": true
-  },
-  {
-   "id": "n012",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "artist": "Verb T",
-   "venue": "Billy Bootleggers",
-   "genre": "hiphop",
-   "url": "https://dice.fm/event/nyl773-verb-t-11th-dec-billy-bootleggers-nottingham-tickets",
-   "source": "DICE",
-   "support": "Heavy Links",
-   "price": 8,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n011",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "artist": "Downtown Boys",
-   "venue": "Fisher Gate Point",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43295478-downtown-boys-at-old-bus-depot",
-   "source": "Songkick",
-   "support": "Blind Eye",
-   "note": "Old Bus Depot",
-   "price": 15.4
-  },
-  {
-   "id": "w706",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "artist": "Bedrock Bullets",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/psvc0af0/bedrock-bullets-live-billy-s",
-   "source": "Fatsoma",
-   "price": 0,
-   "free": true
-  },
-  {
-   "id": "g31",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "artist": "Tied In Knots",
-   "title": "Electro, breaks & UK funky",
-   "support": "M75, dj come, LewisWax",
-   "venue": "Fisher Gate Point",
-   "genre": "dnb",
-   "url": "https://ra.co/events/2572911",
-   "source": "RA",
-   "price": 3,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "r02",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "artist": "Pleasure Promise: Conflict Bureau",
-   "venue": "The Model",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2535446",
-   "source": "RA",
-   "support": "Wes Baggaley, No Caller ID, Louis Igo, Jordan Raymond",
-   "price": 12.5,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "g30",
-   "date": "2026-12-11",
-   "time": "22:00",
-   "artist": "Inland Knights",
-   "title": "Smokescreen's annual Yuletide meltdown",
-   "venue": "The Brickworks",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2580401",
-   "source": "RA",
-   "note": "Notts house heroes on home turf",
-   "support": "Inland Knights, Frandanski, Steve Littlemen, Sash, Alice and Ella, Max Heath",
-   "price": 10,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n013",
-   "date": "2026-12-11",
-   "time": "22:00",
-   "artist": "Scott Steer",
-   "venue": "Stealth",
-   "genre": "electronic",
-   "url": "https://www.skiddle.com/whats-on/Nottingham/Stealth/TAST-presents-Joey-London-Style--Scott-Steer/43016146/",
-   "source": "Skiddle",
-   "support": "Joey London Style"
-  },
-  {
-   "id": "r03",
-   "date": "2026-12-11",
-   "time": "23:00",
-   "artist": "Belle and Sebastian After Party with Richard Colburn",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2581710",
-   "source": "RA",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "tu64",
-   "date": "2026-12-11",
-   "time": "23:00",
-   "artist": "Verb T Afterparty: Free Entry Hip Hop Club Night",
-   "venue": "Billy Bootleggers",
-   "genre": "hiphop",
-   "url": "https://www.fatsoma.com/e/prgxq2bs/verb-t-afterparty-free-entry-hip-hop-club-night",
-   "source": "Fatsoma",
-   "support": "DJ Fever",
-   "free": true,
-   "price": 0,
-   "note": "Free-entry afterparty following Verb T's gig; DJ Fever plays hip-hop 23:00-03:00",
-   "verified": "2026-12-08"
-  },
-  {
-   "id": "n015",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Amanda Whiting",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.songkick.com/concerts/43471453-amanda-whiting-at-peggys-skylight",
-   "source": "Songkick"
-  },
-  {
-   "id": "n016",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Denon Reed",
-   "venue": "Unit 13",
-   "genre": "electronic",
-   "url": "https://www.songkick.com/concerts/43424936-denon-reed-at-unit-13",
-   "source": "Songkick",
-   "support": "Danny Bond, JTJ Productions",
-   "price": 15
-  },
-  {
-   "id": "w705",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "artist": "Invicters 59",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/eb1tcb7q/invicters-59-live-billy-s",
-   "source": "Fatsoma",
-   "price": 0,
-   "free": true
-  },
-  {
-   "id": "n017",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "artist": "Spike",
-   "venue": "The Model",
-   "genre": "pop",
-   "url": "https://wegottickets.com/f/31546",
-   "source": "WeGotTickets",
-   "support": "Plastic Cowboy Builder, Hannah Banannah",
-   "price": 10
-  },
-  {
-   "id": "n098",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "artist": "Starscreen",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/2i9jifo4/starscreen-live-billy-s",
-   "source": "Fatsoma",
-   "price": 0,
-   "free": true
-  },
-  {
-   "id": "g32",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "artist": "Kneecap",
-   "title": "Fenian tour",
-   "venue": "Motorpoint Arena",
-   "genre": "hiphop",
-   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=KNEEMP26",
-   "source": "Motorpoint Arena",
-   "note": "The Belfast trio's biggest Notts show yet",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "r14",
-   "date": "2026-12-12",
-   "time": "18:00",
-   "artist": "Mimm & Our Yard: Mala vs SINAI SoundSystem",
-   "venue": "The Brickworks",
-   "genre": "reggae",
-   "url": "https://ra.co/events/2584755",
-   "source": "RA",
-   "support": "Lvndlxrd, M75, Aurelias",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "p02",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "artist": "The Clause",
-   "venue": "The Palais",
-   "genre": "indie",
-   "url": "https://www.thepalais.co.uk/events/the-clause-12-12-2026",
-   "source": "The Palais",
-   "support": "The Cases, The Mercians",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "c05",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "artist": "New Model Army",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://rock-city.co.uk/gigs/new-model-army-7-rock-city-nottingham-tickets-2026/",
-   "source": "Rock City",
-   "price": 32.5,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "e02",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "artist": "Marseille",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.rescuerooms.com/gigs/marseille-rescue-rooms-nottingham-tickets-2026/",
-   "source": "Rescue Rooms",
-   "price": 12
-  },
-  {
-   "id": "g33",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "artist": "Desperate Journalist",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/desperate-journalist-4/",
-   "source": "The Bodega",
-   "support": "Sundress",
-   "price": 22.4
-  },
-  {
-   "id": "n121",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "artist": "Itch?",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://www.ents24.com/nottingham-events/the-grove/itch/7541796",
-   "source": "Ents24",
-   "support": "Upturns"
-  },
-  {
-   "id": "g34",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "artist": "Rossettis",
-   "venue": "Rough Trade",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43521019-rossettis-at-rough-trade-nottingham",
-   "source": "Songkick",
-   "price": 8.5
-  },
-  {
-   "id": "tu3",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "artist": "808 Sunrise: Charles Webster",
-   "venue": "Movers",
-   "genre": "electronic",
-   "url": "https://ra.co/events/2543363",
-   "source": "RA",
-   "support": "Charles Webster, Lee Gillyon",
-   "price": 5,
-   "verified": "2026-12-08"
-  },
-  {
-   "id": "o02",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "artist": "The Bootleg Beatles",
-   "venue": "Royal Concert Hall",
-   "genre": "pop",
-   "url": "https://www.trch.co.uk/whats-on/the-bootleg-beatles-8w6s",
-   "source": "Royal Concert Hall",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n014",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "artist": "Connexion Man",
-   "venue": "JT Soar",
-   "genre": "indie",
-   "url": "https://wegottickets.com/f/30957",
-   "source": "WeGotTickets",
-   "support": "GiT, Sophie Napthine",
-   "soldOut": true
-  },
-  {
-   "id": "rh01",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "artist": "Roots, Reggae & Dub Christmas Night",
-   "venue": "The Robin Hood",
-   "genre": "reggae",
-   "url": "",
-   "door": true,
-   "free": true,
-   "source": "The Robin Hood on Facebook",
-   "support": "Sharpa Tone, Stoney, Roots Rock Rory, Mista Shotta, Lion Roadshow, Colonel D",
-   "note": "Heavyweight roots, reggae and dub, 8pm till late",
-   "local": true
-  },
-  {
-   "id": "w704",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "artist": "The Overdrives",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.fatsoma.com/e/id0fqxwv/the-overdrives-live-billy-s",
-   "source": "Fatsoma",
-   "price": 0,
-   "free": true
-  },
-  {
-   "id": "r04",
-   "date": "2026-12-12",
-   "time": "21:00",
-   "artist": "WHO'S NXT?: TITAN, Norty + more",
-   "venue": "Nottingham Secret Garden",
-   "genre": "dnb",
-   "url": "https://ra.co/events/2593749",
-   "source": "RA",
-   "support": "TITAN, Norty, MJOI, 5X, T28, DEL, JESSTA, ABBZ, DUTTY ADDO, MOUTH",
-   "note": "Drum & bass from Hooked Sounds x Distinct, 9pm–3am, last entry 12:30am, 18+",
-   "price": 9,
-   "lowTickets": true,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "av02",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "artist": "Afta Dark x Cru2: Bassline Take Over",
-   "venue": "Secret Vault",
-   "genre": "electronic",
-   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-x-Cru2---Bassline-Take-Over-Nottingham/42624429/",
-   "source": "Skiddle",
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "tu4",
-   "date": "2026-12-12",
-   "time": "23:00",
-   "artist": "Cold Brewed x Mimm 15th Birthday: Geiom",
-   "venue": "The Model",
-   "genre": "reggae",
-   "url": "https://ra.co/events/2584386",
-   "source": "RA",
-   "support": "Geiom, Sergic b2b M75, Rewyld b2b FIN, Phi, Goli b2b Nate Coltrane, Jimmy Rocket (host), Paradise Hi-Fi",
-   "price": 10,
-   "note": "Bass/dubstep night powered by Paradise Hi-Fi sound system. Existing n017 (Spike, The Model, same date, WeGotTickets) is a different event.",
-   "verified": "2026-12-08"
-  },
-  {
-   "id": "n019",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Kirsty Merryn",
-   "venue": "Peggy's Skylight",
-   "genre": "folk",
-   "url": "https://www.songkick.com/concerts/43460603-kirsty-merryn-at-peggys-skylight",
-   "source": "Songkick",
-   "support": "Chris Avery"
-  },
-  {
-   "id": "t01",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "artist": "Kuntford and Sons",
-   "venue": "Rough Trade",
-   "genre": "folk",
-   "url": "https://dice.fm/event/oed22g-kuntford-and-sons-kunt-and-the-gang-acoustic-13th-dec-rough-trade-nottingham-nottingham-tickets",
-   "source": "DICE",
-   "support": "A Wedding Band",
-   "price": 15,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "g35",
-   "date": "2026-12-13",
-   "time": "18:30",
-   "artist": "Sevendust",
-   "venue": "The Palais",
-   "genre": "heavy",
-   "url": "https://www.thepalais.co.uk/events/sevendust-13-12-2026",
-   "source": "The Palais",
-   "support": "Overgrown"
-  },
-  {
-   "id": "e03",
-   "date": "2026-12-13",
-   "time": "18:30",
-   "artist": "From The Jam",
-   "venue": "Rescue Rooms",
-   "genre": "indie",
-   "url": "https://www.rescuerooms.com/gigs/from-the-jam-2026-tickets/",
-   "source": "Rescue Rooms",
-   "support": "Nicky Weller",
-   "price": 35,
-   "verified": "2026-12-10"
-  },
-  {
-   "id": "n018",
-   "date": "2026-12-13",
-   "time": "18:30",
-   "artist": "cowboyy",
-   "venue": "The Chapel at The Angel",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43395783-cowboyy-at-chapel-at-the-angel-microbrewery",
-   "source": "Songkick",
-   "price": 12
-  },
-  {
-   "id": "g37",
-   "date": "2026-12-13",
-   "time": "19:00",
-   "artist": "The Black Queen",
-   "title": "'Fever Daydream' 10-year anniversary tour",
-   "venue": "The Bodega",
-   "genre": "electronic",
-   "url": "https://www.bodeganottingham.com/gigs/the-black-queen/",
-   "source": "The Bodega",
-   "soldOut": true
-  },
-  {
-   "id": "n122",
-   "date": "2026-12-13",
-   "time": "19:00",
-   "artist": "Harrison Rimmer",
-   "venue": "The Grove",
-   "genre": "indie",
-   "url": "https://gigantic.com/harrison-rimmer-tickets/nottingham-the-grove/2026-12-13-19-00",
-   "source": "Gigantic",
-   "support": "Chris Tavener, Luna & The Lime Slices"
-  },
   {
    "id": "n020",
    "date": "2026-12-14",
@@ -4445,28 +3821,36 @@
  ],
  "news": [
   {
-   "id": "n-leftlion-awards-2026-mwc",
-   "date": "2026-11-30",
-   "title": "Man/Woman/Chainsaw's Rescue Rooms show wins LeftLion's Medium-Sized Gig of the Year",
-   "source": "Rescue Rooms",
-   "url": "https://www.rescuerooms.com/blog/the-leftlion-music-awards-2026-winners/",
-   "summary": "Man/Woman/Chainsaw's October show at Rescue Rooms won Medium-Sized Gig of the Year at the LeftLion Music Awards 2026. The London six-piece played songs from their debut album Cannonball. KYTES at The Bodega and Madra Salach and Lime Garden at Rescue Rooms got honourable mentions."
+   "id": "n-paint-by-numbers-bodega-2026",
+   "date": "2026-12-13",
+   "title": "Paint By Numbers brings a day of rising bands to The Bodega",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/2026/12/festival-review-paint-by-numbers-at-the-bodega/",
+   "summary": "LeftLion has reviewed Paint By Numbers, an all-day festival of up-and-coming acts at The Bodega on Sunday 6 December. The bill ran from Manchester's Sweet Gene and Cutscene to Nottingham's own Midnight Rodeo, with Jeanie & The White Boys one of the highlights of the day. Headliner Tom A. Smith closed the night and announced a debut album for 2027."
   },
   {
-   "id": "n-rescue-rooms-ist-ist-cherryholt",
-   "date": "2026-11-20",
-   "title": "Rescue Rooms adds Ist Ist, Slomosa, Cherryholt and Lanterns on the Lake for 2027",
-   "source": "Rescue Rooms",
-   "url": "https://www.rescuerooms.com/blog/just-announced-ist-ist-slomosa-cherryholt-more/",
-   "summary": "Rescue Rooms has added a batch of 2027 shows. Viscera play 14 March, Ist Ist 26 March, The Kairos 14 April and Slomosa 18 April. Stamford indie-pop band Cherryholt follow on 23 April, then extreme-metal band Revocation on 7 May and Mercury-nominated Lanterns on the Lake on 13 May."
+   "id": "n-leftlion-music-awards-2026",
+   "date": "2026-12-10",
+   "title": "LeftLion Music Awards 2026: Lace Thief take Album of the Year",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/2026/12/the-leftlion-music-awards-2026/",
+   "summary": "LeftLion's music team has named its 2026 winners. Lace Thief's Inheritance is Album of the Year, ALT BLK ERA's Our World is EP of the Year and Willow Bay's 'Evangeline' is Song of the Year. Antony Szmierek at The Level, Man/Woman/Chainsaw at Rescue Rooms and Music Observer's night at The Grove won the gig awards, and Snow Patrol's set at the final Splendour took Festival Performance of the Year."
   },
   {
-   "id": "n-michael-head-bodega-cancelled",
-   "date": "2026-11-26",
-   "title": "Michael Head & The Red Elastic Band cancel tour, including The Bodega date",
-   "source": "The Bodega",
-   "url": "https://www.bodeganottingham.com/gigs/michael-head-and-the-red-elastic-band/",
-   "summary": "Michael Head & The Red Elastic Band have called off their tour 'due to unforeseen circumstances'. That includes their show at The Bodega on Friday 11 December. For tickets, call the venue's ticket line on 0115 896 4456."
+   "id": "n-christmas-covers-party-2026-lineup",
+   "date": "2026-12-10",
+   "title": "Secret setlists and eight bands for The Bodega's 24th Christmas Covers Party",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/2026/12/eight-bands-secret-setlists-and-a-very-merry-vibe-we-hear-about-nottinghams-christmas-covers-party-the-bodega/",
+   "summary": "The Christmas Covers Party returns to The Bodega on Saturday 19 December, with Hurtsfall, Alex Hale & The Private Sector, Rainbow Frog Biscuits, Hunch Power, Reduced, flöat, Vom Vorton and Full Blast All Stars each playing up to 15 minutes of covers. Setlists stay secret, and no song played at the party in the last five years is allowed. The night raises money for Notts Hospice and Zephyrs."
+  },
+  {
+   "id": "n-panchiko-day-one-billy-woods",
+   "date": "2026-12-11",
+   "title": "Panchiko trail new album One Day with a billy woods collaboration",
+   "source": "LeftLion",
+   "url": "https://leftlion.co.uk/features/2026/12/new-music-reviews-57-elyiz-panchiko-pretty-windows-alt-blk-era-maia-sudha/",
+   "summary": "Nottingham's Panchiko have shared 'Day One', a moody, lo-fi track from their forthcoming album One Day, with a guest verse from rapper billy woods. It's in LeftLion's latest round-up of new Notts music, along with a new EP from post-punk duo Pretty Windows and a debut single from Maia Sudha."
   },
   {
    "id": "n-pigeon-upgraded-rescue-rooms",
@@ -4475,14 +3859,6 @@
    "source": "The Bodega",
    "url": "https://www.bodeganottingham.com/gigs/pigeon/",
    "summary": "Demand for Pigeon's gig on Friday 29 January has moved it from The Bodega to the bigger Rescue Rooms, and original tickets are still valid. Fronted by Guinean singer Falle Nioke, the band mix Afro-disco with electro, rock and synth-pop."
-  },
-  {
-   "id": "n-bodega-christmas-covers-party-2026",
-   "date": "2026-12-07",
-   "title": "The Bodega's 24th Christmas Covers Party lines up eight Nottingham bands",
-   "source": "The Bodega",
-   "url": "https://www.bodeganottingham.com/gigs/24th-annual-christmas-covers-party/",
-   "summary": "The Bodega's yearly Christmas Covers Party is on Saturday 19 December. Eight local bands play cover versions, including Alex Hale & The Private Sector, Cheap Dirty Horse, flöat, Full Blast All Stars, Hunch Power and Hurtsfall. This year the money goes to Nottinghamshire Hospice and Zephyr's."
   },
   {
    "id": "n-beat-the-streets-2027",
@@ -4503,39 +3879,39 @@
  ],
  "rising": [
   {
-   "name": "People Laughing",
-   "genre": "indie",
-   "blurb": "Nottingham rock three-piece formed in late 2025 around frontman Matt Grocott, with hook-heavy, emotionally direct songs and a reputation for lively shows. Their newest single 'Three Eyes' is their loudest, darkest track yet, and they headline The Bodega on 18 December.",
-   "url": "https://www.bodeganottingham.com/gigs/people-laughing/",
-   "source": "The Bodega"
+   "name": "Girlband",
+   "genre": "pop",
+   "blurb": "Nottingham indie-pop trio Georgie, Kay and Jada signed to EMI North and released their self-titled debut album in November, two years after the Heartbreak Town EP. They headline a hometown show at The Bodega on 7 January.",
+   "url": "https://leftlion.co.uk/features/2026/11/new-music-reviews-56-girlband-pict-tiny-forehead-jake-bugg-wearethestation-i-am-jupiter/",
+   "source": "LeftLion"
   },
   {
-   "name": "Cherryholt",
+   "name": "Make Strangers",
    "genre": "indie",
-   "blurb": "Teenage indie-pop five-piece from Stamford, Lincolnshire, who took off when their track 'Irresistable' went viral, then signed to Regal Records and recorded with producer Rich Turvey. Their Bodega show on 10 December has sold out, and they've already been booked for Rescue Rooms on 23 April 2027.",
-   "url": "https://www.bodeganottingham.com/gigs/cherryholt/",
-   "source": "The Bodega / Rescue Rooms"
+   "blurb": "Nottingham four-piece who mix soul, 80s pop and jangly indie. They recorded their debut single 'Underestimated' at JT Soar and put out the Everything Feels Familiar EP this autumn. You can catch them supporting Evening Plans at The Grove on 30 January and The Spook School at The Bodega on 27 February.",
+   "url": "https://leftlion.co.uk/features/2026/10/new-music-reviews-53-otala-matt-blaney-wayne-banks-make-strangers/",
+   "source": "LeftLion"
   },
   {
-   "name": "Cheap Dirty Horse",
+   "name": "Dusty 4 Track",
    "genre": "indie",
-   "blurb": "A Nottingham band on the bill for The Bodega's 24th Christmas Covers Party on 19 December, where eight local bands raise money for Nottinghamshire Hospice and Zephyr's. They then headline two nights of their own at The Grove at the end of April and start of May.",
-   "url": "https://www.bodeganottingham.com/gigs/24th-annual-christmas-covers-party/",
-   "source": "The Bodega"
+   "blurb": "Nottingham blues-rock duo Will Jeffery (ex-94 Gunships, Hhymn) and Benjamin James, whose debut album How Did I Get Here? came out on I'm Not From London. They headline The Grove on 15 December.",
+   "url": "https://leftlion.co.uk/features/2026/06/local-bluesy-rock-duo-dusty-4-track-talk-their-debut-album-how-did-i-get-here/",
+   "source": "LeftLion"
   },
   {
-   "name": "NTU Big Band Live",
-   "genre": "jazz",
-   "blurb": "Nottingham Trent University's award-winning student big band plays swing and jazz, from Miles Davis to Sinatra. They're at Metronome on 29 January, and NTU students get in for £5.",
-   "url": "https://metronome.uk.com/events/ntu-big-band-live-27/",
-   "source": "Metronome"
+   "name": "Ben McElroy",
+   "genre": "folk",
+   "blurb": "A Nottingham composer making folk-rooted drone music. His ongoing Allotment Tapes series turns violin, field recordings and the voices of St Ann's Allotments gardeners into a sound portrait of the site. He headlines The Grove on 17 February.",
+   "url": "https://leftlion.co.uk/features/2026/07/new-music-reviews-48-ben-mcelroy-kid-spirit-er-thorpe/",
+   "source": "LeftLion"
   },
   {
-   "name": "Baddy Issues",
+   "name": "Blu Syrup",
    "genre": "indie",
-   "blurb": "Rescue Rooms calls this rowdy, punk-schooled band 'local legends'. Songwriter Helaina leads a line-up that includes Matt (Heck, Haggard Cat) and Posh (Palm Reader), and they've supported SNAYX at The Bodega.",
-   "url": "https://www.rescuerooms.com/blog/in-the-rooms-an-interview-with-baddy-issues/",
-   "source": "Rescue Rooms"
+   "blurb": "A Nottingham-area band with fuzzy guitars and emo-tinged alt-rock. LeftLion has picked up singles 'The Waters' and this autumn's 'REAL'. They support Cariad at The Grove on 18 February.",
+   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-52-mondo-hunch-power-eyre-llew-blu-syrup/",
+   "source": "LeftLion"
   }
  ],
  "venues": [
@@ -5114,138 +4490,104 @@
  "storyTheme": "On the bill",
  "stories": [
   {
-   "id": "2026-12-07-seven-dark-lords",
-   "week": "2026-12-07",
-   "name": "Seven Dark Lords",
-   "kind": "Band",
+   "id": "2026-12-14-kate-rusby",
+   "week": "2026-12-14",
+   "name": "Kate Rusby",
+   "kind": "Singer-songwriter",
    "genre": "folk",
-   "headline": "Seven Dark Lords: the Nottingham country band with a heavy metal name",
-   "standfirst": "The local Americana five-piece behind the album Ghost in Here play a free early show at Billy Bootleggers on Saturday 30 January 2027.",
+   "headline": "Kate Rusby at Christmas: Yorkshire pub carols, brass and fancy dress",
+   "standfirst": "The Barnsley folk singer brings the 21st year of her festive tour to the Royal Concert Hall on Friday 18 December.",
    "paras": [
-    "With a name like Seven Dark Lords, you might expect corpse paint and blast beats. Even the Americana UK reviewer who covered their second album admitted the name first made him think of a metal group. In fact this is a Nottingham Americana and alt-country band, and their tools are twanging guitars, barroom choruses and songs about the darker side of life.",
-    "The band began as a songwriting partnership between Darren Capp, originally from Cleethorpes, and Nottingham's Bill Kerry, who both write and sing. It has since grown into a full band, with Max Johnson on bass, Dan De Wit on drums and Steve Blacow on lead guitar.",
-    "Their debut album, Not Even Close, came out in 2021. The follow-up, Ghost in Here, arrived in 2023: twelve songs produced by Chris West, dealing with drink, drugs, love and war. Nottingham blog I'm Not From London singled out Capp's 'Prayer for a Troubled Mind' and Kerry's 'Girl From The Lake' as highlights. Americana UK was cooler on the lyrics but compared Capp's voice to Chris Stapleton's. Opener 'Counterpoint' later turned up on a 2025 compilation EP from Leicestershire label Aldora Britain Records.",
-    "Billy Bootleggers' listing places them where country meets blues and rock'n'roll, citing older country stars alongside Wilco, The Band, the Allman Brothers and Elvis. The band have also played The Chapel at The Angel, on a bill with Heathen Apostles and Hex Undone.",
-    "Their Billy's show is on Saturday 30 January 2027, with the band on stage at 6pm, so you can catch them and still make other plans for the night. Entry is free, with an optional donation ticket to help keep Billy's live music free, and more live music follows. Over-18s only."
+    "For plenty of folk fans, Christmas properly starts when Kate Rusby comes to town. The Barnsley singer brings Kate Rusby at Christmas to Nottingham's Royal Concert Hall on Friday 18 December, and this year marks 21 years of the annual tour.",
+    "The show grew out of a South Yorkshire tradition she grew up with. In a 2016 Yorkshire Post interview, Rusby described pub carol sessions in a handful of villages, where people have gathered for more than 100 years, often led by brass players. She said there are over 30 versions of While Shepherds Watched alone, and explained that the Victorians pushed many of these lively carols out of church, so they found a home in the pubs instead. Her family went along when she was a child.",
+    "That is why the brass comes too. She tours with the Brass Boys, a brass quintet, alongside her regular folk band, which is led by her husband and producer Damien O'Kane. The Royal Concert Hall promises Yorkshire carols, Christmas classics given the Rusby treatment and her own songs, mixing full band and brass arrangements with quieter moments. Reviews of past tours mention a fancy-dress finale.",
+    "There is plenty of recorded evidence too. Her Christmas albums began with Sweet Bells in 2008, and Songlines counted Light Years as her seventh. Last December she released 20: Christmas Is Merry, live recordings from recent tours plus new unplugged versions, which reached number four on the Official Folk Albums Chart. Away from Christmas, she is a Mercury Prize nominee and a winner of several BBC Radio 2 Folk Awards, including folk singer of the year in 2000.",
+    "Doors open at 6pm, with the first set at 7pm, a 30-minute interval and the second set finishing around 9.40pm. Tickets start at £43, with under-16s paying £26. The venue's page was offering a waiting list when we checked, so the show may well be sold out; it's worth checking for returns."
    ],
    "facts": [
     {
      "k": "From",
-     "v": "Nottingham (Darren Capp is originally from Cleethorpes)"
+     "v": "Barnsley, South Yorkshire"
     },
     {
-     "k": "Line-up",
-     "v": "Darren Capp and Bill Kerry (songs, vocals), Max Johnson (bass), Dan De Wit (drums), Steve Blacow (lead guitar)"
+     "k": "Show",
+     "v": "Kate Rusby at Christmas, 21st year of the tour, with her band and the Brass Boys"
     },
     {
-     "k": "Albums",
-     "v": "Not Even Close (2021), Ghost in Here (2023)"
+     "k": "Latest Christmas release",
+     "v": "20: Christmas Is Merry (December 2025, Pure Records)"
     },
     {
-     "k": "Sound",
-     "v": "Americana and alt-country with blues and rock'n'roll"
+     "k": "Awards",
+     "v": "Mercury Prize nominee; BBC Radio 2 Folk Awards incl. folk singer of the year (2000)"
     },
     {
      "k": "Notts gig",
-     "v": "Billy Bootleggers, Sat 30 Jan 2027, on stage 6pm, free entry, 18+"
+     "v": "Royal Concert Hall, Fri 18 Dec 2026, doors 6pm, from £43 (under-16s £26), waiting list showing"
     }
    ],
-   "local": "Billy Bootleggers, Sat 30 Jan 2027 (on stage 6pm), free entry",
+   "local": "Royal Concert Hall, Fri 18 Dec 2026, 7pm (doors 6pm), from £43, waiting list showing",
    "listen": [
     {
-     "label": "Bandcamp",
-     "url": "https://sevendarklords.bandcamp.com/"
-    },
-    {
      "label": "Spotify",
-     "url": "https://open.spotify.com/artist/7AKm24Ev12blaigGoN0BbN"
+     "url": "https://open.spotify.com/artist/3Cf7jFBOVBRDTvFUxGAJgF"
     },
     {
      "label": "Apple Music",
-     "url": "https://music.apple.com/us/artist/seven-dark-lords/1598184053"
+     "url": "https://music.apple.com/artist/32307847"
+    },
+    {
+     "label": "Bandcamp",
+     "url": "https://katerusby.bandcamp.com/"
     }
    ],
    "sources": [
     {
-     "label": "Americana UK: Seven Dark Lords, Ghost in Here (review, 2023)",
-     "url": "https://americana-uk.com/?p=123720"
+     "label": "Royal Concert Hall: Kate Rusby at Christmas",
+     "url": "https://trch.co.uk/whats-on/kate-rusby-26-nj9f"
     },
     {
-     "label": "I'm Not From London: review of Ghost in Here (2024)",
-     "url": "https://www.imnotfromlondon.com/post/a-review-of-seven-dark-lords-ghost-in-here"
+     "label": "The Star: 21st anniversary of the Christmas tour",
+     "url": "https://www.thestar.co.uk/whats-on/arts-and-entertainment/folk-singer-announces-live-show-in-sheffield-for-21st-anniversary-of-christmas-concert-tour-9364359"
     },
     {
-     "label": "Seven Dark Lords on Bandcamp",
-     "url": "https://sevendarklords.bandcamp.com/"
+     "label": "Yorkshire Post: music interview, Kate Rusby (2016)",
+     "url": "https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/music-interview-kate-rusby-610702"
     },
     {
-     "label": "Aldora Britain Records: Counterpoint compilation EP",
-     "url": "https://thealdorabritainrecords.bandcamp.com/album/counterpoint"
+     "label": "Charles Hutchinson: Kate Rusby at Christmas reviews",
+     "url": "https://charleshutchpress.co.uk/tag/kate-rusby-at-christmas/"
     },
     {
-     "label": "Fatsoma: Seven Dark Lords live at Billy's",
-     "url": "https://www.fatsoma.com/e/qze9ryqj/seven-dark-lords-live-billy-s"
+     "label": "Songlines: Light Years review",
+     "url": "https://songlines.co.uk/review/light-years"
+    },
+    {
+     "label": "Official Charts: 20 Christmas Is Merry",
+     "url": "https://www.officialcharts.com/albums/kate-rusby-20-christmas-is-merry/"
+    },
+    {
+     "label": "DMME: Kate Rusby celebrates two decades of Yuletide music",
+     "url": "https://dmme.net/?p=101744"
     }
    ],
-   "audio": "audio/2026-12-07-seven-dark-lords.mp3",
-   "audioSecs": 119
+   "audio": "audio/2026-12-14-kate-rusby.mp3",
+   "audioSecs": 129
   },
   {
-   "id": "2026-12-07-hang-massive",
-   "week": "2026-12-07",
-   "name": "Hang Massive",
-   "kind": "Live act",
-   "genre": "folk",
-   "headline": "Hang Massive bring their handpan show back to Rescue Rooms",
-   "standfirst": "The handpan act are working on a new album and a new live show, and their 2027 world tour stops at Rescue Rooms on Sunday 23 May 2027.",
-   "paras": [
-    "Hang Massive build their music around the handpan, the steel instrument played with the hands that rings out in soft, bell-like tones. Their own tour page describes the sound as handpan mixed with electronic soundscapes, live instruments and visuals.",
-    "The group say they are making a new album and putting together a new live show for 2027, with a world tour that takes in the UK, Europe, North America, Australia and India. They pitch the gigs as a shared experience rather than a straight concert, and promise more news as the tour gets closer.",
-    "The Nottingham date is at Rescue Rooms on Sunday 23 May 2027, 7.30pm to 11pm, with tickets through the band's own Ticket Tailor page. There's also a limited pre-show meet and greet upgrade, which includes a look at the soundcheck, a private performance and a chance to try the handpans and jam with the band."
-   ],
-   "facts": [
-    {
-     "k": "Instrument",
-     "v": "Handpan"
-    },
-    {
-     "k": "Sound",
-     "v": "Handpan with electronic soundscapes, live instruments and visuals"
-    },
-    {
-     "k": "2027",
-     "v": "New album and new live show in the works; world tour"
-    },
-    {
-     "k": "Extra",
-     "v": "Optional pre-show meet and greet with handpan jam"
-    }
-   ],
-   "local": "Rescue Rooms, Sun 23 May 2027 (7.30pm)",
-   "listen": [],
-   "sources": [
-    {
-     "label": "Ticket Tailor: Hang Massive in Nottingham",
-     "url": "https://www.tickettailor.com/events/hangmassive/2311604"
-    }
-   ],
-   "audio": "audio/2026-12-07-hang-massive.mp3",
-   "audioSecs": 67
-  },
-  {
-   "id": "2026-12-07-people-laughing",
-   "week": "2026-12-07",
-   "name": "People Laughing",
+   "id": "2026-12-14-davoli",
+   "week": "2026-12-14",
+   "name": "Davoli",
    "kind": "Band",
    "genre": "indie",
-   "headline": "People Laughing: from first gig to first headline show in one year",
-   "standfirst": "The Nottingham rock trio only formed in 2025. On Friday 18 December they play their first headline show, at The Bodega.",
+   "headline": "Davoli: jangly Nottingham storytelling named after an old Italian amp",
+   "standfirst": "The local songwriter and his band, whose sound nods to Tom Petty and Wilco, play The Grove in Sneinton Market on Saturday 23 January 2027.",
    "paras": [
-    "People Laughing have moved fast. Singer and guitarist Matt Grocott told the Rescue Rooms blog that the band only came together in September 2025. Less than a year and a half later, the Nottingham three-piece are headlining The Bodega.",
-    "Grocott is no newcomer. He fronted The Shrives in the 2010s and kept writing songs after that band ended. He brought them to drummer Luke Hallam, who recruited bassist Ollie Carnell, previously of Black Cats and Magpies. Grocott says things 'fell into place really quickly'. He describes the result as 'music to dance to, to cry to, and to kiss the love of your life to'.",
-    "Their first live show was a support slot for The Molotovs at Rescue Rooms. It was followed by a run of Monday-night Acoustic Rooms residency dates there in early 2026, and the venue's blog called them one of Nottingham's fastest-rising bands. By the summer they had been picked to play Splendour.",
-    "There have been four singles so far: 'One Thing', 'Mano a Mano', 'Suffocating' and 'Three Eyes', which came out in August. Grocott said 'Mano a Mano' leaned into their heavier punk and rock side, and The Bodega calls 'Three Eyes' their loudest and darkest track yet. In a LeftLion interview he named Green Day, Foo Fighters and Adrianne Lenker among his touchstones.",
-    "The Bodega show on Friday 18 December is their first headline date. Doors are at 7pm, and support is still to be announced. It's a chance to see a young local band at an early stage in one of the city's best-known small venues."
+    "Davoli is a Nottingham songwriter whose stage name, according to his Bandcamp bio, comes from a vintage Italian amplifier in his studio. He produces his own records, but live it becomes a full band: when LeftLion reviewed a 2024 show at The Running Horse on Canning Circus, there were five on stage, with two electric guitars and an acoustic.",
+    "The first single, Sleep Deprived, came out in spring 2022, and a run of singles led to the debut album Notes For A New Year in 2024. LeftLion's reviewer heard bluesy riffs and strutting guitars, found the band really tight as a live unit, and left keen to see them again.",
+    "In May 2025 came Tarmac Trees, a four-track EP made with Jess Beer of Nottingham band Penny Moon, including a cover of Radiohead's Bones. The Notts Review compared it to Kurt Vile, Courtney Barnett, Big Thief and Wilco. Talking to LeftLion, the singer called it \"slightly melancholic, stripped back sort of acoustic\", said most of the songs were recorded in a day, and mentioned getting into Faye Webster.",
+    "Davoli has been working his way up the local circuit. Setlist.fm logs Beat the Streets 2024 in Rock City's Beta room, Dot to Dot 2024 at The Bodega and Splendour 2025 at Wollaton Park, plus a Bodega headline show in January 2026 and a Paint by Numbers night there this month. The Grove's listing sums him up as detailed lyrical stories over jangly, guitar-led music, with a nod to Tom Petty.",
+    "The Grove show is on Saturday 23 January 2027 at 7pm, with tickets £11 including booking fee through Gigantic. The listing also names Jmaes, who featured Davoli on the 2024 track Gotta Be Like Mike."
    ],
    "facts": [
     {
@@ -5253,369 +4595,412 @@
      "v": "Nottingham"
     },
     {
-     "k": "Line-up",
-     "v": "Matt Grocott (vocals, guitar), Ollie Carnell (bass), Luke Hallam (drums)"
+     "k": "Name",
+     "v": "Taken from a vintage Italian amplifier in his studio"
     },
     {
-     "k": "Formed",
-     "v": "September 2025"
+     "k": "Releases",
+     "v": "Notes For A New Year (album, 2024), Tarmac Trees EP with Jess Beer (2025)"
     },
     {
-     "k": "Singles",
-     "v": "One Thing, Mano a Mano, Suffocating, Three Eyes (Aug 2026)"
-    },
-    {
-     "k": "Notts gig",
-     "v": "The Bodega, Fri 18 Dec 2026, doors 7pm, first headline show"
-    }
-   ],
-   "local": "The Bodega, Fri 18 Dec 2026 (doors 7pm), their first headline show",
-   "listen": [
-    {
-     "label": "Apple Music",
-     "url": "https://music.apple.com/gb/artist/people-laughing/1865977825"
-    }
-   ],
-   "sources": [
-    {
-     "label": "LeftLion: People Laughing, music to dance and cry to (Jul 2026)",
-     "url": "https://leftlion.co.uk/features/2026/07/interview-we-hear-from-people-laughing/"
-    },
-    {
-     "label": "Rescue Rooms: In The Rooms, an interview with People Laughing (Feb 2026)",
-     "url": "https://www.rescuerooms.com/?p=10962"
-    },
-    {
-     "label": "The Bodega: People Laughing",
-     "url": "https://www.bodeganottingham.com/gigs/people-laughing/"
-    }
-   ],
-   "audio": "audio/2026-12-07-people-laughing.mp3",
-   "audioSecs": 103
-  },
-  {
-   "id": "2026-12-07-harrison-rimmer",
-   "week": "2026-12-07",
-   "name": "Harrison Rimmer",
-   "kind": "Singer-songwriter",
-   "genre": "indie",
-   "headline": "Harrison Rimmer: the folk-punk songwriter who keeps coming back to Notts",
-   "standfirst": "The hard-gigging songwriter, who grew up in York, plays The Grove again on Sunday 13 December.",
-   "paras": [
-    "Harrison Rimmer is one of the many songwriters who keep the UK's small venues busy. He grew up in York, is now based in Fleetwood on the Lancashire coast, and is often described as a folk-punk singer-songwriter. His own bio adds alternative rock and acoustic ballads to the mix, and names Marvin Gaye, Nirvana and Bruce Springsteen as influences.",
-    "He has been releasing music for nearly a decade. York Calling has covered him since 2018, the year he released the singles 'Berlin' and 'Old Heart'. His albums include Larkholme (2022) and Cheaper Than Therapy (2025). From the latter, 'Tough Love' drew on 1980s power ballads, and York Calling linked it to Phil Collins and Celine Dion. On 2022's 'The South' he set out to cross rockabilly with punk, nodding to Roy Orbison and Johnny Cash. His latest single is 2026's 'Better In Fiction'.",
-    "He has played across the UK and in Europe, Australia and Asia. Along the way he has supported Shed Seven's Rick Witter and Paul Banks, Inspiral Carpets' Tom Hingley, Gaz Brookfield and Hannah Trigwell.",
-    "Nottingham has become a regular stop. He played The Grove in December 2024 on a Yellowbelly Records bill. In 2026 he was back at The Grove in April and played Billy Bootleggers in July. He has also played The Pit at Newstead.",
-    "His Grove show is on Sunday 13 December at 7pm. Tickets are £11 including booking fee, and the show is 14+, with under-18s accompanied by an adult. Expect punk-edged folk songs in a small Sneinton Market venue."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Grew up in York, based in Fleetwood"
-    },
-    {
-     "k": "Sound",
-     "v": "Folk punk, alternative rock, acoustic ballads"
-    },
-    {
-     "k": "Albums",
-     "v": "Larkholme (2022), Cheaper Than Therapy (2025)"
-    },
-    {
-     "k": "Latest single",
-     "v": "Better In Fiction (2026)"
+     "k": "Sounds like",
+     "v": "Jangly, guitar-led storytelling; compared to Tom Petty, Kurt Vile and Wilco"
     },
     {
      "k": "Notts gig",
-     "v": "The Grove, Sun 13 Dec 2026, 7pm, £11"
+     "v": "The Grove, Sat 23 Jan 2027, 7pm, £11 inc. fee"
     }
    ],
-   "local": "The Grove, Sun 13 Dec 2026 (7pm), £11",
+   "local": "The Grove, Sat 23 Jan 2027, 7pm, £11 including booking fee",
    "listen": [
     {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/1eJ8om60lDDNXsPujRvv6j"
+     "label": "Spotify (Tarmac Trees EP)",
+     "url": "https://open.spotify.com/album/4VMbA1BaiMKFuR7Jub3J1t"
     },
     {
      "label": "Apple Music",
-     "url": "https://music.apple.com/us/artist/harrison-rimmer/551753910"
+     "url": "https://music.apple.com/gb/artist/davoli/1613808253"
+    },
+    {
+     "label": "Bandcamp",
+     "url": "https://davoli.bandcamp.com/"
     }
    ],
    "sources": [
     {
-     "label": "York Calling: Harrison Rimmer reflects on Tough Love (2024)",
-     "url": "https://yorkcalling.co.uk/2024/07/24/harrison-rimmer-reflects-on-tough-love-with-his-new-single/"
+     "label": "LeftLion: gig review, Davoli at The Running Horse (2024)",
+     "url": "https://leftlion.co.uk/features/2024/04/gig-review-davoli-at-running-horse/"
     },
     {
-     "label": "Rock Era Magazine: The South by Harrison Rimmer (2022)",
-     "url": "https://rockeramagazine.com/the-south-by-harrison-rimmer/"
+     "label": "LeftLion: we chat to Davoli about music, life and Dot To Dot (2025)",
+     "url": "https://leftlion.co.uk/features/2025/05/interview-we-chat-to-davoli-about-music-life-and-dot-to-dot-festival-nottingham/"
     },
     {
-     "label": "Soundsphere: Harrison Rimmer readies Old Heart (2018)",
-     "url": "https://soundspheremag.com/?p=90605"
+     "label": "The Notts Review: Davoli teams up with Penny Moon's Jess Beer",
+     "url": "https://thenottsreview.substack.com/p/davoli-teams-up-with-penny-moons"
     },
     {
-     "label": "Ents24: Harrison Rimmer at The Grove, 13 Dec 2026",
-     "url": "https://www.ents24.com/nottingham-events/the-grove/harrison-rimmer/7539310"
+     "label": "Davoli on Bandcamp",
+     "url": "https://davoli.bandcamp.com/music"
     },
     {
-     "label": "Fatsoma: Harrison Rimmer at The Grove (Dec 2024)",
-     "url": "https://www.fatsoma.com/e/y7mu5qln/harrison-rimmer-jack-kendrick-sam-tucker-the-grove"
+     "label": "Setlist.fm: Davoli",
+     "url": "https://www.setlist.fm/setlists/davoli-13e71989.html"
+    },
+    {
+     "label": "Ents24: Davoli at The Grove",
+     "url": "https://www.ents24.com/nottingham-events/the-grove/davoli/7552262"
     }
    ],
-   "audio": "audio/2026-12-07-harrison-rimmer.mp3",
-   "audioSecs": 110
-  },
-  {
-   "id": "2026-12-07-dj-pete-tong",
-   "week": "2026-12-07",
-   "section": "dj",
-   "name": "Pete Tong",
-   "kind": "DJ",
-   "genre": "electronic",
-   "headline": "Pete Tong brings the orchestra to Motorpoint Arena",
-   "standfirst": "Radio 1's longest-serving DJ arrives with Jules Buckley and the Essential Orchestra for a night of Ibiza anthems rewritten for strings and brass.",
-   "paras": [
-    "Pete Tong was born in Dartford, Kent, in 1960. He started out as a drummer and ran a mobile disco before he got into the music business. In 1979 he joined Blues & Soul magazine, first selling adverts and then writing reviews and charts.",
-    "His next job was A&R at London Records. In 1986 he put together The House Sound of Chicago, Vol. 1, one of the first British releases to bring Chicago house to a UK audience. He went on to run the FFRR label, which has since been relaunched with Warner UK.",
-    "Radio is where most people know him from. He first appeared on BBC Radio 1 in 1981, and in January 1991 he began the Friday night Essential Selection. From 1993 he also oversaw the Essential Mix. He is the station's longest-serving DJ. His US show, All Gone Pete Tong, airs on iHeartRadio, and he was a resident at Pacha in Ibiza from 2003 to 2007. He was made an MBE in 2014 for services to broadcasting and music.",
-    "Ibiza Classics began as a one-off. In 2015 Radio 1 put on an Ibiza Prom at the Royal Albert Hall with conductor Jules Buckley. Tong called their first meeting \"kind of a bit of a blind date\". Tong DJed while an orchestra played club anthems such as Eric Prydz's Pjanoo and Fatboy Slim's Right Here, Right Now. The 2017 Ibiza Classics album reached number 11 in the UK albums chart, and the 2016 album Classic House went to number one.",
-    "The show turned ten in 2025, which it marked with four sold-out Royal Albert Hall nights. The December 2026 arena tour reaches Nottingham on Thursday 10 December, between Birmingham and two nights at London's O2. Expect a full orchestra and a set of big singalong house and trance records."
-   ],
-   "facts": [
-    {
-     "k": "Born",
-     "v": "Dartford, Kent, 30 July 1960"
-    },
-    {
-     "k": "Radio 1",
-     "v": "Essential Selection since January 1991"
-    },
-    {
-     "k": "Ibiza Classics",
-     "v": "Began as a BBC Prom in 2015 with Jules Buckley"
-    },
-    {
-     "k": "Honour",
-     "v": "MBE, 2014"
-    },
-    {
-     "k": "Chart",
-     "v": "Classic House (2016) went to UK no. 1"
-    }
-   ],
-   "local": "Pete Tong presents Ibiza Classics, Motorpoint Arena Nottingham, Thu 10 Dec 2026",
-   "listen": [
-    {
-     "title": "All Gone Miami 2012 - Podcast",
-     "url": "https://m.soundcloud.com/petetong/all-gone-miami-2012-podcast",
-     "platform": "SoundCloud",
-     "by": "Pete Tong (official)",
-     "posted": "2012"
-    },
-    {
-     "title": "All Gone Pete Tong x Skream (playlist)",
-     "url": "https://soundcloud.com/petetong/sets/all-gone-pete-tong-skream",
-     "platform": "SoundCloud",
-     "by": "Pete Tong (official)",
-     "posted": ""
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Pete_Tong",
-    "https://tickets.gigsandtours.com/news/pete-tong-presents-ibiza-classics-with-new-uk-arena-dates-for-december-2026/6039",
-    "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41595181.html"
-   ],
-   "audio": "audio/2026-12-07-dj-pete-tong.mp3",
-   "audioSecs": 133
-  },
-  {
-   "id": "2026-12-07-dj-grooverider",
-   "week": "2026-12-07",
-   "section": "dj",
-   "name": "Grooverider",
-   "kind": "DJ",
-   "genre": "dnb",
-   "headline": "Grooverider: the jungle pioneer plays Bush Doctor's Christmas party",
-   "standfirst": "One of the DJs who built jungle and drum & bass from the floor of London raves plays NG-ONE on Boxing Day, then returns with Fabio next summer.",
-   "paras": [
-    "Grooverider was born Raymond Bingham in Streatham, south London, in 1967. He started on London pirate radio in the mid-1980s, playing soul, hip hop and disco before he switched to house. In the late 1980s he was DJing at warehouse parties and illegal raves.",
-    "His name is tied to Fabio's. In 1991 the pair took a residency at Rage, the Thursday night at Heaven in London. Their sets there pushed the darker end of breakbeat hardcore, which went on to become jungle and drum & bass. Metalheadz calls him the 'Godfather' of jungle for how steadily he backed the new sound. He also coined the term 'hardstep' for its rougher side.",
-    "In 1994 he started his Prototype label. It became a home for techstep and helped make names of producers including Dillinja, Ed Rush, Optical, Photek, Matrix and Boymerang. The Prototype Years compilation from 1997 is still counted among the genre's key albums. His own album, Mysteries of Funk, made with Optical, came out in 1998 and reached number 50 in the UK chart.",
-    "He and Fabio were on Kiss 100 from 1994 to 1997, and in 1998 they took their show national on BBC Radio 1. It returned to Radio 1 from 2008 to 2012, and since 2016 they have broadcast on Rinse FM. Their own bio credits them with helping launch Chase & Status, Sigma and DJ Fresh.",
-    "In Nottingham he headlines Bush Doctor's Christmas party at NG-ONE on Saturday 26 December. He and Fabio are back at Rock City on 11 June 2027, supporting Roni Size."
-   ],
-   "facts": [
-    {
-     "k": "Real name",
-     "v": "Raymond Bingham"
-    },
-    {
-     "k": "From",
-     "v": "Streatham, London"
-    },
-    {
-     "k": "Key residency",
-     "v": "Rage at Heaven with Fabio, from 1991"
-    },
-    {
-     "k": "Label",
-     "v": "Prototype, founded 1994"
-    },
-    {
-     "k": "Album",
-     "v": "Mysteries of Funk (1998), UK no. 50"
-    }
-   ],
-   "local": "Bush Doctor Xmas Party, NG-ONE, Sat 26 Dec 2026; Roni Size, with Fabio & Grooverider supporting, Rock City, Fri 11 Jun 2027",
-   "listen": [
-    {
-     "title": "Fabio & Grooverider Christmas Show 2023 on Kool FM",
-     "url": "https://www.mixcloud.com/fabandgroove/fabio-grooverider-christmas-show-2023-on-kool-fm/",
-     "platform": "Mixcloud",
-     "by": "Fabio & Grooverider (official)",
-     "posted": "Dec 2023"
-    },
-    {
-     "title": "Fabio & Grooverider - 16 April 2023",
-     "url": "https://soundcloud.com/rinsefm/fabiogrooverider160423",
-     "platform": "SoundCloud",
-     "by": "Rinse FM",
-     "posted": "Apr 2023"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Grooverider",
-    "https://metalheadz.co.uk/artist/grooverider",
-    "https://www.mixcloud.com/fabandgroove/"
-   ],
-   "audio": "audio/2026-12-07-dj-grooverider.mp3",
+   "audio": "audio/2026-12-14-davoli.mp3",
    "audioSecs": 118
   },
   {
-   "id": "2026-12-07-dj-the-thrillseekers",
-   "week": "2026-12-07",
+   "id": "2026-12-14-sunn-o",
+   "week": "2026-12-14",
+   "name": "Sunn O)))",
+   "kind": "Band",
+   "genre": "heavy",
+   "headline": "Sunn O))): bring earplugs, Rock City is about to shake",
+   "standfirst": "The drone-metal duo open their 2027 UK and Europe dates at Rock City on Wednesday 28 April, touring their first album for Sub Pop.",
+   "paras": [
+    "Few bands come with an earplug warning as standard. Sunn O))), the American drone duo of Stephen O'Malley and Greg Anderson, play Rock City on Wednesday 28 April 2027. It is the first of their UK and Europe 2027 dates listed by Gigantic, ahead of Cambridge and Manchester, with Cardiff the night after Nottingham.",
+    "Formed in 1998, Sunn O))) do away with the usual hooks, tempos and drums. Their music is about volume, resonance and physical texture, built from guitar and bass tones slowed to a crawl and pitched low enough to feel. Nation.Cymru reports their shows routinely reach around 120 decibels, under the band's motto \"Maximum Volume Yields Maximum Results\".",
+    "They have new music to play. The self-titled album came out on 3 April 2026, their tenth album, their first full-length for Sub Pop and their first since Pyroclasts in 2019. It was recorded in January 2025 at Bear Creek Studios in Woodinville, Washington, with producer Brad Wood, and the duo played everything themselves. Its six tracks include the roughly 15-minute Butch's Guns.",
+    "The Line of Best Fit gave it 8/10, calling it heavy enough to feel physically and finding the repetition hypnotic for listeners willing to be patient. Woodland field recordings and the trickle of spring water sit under some tracks, and closer Glory Black fades into sparse piano. The reviewer pointed fans of early Earth and Sleep's Dopesmoker in its direction.",
+    "Doors are at 6.30pm. Standing tickets are £37.50 face value, or £42.75 with fees, and the show is for over-14s. Tickets were still available through Gigantic when we checked, though its allocation was running low. Bring earplugs; the band even sell their own at the merch stand."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "USA (Stephen O'Malley and Greg Anderson), formed 1998"
+    },
+    {
+     "k": "Sound",
+     "v": "Drone metal: slow, ultra-loud, sub-bass-heavy guitar, no drums"
+    },
+    {
+     "k": "Latest album",
+     "v": "Sunn O))) (Sub Pop, April 2026), their tenth"
+    },
+    {
+     "k": "Tour",
+     "v": "UK and Europe 2027: Nottingham, Cardiff, Cambridge, Manchester and more"
+    },
+    {
+     "k": "Notts gig",
+     "v": "Rock City, Wed 28 Apr 2027, doors 6.30pm, £37.50 + fees, 14+"
+    }
+   ],
+   "local": "Rock City, Wed 28 Apr 2027, doors 6.30pm, £37.50 (£42.75 with fees), 14+",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/2e7hYqRjL82c1nIoREHc4J"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gr/artist/sunn-o/206246072"
+    },
+    {
+     "label": "Bandcamp",
+     "url": "https://sunn.bandcamp.com/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Gigantic: Sunn O))) at Rock City",
+     "url": "https://www.gigantic.com/sunn-o-tickets/nottingham-rock-city/2027-04-28-18-30"
+    },
+    {
+     "label": "Nation.Cymru: one of the world's loudest bands to play Wales (Nov 2026)",
+     "url": "https://nation.cymru/culture/earplugs-recommended-as-one-of-worlds-loudest-bands-to-play-wales/"
+    },
+    {
+     "label": "Sub Pop: self-titled album announcement",
+     "url": "https://www.subpop.com/news/2026/01/13/sub_pop_to_release_sunn_o_s_self_titled_new_album_worldwide_on_friday_april_3rd_2026"
+    },
+    {
+     "label": "Kerrang!: Sunn O))) announce tour and share Butch's Guns",
+     "url": "https://www.kerrang.com/sunn-o-announce-uk-and-eu-tour-and-drop-new-track-butchs-guns"
+    },
+    {
+     "label": "The Line of Best Fit: Sunn O))) album review",
+     "url": "https://www.thelineofbestfit.com/albums/sunn-o-sunn-o-relentlessly-pummels"
+    }
+   ],
+   "audio": "audio/2026-12-14-sunn-o.mp3",
+   "audioSecs": 122
+  },
+  {
+   "id": "2026-12-14-dj-chad-harrison",
+   "week": "2026-12-14",
    "section": "dj",
-   "name": "The Thrillseekers",
+   "name": "Chad Harrison",
    "kind": "DJ",
    "genre": "electronic",
-   "headline": "The Thrillseekers start 2027 at NG-ONE",
-   "standfirst": "York producer Steve Helstrip, the man behind trance anthem Synaesthesia, plays New Year's Day alongside hard house stalwarts Lisa Pin-Up and Anne Savage.",
+   "headline": "Chad Harrison brings bassline to Stealth",
+   "standfirst": "One of the newer names in UK bassline, with tens of millions of streams behind him, plays the Goldsmith Street basement a week before Christmas.",
    "paras": [
-    "The Thrillseekers is the main alias of Steve Helstrip, a producer and DJ born in York in 1973. His Mixcloud profile still lists York as home.",
-    "His breakthrough was Synaesthesia, released on Neo Records in 1999. Paul Oakenfold and Paul van Dyk both played it, and the original reached number 81 in the UK. A club version, Synaesthesia (Fly Away), went to number 28 in 2000 and remains one of the best-known UK trance records of that era.",
-    "Remix work followed quickly: an ambient mix of Chicane's Saltwater, plus reworks for Tiësto, Armin van Buuren, Ferry Corsten, Timo Maas, Sonique, Blank & Jones and Seb Fontaine. He has also recorded as En Motion, Insigma, Rapid Eye, Morpheus and Hydra, and he runs his own label, Adjusted Music.",
-    "He waited a long time to make an album. Escape, his debut as The Thrillseekers, came out in December 2016 on Future Sound of Egypt, and the Hydra album Altered State followed in 2019. As a DJ he is known for long sets: his official Mixcloud includes a five-hour 15 Years of Trance set from Melbourne and a four-hour vinyl-only set.",
-    "On New Year's Day 2027 he plays NG-ONE with Lisa Pin-Up and Anne Savage, two DJs from the UK hard house scene. Expect uplifting, melodic trance."
+    "Chad Harrison is a UK bassline producer and DJ. His booking agency, MB Artists, describes his records as high-energy tracks built on gritty basslines and big, euphoric drops. Beatportal calls him a familiar name across the UK bassline scene and part of a new generation coming through in the genre.",
+    "He is a prolific releaser. Many of his records come out under his own name, and others have appeared on labels such as All Ways Dance and Substance Recz. Charlene (Bassline Edit) came out in November 2023 and has since been followed by an extended version. I've Got A Crush arrived in April 2026, and he put out two more singles, If You Had My Love and Nasty Man, in October. Beatportal says his catalogue has passed tens of millions of streams, with It Was Just A Fling and Charlene among the best known.",
+    "In July 2026 he released Best Friend on Crucast, his second single for the label. Beatportal greeted it as a dose of summer bassline energy.",
+    "Behind the decks, MB Artists says his sets are hard to predict. He mixes new tracks in with older classics, and he plays regularly at bassline events and festivals around the UK.",
+    "In Nottingham he headlines Stealth on Friday 18 December, with no support acts announced yet. If you like your garage with a heavy low end and plenty of hands-in-the-air moments, this is a good pre-Christmas night out. Tickets are sold through Skiddle and start at £14."
+   ],
+   "facts": [
+    {
+     "k": "Sound",
+     "v": "UK bassline"
+    },
+    {
+     "k": "Labels",
+     "v": "Crucast, Substance Recz, All Ways Dance"
+    },
+    {
+     "k": "Best known for",
+     "v": "It Was Just A Fling; Charlene (Bassline Edit)"
+    },
+    {
+     "k": "Latest on Crucast",
+     "v": "Best Friend (July 2026)"
+    },
+    {
+     "k": "Streams",
+     "v": "Tens of millions across his catalogue"
+    }
+   ],
+   "local": "Chad Harrison, Stealth, Fri 18 Dec 2026 (tickets from £14 via Skiddle)",
+   "listen": [
+    {
+     "label": "Kiss Dance - Chad Harrison Guest Mix (June 2026)",
+     "url": "https://soundcloud.com/crucast/chad-harrison-kiss-mix"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Beatportal: Chad Harrison delivers summer bassline energy with 'Best Friend'",
+     "url": "https://www.beatportal.com/articles/1499504-chad-harrison-delivers-summer-bassline-energy-with-best-friend"
+    },
+    {
+     "label": "MB Artists: Chad Harrison",
+     "url": "https://www.mbartists.co.uk/artists/chadharrison"
+    },
+    {
+     "label": "Qobuz: Chad Harrison releases",
+     "url": "https://www.qobuz.com/us-en/interpreter/harrisonchad-10003825757/3825757"
+    },
+    {
+     "label": "Songkick: Chad Harrison at Stealth",
+     "url": "https://www.songkick.com/concerts/43456194-chad-harrison-at-stealth"
+    }
+   ],
+   "audio": "audio/2026-12-14-dj-chad-harrison.mp3",
+   "audioSecs": 99
+  },
+  {
+   "id": "2026-12-14-dj-jumpin-jack-frost",
+   "week": "2026-12-14",
+   "section": "dj",
+   "name": "Jumpin Jack Frost",
+   "kind": "DJ",
+   "genre": "dnb",
+   "headline": "Jumpin Jack Frost joins Bush Doctor's Boxing Day blowout",
+   "standfirst": "The Brixton jungle pioneer behind V Recordings and the anthem Burial plays Nottingham's longest-running jungle promoter's Christmas party at NG-ONE.",
+   "paras": [
+    "Jumpin Jack Frost is Nigel Thompson, born in Brixton, south London, in 1967. He started out as a box boy and mic man for the Frontline sound system, then took up DJing in 1987. Funk and hip hop came first, then acid house. In the late 1980s he played the Carwash raves alongside Grooverider, Fabio and Bryan Gee, and he was a resident at The Fridge in Brixton.",
+    "In 1993 he and Bryan Gee founded V Recordings. The label was the first to back the Bristol sound, signing Roni Size, Krust and DJ Die, and it also put out early records by Dillinja, Ed Rush & Optical and Adam F. Its sub-label Philly Blunt released Burial in 1994, a record Frost made as Leviticus. The track became a jungle anthem and reached the UK singles chart when FFRR reissued it in 1995. A 30th-anniversary edition followed in 2026, alongside a documentary.",
+    "He is known for energetic sets heavy on scratching. On radio he spent years on Kiss and now presents a jungle show on Mi-Soul. In 2017 he published his autobiography, Big, Bad and Heavy, and he has spoken openly about mental health since.",
+    "The Nottingham connection is Bush Doctor. Arms and Crucial set up the promotion in 1993 after meeting as teenagers at Rock City, where they were into breakdancing. Over three decades it has put on jungle nights here and at venues such as Bagleys in London.",
+    "Its Christmas Bash at NG-ONE starts at 8pm on Saturday 26 December and runs until 6:30am. There are three rooms of old-school jungle and heavyweight drum & bass. Our listing has Frost alongside Grooverider, Benny Page and DJ SS, plus a long list of local DJs and MCs; check the final line-up with the promoter. Last entry is 1:30am, and it is 18+."
    ],
    "facts": [
     {
      "k": "Real name",
-     "v": "Steve Helstrip"
+     "v": "Nigel Thompson"
     },
     {
      "k": "From",
-     "v": "York"
-    },
-    {
-     "k": "Breakthrough",
-     "v": "Synaesthesia (1999); Fly Away mix UK no. 28 in 2000"
+     "v": "Brixton, London (born 1967)"
     },
     {
      "k": "Label",
-     "v": "Adjusted Music"
+     "v": "Co-founded V Recordings with Bryan Gee, 1993"
     },
     {
-     "k": "Debut album",
-     "v": "Escape (2016, Future Sound of Egypt)"
+     "k": "Anthem",
+     "v": "Burial, as Leviticus (1994)"
+    },
+    {
+     "k": "Radio",
+     "v": "Jungle show on Mi-Soul; formerly Kiss"
     }
    ],
-   "local": "The Thrillseekers with Lisa Pin-Up and Anne Savage, NG-ONE, Fri 1 Jan 2027",
+   "local": "Bush Doctor Christmas Bash, NG-ONE, Sat 26 Dec 2026, 8pm to 6:30am (last entry 1:30am, 18+)",
    "listen": [
     {
-     "title": "Connected 02 - Four Hour Vinyl Only Set",
-     "url": "https://www.mixcloud.com/thethrillseekers/connected-02-four-hour-vinyl-only-set/",
-     "platform": "Mixcloud",
-     "by": "The Thrillseekers (official)",
-     "posted": "2020"
+     "label": "J J FROST - JUNGLE WARFARE",
+     "url": "https://www.mixcloud.com/jjfrost2/frost-jungle-warfare/"
     },
     {
-     "title": "The Thrillseekers Live From FSOE Stage, Tomorrowland 2017",
-     "url": "https://www.mixcloud.com/thethrillseekers/the-thrillseekers-live-from-fsoe-stage-tomorrowland-2017/",
-     "platform": "Mixcloud",
-     "by": "The Thrillseekers (official)",
-     "posted": "2017"
+     "label": "J J FROST Live on Mi-soul radio - May 15th 2026 (Liquid)",
+     "url": "https://www.mixcloud.com/jjfrost2/j-j-frost-live-on-mi-soul-radio-may-15th-2026/"
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Thrillseekers",
-    "https://ra.co/dj/thrillseekers/biography",
-    "https://www.mixcloud.com/thethrillseekers/"
+    {
+     "label": "Wikipedia: Jumpin Jack Frost",
+     "url": "https://en.wikipedia.org/wiki/Jumpin_Jack_Frost"
+    },
+    {
+     "label": "V Recordings: Jumpin Jack Frost",
+     "url": "https://vrecordings.com/artist/jumpin-jack-frost"
+    },
+    {
+     "label": "LeftLion: Bushdoctor on the evolution of jungle music",
+     "url": "https://leftlion.co.uk/features/2023/08/we-talk-to-nottingham-based-promotors-bushdoctor-about-the-evolution-of-jungle-music/"
+    },
+    {
+     "label": "NG-ONE: Bush Doctor Christmas Bash",
+     "url": "https://www.ngone.club/event/bush-doctor-christmas-bash/"
+    }
    ],
-   "audio": "audio/2026-12-07-dj-the-thrillseekers.mp3",
-   "audioSecs": 97
+   "audio": "audio/2026-12-14-dj-jumpin-jack-frost.mp3",
+   "audioSecs": 128
   },
   {
-   "id": "2026-12-07-spot-wes-baggaley",
-   "week": "2026-12-07",
-   "section": "spotlight",
-   "name": "Wes Baggaley",
-   "kind": "Rising DJ",
+   "id": "2026-12-14-dj-anne-savage",
+   "week": "2026-12-14",
+   "section": "dj",
+   "name": "Anne Savage",
+   "kind": "DJ",
    "genre": "electronic",
-   "headline": "Wes Baggaley: a 'DJ's DJ' at The Model",
-   "standfirst": "He has spent three decades on club floors in the North West and London without becoming a household name. On Friday he plays Pleasure Promise Records' night at The Model.",
+   "headline": "Anne Savage starts 2027 at NG-ONE",
+   "standfirst": "An original Tidy Girl and a fixture of hard house for more than three decades, she joins Insomniacz's New Year's Day trance party.",
    "paras": [
-    "Wes Baggaley was born and raised in Wigan. He started DJing in the mid-1990s at after-parties, playing records he had been collecting, and learned the craft in Manchester bars after moving there in the late 1990s. In 2000 he landed a residency at a gay club's bar, bringing his own turntables. He moved to London in 2010.",
-    "In London he became a regular in the queer underground, playing Horse Meat Disco, Chapter 10 and Dalston Superstore. With Dan Beaumont he co-founded Bottom Heavy, a residents-only house party at Superstore, which reached its eighth year in 2025. His bio also lists Berghain, Robert Johnson, FOLD, Glastonbury's NYC Downlow and Houghton. He has held radio residencies at Rinse FM and Netil Radio and now hosts shows on NTS. Mixmag has called him a \"DJ's DJ\".",
-    "His sets move between rough house, techno, EBM, acid, garage and industrial, and he sometimes plays dedicated post-punk and industrial sets. He has put out only a few records, including the single Murder, a track on a Killekill compilation and a remix for Manpower's MeMeMe label. He also has a noise project called Operation Spanner.",
-    "In Nottingham he plays Pleasure Promise Records' night at The Model on Friday 11 December, alongside Conflict Bureau and No Caller ID. The London date the following night has been cancelled, so this is the place to catch him."
+    "Anne Savage was born in Burnley, Lancashire, in 1969 and grew up in the Ribble Valley. As a child she learned classical guitar, and in the late 1980s she played guitar in the punk band 53rd State. Her official biography says she got into DJing through the free-party scene of the early 1990s.",
+    "Her first big residency was at Angels in Burnley. She later held one at Vague in Leeds and played regularly at Tidy, Slinky, Frenzy and Storm. With Lisa Lashes, Lisa Pin-Up and Rachel Auburn she made up the original Tidy Girls, and her bio calls their Tidy Girls EP one of the best-selling hard house releases of its time.",
+    "She has made more than 100 records, for labels such as Tidy, Nukleuz, Riot and Goodgreef. I Need A Man reached number six on the UK dance chart in 2000, and Hellraiser made the UK singles chart in 2003. She has been in DJ Magazine's Top 100 DJs several times, and the Independent on Sunday once named her the only woman in its top ten British club DJs. In 2002 she coached a classical musician into a club DJ for Channel 4's Faking It, and the episode won a BAFTA.",
+    "Away from the decks she races Supermoto and organises the Scottish Supermoto Championship. She also works with the Plug'Em campaign on preventing tinnitus and is studying for a doctorate in noise safety in the music industry. She now lives in Aberdeen.",
+    "On New Year's Day she plays Insomniacz's Mission: NYD2027 at NG-ONE, which has three rooms of trance, classics and harder sounds from 3pm to 2am. Bryan Kearney tops the bill with The Thrillseekers, her old Tidy Girls partner Lisa Pin-Up and Luvstruck. Last entry is midnight."
    ],
    "facts": [
     {
      "k": "From",
-     "v": "Wigan, now London-based"
-    },
-    {
-     "k": "Party",
-     "v": "Bottom Heavy (with Dan Beaumont), Dalston Superstore"
-    },
-    {
-     "k": "Radio",
-     "v": "NTS; formerly Rinse FM and Netil Radio"
+     "v": "Burnley, Lancashire (born 1969); now Aberdeen"
     },
     {
      "k": "Sound",
-     "v": "House, techno, EBM, acid, industrial"
-    }
-   ],
-   "local": "Pleasure Promise Records presents: Conflict Bureau (with Wes Baggaley, No Caller ID), The Model, Fri 11 Dec 2026",
-   "listen": [
-    {
-     "title": "Wes Baggaley 27th October 2026",
-     "url": "https://www.nts.live/mobile/shows/wes-baggaley/episodes/wes-baggaley-27th-october-2026",
-     "platform": "NTS",
-     "by": "NTS Radio",
-     "posted": "2026-10-27"
+     "v": "Hard house and hard trance"
     },
     {
-     "title": "In The Mix & interview: Wes Baggaley with Bottom Heavy",
-     "url": "https://www.juno.co.uk/junodaily/?p=180875",
-     "platform": "Juno Daily",
-     "by": "Juno Daily",
-     "posted": "Jan 2024"
+     "k": "Crew",
+     "v": "Original Tidy Girls"
+    },
+    {
+     "k": "Chart",
+     "v": "I Need A Man, UK dance no. 6 (2000)"
+    },
+    {
+     "k": "Releases",
+     "v": "100+, on Tidy, Nukleuz, Riot and more"
+    }
+   ],
+   "local": "Insomniacz Mission: NYD2027 (Bryan Kearney, The Thrillseekers, Lisa Pin-Up, Anne Savage, Luvstruck), NG-ONE, Fri 1 Jan 2027, 3pm to 2am",
+   "listen": [
+    {
+     "label": "Anne Savage NEW mix Live from Affinity 22/4/2017",
+     "url": "https://m.soundcloud.com/anne/anne-savage-new-mix-live-from-affinity-2242017"
+    },
+    {
+     "label": "Anne Savage \"Sheffield Sunset Mix\" Live 9/10/13 on Where'sNorth / Future Music FM",
+     "url": "https://soundcloud.com/anne/anne-savage-sheffield-sunset"
     }
    ],
    "sources": [
-    "https://ja.ra.co/dj/wesbaggaley/biography",
-    "https://ra.co/dj/wesbaggaley",
-    "https://www.juno.co.uk/junodaily/?p=180875",
-    "https://mixmag.net/feature/in-session-wes-baggaley",
-    "https://rinse.fm/shows/wes-baggaley",
-    "https://www.nts.live/mobile/shows/wes-baggaley/episodes/wes-baggaley-27th-october-2026",
-    "https://www.technoairlines.com/event/pleasure-promise-records-presents-conflict-bureau-the-model-2026-12-11"
+    {
+     "label": "Wikipedia: Anne Savage (DJ)",
+     "url": "https://en.wikipedia.org/wiki/Anne_Savage_(DJ)"
+    },
+    {
+     "label": "Anne Savage: official biography",
+     "url": "https://djannesavage.com/anne-savage-biography/"
+    },
+    {
+     "label": "Skiddle: Insomniacz Mission:NYD2027",
+     "url": "https://www.skiddle.com/whats-on/Nottingham/NG-ONE/Insomniacz-MissionNYD2027/42671718/"
+    },
+    {
+     "label": "Songkick: The Thrillseekers tour dates",
+     "url": "https://www.songkick.com/artists/40009-thrillseekers/calendar"
+    }
    ],
-   "audio": "audio/2026-12-07-spot-wes-baggaley.mp3",
-   "audioSecs": 101
+   "audio": "audio/2026-12-14-dj-anne-savage.mp3",
+   "audioSecs": 119
+  },
+  {
+   "id": "2026-12-14-spot-benji-303",
+   "week": "2026-12-14",
+   "section": "spotlight",
+   "name": "Benji 303",
+   "kind": "Rising DJ",
+   "genre": "electronic",
+   "headline": "Benji 303 brings the acid to a free New Year's Eve",
+   "standfirst": "An underground acid techno DJ and label boss who usually plays free parties and festivals, he is on the bill for Subworx's free bass night at The Robin Hood.",
+   "paras": [
+    "Benji 303 is a UK-based acid techno DJ and producer. Most of his work happens underground, at club nights, festivals and free parties around Europe. He has played in France, Spain, Poland, the Netherlands, Sardinia and Ireland, as well as across Britain, and Boomtown booked him for its 2025 festival. Back in 2017, Skiddle described him as a regular at the Leeds rave night Riff Raff.",
+    "He has spent around 15 years in the studio and released hundreds of tracks. Some have come out on established acid labels such as Stay Up Forever, Hydraulix and Cluster. He also runs his own: 303 Alliance, a vinyl label he started in 2014, and Alliance Digital. A newer imprint, Sonic Iration, adds dub and reggae to the acid techno sound. His bios say he has had support from Chris Liberator, D.A.V.E. The Drummer and Perc, and VTSS played his and Al Mac's track Rust Bucket on her NTS show.",
+    "In Nottingham he is one of about a dozen DJs at Subworx's Bass Invasion on New Year's Eve at The Robin Hood. Entry is free, and the night is put on with Doji, Quadrant, Ultrasound and friends. Doji Dan, Mark Allen, DJ D2, NG Roots, Alice & Ella and Phasix are among the others on the poster. The start time has not been confirmed yet."
+   ],
+   "facts": [
+    {
+     "k": "Sound",
+     "v": "Acid techno"
+    },
+    {
+     "k": "Labels",
+     "v": "Runs 303 Alliance (vinyl, since 2014), Alliance Digital, Sonic Iration"
+    },
+    {
+     "k": "Released on",
+     "v": "Stay Up Forever, Hydraulix, Cluster"
+    },
+    {
+     "k": "Played",
+     "v": "Free parties, clubs and festivals across Europe; booked for Boomtown 2025"
+    }
+   ],
+   "local": "Subworx @ Bass Invasion: New Year's Eve (free), The Robin Hood, Thu 31 Dec 2026, start time TBC",
+   "listen": [
+    {
+     "label": "Interruption Mix Series 009: Benji303",
+     "url": "https://soundcloud.com/interruption909/interruption-mix-series-009-benji303"
+    },
+    {
+     "label": "Benji303 - Northern Acid Power Hour Live Set (January 2026)",
+     "url": "https://m.soundcloud.com/benji303/benji303-northern-acid-power-hour-live-set-january-2026"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Boomtown: Benji303",
+     "url": "https://www.boomtownfair.co.uk/artist/benji303"
+    },
+    {
+     "label": "Skiddle: Benji303 artist page",
+     "url": "https://www.skiddle.com/artists/benji303-123584595/"
+    },
+    {
+     "label": "Skiddle: Benji 303 at Remedy (2017)",
+     "url": "https://skiddle.com/news/all/BENJI-303-at-REMEDY-06th-July/31558"
+    },
+    {
+     "label": "NTS: Benji303",
+     "url": "https://www.nts.live/artists/237253-benji303"
+    }
+   ],
+   "audio": "audio/2026-12-14-spot-benji-303.mp3",
+   "audioSecs": 91
   }
  ],
  "links": {
@@ -7003,6 +6388,54 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/2vDY2Yryh9xnmbfpbxpcL0",
     "checked": "2026-12-12"
+   }
+  ],
+  "girlband": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/3QSwq9CQMjqe01RtbKqz0F",
+    "checked": "2026-12-14"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/artist/1733702419",
+    "checked": "2026-12-14"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://girlbandofficialchannel.bandcamp.com/community",
+    "checked": "2026-12-14"
+   }
+  ],
+  "make strangers": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4tEJ0tPvMVHONxxvOk1wOS",
+    "checked": "2026-12-14"
+   },
+   {
+    "label": "Bandcamp: Underestimated",
+    "url": "https://makestrangers.bandcamp.com/track/underestimated",
+    "checked": "2026-12-14"
+   }
+  ],
+  "ben mcelroy": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/2e1vp24JZbFDPOAk0m9GGk",
+    "checked": "2026-12-14"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://benmcelroy.bandcamp.com/live",
+    "checked": "2026-12-14"
+   }
+  ],
+  "blu syrup": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/blu-syrup/1714183762",
+    "checked": "2026-12-14"
    }
   ]
  },
@@ -9022,9 +8455,9 @@
  ],
  "djStoryTheme": "Top 3 DJs this month",
  "spotlight": {
-  "key": "wes baggaley",
-  "story": "2026-12-07-spot-wes-baggaley",
-  "week": "2026-12-07"
+  "key": "benji 303",
+  "story": "2026-12-14-spot-benji-303",
+  "week": "2026-12-14"
  },
  "analytics": {
   "goatcounter": "dazthefoot"
