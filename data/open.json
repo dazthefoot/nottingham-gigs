@@ -18,7 +18,7 @@
    "blurb": "Nottingham's long-running weekly open mic, going since 2009. Open to all kinds of setups.",
    "url": "https://www.rescuerooms.com/bar-events/",
    "source": "Rescue Rooms",
-   "checked": "2026-12-07"
+   "checked": "2026-12-15"
   },
   {
    "id": "om-sumac",
@@ -145,6 +145,110 @@
    "blurb": "Sunday evening jazz jam at the city's jazz club. Tickets and details are on Gigantic.",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-12-20-17-00",
    "source": "Gigantic (Peggy's Skylight)",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "om-fox-grapes-jam",
+   "kind": "jam",
+   "name": "Weird Foxy Jams",
+   "venue": "Fox and Grapes",
+   "area": "Sneinton",
+   "rule": {
+    "type": "nth",
+    "n": 2,
+    "day": 0
+   },
+   "time": "17:00",
+   "price": "",
+   "how": "Turn up and play. Performers get a free drink",
+   "kit": "House instruments available",
+   "slot": "",
+   "blurb": "Monthly open mic and jam session run with That Weird Shop.",
+   "url": "https://www.castlerockbrewery.co.uk/regular-events/",
+   "source": "Castle Rock Brewery",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "om-embankment-owd-boots",
+   "kind": "mic",
+   "name": "Owd Boots Social Acoustic Night",
+   "venue": "The Embankment",
+   "area": "Arkwright Street",
+   "rule": {
+    "type": "nth",
+    "n": 2,
+    "day": 2
+   },
+   "time": "19:00",
+   "price": "Free",
+   "how": "",
+   "kit": "",
+   "slot": "",
+   "blurb": "Monthly live folk night with open mic sessions.",
+   "url": "https://www.castlerockbrewery.co.uk/regular-events/",
+   "source": "Castle Rock Brewery",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "od-bread-bitter-vinyl",
+   "kind": "decks",
+   "name": "Vinyl Night",
+   "venue": "Bread and Bitter",
+   "area": "Mapperley",
+   "rule": {
+    "type": "nth",
+    "n": 3,
+    "day": 0
+   },
+   "time": "19:00",
+   "price": "Free",
+   "how": "Bring your own records. First come, first served",
+   "kit": "House turntable and sound system",
+   "slot": "20 minutes",
+   "blurb": "Play your own vinyl to the pub. All music welcome.",
+   "url": "https://www.castlerockbrewery.co.uk/regular-events/",
+   "source": "Castle Rock Brewery",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "om-poppy-pint",
+   "kind": "mic",
+   "name": "Open Mic Night",
+   "venue": "Poppy and Pint",
+   "area": "Lady Bay",
+   "rule": {
+    "type": "nth",
+    "n": 1,
+    "day": 0
+   },
+   "time": "20:00",
+   "price": "",
+   "how": "Performers get a drink on the house",
+   "kit": "",
+   "slot": "",
+   "blurb": "Monthly open mic presented by Jimmy Evans, 8pm until close.",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/poppy-and-pint/",
+   "source": "Castle Rock Brewery",
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "om-lillie-langtrys",
+   "kind": "mic",
+   "name": "Open Mic Night",
+   "venue": "Lillie Langtry's",
+   "area": "South Sherwood Street",
+   "dates": [
+    "2026-12-15"
+   ],
+   "time": "20:00",
+   "until": "00:00",
+   "price": "",
+   "how": "",
+   "kit": "",
+   "slot": "",
+   "blurb": "City-centre pub open mic.",
+   "url": "https://www.greatlocalpubs.co.uk/lillie-langtrys-nottingham/events/open-mic-night",
+   "source": "Lillie Langtry's",
    "checked": "2026-12-15"
   }
  ]

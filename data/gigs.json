@@ -305,6 +305,33 @@
    "note": "13 Notts DJs raising money to restore the Golden Fleece. Ticket holders and guest list only, pay what you feel, 7pm to 2am"
   },
   {
+   "id": "ts15b-1",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "7eventh Sea",
+   "support": "Eyelid, Vordane",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/7eventh-sea-tickets/nottingham-the-mist-rolling-inn/2026-12-18-19-00",
+   "source": "Gigantic",
+   "price": 10,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-27",
+   "date": "2026-12-18",
+   "time": "19:30",
+   "artist": "Live DJ Social: Hemulen Soundz",
+   "support": "Hemulen Soundz",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-2-2026-12-18/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n100",
    "date": "2026-12-18",
    "time": "20:00",
@@ -328,6 +355,19 @@
    "source": "Skiddle",
    "price": 0,
    "free": true
+  },
+  {
+   "id": "ts15b-51",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "Swollen",
+   "venue": "The Embankment",
+   "genre": "indie",
+   "url": "https://www.castlerockbrewery.co.uk/events/live-music-swollen-embankment/",
+   "source": "Castle Rock Brewery",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-112",
@@ -452,6 +492,19 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-13",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "artist": "Rick Parfitt Jnr and The RPJ Band",
+   "support": "The Fun Boy 2",
+   "venue": "The Big Shed",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/rick-parfitt-jr-the-rpj-band-tickets/nottingham-the-big-shed-at-the-trent-navigation/2026-12-19-18-00",
+   "source": "Gigantic",
+   "price": 15,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n127",
    "date": "2026-12-19",
    "time": "19:00",
@@ -568,6 +621,18 @@
    "source": "Rescue Rooms"
   },
   {
+   "id": "ts15b-43",
+   "date": "2026-12-20",
+   "time": "",
+   "artist": "Kitewing",
+   "venue": "Poppy and Pint",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43332381-kitewing-at-poppy-and-pint",
+   "source": "Songkick",
+   "price": 15,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-80",
    "date": "2026-12-20",
    "time": "13:00",
@@ -594,13 +659,13 @@
   {
    "id": "ts15-136",
    "date": "2026-12-20",
-   "time": "18:30",
+   "time": "19:30",
    "artist": "The Christmas Concert",
    "support": "Amplify, Carlton Male Voice Choir",
    "venue": "Albert Hall",
    "genre": "pop",
-   "url": "https://www.gigantic.com/the-christmas-concert-tickets/nottingham-the-albert-hall/2026-12-20-18-30",
-   "source": "Gigantic",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-20T19%3A30%3A00-the-christmas-concert-carlton-male-voice-choir",
+   "source": "Albert Hall",
    "verified": "2026-12-15"
   },
   {
@@ -625,6 +690,17 @@
    "source": "Rescue Rooms",
    "verified": "2026-12-10",
    "lowTickets": true
+  },
+  {
+   "id": "ts15b-72",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "artist": "The Best of Bublé: Home for Christmas",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-21T19%3A30%3A00-the-best-of-bubl-home-for-christmas",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
   },
   {
    "id": "n105",
@@ -804,6 +880,19 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-53",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "artist": "New Year's Eve Party: The New Originals",
+   "venue": "Bread and Bitter",
+   "genre": "pop",
+   "url": "https://www.castlerockbrewery.co.uk/events/new-years-eve-bread-bitter/",
+   "source": "Castle Rock Brewery",
+   "price": 10,
+   "note": "Tickets sold over the bar; price includes two drinks up to £5 each",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n034",
    "date": "2026-12-31",
    "time": "19:00",
@@ -826,6 +915,31 @@
    "support": "Gaskin, Ellia Jaya, Boss Priester, Micah Baxter, Alicea Büttgen",
    "price": 27,
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15b-3",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "artist": "A-tota-so",
+   "support": "Trigger thumb, Soaper",
+   "venue": "The Mist Rolling Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43566157-atotaso-at-mist",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-52",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "artist": "90s New Year's Party: Pesky Alligators",
+   "venue": "The Embankment",
+   "genre": "indie",
+   "url": "https://www.castlerockbrewery.co.uk/events/90s-new-years-party-at-embankment/",
+   "source": "Castle Rock Brewery",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-113",
@@ -936,6 +1050,19 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15b-24",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "artist": "Irish Traditional Session",
+   "venue": "Malt Cross",
+   "genre": "folk",
+   "url": "https://maltcross.co.uk/events/irish-traditional-session-2027-01-03/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n038",
    "date": "2027-01-07",
    "time": "",
@@ -956,6 +1083,18 @@
    "url": "https://www.bodeganottingham.com/gigs/girlband-2/",
    "source": "The Bodega",
    "lowTickets": true
+  },
+  {
+   "id": "ts15b-4",
+   "date": "2027-01-08",
+   "time": "",
+   "artist": "Pillow Fort",
+   "venue": "The Mist Rolling Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43545616-pillow-fort-at-mist",
+   "source": "Songkick",
+   "price": 12,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-86",
@@ -991,6 +1130,33 @@
    "url": "https://www.gigantic.com/tony-kofi-quartet-celebrates-lou-dona-tickets/nottingham-peggy-s-skylight/2027-01-09-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-2",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "artist": "Scoundrel Found",
+   "support": "The Days of Tomorrow, Zadkiel",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/scoundrel-found-the-mist-rolling-inn-tickets/nottingham-the-mist-rolling-inn/2026-11-29-19-00",
+   "source": "Gigantic",
+   "price": 6,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-31",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "artist": "Live DJ Social: Mista Shotta",
+   "support": "Mista Shotta",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-2027-01-09/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
    "verified": "2026-12-15"
   },
   {
@@ -1071,6 +1237,18 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-5",
+   "date": "2027-01-15",
+   "time": "",
+   "artist": "the telephones",
+   "venue": "The Mist Rolling Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43525318-telephones-at-mist-rolling-inn",
+   "source": "Songkick",
+   "price": 10,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-92",
    "date": "2027-01-15",
    "time": "18:00",
@@ -1105,14 +1283,28 @@
    "soldOut": true
   },
   {
+   "id": "ts15b-28",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "artist": "Live DJ Social: Hemulen Soundz",
+   "support": "Hemulen Soundz",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-2-2027-01-15/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-1",
    "date": "2027-01-15",
    "time": "20:00",
    "artist": "Quadrophenia Night",
    "venue": "Rescue Rooms",
    "genre": "indie",
-   "url": "https://www.alttickets.com/quadrophenia-night-tickets/nottingham-rescue-rooms/2027-01-15-20-00",
-   "source": "Alt Tickets",
+   "url": "https://www.rescuerooms.com/gigs/quadrophenia-night-3/",
+   "source": "Rescue Rooms",
    "verified": "2026-12-15"
   },
   {
@@ -1172,7 +1364,8 @@
    "genre": "indie",
    "url": "https://gigantic.com/calaveras-live-at-the-grove-nottingham-tickets/nottingham-the-grove/2027-01-16-19-00",
    "source": "Gigantic",
-   "support": "Litmus Paper, Itch"
+   "support": "Litmus Paper, Itch",
+   "soldOut": true
   },
   {
    "id": "ts15-94",
@@ -1378,6 +1571,20 @@
    "price": 26
   },
   {
+   "id": "ts15b-34",
+   "date": "2027-01-22",
+   "time": "19:30",
+   "artist": "Live DJ Social: Dirty Disco Sound System",
+   "support": "Dirty Disco Sound System",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-5-2027-01-22/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n051",
    "date": "2027-01-23",
    "time": "",
@@ -1397,6 +1604,18 @@
    "genre": "pop",
    "url": "https://www.thepalais.co.uk/events/day-fever-23-01-2027",
    "source": "The Palais"
+  },
+  {
+   "id": "ts15b-17",
+   "date": "2027-01-23",
+   "time": "15:00",
+   "artist": "An Afternoon of Indie",
+   "venue": "Saltbox",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/f6w9khyt/nottingham-an-afternoon-of-indie-indie-for-the-over-30s-sat-23rd-january-3pm-7pm",
+   "source": "Fatsoma",
+   "price": 11,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-99",
@@ -1454,6 +1673,28 @@
    "url": "https://www.songkick.com/concerts/43231641-david-ramirez-at-old-cold-store",
    "source": "Songkick",
    "price": 19
+  },
+  {
+   "id": "ts15b-73",
+   "date": "2027-01-23",
+   "time": "19:30",
+   "artist": "The Music of Michael & The Jacksons: Candlelight Concert",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-01-23T19%3A30%3A00-the-music-of-michael-the-jacksons-the-candlelight-concert",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-37",
+   "date": "2027-01-23",
+   "time": "22:00",
+   "artist": "Fluid DNB: Liquid Funk & Jungle Rollers",
+   "venue": "K-TWO Bar",
+   "genre": "dnb",
+   "url": "https://www.ngone.club/event/fluid-dnb-liquid-funk-jungle-rollers-k-two/",
+   "source": "NG-ONE",
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-100",
@@ -1874,6 +2115,19 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-38",
+   "date": "2027-01-31",
+   "time": "17:00",
+   "artist": "Georgie",
+   "venue": "The Vat and Fiddle",
+   "genre": "folk",
+   "url": "https://www.castlerockbrewery.co.uk/events/georgie-vat-fiddle/",
+   "source": "Castle Rock Brewery",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-106",
    "date": "2027-01-31",
    "time": "18:00",
@@ -2096,6 +2350,31 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15b-40",
+   "date": "2027-02-06",
+   "time": "15:00",
+   "artist": "Rock City in the 90's: Day Party",
+   "support": "DJ Spiky Mike",
+   "venue": "The Black Cherry Lounge",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/rock-city-in-the-90s-tickets/nottingham-the-black-cherry-lounge/2027-02-06-15-00",
+   "source": "Alt Tickets",
+   "price": 6,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-50",
+   "date": "2027-02-06",
+   "time": "16:00",
+   "artist": "Restless",
+   "venue": "Ye Olde Salutation Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43538760-restless-at-ye-olde-salutation-inn",
+   "source": "Songkick",
+   "price": 20,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n110",
    "date": "2027-02-06",
    "time": "18:30",
@@ -2120,6 +2399,29 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-18",
+   "date": "2027-02-06",
+   "time": "19:00",
+   "artist": "Sex Pistols Exposé + Total Clash",
+   "venue": "Saltbox",
+   "genre": "heavy",
+   "url": "https://www.fatsoma.com/e/jn58sfgz/sex-pistols-expos%C3%A9-total-clash",
+   "source": "Fatsoma",
+   "price": 15,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-42",
+   "date": "2027-02-06",
+   "time": "22:30",
+   "artist": "4Play: Garage & Basslines",
+   "venue": "Tunnel Club",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/The-Tunnel-Club-Nottingham/4Play-Presents-Garage--Basslines/42751084/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "r10",
    "date": "2027-02-06",
    "time": "23:00",
@@ -2131,6 +2433,19 @@
    "support": "FINKY, Bougz, Freddie Powell, Dom Simmons, Marshy Lobbz, Cluzza",
    "price": 8,
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15b-25",
+   "date": "2027-02-07",
+   "time": "15:00",
+   "artist": "Irish Traditional Session",
+   "venue": "Malt Cross",
+   "genre": "folk",
+   "url": "https://maltcross.co.uk/events/irish-traditional-session-2027-02-07/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "w716",
@@ -2151,6 +2466,18 @@
    "genre": "folk",
    "url": "https://www.bodeganottingham.com/gigs/dessie-magee/",
    "source": "The Bodega"
+  },
+  {
+   "id": "ts15b-6",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Sigils UK",
+   "support": "Structure Moderne, Tiny Forehead",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43541710-sigils-uk-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "g43",
@@ -2345,6 +2672,20 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-32",
+   "date": "2027-02-13",
+   "time": "19:30",
+   "artist": "Live DJ Social: Mista Shotta",
+   "support": "Mista Shotta",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-2027-02-13/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w743",
    "date": "2027-02-14",
    "time": "",
@@ -2353,6 +2694,17 @@
    "genre": "folk",
    "url": "https://www.rescuerooms.com/gigs/noah-gundersen/",
    "source": "Rescue Rooms"
+  },
+  {
+   "id": "ts15b-58",
+   "date": "2027-02-14",
+   "time": "",
+   "artist": "Edgar Macias Quintet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43574903-edgar-macias-quintet-at-peggys-skylight",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "n137",
@@ -2384,6 +2736,18 @@
    "url": "https://www.thepalais.co.uk/events/spanish-love-songs-16-02-2027",
    "source": "The Palais",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15b-7",
+   "date": "2027-02-16",
+   "time": "",
+   "artist": "Mrs Frighthouse",
+   "support": "She The Throne, Holy Wounds",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43490811-mrs-frighthouse-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "t03",
@@ -2474,6 +2838,17 @@
    "source": "The Bodega"
   },
   {
+   "id": "ts15b-74",
+   "date": "2027-02-18",
+   "time": "18:15",
+   "artist": "Luther Vandross: Candlelight Concert",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-02-18T18%3A15%3A00-luther-vandross-the-candlelight-concert",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w734",
    "date": "2027-02-18",
    "time": "19:00",
@@ -2530,6 +2905,18 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-54",
+   "date": "2027-02-19",
+   "time": "",
+   "artist": "The Bones of J.R. Jones",
+   "support": "Conchúr White",
+   "venue": "The Old Cold Store",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43235911-bones-of-jr-jones-at-old-cold-store",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w710",
    "date": "2027-02-19",
    "time": "18:30",
@@ -2561,6 +2948,31 @@
    "genre": "indie",
    "url": "https://gigantic.com/dekker-tickets/nottingham-the-grove/2027-02-19-19-00",
    "source": "Gigantic"
+  },
+  {
+   "id": "ts15b-29",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "artist": "Live DJ Social: Hemulen Soundz",
+   "support": "Hemulen Soundz",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-2-2027-02-19/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-75",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "artist": "The Music of Bruce Springsteen: Candlelight Concert",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-02-19T19%3A30%3A00-the-music-of-bruce-springsteen-the-candlelight-concert",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
   },
   {
    "id": "w711",
@@ -2638,6 +3050,28 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43490946-eville-at-rough-trade-nottingham",
    "source": "Songkick"
+  },
+  {
+   "id": "ts15b-44",
+   "date": "2027-02-21",
+   "time": "",
+   "artist": "Jennifer Reid",
+   "venue": "Poppy and Pint",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43518978-jennifer-reid-at-poppy-and-pint",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-59",
+   "date": "2027-02-21",
+   "time": "",
+   "artist": "David Broad",
+   "venue": "Peggy's Skylight",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43574901-david-broad-at-peggys-skylight",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "w712",
@@ -2827,6 +3261,20 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-35",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "artist": "Live DJ Social: Dirty Disco Sound System",
+   "support": "Dirty Disco Sound System",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-5-2027-02-26/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w725",
    "date": "2027-02-27",
    "time": "",
@@ -2846,6 +3294,39 @@
    "genre": "heavy",
    "url": "https://www.rescuerooms.com/gigs/blind-channel-2/",
    "source": "Rescue Rooms"
+  },
+  {
+   "id": "ts15b-8",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "Plastic Heart",
+   "venue": "The Mist Rolling Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43492740-plastic-heart-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-60",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "Judy Carmichael",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43574898-judy-carmichael-at-peggys-skylight",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-62",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "Reggae Orchestra",
+   "venue": "The Nest",
+   "genre": "reggae",
+   "url": "https://www.songkick.com/concerts/43524854-reggae-orchestra-at-nest",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "lz01",
@@ -2885,6 +3366,18 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-19",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "artist": "Mantra: A Bring Me The Horizon Tribute",
+   "venue": "Saltbox",
+   "genre": "heavy",
+   "url": "https://www.fatsoma.com/e/hjidyknv/mantra-a-bring-me-the-horizon-tribute-saltbox-nottingham",
+   "source": "Fatsoma",
+   "price": 15,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu16",
    "date": "2027-02-27",
    "time": "22:00",
@@ -2908,6 +3401,17 @@
    "url": "https://www.fatsoma.com/e/i9e4gv72/romance-the-sound-the-1975-club-night",
    "source": "Fatsoma",
    "price": 5,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-61",
+   "date": "2027-02-28",
+   "time": "",
+   "artist": "Edgar Macias Quintet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.songkick.com/concerts/43574894-edgar-macias-quintet-at-peggys-skylight",
+   "source": "Songkick",
    "verified": "2026-12-15"
   },
   {
@@ -3072,6 +3576,17 @@
    "support": "ten56., Oceans Ate Alaska, Face Yourself"
   },
   {
+   "id": "ts15b-20",
+   "date": "2027-03-05",
+   "time": "19:00",
+   "artist": "Britallica (Britney Spears Metal Tribute)",
+   "venue": "Saltbox",
+   "genre": "heavy",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Saltbox---Live-Music%2C-Bar-And-Kitchen/Britallica-Britney-Spears-Metal-Tribute---Saltbox-Nottingham/42472697/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu24",
    "date": "2027-03-05",
    "time": "19:30",
@@ -3157,6 +3672,39 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15b-9",
+   "date": "2027-03-06",
+   "time": "",
+   "artist": "Wailing Banshee",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43527284-wailing-banshee-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-21",
+   "date": "2027-03-06",
+   "time": "",
+   "artist": "Definitely Oasis",
+   "venue": "Saltbox",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43461784-definitely-oasis-at-saltbox-bar",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-63",
+   "date": "2027-03-06",
+   "time": "",
+   "artist": "The Big Indie Fest 2027",
+   "venue": "The Nest",
+   "genre": "indie",
+   "url": "https://www.songkick.com/festivals/3742083-big-indie-fest/id/43567575-the-big-indie-fest-2027",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w774",
    "date": "2027-03-06",
    "time": "19:30",
@@ -3201,6 +3749,19 @@
    "source": "Songkick",
    "support": "Eastfield",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15b-26",
+   "date": "2027-03-07",
+   "time": "15:00",
+   "artist": "Irish Traditional Session",
+   "venue": "Malt Cross",
+   "genre": "folk",
+   "url": "https://maltcross.co.uk/events/irish-traditional-session-2027-03-07/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "tu32",
@@ -3367,6 +3928,18 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15b-64",
+   "date": "2027-03-12",
+   "time": "",
+   "artist": "Million Moons and Maebe",
+   "support": "Mountainscape",
+   "venue": "The Carousel",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43476957-million-moons-at-carousel",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu35",
    "date": "2027-03-12",
    "time": "18:30",
@@ -3436,6 +4009,20 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-33",
+   "date": "2027-03-13",
+   "time": "19:30",
+   "artist": "Live DJ Social: Mista Shotta",
+   "support": "Mista Shotta",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-2027-03-13/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu39",
    "date": "2027-03-14",
    "time": "",
@@ -3446,6 +4033,17 @@
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post (shows act, date, venue); no gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15b-10",
+   "date": "2027-03-14",
+   "time": "",
+   "artist": "Perpetual Paradox",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43556178-perpetual-paradox-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu38",
@@ -3503,6 +4101,29 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-46",
+   "date": "2027-03-17",
+   "time": "",
+   "artist": "Catrin Finch & Aoife Ní Bhriain",
+   "venue": "Lakeside Arts",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43556541-catrin-finch-and-aoife-ni-bhriain-at-lakeside-arts",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-70",
+   "date": "2027-03-17",
+   "time": "",
+   "artist": "Everything Everything",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://dice.fm/event/8vewb2-everything-everything-live-performance-17th-mar-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE",
+   "note": "There is also a matinee",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "m07",
    "date": "2027-03-17",
    "time": "19:00",
@@ -3548,6 +4169,73 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-11",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Helgrind",
+   "venue": "The Mist Rolling Inn",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43483859-helgrind-at-mist-rolling-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-22",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Dirty Sound Magnet",
+   "venue": "Saltbox",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43384905-dirty-sound-magnet-at-salt-box",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-55",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Rosalie Cunningham",
+   "venue": "The Old Cold Store",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43384493-rosalie-cunningham-at-old-cold-store",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-65",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Bryan Bielanski",
+   "venue": "The Carousel",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43381367-bryan-bielanski-at-carousel",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-66",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Freya Beer",
+   "venue": "The Chapel at The Angel",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43513860-freya-beer-at-angel-microbrewery",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-67",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Watkin Sharkey",
+   "support": "Veduna",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43574943-watkin-sharkey-at-grove",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-11",
    "date": "2027-03-19",
    "time": "18:30",
@@ -3578,6 +4266,32 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-bodega/the-intersphere/7536158",
    "source": "Ents24"
+  },
+  {
+   "id": "ts15b-30",
+   "date": "2027-03-19",
+   "time": "19:30",
+   "artist": "Live DJ Social: Hemulen Soundz",
+   "support": "Hemulen Soundz",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-2-2027-03-19/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-56",
+   "date": "2027-03-20",
+   "time": "",
+   "artist": "999",
+   "support": "Knock Off, Tinseltown Rebellion",
+   "venue": "The Old Cold Store",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43457727-999-at-old-cold-store",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-13",
@@ -3611,6 +4325,29 @@
    "url": "https://dice.fm/event/yy2aap-trampolene-live-signing-21st-mar-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15b-57",
+   "date": "2027-03-21",
+   "time": "",
+   "artist": "Jess Silk",
+   "support": "Joe Solo",
+   "venue": "The Old Cold Store",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43275400-jess-silk-at-old-cold-store",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-68",
+   "date": "2027-03-21",
+   "time": "",
+   "artist": "Brave Rival",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43434202-brave-rival-at-bodega",
+   "source": "Songkick",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu40",
@@ -3657,6 +4394,19 @@
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post; no gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15b-69",
+   "date": "2027-03-24",
+   "time": "",
+   "artist": "AJJ",
+   "support": "Good Luck",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43354761-ajj-at-bodega",
+   "source": "Songkick",
+   "soldOut": true,
+   "verified": "2026-12-15"
   },
   {
    "id": "p03",
@@ -3717,6 +4467,20 @@
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post; no gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15b-36",
+   "date": "2027-03-26",
+   "time": "19:30",
+   "artist": "Live DJ Social: Dirty Disco Sound System",
+   "support": "Dirty Disco Sound System",
+   "venue": "Malt Cross",
+   "genre": "electronic",
+   "url": "https://maltcross.co.uk/events/live-dj-social-dirty-disco-sound-system-5-2027-03-26/",
+   "source": "Malt Cross",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-16",
@@ -3894,6 +4658,17 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-76",
+   "date": "2027-04-03",
+   "time": "19:30",
+   "artist": "The Music of Prince: Candlelight Concert",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-04-03T19%3A30%3A00-the-music-of-prince-the-candlelight-concert",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu43",
    "date": "2027-04-05",
    "time": "",
@@ -3958,6 +4733,18 @@
    "source": "Songkick"
   },
   {
+   "id": "ts15b-39",
+   "date": "2027-04-07",
+   "time": "",
+   "artist": "Doris Brendel + Haze",
+   "venue": "The Vat and Fiddle",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43484458-haze-at-vat-and-fiddle",
+   "source": "Songkick",
+   "price": 15,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-25",
    "date": "2027-04-07",
    "time": "18:30",
@@ -3979,6 +4766,18 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "50 Years of Ruts music 1977–2027"
+  },
+  {
+   "id": "ts15b-12",
+   "date": "2027-04-07",
+   "time": "19:00",
+   "artist": "Kombynat Robotron",
+   "venue": "The Mist Rolling Inn",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43552395-kombynat-robotron-at-mist-rolling-inn",
+   "source": "Songkick",
+   "price": 16,
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-26",
@@ -4296,6 +5095,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15b-47",
+   "date": "2027-04-21",
+   "time": "19:30",
+   "artist": "Flook",
+   "venue": "Lakeside Arts",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43513625-flook-at-lakeside",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-33",
    "date": "2027-04-22",
    "time": "18:30",
@@ -4304,6 +5114,18 @@
    "genre": "indie",
    "url": "https://www.alttickets.com/cherryholt-tickets/nottingham-rescue-rooms/2027-04-22-18-30",
    "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-23",
+   "date": "2027-04-22",
+   "time": "18:30",
+   "artist": "Froglord",
+   "venue": "Saltbox",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43565202-froglord-at-saltbox-bar",
+   "source": "Songkick",
+   "price": 12,
    "verified": "2026-12-15"
   },
   {
@@ -4351,6 +5173,17 @@
    "source": "Albert Hall",
    "note": "Billed 'Onóir Live'; tickets via Eventbrite (price shown only in EUR)",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15b-41",
+   "date": "2027-04-23",
+   "time": "21:00",
+   "artist": "Rock City in the 90's",
+   "venue": "The Black Cherry Lounge",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/rock-city-in-the-90s-tickets/nottingham-the-black-cherry-lounge/2027-04-23-21-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu50",
@@ -4631,6 +5464,18 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-14",
+   "date": "2027-05-07",
+   "time": "19:00",
+   "artist": "The Christians",
+   "venue": "The Big Shed",
+   "genre": "jazz",
+   "url": "https://www.fatsoma.com/e/gcslilfn/the-christians-live-in-nottingham",
+   "source": "Fatsoma",
+   "price": 27.5,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w755",
    "date": "2027-05-08",
    "time": "",
@@ -4672,6 +5517,17 @@
    "genre": "heavy",
    "url": "https://www.alttickets.com/tonight-alive-tickets/nottingham-rock-city/2027-05-08-19-30",
    "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-77",
+   "date": "2027-05-08",
+   "time": "19:30",
+   "artist": "A Night to Remember: Motown Show",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-08T19%3A30%3A00-a-night-to-remember-motown-show",
+   "source": "Albert Hall",
    "verified": "2026-12-15"
   },
   {
@@ -4790,6 +5646,17 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15b-71",
+   "date": "2027-05-15",
+   "time": "14:00",
+   "artist": "Joel Corry (Extended Set)",
+   "venue": "Binks Yard",
+   "genre": "electronic",
+   "url": "https://binksyard.com/event/joel-corry-extended-set/",
+   "source": "Binks Yard",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-44",
    "date": "2027-05-15",
    "time": "18:30",
@@ -4880,6 +5747,17 @@
    "source": "The Palais"
   },
   {
+   "id": "ts15b-78",
+   "date": "2027-05-21",
+   "time": "18:15",
+   "artist": "An Orchestral Tribute to Queen",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-21T18%3A15%3A00-an-orchestral-tribute-to-queen",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-49",
    "date": "2027-05-21",
    "time": "18:30",
@@ -4899,6 +5777,19 @@
    "genre": "folk",
    "url": "https://www.alttickets.com/noble-jacks-tickets/nottingham-the-bodega/2027-05-21-19-00",
    "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-15",
+   "date": "2027-05-21",
+   "time": "19:00",
+   "artist": "Enjoy The Silence UK: A Tribute to Depeche Mode",
+   "support": "Cathedra",
+   "venue": "The Big Shed",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/3e7jbrql/enjoy-the-silence-uk-a-tribute-to-depeche-mode",
+   "source": "Fatsoma",
+   "price": 15,
    "verified": "2026-12-15"
   },
   {
@@ -4948,6 +5839,17 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-79",
+   "date": "2027-05-22",
+   "time": "19:30",
+   "artist": "The Music of Whitney: Candlelight Concert",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-22T19%3A30%3A00-the-music-whitney-the-candlelight-concert",
+   "source": "Albert Hall",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "e14",
    "date": "2027-05-23",
    "time": "19:30",
@@ -4967,6 +5869,18 @@
    "genre": "heavy",
    "url": "https://www.alttickets.com/dead-by-april-memphis-may-fire-co-headline-tickets/nottingham-rescue-rooms/2027-05-25-17-30",
    "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15b-49",
+   "date": "2027-05-25",
+   "time": "19:00",
+   "artist": "Bay City Rollers",
+   "venue": "Theatre Royal",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43503371-bay-city-rollers-at-theatre-royal",
+   "source": "Songkick",
+   "price": 33,
    "verified": "2026-12-15"
   },
   {
@@ -5147,6 +6061,18 @@
    "support": "LEBA"
   },
   {
+   "id": "ts15b-16",
+   "date": "2027-06-11",
+   "time": "19:00",
+   "artist": "Then Jerico",
+   "venue": "The Big Shed",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/k8p1mpre/then-jerico-40th-anniversary-tour",
+   "source": "Fatsoma",
+   "price": 25,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "ts15-154",
    "date": "2027-06-15",
    "time": "",
@@ -5257,6 +6183,18 @@
    "verified": "2026-12-15"
   },
   {
+   "id": "ts15b-48",
+   "date": "2027-08-18",
+   "time": "18:30",
+   "artist": "Rak-Su",
+   "venue": "Nottingham Arts Theatre",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43560918-raksu-at-nottingham-arts-theatre",
+   "source": "Songkick",
+   "price": 33,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a20",
    "date": "2027-08-21",
    "time": "",
@@ -5278,6 +6216,17 @@
    "source": "Royal Concert Hall",
    "note": "No Marti No Party Tour. Date/time from ents24 https://www.ents24.com/nottingham-events/theatre-royal-and-royal-concert-hall/marti-pellow/7553072; trch page from WebSearch (title only)",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15b-45",
+   "date": "2027-08-29",
+   "time": "11:30",
+   "artist": "The Foolhardy Folk Festival 2027: Beans on Toast",
+   "venue": "Arboretum Bandstand",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/the-foolhardy-folk-festival-tickets/nottingham-arboretum-garden-bar-and-bandstand/2027-08-29-11-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "ts15-58",
@@ -6378,6 +7327,208 @@
    "lat": 52.953865,
    "lon": -1.14056,
    "blurb": "Retro record and clothing shop named after Factory Records. Free in-store DJ sets on the first weekend of every month while you dig for vinyl, CDs and tapes."
+  },
+  {
+   "name": "The Mist Rolling Inn",
+   "url": "https://songkick.com/venues/4596754-mist-rolling-inn",
+   "area": "Derby Road",
+   "cap": "",
+   "source": "Songkick",
+   "kind": "small",
+   "address": "78 Derby Road",
+   "postcode": "NG1 5FD",
+   "blurb": "Derby Road pub with a basement gig room for metal, punk and indie. The basement has no step-free access."
+  },
+  {
+   "name": "The Big Shed",
+   "url": "",
+   "area": "Meadow Lane",
+   "cap": "",
+   "source": "",
+   "kind": "small",
+   "address": "The Trent Navigation, 17 Meadow Lane",
+   "postcode": "NG2 3HS",
+   "blurb": "Live room at The Trent Navigation pub, with touring names and tribute nights."
+  },
+  {
+   "name": "Saltbox",
+   "url": "https://skiddle.com/whats-on/Nottingham/Saltbox",
+   "area": "Bolero Square",
+   "cap": "",
+   "source": "Skiddle",
+   "kind": "small",
+   "address": "Bolero Square",
+   "postcode": "NG1 1LY",
+   "blurb": "Live music bar and kitchen hosting touring bands, tributes and comedy."
+  },
+  {
+   "name": "Malt Cross",
+   "url": "https://maltcross.co.uk/events/",
+   "area": "St James's Street",
+   "cap": "",
+   "source": "Official site",
+   "kind": "bar",
+   "address": "St James's Street",
+   "postcode": "NG1 6FG",
+   "blurb": "City-centre bar with regular live DJ socials and a monthly Irish traditional session."
+  },
+  {
+   "name": "K-TWO Bar",
+   "url": "https://www.ngone.club/events/",
+   "area": "Lower Parliament Street",
+   "cap": "",
+   "source": "Official site",
+   "kind": "bar",
+   "address": "76-80 Lower Parliament Street",
+   "postcode": "NG1 1EH",
+   "blurb": "Bar next to NG-ONE with its own smaller club nights.",
+   "lat": 52.954346,
+   "lon": -1.14122
+  },
+  {
+   "name": "The Vat and Fiddle",
+   "url": "https://www.castlerockbrewery.co.uk/events/",
+   "area": "Queensbridge Road",
+   "cap": "",
+   "source": "Castle Rock Brewery",
+   "kind": "small",
+   "address": "12 Queensbridge Road",
+   "postcode": "NG2 1NB",
+   "blurb": "Castle Rock pub with free Sunday live music and occasional ticketed gigs."
+  },
+  {
+   "name": "The Black Cherry Lounge",
+   "url": "https://www.alttickets.com/venue/nottingham/the-black-cherry-lounge",
+   "area": "Talbot Street",
+   "cap": "",
+   "source": "Alt Tickets",
+   "kind": "club",
+   "address": "8 Talbot Street",
+   "postcode": "NG1 5GG",
+   "blurb": "Talbot Street room that hosts DJ Spiky Mike's Rock City in the 90's parties."
+  },
+  {
+   "name": "Tunnel Club",
+   "url": "https://ticket247.co.uk/Venue/11432",
+   "area": "St James's Street",
+   "cap": "",
+   "source": "Ticket247",
+   "kind": "club",
+   "address": "28 St James's Street",
+   "postcode": "NG1 6FG",
+   "blurb": "City-centre nightclub with garage, bassline and themed club nights."
+  },
+  {
+   "name": "Poppy and Pint",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/poppy-and-pint/",
+   "area": "Lady Bay",
+   "cap": "",
+   "source": "Castle Rock Brewery",
+   "kind": "small",
+   "address": "Pierrepont Road",
+   "postcode": "NG2 5DX",
+   "blurb": "Castle Rock pub with ticketed gigs and a monthly open mic."
+  },
+  {
+   "name": "Arboretum Bandstand",
+   "url": "",
+   "area": "Arboretum",
+   "cap": "",
+   "source": "",
+   "kind": "big",
+   "address": "Waverley Street",
+   "postcode": "NG7 4HF",
+   "blurb": "Garden bar and bandstand in the park, home of The Foolhardy Folk Festival."
+  },
+  {
+   "name": "Lakeside Arts",
+   "url": "https://www.lakesidearts.org.uk/",
+   "area": "University Park",
+   "cap": "",
+   "source": "Official site",
+   "kind": "big",
+   "address": "University Park",
+   "postcode": "NG7 2RD",
+   "blurb": "The University of Nottingham's arts centre, with folk, jazz and classical concerts."
+  },
+  {
+   "name": "Nottingham Arts Theatre",
+   "url": "",
+   "area": "George Street",
+   "cap": "",
+   "source": "",
+   "kind": "big",
+   "address": "12b George Street",
+   "postcode": "NG1 3BE",
+   "blurb": "City-centre theatre that also hosts touring music shows."
+  },
+  {
+   "name": "Theatre Royal",
+   "url": "https://www.trch.co.uk/",
+   "area": "Theatre Square",
+   "cap": "",
+   "source": "Official site",
+   "kind": "big",
+   "address": "Theatre Square",
+   "postcode": "NG1 5ND",
+   "blurb": "Historic theatre next to the Royal Concert Hall, with occasional music nights.",
+   "lat": 52.9557,
+   "lon": -1.1518
+  },
+  {
+   "name": "Lillie Langtry's",
+   "url": "https://www.greatlocalpubs.co.uk/lillie-langtrys-nottingham/contact",
+   "area": "South Sherwood Street",
+   "cap": "",
+   "source": "Official site",
+   "kind": "bar",
+   "address": "4 South Sherwood Street",
+   "postcode": "NG1 4BY",
+   "blurb": "City-centre pub that hosts open mic nights."
+  },
+  {
+   "name": "Ye Olde Salutation Inn",
+   "url": "https://labs.songkick.com/venues/4437664-old-salutation-inn",
+   "area": "Hounds Gate",
+   "cap": "",
+   "source": "Songkick",
+   "kind": "small",
+   "address": "Hounds Gate",
+   "postcode": "NG1 7AA",
+   "blurb": "Known as The Sal. Rock and metal pub with live bands."
+  },
+  {
+   "name": "The Embankment",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/embankment/",
+   "area": "Arkwright Street",
+   "cap": "",
+   "source": "Castle Rock Brewery",
+   "kind": "small",
+   "address": "282-284 Arkwright Street",
+   "postcode": "NG2 2GR",
+   "blurb": "Castle Rock pub with free bands, a monthly blues night and an acoustic open mic."
+  },
+  {
+   "name": "Fox and Grapes",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
+   "area": "Sneinton",
+   "cap": "",
+   "source": "Castle Rock Brewery",
+   "kind": "bar",
+   "address": "21 Southwell Road",
+   "postcode": "NG1 1DL",
+   "blurb": "Castle Rock pub that hosts the monthly Weird Foxy Jams."
+  },
+  {
+   "name": "Bread and Bitter",
+   "url": "https://www.castlerockbrewery.co.uk/pubs/bread-and-bitter/",
+   "area": "Mapperley",
+   "cap": "",
+   "source": "Castle Rock Brewery",
+   "kind": "bar",
+   "address": "153-155 Woodthorpe Drive",
+   "postcode": "NG3 5JL",
+   "blurb": "Mapperley pub with a bring-your-own vinyl night and live music."
   }
  ],
  "storyTheme": "On the bill",
