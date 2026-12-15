@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:00:00Z",
+ "generated": "2026-12-15T04:00:00Z",
  "weekOf": "2026-12-14",
  "summary": "This week: Kate Rusby's 21st Christmas show at the Royal Concert Hall on Friday, bassline from Chad Harrison at Stealth, and Bush Doctor's Boxing Day jungle bash at NG-ONE. Plan ahead for Davoli at The Grove on 23 January and Sunn O))) at Rock City on 28 April.",
  "gigs": [
@@ -25,6 +25,19 @@
    "support": "Super Mega Death Robot, Julia Rose"
   },
   {
+   "id": "ts15-107",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "artist": "Ruby Tuesday Live: Drinking With Lucy, Evening Plans, Billo Buckers",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/3zq336l3/ruby-tuesday-live-ft-drinking-with-lucy-evening-plans-billo-buckers-more-tbc",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "r05",
    "date": "2026-12-16",
    "time": "19:00",
@@ -46,6 +59,17 @@
    "url": "https://gigantic.com/fem-frequencies-tickets/nottingham-the-grove/2026-12-16-19-00",
    "source": "Gigantic",
    "support": "Sophie Odira, Franziska Meszar"
+  },
+  {
+   "id": "ts15-77",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "Impossible Conversations",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/impossible-conversations-tickets/nottingham-peggy-s-skylight/2026-12-16-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "w760",
@@ -91,6 +115,18 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2026-12-17T19:00:00-christmas-with-carly-paoli",
    "source": "Albert Hall"
+  },
+  {
+   "id": "ts15-78",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "\"Smile\" at Christmas: Nat King Cole and Gregory Porter",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/smile-at-christmas-the-magic-of-nat-king-cole-and-gregory-porter-tickets/nottingham-peggy-s-skylight/2026-12-17-19-00",
+   "source": "Gigantic",
+   "soldOut": true,
+   "verified": "2026-12-15"
   },
   {
    "id": "n022",
@@ -158,16 +194,6 @@
    "source": "Songkick"
   },
   {
-   "id": "n100",
-   "date": "2026-12-18",
-   "time": "",
-   "artist": "The Saving Graces",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43542144-saving-graces-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
    "id": "r06",
    "date": "2026-12-18",
    "time": "18:00",
@@ -178,6 +204,18 @@
    "source": "Fatsoma",
    "support": "Marsolo, M-High, J Wave, Watchers, Alicea Büttgen, Luke Hayes",
    "price": 11.25
+  },
+  {
+   "id": "ts15-108",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "artist": "What Would Dolly Do? Country Clubnight",
+   "venue": "Billy Bootleggers",
+   "genre": "folk",
+   "url": "https://www.fatsoma.com/e/rn31ih2l/what-would-dolly-do-country-clubnight-nottingham",
+   "source": "Fatsoma",
+   "price": 8,
+   "verified": "2026-12-15"
   },
   {
    "id": "e04",
@@ -267,6 +305,19 @@
    "note": "13 Notts DJs raising money to restore the Golden Fleece. Ticket holders and guest list only, pay what you feel, 7pm to 2am"
   },
   {
+   "id": "n100",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "The Saving Graces",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/qy48buaw/the-saving-graces-live-billy-s",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w772",
    "date": "2026-12-18",
    "time": "20:00",
@@ -279,24 +330,65 @@
    "free": true
   },
   {
-   "id": "n101",
+   "id": "ts15-112",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "artist": "Santa's Skankout",
+   "venue": "Secret Vault",
+   "genre": "dnb",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Santas-Skankout/43008580/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-115",
+   "date": "2026-12-18",
+   "time": "21:30",
+   "artist": "Aftershock x Nudancegrooves: Florentia",
+   "support": "Florentia",
+   "venue": "Nottingham Secret Garden",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Nottingham-Secret-Garden/Aftershock-x-Nudancegrooves-FLORENTIA-Secret-Garden-Nottingham/43145972/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-109",
+   "date": "2026-12-18",
+   "time": "23:00",
+   "artist": "The Goodness: Fridays @ Billy's",
+   "venue": "Billy Bootleggers",
+   "genre": "jazz",
+   "url": "https://www.fatsoma.com/e/9ig6g040/the-goodness-fridays-billy-s",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-161",
    "date": "2026-12-19",
    "time": "",
+   "artist": "Punk 4 The Homeless",
+   "support": "Devoid, A Kick in the Bits, Cheated, Planet Cake, Smear, Rhythm Eaters, Wrong Numbers, My Mate's Band",
+   "venue": "Bunkers Hill",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/concerts/43571328-punk-4-the-homeless-at-bunkers-hill-inn",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "n101",
+   "date": "2026-12-19",
+   "time": "14:00",
    "artist": "Ricky",
    "venue": "Billy Bootleggers",
    "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524851-ricky-at-billy-bootleggers",
-   "source": "Songkick"
-  },
-  {
-   "id": "n102",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "Slick",
-   "venue": "Billy Bootleggers",
-   "genre": "indie",
-   "url": "https://www.songkick.com/concerts/43524852-slick-at-billy-bootleggers",
-   "source": "Songkick"
+   "url": "https://www.fatsoma.com/e/7t2xlyze/ricky-the-retros",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
   },
   {
    "id": "c06",
@@ -322,6 +414,18 @@
    "free": true
   },
   {
+   "id": "ts15-117",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "artist": "Martin Kemp's Back to the 80s Xmas Party",
+   "venue": "Unit 13",
+   "genre": "pop",
+   "url": "https://www.fatsoma.com/e/btpve9je/martin-kemp-s-back-to-the-80-s-xmas-party-nottingham",
+   "source": "Fatsoma",
+   "price": 26.4,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "gf02",
    "date": "2026-12-19",
    "time": "18:00",
@@ -334,6 +438,18 @@
    "free": true,
    "price": 0,
    "note": "Free live music, 6pm to 11pm, on day two of the fundraiser to restore the pub. Cash donations welcome"
+  },
+  {
+   "id": "ts15-79",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "artist": "Alexandra & Tom Ridout Quintet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/alexandra-tom-ridout-quintet-cannonball-adderley-at-the-lighthouse-tickets/nottingham-peggy-s-skylight/2026-12-19-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "n127",
@@ -382,6 +498,43 @@
    "id": "w731"
   },
   {
+   "id": "ts15-155",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "artist": "Bama Lama Sing Song",
+   "venue": "The Palais",
+   "genre": "pop",
+   "url": "https://www.thepalais.co.uk/events/bama-lama-sing-song-19-12-2026",
+   "source": "The Palais",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "n102",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "artist": "Slick",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/zyydrzyp/slick-and-the-dealing-devils-live-billy-s",
+   "source": "Fatsoma",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-118",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "artist": "Drop The Pressure",
+   "venue": "Unit 13",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/k4c4jd59/unit-13-presents-drop-the-pressure",
+   "source": "Fatsoma",
+   "price": 8,
+   "lowTickets": true,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n029",
    "date": "2026-12-19",
    "time": "22:30",
@@ -415,6 +568,17 @@
    "source": "Rescue Rooms"
   },
   {
+   "id": "ts15-80",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "artist": "Rollo Markee Trio",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/rollo-markee-trio-tickets/nottingham-peggy-s-skylight/2026-12-20-13-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n103",
    "date": "2026-12-20",
    "time": "16:00",
@@ -428,6 +592,29 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-136",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "artist": "The Christmas Concert",
+   "support": "Amplify, Carlton Male Voice Choir",
+   "venue": "Albert Hall",
+   "genre": "pop",
+   "url": "https://www.gigantic.com/the-christmas-concert-tickets/nottingham-the-albert-hall/2026-12-20-18-30",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-81",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "artist": "in//motion",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/in-motion-tickets/nottingham-peggy-s-skylight/2026-12-21-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w737",
    "date": "2026-12-21",
    "time": "19:30",
@@ -436,7 +623,8 @@
    "genre": "pop",
    "url": "https://www.rescuerooms.com/gigs/fleetwood-bac-3-rescue-rooms-nottingham-tickets-2026/",
    "source": "Rescue Rooms",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "lowTickets": true
   },
   {
    "id": "n105",
@@ -459,6 +647,18 @@
    "source": "Royal Concert Hall",
    "price": 27.5,
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-82",
+   "date": "2026-12-22",
+   "time": "20:30",
+   "artist": "Frank Cognoscenti sings Sinatra",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/frank-cognoscenti-tickets/nottingham-peggy-s-skylight/2026-12-22-20-30",
+   "source": "Gigantic",
+   "note": "Late show; the 6pm early show is sold out",
+   "verified": "2026-12-15"
   },
   {
    "id": "n031",
@@ -496,6 +696,40 @@
    "note": "Jungle/D&B Christmas special, 3 rooms till 6:30am, 18+. Room 2: Mr Quest, Shelldown & Lolly, Shellz & Hooper, Skandal, Uni of D&B (Alex P), Trent Bass (Exto), Jangala showcase, T Flex & Neville G, Dun E, Don Carlos & Seymour, Diameter & Ellem3nt. Old Skool Zone: Nebula, Raz & Didi, Corrosive, Skyylab, Gaza P"
   },
   {
+   "id": "ts15-129",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "artist": "Bassline Reloaded Meets Groove City",
+   "venue": "NG-ONE",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/NG-One-Club/Bassline-Reloaded-Meets-Groove-City/43048342/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-83",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "artist": "Possum Head",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-12-29-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-84",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "artist": "Gemma & The Travellers",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/gemma-the-travellers-tickets/nottingham-peggy-s-skylight/2026-12-30-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "e05",
    "date": "2026-12-31",
    "time": "",
@@ -522,6 +756,18 @@
    "note": "Free New Year's Eve bass night from Subworx, Doji, Quadrant, Ultrasound and friends. Start time to be confirmed"
   },
   {
+   "id": "ts15-110",
+   "date": "2026-12-31",
+   "time": "12:00",
+   "artist": "Billy's Big Fun New Year's Eve: The Sundown Boys",
+   "support": "Vincent Flatts Final Drive, DJ Dom Gourlay",
+   "venue": "Billy Bootleggers",
+   "genre": "indie",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/Billys-Big-Fun-Bottomless-NYE/43183940/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "c07",
    "date": "2026-12-31",
    "time": "15:00",
@@ -531,6 +777,31 @@
    "url": "https://rock-city.co.uk/gigs/day-fever-new-years-eve/",
    "source": "Rock City",
    "price": 16
+  },
+  {
+   "id": "ts15-85",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "artist": "Me & Mr Jones: New Year's Eve",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/me-mr-jones-tickets/nottingham-peggy-s-skylight/2026-12-31-18-00",
+   "source": "Gigantic",
+   "soldOut": true,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-124",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "artist": "New Year's Eve ft Philip George",
+   "support": "Philip George",
+   "venue": "Calluna",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/o0uovw8y/nye-2026-ft-philip-george",
+   "source": "Fatsoma",
+   "price": 9,
+   "verified": "2026-12-15"
   },
   {
    "id": "n034",
@@ -557,6 +828,42 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-113",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "artist": "Afta Dark x Hypa: New Year's Eve",
+   "support": "Jentzen, Tom Shorterz, Rory Howard, Liam Moloney, Rosie Allen, Tommy Jamz",
+   "venue": "Secret Vault",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/AFTA-DARK-x-HYPA-Nottingham---NYE/42624431/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-125",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "artist": "The Bodega's NYE House Party",
+   "venue": "The Bodega",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/xa5izg7m/the-bodega-s-nye-house-party",
+   "source": "Fatsoma",
+   "price": 7.5,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-126",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "artist": "Rock City Presents: New Year's Eve Countdown",
+   "venue": "Rock City",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/xojp3gkq/rock-city-presents-the-new-years-eve-countdown-2026-31-12-26",
+   "source": "Fatsoma",
+   "price": 22,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n035",
    "date": "2026-12-31",
    "time": "22:00",
@@ -566,6 +873,42 @@
    "url": "https://www.fatsoma.com/e/6x2rvrbm/big-fat-rave-nye-1st-headliner-zero",
    "source": "Fatsoma",
    "price": 17.5
+  },
+  {
+   "id": "ts15-116",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "artist": "Secret Garden Rave: New Year's Eve",
+   "support": "RSquared, Louca's Groove",
+   "venue": "Nottingham Secret Garden",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Nottingham-Secret-Garden/NYE---Secret-Garden-Rave-W-RSquared--Loucas-Groove/43189918/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-119",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "artist": "Unit 13: New Year's Eve",
+   "venue": "Unit 13",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/1qizwje1/unit-13-nye-2026-sold-out",
+   "source": "Fatsoma",
+   "soldOut": true,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-123",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "artist": "The Cell Sessions: New Year's Eve",
+   "venue": "The Cell",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/9cnctfgi/unit-13-presents-the-cell-sessions-nye-26",
+   "source": "Fatsoma",
+   "price": 8,
+   "verified": "2026-12-15"
   },
   {
    "id": "n036",
@@ -611,7 +954,20 @@
    "venue": "The Bodega",
    "genre": "indie",
    "url": "https://www.bodeganottingham.com/gigs/girlband-2/",
-   "source": "The Bodega"
+   "source": "The Bodega",
+   "lowTickets": true
+  },
+  {
+   "id": "ts15-86",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "artist": "Thomas Atlas",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/thomas-atlas-tickets/nottingham-peggy-s-skylight/2027-01-08-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "n039",
@@ -624,6 +980,52 @@
    "source": "Songkick",
    "support": "Lange, Rank 1, Agnelli & Nelson, The Space Brothers, Factor B, Marc West",
    "price": 25
+  },
+  {
+   "id": "ts15-87",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "artist": "Tony Kofi Quartet celebrates Lou Donaldson",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/tony-kofi-quartet-celebrates-lou-dona-tickets/nottingham-peggy-s-skylight/2027-01-09-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-88",
+   "date": "2027-01-10",
+   "time": "13:00",
+   "artist": "Peggy's House Band feat. Rachel Foster: A Tribute to Billie Holiday",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-10-13-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-89",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "artist": "Folkroom presents: One World Orchestra",
+   "venue": "Peggy's Skylight",
+   "genre": "folk",
+   "url": "https://www.gigantic.com/kirsty-merryn-tickets/nottingham-peggy-s-skylight/2027-01-10-18-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-137",
+   "date": "2027-01-10",
+   "time": "19:30",
+   "artist": "The Ultimate Eagles",
+   "venue": "Albert Hall",
+   "genre": "indie",
+   "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-01-10T19%3A30%3A00-the-ultimate-eagles",
+   "source": "Albert Hall",
+   "price": 33.27,
+   "verified": "2026-12-15"
   },
   {
    "id": "n040",
@@ -647,15 +1049,38 @@
    "source": "Ents24"
   },
   {
-   "id": "tu5",
+   "id": "ts15-90",
    "date": "2027-01-13",
    "time": "19:00",
-   "artist": "The Steepwater Band",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/the-steepwater-band/",
-   "source": "The Bodega",
-   "verified": "2026-12-08"
+   "artist": "Inês Loubet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-01-13-19-00-2395",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-91",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "artist": "Andrew Wood's Hammerhead",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-14-19-00-76397",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-92",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "artist": "Songbird: A Celebration of Eva Cassidy",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-15-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "n043",
@@ -680,6 +1105,52 @@
    "soldOut": true
   },
   {
+   "id": "ts15-1",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "Quadrophenia Night",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/quadrophenia-night-tickets/nottingham-rescue-rooms/2027-01-15-20-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-120",
+   "date": "2027-01-15",
+   "time": "22:30",
+   "artist": "Tempo: 2027 Opening Party",
+   "venue": "Unit 13",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/6fvkpahy/unit-13-tempo-2027-opening-party",
+   "source": "Fatsoma",
+   "price": 5.5,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-157",
+   "date": "2027-01-16",
+   "time": "",
+   "artist": "Palaye Royale (Acoustic + Signing)",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://dice.fm/event/lq8q3w-palaye-royale-acoustic-signing-16th-jan-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-93",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "artist": "Neil Angilley",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/neil-angilley-tickets/nottingham-peggy-s-skylight/2027-01-16-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "c08",
    "date": "2027-01-16",
    "time": "18:30",
@@ -702,6 +1173,28 @@
    "url": "https://gigantic.com/calaveras-live-at-the-grove-nottingham-tickets/nottingham-the-grove/2027-01-16-19-00",
    "source": "Gigantic",
    "support": "Litmus Paper, Itch"
+  },
+  {
+   "id": "ts15-94",
+   "date": "2027-01-17",
+   "time": "13:00",
+   "artist": "Peggy's House Band play Blues & Ballads",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-17-13-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-95",
+   "date": "2027-01-17",
+   "time": "18:00",
+   "artist": "Peggy's Spotlight: Floral Pattern, Reuben Paterson Trio",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-17-18-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "n130",
@@ -734,7 +1227,19 @@
    "genre": "indie",
    "url": "https://www.ents24.com/nottingham-events/the-bodega/cowboy-hunters/7542017",
    "source": "Ents24",
-   "support": "Bad Gravy"
+   "support": "Bad Gravy",
+   "soldOut": true
+  },
+  {
+   "id": "ts15-156",
+   "date": "2027-01-18",
+   "time": "19:30",
+   "artist": "James Marriott (Acoustic)",
+   "venue": "The Palais",
+   "genre": "indie",
+   "url": "https://www.thepalais.co.uk/events/james-marriott-acoustic-performance--18-01-2027",
+   "source": "The Palais",
+   "verified": "2026-12-15"
   },
   {
    "id": "n045",
@@ -746,6 +1251,17 @@
    "url": "https://dice.fm/event/l8p26p-this-is-the-kit-live-signing-20th-jan-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-96",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "artist": "Kat Abel and Leo Nathan",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-20-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "n046",
@@ -781,6 +1297,17 @@
    "price": 30
   },
   {
+   "id": "ts15-97",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "artist": "Funk In Deep Freeze",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-21-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n050",
    "date": "2027-01-22",
    "time": "",
@@ -790,6 +1317,18 @@
    "url": "https://dice.fm/event/bbg2av-the-mercians-stripped-back-signing-22nd-jan-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-98",
+   "date": "2027-01-22",
+   "time": "18:00",
+   "artist": "Alma Latina",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-22-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "n048",
@@ -824,7 +1363,8 @@
    "venue": "The Bodega",
    "genre": "indie",
    "url": "https://www.bodeganottingham.com/gigs/garage-flower/",
-   "source": "The Bodega"
+   "source": "The Bodega",
+   "soldOut": true
   },
   {
    "id": "n047",
@@ -857,6 +1397,18 @@
    "genre": "pop",
    "url": "https://www.thepalais.co.uk/events/day-fever-23-01-2027",
    "source": "The Palais"
+  },
+  {
+   "id": "ts15-99",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "artist": "Dennis Rollins & Tony Kofi Sextet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-23-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "w749",
@@ -902,6 +1454,17 @@
    "url": "https://www.songkick.com/concerts/43231641-david-ramirez-at-old-cold-store",
    "source": "Songkick",
    "price": 19
+  },
+  {
+   "id": "ts15-100",
+   "date": "2027-01-24",
+   "time": "13:00",
+   "artist": "Peggy's House Band: Titans of the Great American Songbook",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-24-13-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "a01",
@@ -993,7 +1556,8 @@
    "url": "https://rock-city.co.uk/gigs/black-stone-cherry-3/",
    "source": "Rock City",
    "pick": false,
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "lowTickets": true
   },
   {
    "id": "n058",
@@ -1032,6 +1596,30 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-101",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "artist": "Electric Gumbo",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-27-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-152",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "artist": "BBC Introducing in the East Midlands",
+   "support": "Cherry Stone, Isaac Neilson, Willow Bay",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/bbc-introducing-in-the-east-midlands-27-01-27/",
+   "source": "Metronome",
+   "price": 4.54,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n059",
    "date": "2027-01-28",
    "time": "18:30",
@@ -1045,6 +1633,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-102",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "artist": "Chris Bowden Quartet",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-28-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n060",
    "date": "2027-01-28",
    "time": "19:30",
@@ -1053,6 +1652,18 @@
    "genre": "indie",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/nightmare-of-you/7539218",
    "source": "Ents24"
+  },
+  {
+   "id": "ts15-103",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "artist": "Jeremy Sassoon & Friends",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-29-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
   },
   {
    "id": "n063",
@@ -1108,7 +1719,8 @@
    "genre": "indie",
    "url": "https://www.alttickets.com/pigeon-tickets/nottingham-rescue-rooms/2027-01-29-19-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "soldOut": true
   },
   {
    "id": "w730",
@@ -1160,6 +1772,18 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-104",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "artist": "Jamie Safir Trio",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-30-18-00",
+   "source": "Gigantic",
+   "note": "Early show; there is also a late show at 8:30pm",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "e07",
    "date": "2027-01-30",
    "time": "18:30",
@@ -1204,6 +1828,18 @@
    "price": 20
   },
   {
+   "id": "ts15-111",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "artist": "ILK Collective: Chambers Bday Bash with Bladerunner",
+   "support": "Bladerunner, DUN-E, STEVO",
+   "venue": "Billy Bootleggers",
+   "genre": "dnb",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/ILK-Collective-Presents-CHAMBERS-BDAY-BASH/42598372/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n067",
    "date": "2027-01-30",
    "time": "22:30",
@@ -1225,6 +1861,40 @@
    "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-105",
+   "date": "2027-01-31",
+   "time": "13:00",
+   "artist": "Pat McCarthy Quartet ft Shannon Reilly",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/pat-mccarthy-tickets/nottingham-peggy-s-skylight/2027-01-31-13-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-106",
+   "date": "2027-01-31",
+   "time": "18:00",
+   "artist": "Freddie Kofi & Friends: The Songwriter Collective",
+   "venue": "Peggy's Skylight",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-31-18-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-70",
+   "date": "2027-01-31",
+   "time": "19:00",
+   "artist": "vixxen",
+   "support": "hothunni, SJBRAVO",
+   "venue": "The Grove",
+   "genre": "hiphop",
+   "url": "https://www.gigantic.com/vixxen-tickets/nottingham-the-grove/2027-01-31-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "n069",
@@ -1439,6 +2109,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-71",
+   "date": "2027-02-06",
+   "time": "19:00",
+   "artist": "One Cab Presents: The Febrrruary Tour (Emo Night)",
+   "venue": "The Grove",
+   "genre": "heavy",
+   "url": "https://www.gigantic.com/one-cab-presents-the-febrrruary-tour-tickets/nottingham-the-grove/2027-02-06-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "r10",
    "date": "2027-02-06",
    "time": "23:00",
@@ -1584,6 +2265,18 @@
    "price": 18
   },
   {
+   "id": "ts15-127",
+   "date": "2027-02-12",
+   "time": "22:30",
+   "artist": "Devil's House: The Body Club Night",
+   "venue": "Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/2fmq26m1/devil-s-house-the-body-club-night-nottingham",
+   "source": "Fatsoma",
+   "price": 8,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "b06",
    "date": "2027-02-13",
    "time": "",
@@ -1636,7 +2329,20 @@
    "genre": "pop",
    "url": "https://www.alttickets.com/admt-tickets/nottingham-rescue-rooms/2027-02-13-18-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "lowTickets": true
+  },
+  {
+   "id": "ts15-72",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "artist": "Eleanor McGregor",
+   "support": "Junkyard Tornado, Sunny Grace",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/eleanor-mcgregor-tickets/nottingham-the-grove/2027-02-13-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "w743",
@@ -1813,6 +2519,17 @@
    "source": "The Bodega"
   },
   {
+   "id": "ts15-158",
+   "date": "2027-02-19",
+   "time": "",
+   "artist": "NOAHFINNCE (Acoustic + Signing)",
+   "venue": "Rough Trade",
+   "genre": "indie",
+   "url": "https://dice.fm/event/dlgm66-noahfinnce-acoustic-signing-19th-feb-rough-trade-nottingham-nottingham-tickets",
+   "source": "DICE",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w710",
    "date": "2027-02-19",
    "time": "18:30",
@@ -1853,7 +2570,8 @@
    "venue": "Rock City",
    "genre": "pop",
    "url": "https://rock-city.co.uk/gigs/keo/",
-   "source": "Rock City"
+   "source": "Rock City",
+   "soldOut": true
   },
   {
    "id": "w722",
@@ -1865,6 +2583,18 @@
    "url": "https://www.bodeganottingham.com/gigs/dargz/",
    "source": "The Bodega",
    "support": "NORY"
+  },
+  {
+   "id": "ts15-130",
+   "date": "2027-02-20",
+   "time": "15:00",
+   "artist": "Rum & Reggae Day Party",
+   "venue": "NG-ONE",
+   "genre": "reggae",
+   "url": "https://www.fatsoma.com/e/rlj5zl1r/rum-reggae-day-party-nottingham",
+   "source": "Fatsoma",
+   "price": 12.5,
+   "verified": "2026-12-15"
   },
   {
    "id": "e09",
@@ -1962,7 +2692,8 @@
    "venue": "The Bodega",
    "genre": "indie",
    "url": "https://www.bodeganottingham.com/gigs/danny-griffiths/",
-   "source": "The Bodega"
+   "source": "The Bodega",
+   "lowTickets": true
   },
   {
    "id": "w745",
@@ -1995,6 +2726,17 @@
    "url": "https://metronome.uk.com/events/scientist/",
    "source": "Metronome",
    "price": 25
+  },
+  {
+   "id": "ts15-73",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "artist": "NCY Milky Band",
+   "venue": "The Grove",
+   "genre": "jazz",
+   "url": "https://www.gigantic.com/ncy-milky-band-tickets/nottingham-the-grove/2027-02-24-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
   },
   {
    "id": "w723",
@@ -2073,6 +2815,18 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-159",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "artist": "VLMV",
+   "support": "Sulk Rooms",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/34056",
+   "source": "WeGotTickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w725",
    "date": "2027-02-27",
    "time": "",
@@ -2118,6 +2872,19 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-138",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "artist": "Wet Wet Wet",
+   "support": "Rebecca Ferguson",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://trch.co.uk/whats-on/wet-wet-wet-nhcf",
+   "source": "Royal Concert Hall",
+   "price": 42,
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu16",
    "date": "2027-02-27",
    "time": "22:00",
@@ -2130,6 +2897,18 @@
    "price": 16.5,
    "note": "Camo & Krooked 2-hour set, 22:00-05:00; general release £15 + £1.50 fee",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-128",
+   "date": "2027-02-27",
+   "time": "22:30",
+   "artist": "Romance: The Sound (The 1975 Club Night)",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.fatsoma.com/e/i9e4gv72/romance-the-sound-the-1975-club-night",
+   "source": "Fatsoma",
+   "price": 5,
+   "verified": "2026-12-15"
   },
   {
    "id": "tu18",
@@ -2179,6 +2958,17 @@
    "support": "Willow Bay, Michelle Laverick"
   },
   {
+   "id": "ts15-2",
+   "date": "2027-03-02",
+   "time": "19:00",
+   "artist": "Wes Banderson",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/wes-banderson-tickets/nottingham-the-bodega/2027-03-02-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n076",
    "date": "2027-03-03",
    "time": "",
@@ -2219,7 +3009,8 @@
    "url": "https://www.alttickets.com/ezra-collective-tickets/nottingham-rock-city/2027-03-03-18-30",
    "source": "Alt Tickets",
    "note": "Confirmed as direct WebSearch result (title shows Rock City 03/03/2027 18:30); page itself refused fetch",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "soldOut": true
   },
   {
    "id": "tu21",
@@ -2294,6 +3085,30 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15-114",
+   "date": "2027-03-05",
+   "time": "22:00",
+   "artist": "NGRecordings: Nottingham",
+   "support": "Trilla, Jermaine Trilloski, Zeds, Phaze, Barrett, Sono, Exto",
+   "venue": "Secret Vault",
+   "genre": "dnb",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/NGRecordings-Nottingham/43249820/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-121",
+   "date": "2027-03-05",
+   "time": "22:30",
+   "artist": "Dennis Quin",
+   "support": "Dennis Quin",
+   "venue": "Unit 13",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/1h02fe89/unit-13-presents-dennis-quin",
+   "source": "Fatsoma",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu27",
    "date": "2027-03-06",
    "time": "",
@@ -2303,7 +3118,8 @@
    "url": "https://www.songkick.com/concerts/43439830-nessa-barrett-at-nottingham-rock-city",
    "source": "Songkick",
    "support": "In Color",
-   "verified": "2026-12-08"
+   "verified": "2026-12-08",
+   "soldOut": true
   },
   {
    "id": "tu28",
@@ -2409,7 +3225,8 @@
    "pick": true,
    "why": "Big, brooding, dancefloor indie, and Rock City is exactly the right size for it.",
    "support": "World News",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "soldOut": true
   },
   {
    "id": "n078",
@@ -2420,6 +3237,29 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-bodega/penetration/7560303",
    "source": "Ents24"
+  },
+  {
+   "id": "tu54",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "artist": "Dream State",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/dream-state-tickets/nottingham-rescue-rooms/2027-03-08-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-3",
+   "date": "2027-03-09",
+   "time": "18:00",
+   "artist": "Peeling Flesh",
+   "support": "Snuffed On Sight, Corpse Pile, Girl Of Glass",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/peeling-flesh-tickets/nottingham-rescue-rooms/2027-03-09-18-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu34",
@@ -2445,6 +3285,30 @@
    "source": "Metronome",
    "price": 25,
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-4",
+   "date": "2027-03-10",
+   "time": "19:00",
+   "artist": "The Cases",
+   "support": "Tom Rogan",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-cases-tickets/nottingham-the-bodega/2027-03-10-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-74",
+   "date": "2027-03-10",
+   "time": "19:00",
+   "artist": "Archy and the Astronauts",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/archy-and-the-astronauts-march-2027-mini-tour-tickets/nottingham-the-grove/2027-03-10-19-00",
+   "source": "Gigantic",
+   "note": "Tickets on sale Fri 1 Jan 2027",
+   "verified": "2026-12-15"
   },
   {
    "id": "e11",
@@ -2480,6 +3344,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-5",
+   "date": "2027-03-11",
+   "time": "19:00",
+   "artist": "British Birds",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/british-birds-tickets/nottingham-the-bodega/2027-03-11-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a06",
    "date": "2027-03-12",
    "time": "",
@@ -2501,7 +3376,20 @@
    "url": "https://www.alttickets.com/tx2-tickets/nottingham-rescue-rooms/2027-03-12-18-30",
    "source": "Alt Tickets",
    "price": 23.5,
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "soldOut": true
+  },
+  {
+   "id": "ts15-6",
+   "date": "2027-03-12",
+   "time": "18:30",
+   "artist": "The Karma Effect",
+   "support": "Juliet's Not Dead",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-karma-effect-tickets/nottingham-the-bodega/2027-03-12-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "n079",
@@ -2535,6 +3423,17 @@
    "source": "Rescue Rooms",
    "price": 10,
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-7",
+   "date": "2027-03-13",
+   "time": "19:00",
+   "artist": "Evil Blizzard",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/evil-blizzard-tickets/nottingham-the-bodega/2027-03-13-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu39",
@@ -2571,6 +3470,39 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-8",
+   "date": "2027-03-16",
+   "time": "19:00",
+   "artist": "Cleopatrick",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/cleopatrick-tickets/nottingham-rock-city/2027-03-16-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-9",
+   "date": "2027-03-16",
+   "time": "19:00",
+   "artist": "Fright Years",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/fright-years-tickets/nottingham-the-bodega/2027-03-16-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-75",
+   "date": "2027-03-16",
+   "time": "19:00",
+   "artist": "Allman Brown",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://www.gigantic.com/allman-brown-tickets/nottingham-the-grove/2027-03-16-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "m07",
    "date": "2027-03-17",
    "time": "19:00",
@@ -2604,6 +3536,40 @@
    "source": "Ents24"
   },
   {
+   "id": "ts15-10",
+   "date": "2027-03-18",
+   "time": "19:30",
+   "artist": "SOFY",
+   "support": "beattie",
+   "venue": "Rescue Rooms",
+   "genre": "pop",
+   "url": "https://www.alttickets.com/sofy-tickets/nottingham-rescue-rooms/2027-03-18-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-11",
+   "date": "2027-03-19",
+   "time": "18:30",
+   "artist": "Seasick Steve",
+   "venue": "Rock City",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/seasick-steve-tickets/nottingham-rock-city/2027-03-19-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-12",
+   "date": "2027-03-19",
+   "time": "18:30",
+   "artist": "Joel Foster",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/joel-foster-tickets/nottingham-rescue-rooms/2027-03-19-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "b07",
    "date": "2027-03-19",
    "time": "19:00",
@@ -2612,6 +3578,28 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-bodega/the-intersphere/7536158",
    "source": "Ents24"
+  },
+  {
+   "id": "ts15-13",
+   "date": "2027-03-20",
+   "time": "18:30",
+   "artist": "The Orb",
+   "venue": "Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.alttickets.com/the-orb-tickets/nottingham-rescue-rooms/2027-03-20-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-14",
+   "date": "2027-03-20",
+   "time": "19:00",
+   "artist": "Wille & The Bandits",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/wille-the-bandits-tickets/nottingham-the-bodega/2027-03-20-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "n082",
@@ -2648,6 +3636,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-15",
+   "date": "2027-03-23",
+   "time": "19:00",
+   "artist": "The Rooks",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-rooks-tickets/nottingham-the-bodega/2027-03-23-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu41",
    "date": "2027-03-24",
    "time": "",
@@ -2670,6 +3669,30 @@
    "source": "The Palais",
    "support": "Blues Pills",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-76",
+   "date": "2027-03-25",
+   "time": "19:00",
+   "artist": "Dryadic",
+   "venue": "The Grove",
+   "genre": "folk",
+   "url": "https://www.gigantic.com/dryadic-tickets/nottingham-the-grove/2027-03-25-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-153",
+   "date": "2027-03-25",
+   "time": "19:00",
+   "artist": "Turin Brakes",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/turin-brakes-2/",
+   "source": "Metronome",
+   "price": 28.5,
+   "note": "Tickets on sale Fri 18 Dec at 10am",
+   "verified": "2026-12-15"
   },
   {
    "id": "a08",
@@ -2696,6 +3719,28 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15-16",
+   "date": "2027-03-27",
+   "time": "18:30",
+   "artist": "Biffy McClyro",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/biffy-mcclyro-tickets/nottingham-rescue-rooms/2027-03-27-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-17",
+   "date": "2027-03-27",
+   "time": "19:00",
+   "artist": "PICT",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/pict-tickets/nottingham-the-bodega/2027-03-27-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w764",
    "date": "2027-03-28",
    "time": "",
@@ -2704,6 +3749,17 @@
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43468886-king-kraken-at-chapel-at-the-angel-microbrewery",
    "source": "Songkick"
+  },
+  {
+   "id": "ts15-122",
+   "date": "2027-03-28",
+   "time": "16:00",
+   "artist": "Like It's 1999 x Insomniacz",
+   "venue": "Unit 13",
+   "genre": "electronic",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Unit-13%2C-Burton-St%2C-Nottingham-NG1-4BT/Like-Its-1999-X-Insomniacz/43180360/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
   },
   {
    "id": "c10",
@@ -2738,6 +3794,39 @@
    "support": "Terry Farley"
   },
   {
+   "id": "ts15-18",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "artist": "Meryl Streek",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/meryl-streek-tickets/nottingham-the-bodega/2027-03-28-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-19",
+   "date": "2027-03-28",
+   "time": "23:00",
+   "artist": "Steve Davis & Kavus Torabi (DJ Set)",
+   "venue": "The Bodega",
+   "genre": "electronic",
+   "url": "https://www.alttickets.com/steve-davis-kavus-torabi-tickets/nottingham-the-bodega/2027-03-28-23-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-20",
+   "date": "2027-03-30",
+   "time": "19:00",
+   "artist": "Sex Mask",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/sex-mask-tickets/nottingham-the-bodega/2027-03-30-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w765",
    "date": "2027-03-31",
    "time": "19:00",
@@ -2747,6 +3836,17 @@
    "url": "https://www.eventbrite.co.uk/e/hannah-grace-nottingham-show-tickets-2003147089869",
    "source": "Eventbrite",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-21",
+   "date": "2027-03-31",
+   "time": "19:30",
+   "artist": "HENGE",
+   "venue": "Rescue Rooms",
+   "genre": "electronic",
+   "url": "https://www.alttickets.com/henge-tickets/nottingham-rescue-rooms/2027-03-31-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "w753",
@@ -2782,6 +3882,18 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-22",
+   "date": "2027-04-03",
+   "time": "18:30",
+   "artist": "Dan Byrne",
+   "support": "Bobbie Dazzle, James Bruner",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/dan-byrne-tickets/nottingham-rescue-rooms/2027-04-03-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu43",
    "date": "2027-04-05",
    "time": "",
@@ -2791,6 +3903,17 @@
    "url": "https://www.songkick.com/concerts/43438313-jack-kays-at-rescue-rooms",
    "source": "Songkick",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-23",
+   "date": "2027-04-05",
+   "time": "18:30",
+   "artist": "King No-One",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/king-no-one-tickets/nottingham-the-bodega/2027-04-05-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "n083",
@@ -2814,6 +3937,17 @@
    "source": "Gigantic"
   },
   {
+   "id": "ts15-24",
+   "date": "2027-04-06",
+   "time": "19:00",
+   "artist": "Prima Queen",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/prima-queen-tickets/nottingham-the-bodega/2027-04-06-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w766",
    "date": "2027-04-07",
    "time": "",
@@ -2822,6 +3956,17 @@
    "genre": "heavy",
    "url": "https://www.songkick.com/concerts/43436212-zeke-at-chapel-at-the-angel-microbrewery",
    "source": "Songkick"
+  },
+  {
+   "id": "ts15-25",
+   "date": "2027-04-07",
+   "time": "18:30",
+   "artist": "Cardinal Black",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/cardinal-black-tickets/nottingham-rock-city/2027-04-07-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "met05",
@@ -2834,6 +3979,18 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "50 Years of Ruts music 1977–2027"
+  },
+  {
+   "id": "ts15-26",
+   "date": "2027-04-07",
+   "time": "19:30",
+   "artist": "Girl In The Year Above",
+   "support": "Heidi Curtis, Kate Couriel",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/girl-in-the-year-above-tickets/nottingham-rescue-rooms/2027-04-07-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "w767",
@@ -2885,6 +4042,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-27",
+   "date": "2027-04-10",
+   "time": "18:30",
+   "artist": "John Power",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/john-power-tickets/nottingham-rescue-rooms/2027-04-10-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n144",
    "date": "2027-04-11",
    "time": "19:00",
@@ -2914,6 +4082,17 @@
    "genre": "heavy",
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/brass-against/7551022",
    "source": "Ents24"
+  },
+  {
+   "id": "ts15-28",
+   "date": "2027-04-12",
+   "time": "19:30",
+   "artist": "The North",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-north-tickets/nottingham-rescue-rooms/2027-04-12-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu46",
@@ -2959,6 +4138,17 @@
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post; no gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-29",
+   "date": "2027-04-14",
+   "time": "19:00",
+   "artist": "Begonia",
+   "venue": "The Bodega",
+   "genre": "pop",
+   "url": "https://www.alttickets.com/begonia-tickets/nottingham-the-bodega/2027-04-14-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu48",
@@ -3018,6 +4208,17 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-30",
+   "date": "2027-04-16",
+   "time": "19:00",
+   "artist": "Whisky Stain",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/whisky-stain-tickets/nottingham-the-bodega/2027-04-16-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a11",
    "date": "2027-04-16",
    "time": "20:00",
@@ -3038,6 +4239,17 @@
    "source": "Gigantic"
   },
   {
+   "id": "ts15-31",
+   "date": "2027-04-17",
+   "time": "18:30",
+   "artist": "The Twang",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-twang-tickets/nottingham-rescue-rooms/2027-04-17-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w7tg",
    "date": "2027-04-17",
    "time": "19:00",
@@ -3046,6 +4258,17 @@
    "genre": "indie",
    "url": "https://gigantic.com/the-david-tattersall-group-tickets/nottingham-the-grove/2027-04-17-19-00",
    "source": "Gigantic"
+  },
+  {
+   "id": "ts15-32",
+   "date": "2027-04-17",
+   "time": "19:00",
+   "artist": "Mr. B The Gentleman Rhymer",
+   "venue": "The Bodega",
+   "genre": "hiphop",
+   "url": "https://www.alttickets.com/mr-b-the-gentleman-rhymer-tickets/nottingham-the-bodega/2027-04-17-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu49",
@@ -3060,18 +4283,6 @@
    "verified": "2026-12-08"
   },
   {
-   "id": "tu50",
-   "date": "2027-04-21",
-   "time": "",
-   "artist": "Tom McGuire & The Brassholes",
-   "venue": "Rescue Rooms",
-   "genre": "jazz",
-   "url": "https://www.rescuerooms.com/blog/just-announced-lonely-the-brave-bodega-gans-more/",
-   "source": "Rescue Rooms",
-   "note": "URL is Rescue Rooms' own announcement post; search only found older-year gig pages",
-   "verified": "2026-12-08"
-  },
-  {
    "id": "e13",
    "date": "2027-04-21",
    "time": "18:30",
@@ -3083,6 +4294,17 @@
    "support": "Dropout Kings, Stain The Canvas, Seven Blood",
    "price": 22,
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-33",
+   "date": "2027-04-22",
+   "time": "18:30",
+   "artist": "Cherryholt",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/cherryholt-tickets/nottingham-rescue-rooms/2027-04-22-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "met07",
@@ -3104,7 +4326,19 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/blog/just-announced-ist-ist-slomosa-cherryholt-more/",
    "source": "Rescue Rooms",
-   "id": "w732"
+   "id": "w732",
+   "soldOut": true
+  },
+  {
+   "id": "ts15-34",
+   "date": "2027-04-23",
+   "time": "18:30",
+   "artist": "The Mission",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/the-mission-tickets/nottingham-rock-city/2027-04-23-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu51",
@@ -3119,6 +4353,50 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "tu50",
+   "date": "2027-04-24",
+   "time": "18:30",
+   "artist": "Tom McGuire & The Brassholes",
+   "venue": "Rescue Rooms",
+   "genre": "jazz",
+   "url": "https://www.alttickets.com/tom-mcguire-the-brassholes-tickets/nottingham-rescue-rooms/2027-04-24-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-35",
+   "date": "2027-04-24",
+   "time": "18:30",
+   "artist": "Window Kid",
+   "venue": "Rock City",
+   "genre": "hiphop",
+   "url": "https://www.alttickets.com/window-kid-tickets/nottingham-rock-city/2027-04-24-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-36",
+   "date": "2027-04-24",
+   "time": "19:00",
+   "artist": "SWRVE",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/swrve-tickets/nottingham-the-bodega/2027-04-24-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-160",
+   "date": "2027-04-25",
+   "time": "",
+   "artist": "Scott Lavene",
+   "venue": "The Chapel at The Angel",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43546438-scott-lavene-at-chapel",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu52",
    "date": "2027-04-25",
    "time": "18:30",
@@ -3129,6 +4407,18 @@
    "source": "Ents24",
    "note": "Also in Rescue Rooms announcement post; no venue gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-162",
+   "date": "2027-04-27",
+   "time": "",
+   "artist": "Esmeralda Road",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43548998-esmeralda-road-at-bodega",
+   "source": "Songkick",
+   "soldOut": true,
+   "verified": "2026-12-15"
   },
   {
    "id": "w754",
@@ -3154,6 +4444,17 @@
    "price": 37.5
   },
   {
+   "id": "ts15-37",
+   "date": "2027-04-28",
+   "time": "19:00",
+   "artist": "Paul Smith",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/paul-smith-tickets/nottingham-the-bodega/2027-04-28-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu53",
    "date": "2027-04-29",
    "time": "",
@@ -3163,18 +4464,6 @@
    "url": "https://www.rescuerooms.com/blog/just-announced-lonely-the-brave-bodega-gans-more/",
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post; search only found older-year gig page",
-   "verified": "2026-12-08"
-  },
-  {
-   "id": "tu54",
-   "date": "2027-04-29",
-   "time": "",
-   "artist": "Dream State",
-   "venue": "Rescue Rooms",
-   "genre": "heavy",
-   "url": "https://www.rescuerooms.com/blog/just-announced-lonely-the-brave-bodega-gans-more/",
-   "source": "Rescue Rooms",
-   "note": "Same date as Bess Atwell (one is presumably upstairs/other room). URL is Rescue Rooms' own announcement post",
    "verified": "2026-12-08"
   },
   {
@@ -3188,6 +4477,17 @@
    "source": "Metronome",
    "price": 28.0,
    "note": "Bluegrass, rockabilly and traditional country"
+  },
+  {
+   "id": "ts15-38",
+   "date": "2027-04-29",
+   "time": "19:00",
+   "artist": "False Heads",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/false-heads-tickets/nottingham-the-bodega/2027-04-29-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "m09",
@@ -3208,7 +4508,8 @@
    "venue": "Rock City",
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43397790-overpass-at-nottingham-rock-city",
-   "source": "Songkick"
+   "source": "Songkick",
+   "soldOut": true
   },
   {
    "id": "n086",
@@ -3266,7 +4567,8 @@
    "source": "Live Nation",
    "pick": true,
    "why": "Britpop's most joyful band at Rock City. Alright will raise the roof.",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "soldOut": true
   },
   {
    "id": "a14",
@@ -3295,6 +4597,17 @@
    "note": "Funk"
   },
   {
+   "id": "ts15-39",
+   "date": "2027-05-06",
+   "time": "19:00",
+   "artist": "ARXX",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/arxx-tickets/nottingham-the-bodega/2027-05-06-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu55",
    "date": "2027-05-07",
    "time": "",
@@ -3305,6 +4618,17 @@
    "source": "Rescue Rooms",
    "note": "URL is Rescue Rooms' own announcement post; no gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-40",
+   "date": "2027-05-07",
+   "time": "19:00",
+   "artist": "William The Conqueror",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/william-the-conqueror-tickets/nottingham-the-bodega/2027-05-07-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "w755",
@@ -3339,6 +4663,18 @@
    "price": 12
   },
   {
+   "id": "ts15-41",
+   "date": "2027-05-08",
+   "time": "19:30",
+   "artist": "Tonight Alive",
+   "support": "Hands Like Houses, Liam Cromby",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/tonight-alive-tickets/nottingham-rock-city/2027-05-08-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a15",
    "date": "2027-05-10",
    "time": "18:30",
@@ -3359,6 +4695,17 @@
    "genre": "indie",
    "url": "https://gigantic.com/chimer-tickets/nottingham-the-grove/2027-05-11-19-00",
    "source": "Gigantic"
+  },
+  {
+   "id": "ts15-42",
+   "date": "2027-05-11",
+   "time": "19:00",
+   "artist": "Palace",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/palace-tickets/nottingham-rock-city/2027-05-11-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "n148",
@@ -3408,6 +4755,17 @@
    "why": "Gorgeous, slow-building indie that suits an intimate room, with CLOTH in support."
   },
   {
+   "id": "ts15-43",
+   "date": "2027-05-14",
+   "time": "18:30",
+   "artist": "Martin McAloon of Prefab Sprout",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/martin-mcaloon-tickets/nottingham-rescue-rooms/2027-05-14-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "met11",
    "date": "2027-05-14",
    "time": "19:00",
@@ -3432,6 +4790,28 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15-44",
+   "date": "2027-05-15",
+   "time": "18:30",
+   "artist": "Toby Lee",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/toby-lee-tickets/nottingham-rescue-rooms/2027-05-15-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-45",
+   "date": "2027-05-15",
+   "time": "19:00",
+   "artist": "SpaceAcre",
+   "venue": "The Bodega",
+   "genre": "electronic",
+   "url": "https://www.alttickets.com/spaceacre-tickets/nottingham-the-bodega/2027-05-15-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n109",
    "date": "2027-05-15",
    "time": "20:00",
@@ -3443,6 +4823,28 @@
    "url": "https://ehtickets.com/event/transglobal-underground-nottingham/",
    "source": "Event Horizon Tickets",
    "price": 20
+  },
+  {
+   "id": "ts15-46",
+   "date": "2027-05-18",
+   "time": "19:30",
+   "artist": "Ladyhawke",
+   "venue": "Rescue Rooms",
+   "genre": "pop",
+   "url": "https://www.alttickets.com/ladyhawke-tickets/nottingham-rescue-rooms/2027-05-18-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-47",
+   "date": "2027-05-19",
+   "time": "19:30",
+   "artist": "Tom A. Smith",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/tom-a-smith-tickets/nottingham-rescue-rooms/2027-05-19-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "met12",
@@ -3457,6 +4859,17 @@
    "note": "Rescheduled date"
   },
   {
+   "id": "ts15-48",
+   "date": "2027-05-20",
+   "time": "19:00",
+   "artist": "Georgian",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/georgian-tickets/nottingham-the-bodega/2027-05-20-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w756",
    "date": "2027-05-21",
    "time": "",
@@ -3467,6 +4880,28 @@
    "source": "The Palais"
   },
   {
+   "id": "ts15-49",
+   "date": "2027-05-21",
+   "time": "18:30",
+   "artist": "King King",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/king-king-tickets/nottingham-rescue-rooms/2027-05-21-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-50",
+   "date": "2027-05-21",
+   "time": "19:00",
+   "artist": "Noble Jacks",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/noble-jacks-tickets/nottingham-the-bodega/2027-05-21-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w757",
    "date": "2027-05-22",
    "time": "",
@@ -3474,7 +4909,43 @@
    "venue": "The Palais",
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/florence-road-22-05-2027",
-   "source": "The Palais"
+   "source": "The Palais",
+   "soldOut": true
+  },
+  {
+   "id": "ts15-131",
+   "date": "2027-05-22",
+   "time": "15:00",
+   "artist": "Ska Day Party",
+   "venue": "NG-ONE",
+   "genre": "reggae",
+   "url": "https://www.fatsoma.com/e/kxu0x899/ska-day-party-nottingham",
+   "source": "Fatsoma",
+   "price": 12.5,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-51",
+   "date": "2027-05-22",
+   "time": "18:00",
+   "artist": "Hyphen",
+   "venue": "Rescue Rooms",
+   "genre": "hiphop",
+   "url": "https://www.alttickets.com/hyphen-tickets/nottingham-rescue-rooms/2027-05-22-18-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-52",
+   "date": "2027-05-22",
+   "time": "18:30",
+   "artist": "The Dualers",
+   "support": "The Skarantinos, DJ SkaMan Ade",
+   "venue": "Rock City",
+   "genre": "reggae",
+   "url": "https://www.alttickets.com/the-dualers-tickets/nottingham-rock-city/2027-05-22-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "e14",
@@ -3487,6 +4958,40 @@
    "source": "Ticket Tailor"
   },
   {
+   "id": "ts15-53",
+   "date": "2027-05-25",
+   "time": "17:30",
+   "artist": "Dead By April, Memphis May Fire",
+   "support": "Seven Blood",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/dead-by-april-memphis-may-fire-co-headline-tickets/nottingham-rescue-rooms/2027-05-25-17-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-54",
+   "date": "2027-05-26",
+   "time": "18:30",
+   "artist": "FEET",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/feet-tickets/nottingham-the-bodega/2027-05-26-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-145",
+   "date": "2027-05-28",
+   "time": "18:00",
+   "artist": "The Smashing Pumpkins",
+   "venue": "Motorpoint Arena",
+   "genre": "indie",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=SMASHMP27",
+   "source": "Motorpoint Arena",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "n089",
    "date": "2027-05-28",
    "time": "19:30",
@@ -3496,6 +5001,18 @@
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-28T19:30:00-red-hot-chilli-pipers-live-in-concert",
    "source": "Albert Hall",
    "price": 38.09
+  },
+  {
+   "id": "ts15-139",
+   "date": "2027-05-28",
+   "time": "19:30",
+   "artist": "The Hallé: Orchestral 80s",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.trch.co.uk/whats-on/the-halle-orchestral-80s-dl49",
+   "source": "Royal Concert Hall",
+   "price": 13,
+   "verified": "2026-12-15"
   },
   {
    "id": "a18",
@@ -3535,6 +5052,17 @@
    "price": 32
   },
   {
+   "id": "ts15-134",
+   "date": "2027-06-04",
+   "time": "15:00",
+   "artist": "RNB Mania at Love the 90s Festival",
+   "venue": "Wollaton Park",
+   "genre": "hiphop",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Wollaton-Hall/RNB-MANIA-at-Love-the-90s-Festival--Wollaton-Hall-Nottingham/43028030/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a19",
    "date": "2027-06-04",
    "time": "18:30",
@@ -3544,6 +5072,17 @@
    "url": "https://www.ents24.com/nottingham-events/the-rescue-rooms/shonen-knife/7546580",
    "source": "Ents24",
    "price": 24.64
+  },
+  {
+   "id": "ts15-55",
+   "date": "2027-06-04",
+   "time": "18:30",
+   "artist": "Professor Green",
+   "venue": "Rock City",
+   "genre": "hiphop",
+   "url": "https://www.alttickets.com/professor-green-tickets/nottingham-rock-city/2027-06-04-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "r12",
@@ -3558,6 +5097,17 @@
    "pick": true,
    "why": "A full day of house, techno and drum and bass at Wollaton Hall, after last year's debut sold out.",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-135",
+   "date": "2027-06-06",
+   "time": "12:00",
+   "artist": "Road to Nashville Outdoor Festival 2027",
+   "venue": "Wollaton Park",
+   "genre": "folk",
+   "url": "https://www.skiddle.com/festivals/road-to-nashville-nottingham/",
+   "source": "Skiddle",
+   "verified": "2026-12-15"
   },
   {
    "id": "n149",
@@ -3597,6 +5147,18 @@
    "support": "LEBA"
   },
   {
+   "id": "ts15-154",
+   "date": "2027-06-15",
+   "time": "",
+   "artist": "Chuck Prophet",
+   "support": "Peter Bruntnell",
+   "venue": "Metronome",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43567540-chuck-prophet-at-metronome",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "met13",
    "date": "2027-06-18",
    "time": "19:00",
@@ -3622,6 +5184,17 @@
    "verified": "2026-12-08"
   },
   {
+   "id": "ts15-56",
+   "date": "2027-07-06",
+   "time": "19:00",
+   "artist": "Dylan Gossett",
+   "venue": "Rock City",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/dylan-gossett-tickets/nottingham-rock-city/2027-07-06-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu59",
    "date": "2027-07-16",
    "time": "",
@@ -3632,6 +5205,30 @@
    "source": "Rescue Rooms",
    "note": "Daft Punk tribute listed by the venue. URL is Rescue Rooms' own announcement post",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-132",
+   "date": "2027-07-17",
+   "time": "15:00",
+   "artist": "UK Garage Day Party",
+   "venue": "NG-ONE",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/ckzemb6y/uk-garage-day-party-nottingham",
+   "source": "Fatsoma",
+   "price": 12.5,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-57",
+   "date": "2027-07-20",
+   "time": "17:30",
+   "artist": "Six Feet Under",
+   "support": "Tortured Demon, Embryonic Autopsy",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/six-feet-under-tickets/nottingham-rescue-rooms/2027-07-20-17-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "bk02",
@@ -3646,6 +5243,18 @@
    "price": 11.25,
    "note": "Oasis tribute on the outdoor terrace, 12+",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-133",
+   "date": "2027-07-31",
+   "time": "15:00",
+   "artist": "Old Skool Day Rave",
+   "venue": "NG-ONE",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/6n3l445x/old-skool-day-rave-nottingham",
+   "source": "Fatsoma",
+   "price": 12.5,
+   "verified": "2026-12-15"
   },
   {
    "id": "a20",
@@ -3671,6 +5280,29 @@
    "verified": "2026-12-10"
   },
   {
+   "id": "ts15-58",
+   "date": "2027-08-30",
+   "time": "19:30",
+   "artist": "Prong",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/prong-tickets/nottingham-rescue-rooms/2027-08-30-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-164",
+   "date": "2027-09-04",
+   "time": "",
+   "artist": "Mangata Festival 2027",
+   "support": "Hundred Year Old Man, Worn Out, Million Moons, Uridium",
+   "venue": "Rescue Rooms",
+   "genre": "heavy",
+   "url": "https://www.songkick.com/festivals/3427196-mangata/id/43400950-mangata-festival-2027",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "w758",
    "date": "2027-09-11",
    "time": "",
@@ -3691,6 +5323,39 @@
    "source": "Songkick"
   },
   {
+   "id": "ts15-59",
+   "date": "2027-09-11",
+   "time": "18:00",
+   "artist": "The Macc Lads",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/the-macc-lads-tickets/nottingham-rock-city/2027-09-11-18-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-146",
+   "date": "2027-09-12",
+   "time": "",
+   "artist": "K-Pop Forever!",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://www.ticketmaster.co.uk/event/3500657E9BCA1DB9",
+   "source": "Ticketmaster",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-60",
+   "date": "2027-09-17",
+   "time": "19:00",
+   "artist": "Jonny Morgan & The Moral Support",
+   "venue": "The Bodega",
+   "genre": "folk",
+   "url": "https://www.alttickets.com/jonny-morgan-the-moral-support-tickets/nottingham-the-bodega/2027-09-17-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "tu61",
    "date": "2027-09-18",
    "time": "18:30",
@@ -3701,6 +5366,17 @@
    "source": "Ents24",
    "note": "Also in Rescue Rooms announcement post; no venue gig page found within search cap",
    "verified": "2026-12-08"
+  },
+  {
+   "id": "ts15-147",
+   "date": "2027-09-24",
+   "time": "",
+   "artist": "André Rieu",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://www.ticketmaster.co.uk/event/35006583AD65B809",
+   "source": "Ticketmaster",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu62",
@@ -3725,6 +5401,87 @@
    "source": "The Palais"
   },
   {
+   "id": "ts15-61",
+   "date": "2027-10-02",
+   "time": "19:00",
+   "artist": "Riskee & The Ridicule",
+   "support": "The Roughneck Riot",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/riskee-the-ridicule-tickets/nottingham-the-bodega/2027-10-02-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-140",
+   "date": "2027-10-02",
+   "time": "19:00",
+   "artist": "Belinda Carlisle",
+   "support": "Go West",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.trch.co.uk/whats-on/belinda-carlisle-16kr",
+   "source": "Royal Concert Hall",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-62",
+   "date": "2027-10-04",
+   "time": "19:30",
+   "artist": "Luke Morley",
+   "venue": "Rescue Rooms",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/luke-morley-tickets/nottingham-rescue-rooms/2027-10-04-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-141",
+   "date": "2027-10-05",
+   "time": "",
+   "artist": "ABC",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43557347-abc-at-royal-concert-hall",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-63",
+   "date": "2027-10-05",
+   "time": "19:00",
+   "artist": "Karnivool",
+   "support": "SikTh, Wheel",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/karnivool-tickets/nottingham-rock-city/2027-10-05-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-64",
+   "date": "2027-10-07",
+   "time": "19:00",
+   "artist": "Laura Cox",
+   "venue": "The Bodega",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/laura-cox-tickets/nottingham-the-bodega/2027-10-07-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-148",
+   "date": "2027-10-12",
+   "time": "",
+   "artist": "S Club",
+   "support": "Boyzlife",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=SCLUBMP27",
+   "source": "Motorpoint Arena",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "o06",
    "date": "2027-10-13",
    "time": "18:00",
@@ -3734,6 +5491,74 @@
    "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=DEACONMP27",
    "source": "Motorpoint Arena",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-65",
+   "date": "2027-10-15",
+   "time": "18:30",
+   "artist": "Reef",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/reef-tickets/nottingham-rock-city/2027-10-15-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-66",
+   "date": "2027-10-17",
+   "time": "19:00",
+   "artist": "The Chats",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/the-chats-tickets/nottingham-rock-city/2027-10-17-19-00",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-163",
+   "date": "2027-10-29",
+   "time": "18:30",
+   "artist": "Frank Turner & The Sleeping Souls",
+   "support": "Skinny Lister, Beans on Toast",
+   "venue": "Rock City",
+   "genre": "folk",
+   "url": "https://www.songkick.com/concerts/43538471-frank-turner-at-nottingham-rock-city",
+   "source": "Songkick",
+   "soldOut": true,
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-142",
+   "date": "2027-10-30",
+   "time": "",
+   "artist": "Suzi Quatro",
+   "venue": "Royal Concert Hall",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43550461-suzi-quatro-at-royal-concert-hall",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-67",
+   "date": "2027-11-04",
+   "time": "19:30",
+   "artist": "T'Pau",
+   "venue": "Rescue Rooms",
+   "genre": "pop",
+   "url": "https://www.alttickets.com/t-pau-tickets/nottingham-rescue-rooms/2027-11-04-19-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-149",
+   "date": "2027-11-07",
+   "time": "",
+   "artist": "Billy Ocean",
+   "venue": "Motorpoint Arena",
+   "genre": "jazz",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=BILLYOMP27",
+   "source": "Motorpoint Arena",
+   "verified": "2026-12-15"
   },
   {
    "id": "tu63",
@@ -3782,6 +5607,51 @@
    "note": "Tribute: 60th anniversary of C.C.R"
   },
   {
+   "id": "ts15-150",
+   "date": "2027-11-28",
+   "time": "",
+   "artist": "Steps",
+   "support": "B*Witched, A1",
+   "venue": "Motorpoint Arena",
+   "genre": "pop",
+   "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=STEPSMP27",
+   "source": "Motorpoint Arena",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-143",
+   "date": "2027-11-29",
+   "time": "",
+   "artist": "The Australian Pink Floyd Show",
+   "venue": "Royal Concert Hall",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43544414-australian-pink-floyd-show-at-royal-concert-hall",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-68",
+   "date": "2027-12-02",
+   "time": "18:30",
+   "artist": "Peter Hook & The Light",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.alttickets.com/peter-hook-the-light-tickets/nottingham-rock-city/2027-12-02-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-151",
+   "date": "2027-12-03",
+   "time": "",
+   "artist": "Pete Tong Ibiza Classics",
+   "venue": "Motorpoint Arena",
+   "genre": "electronic",
+   "url": "https://www.ticketmaster.co.uk/event/35006588393B8551",
+   "source": "Ticketmaster",
+   "verified": "2026-12-15"
+  },
+  {
    "id": "a23",
    "date": "2027-12-04",
    "time": "",
@@ -3794,6 +5664,29 @@
    "pick": true,
    "why": "Three eighties pop institutions on one bill, a year ahead of time. Book early.",
    "verified": "2026-12-10"
+  },
+  {
+   "id": "ts15-144",
+   "date": "2027-12-13",
+   "time": "",
+   "artist": "Sophie Ellis-Bextor",
+   "venue": "Royal Concert Hall",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43512319-sophie-ellisbextor-at-royal-concert-hall",
+   "source": "Songkick",
+   "verified": "2026-12-15"
+  },
+  {
+   "id": "ts15-69",
+   "date": "2028-01-29",
+   "time": "18:30",
+   "artist": "ATLAS",
+   "support": "Sunborn",
+   "venue": "The Bodega",
+   "genre": "heavy",
+   "url": "https://www.alttickets.com/atlas-tickets/nottingham-the-bodega/2028-01-29-18-30",
+   "source": "Alt Tickets",
+   "verified": "2026-12-15"
   },
   {
    "id": "met15",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-15",
  "nights": [
   {
    "id": "om-acoustic-rooms",
@@ -39,7 +39,7 @@
    "blurb": "Friendly community open mic that usually ends in a multicultural jam session.",
    "url": "https://sumac.org.uk/series/sumac-open-mic/",
    "source": "Sumac Centre",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "id": "om-crafty-teller",
@@ -81,7 +81,7 @@
    "blurb": "Monthly village open mic hosted by Emma Bladon Jones, 8pm till about 10:30.",
    "url": "https://theheartruddington.com/",
    "source": "The Heart at Ruddington (confirmed by the pub)",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
   },
   {
    "id": "om-the-pit-newstead",
@@ -122,9 +122,30 @@
    "kit": "House drum kit and keyboard, plus odd other bits",
    "slot": "",
    "blurb": "Free midweek jamming and improvising session in the Lace Market. Grab a guitar or bass, or use the house drums and keys, and join in.",
-   "url": "https://www.fatsoma.com/e/9mzxux72/a-musical-open-jam-night-open-to-all",
+   "url": "https://www.fatsoma.com/e/zvvjf1tq/a-musical-open-jam-night-open-to-all",
    "source": "Fatsoma (Billy Bootleggers)",
-   "checked": "2026-12-08"
+   "checked": "2026-12-15"
+  },
+  {
+   "id": "om-peggys-jazz-jam",
+   "kind": "jam",
+   "name": "Nottingham Jazz Jam",
+   "venue": "Peggy's Skylight",
+   "area": "Hockley",
+   "dates": [
+    "2026-12-20",
+    "2027-01-24"
+   ],
+   "time": "17:00",
+   "until": "21:00",
+   "price": "See ticket page",
+   "how": "",
+   "kit": "",
+   "slot": "",
+   "blurb": "Sunday evening jazz jam at the city's jazz club. Tickets and details are on Gigantic.",
+   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-12-20-17-00",
+   "source": "Gigantic (Peggy's Skylight)",
+   "checked": "2026-12-15"
   }
  ]
 }
