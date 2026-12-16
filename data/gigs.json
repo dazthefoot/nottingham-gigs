@@ -1987,6 +1987,18 @@
    "price": 10
   },
   {
+   "id": "dt01",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Detonate: Shy FX",
+   "venue": "Unit 13",
+   "genre": "dnb",
+   "url": "https://www.skiddle.com/whats-on/Nottingham/Unit-13/Detonate-SHY-FX---300127/43369680/",
+   "source": "Darren (Inkroom)",
+   "support": "Shy FX",
+   "verified": "2026-12-16"
+  },
+  {
    "id": "bb01",
    "date": "2027-01-30",
    "time": "18:00",
