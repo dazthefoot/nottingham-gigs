@@ -231,6 +231,27 @@
    "url": "https://www.greatlocalpubs.co.uk/lillie-langtrys-nottingham/events/open-mic-night",
    "source": "Lillie Langtry's",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "om-abdication-xmas",
+   "kind": "mic",
+   "name": "Christmas Acoustic Open Mic",
+   "venue": "The Abdication",
+   "area": "89 Mansfield Road, Daybrook, Arnold, NG5 6BH",
+   "dates": [
+    "2026-12-20"
+   ],
+   "time": "14:30",
+   "until": "16:30",
+   "price": "Free",
+   "how": "Turn up early to get a spot and a seat, as it's a small pub and gets busy. Performers play a couple of songs",
+   "kit": "Fully acoustic, no PA",
+   "slot": "",
+   "host": "Ben Mark Smith",
+   "blurb": "The last acoustic open mic of the year at the micropub, and a Christmas special: wear a festive jumper, play a song or two (festive ones welcome) or just watch. Free drink for performers.",
+   "url": "https://www.theabdication.co.uk/",
+   "source": "The Abdication (venue website)",
+   "checked": "2026-12-18"
   }
  ]
 }
