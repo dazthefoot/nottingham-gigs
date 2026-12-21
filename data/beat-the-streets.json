@@ -24,7 +24,21 @@
    "blurb": "Big riffs and big choruses. Joint winners of Future Sound of Nottingham 2025.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2025/08/back-to-the-future-chatting-with-the-dual-winners-of-future-sound-of-notts-2025/",
-   "genre": "indie"
+   "genre": "indie",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/3qLYYWMzSn0etC2aF6OC5V"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/archy-the-astronauts/1621081797"
+    },
+    {
+     "label": "Bandcamp",
+     "url": "https://archyandtheastronauts.bandcamp.com/"
+    }
+   ]
   },
   {
    "name": "Bexx",
@@ -78,7 +92,13 @@
    "blurb": "A five-piece mixing classic rock, 90s grunge and indie.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2026/06/new-music-reviews-47-emidora-saffron-gray-drinking-with-lucy-isaac-neilson/",
-   "genre": "indie"
+   "genre": "indie",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/003aTLUtPyhHmFs9GLhy6Q"
+    }
+   ]
   },
   {
    "name": "emzae",
@@ -125,7 +145,17 @@
    "blurb": "Revolutionary punk roots rock'n'roll, in their own words.",
    "source": "Folking.com",
    "sourceUrl": "https://folking.com/headsticks-new-album/",
-   "genre": "heavy"
+   "genre": "heavy",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/438SIdbD6VcUNEg1WUkvS2"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/headsticks/809960048"
+    }
+   ]
   },
   {
    "name": "Hunch Power",
@@ -157,7 +187,17 @@
    "blurb": "Folk and alt country inspired by 1960s and 70s songwriting.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2023/06/meet-the-fsn-2023-finalists-isaac-bloomfield/",
-   "genre": "folk"
+   "genre": "folk",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/655J9RguC41bdOJNFwbEFH"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/isaac-bloomfield/1625859418"
+    }
+   ]
   },
   {
    "name": "Itch",
@@ -205,7 +245,13 @@
    "blurb": "Rich vocal harmonies set against gritty riffs and driving percussion.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2026/02/gig-review-westside-cowboy-at-the-bodega-nottingham/",
-   "genre": "folk"
+   "genre": "folk",
+   "listen": [
+    {
+     "label": "Bandcamp",
+     "url": "https://pict-notts.bandcamp.com/"
+    }
+   ]
   },
   {
    "name": "Riley Marsh",
@@ -214,7 +260,17 @@
    "blurb": "An East Midlands artist mixing 90s alt-rock, grunge and folk.",
    "source": "Click Roll Boom",
    "sourceUrl": "https://www.clickrollboom.co.uk/news/riley-marsh-shares-single-castle-made-of-sand",
-   "genre": "indie"
+   "genre": "indie",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/56vaznLwucoGFCG5SFcshb"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/riley-marsh/1696183943"
+    }
+   ]
   },
   {
    "name": "Sharp Class",
@@ -256,7 +312,17 @@
    "blurb": "A pop singer from Derby with a gritty, powerhouse sound.",
    "source": "The Mic",
    "sourceUrl": "https://www.themicmagazine.uk/post/interview-terrianne",
-   "genre": "pop"
+   "genre": "pop",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/1iZfIjJQ9GzeNAognhhH13"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/terrianne/1501076084"
+    }
+   ]
   },
   {
    "name": "The Beertles",
@@ -269,7 +335,17 @@
    "blurb": "A five-piece from Derby who formed in 2021.",
    "source": "Henley Festival",
    "sourceUrl": "https://henley-festival.co.uk/artists/the-public-eye/",
-   "genre": "indie"
+   "genre": "indie",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/6e9SSxr2JLtmWJ5eZTiTUk"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/the-public-eye/268304244"
+    }
+   ]
   },
   {
    "name": "Toysoldier",
