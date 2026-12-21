@@ -1512,13 +1512,15 @@
   {
    "id": "w714",
    "date": "2027-01-31",
-   "time": "",
+   "time": "13:00",
    "artist": "Beat the Streets 2027",
    "venue": "Rock City",
-   "genre": "pop",
+   "genre": "indie",
    "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
-   "verified": "2026-12-10"
+   "verified": "2026-12-21",
+   "title": "All-day charity festival",
+   "note": "also at Rescue Rooms, Stealth, The Bodega and Rough Trade. Ages 14+"
   },
   {
    "id": "ts15-105",
@@ -6298,10 +6300,10 @@
   {
    "id": "n-beat-the-streets-2027",
    "date": "2026-12-07",
-   "title": "Beat the Streets returns on 31 January across Rock City, Rescue Rooms and The Bodega",
-   "source": "Rock City",
-   "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
-   "summary": "Nottingham's all-day charity festival Beat the Streets is back on Sunday 31 January 2027. It runs from 1pm across all three DHP venues, with tickets at £15 and an age limit of 14+. Every penny goes to the homelessness charity Framework: since 2018 the festival has raised over £320,000, and the line-up is still to be announced."
+   "title": "Beat the Streets reveals its first acts for 31 January",
+   "source": "Alt Tickets",
+   "url": "https://www.alttickets.com/news/beat-the-streets-2027-first-names-announced",
+   "summary": "Nottingham's all-day charity festival returns on Sunday 31 January 2027, from 1pm at Rock City, Rescue Rooms, Stealth, The Bodega and Rough Trade. More than 30 acts are in the first announcement, including Cucamaras, emzae, George Gadd + The Aftermath and Leah Wilcox. Proceeds go to the homelessness charity Framework."
   }
  ],
  "rising": [
