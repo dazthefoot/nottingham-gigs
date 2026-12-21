@@ -32,17 +32,18 @@ h2{font-size:clamp(32px,5vw,48px)}p{margin:0}a{color:inherit}
 .btn.o{background:none;border-color:currentColor;color:inherit}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 a:focus-visible,button:focus-visible{outline:3px solid #2a3cff;outline-offset:2px}
-.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px;margin-top:24px}
-.act{background:var(--card);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.act img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
-.act .kd{font-weight:700;font-size:14px;color:var(--soft)}
-.act h3{font-size:36px;line-height:.95;overflow-wrap:anywhere}.act h3.l{font-size:30px}
-.act .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}.act .bd p{flex:1}
-.act .src,.nx{font-size:14px;color:var(--soft)}.nx b{color:var(--ink)}
-.chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;font-size:14px;text-decoration:none}
-.chip i{width:10px;height:10px;border-radius:50%;background:var(--d)}
-.also{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));column-gap:28px}
-.also li{border-top:2px solid var(--ink);padding:12px 0 16px;display:grid;gap:8px;align-content:start}.also h3{font-size:25px}
+.acts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+/* Same look as the gig cards (.stub) on the main guide */
+.act{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,light-dark(transparent,color-mix(in srgb,var(--c) 13%,transparent)),transparent 170px) var(--card);box-shadow:inset 0 0 0 1px light-dark(transparent,color-mix(in srgb,var(--c) 22%,rgba(255,255,255,.05))),0 10px 26px -12px light-dark(transparent,rgba(0,0,0,.7))}
+.act .tband{min-height:42px;padding:9px 14px;background:light-dark(var(--c),color-mix(in srgb,var(--c) 86%,#000));color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.act.t .tband{color:#16120f}
+.act .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.act h3{font-size:clamp(26px,2.6vw,30px);line-height:1.02;overflow-wrap:anywhere}
+.act .nx{color:var(--soft);font-size:14px}.act .nx b{color:var(--ink)}
+.act .row{gap:8px;margin-top:4px}
+.act .via{margin-top:auto;padding-top:4px;font-size:13px;color:var(--soft)}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:light-dark(var(--bg),rgba(255,255,255,.05));font-weight:700;font-size:14px;text-decoration:none}
+.chip:hover{border-color:var(--ink)}.chip i{width:10px;height:10px;border-radius:50%;background:var(--d)}
 .cause{background:#16120f;color:#fff}.homes{display:block;width:100%;height:clamp(220px,40vw,520px);object-fit:cover;object-position:50% 62%}.cause .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,64px);align-items:start}
 .big{font:400 clamp(68px,10vw,124px)/.9 Anton,Impact,sans-serif;color:var(--sun);margin:18px 0 8px}
 .cause p.para{font-size:18px;line-height:1.65;margin-bottom:16px}.cause small{color:#cfc5bd;font-size:14px}
@@ -64,8 +65,8 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
 <div class="row"><a class="btn" id="tix" target="_blank" rel="noopener">Get tickets</a><a class="btn o" href="#lineup">See the line-up</a></div>
 <small>Tickets are sold by Alt Tickets. See their page for prices.</small></div></header>
 <main>
-<section class="band" id="lineup"><div class="wrap"><h2>Meet the line-up</h2><p class="lede">More than 30 acts have been announced so far. Start with these, then have a dig through the rest.</p>
-<div class="acts" id="acts"></div><h2 style="margin-top:52px">Also on the bill</h2><ul class="also" id="also"></ul></div></section>
+<section class="band" id="lineup"><div class="wrap"><h2>Meet the line-up</h2><p class="lede">More than 30 acts have been announced so far.</p>
+<ul class="acts" id="acts"></ul></div></section>
 <section class="cause"><img class="homes" src="../img/bts/homes.webp" alt="A row of brick homes at night with lit windows and one front door open" loading="lazy"><div class="band"><div class="wrap"><div><h2>Where the money goes</h2><div class="big">8 flats</div><p>for people who had been sleeping rough, finished with help from the January 2023 festival.</p></div>
 <div><div id="aud"></div><div id="story"></div><small id="srcs"></small></div></div></div></section>
 <section class="band"><div class="wrap"><h2>The five venues</h2><p class="lede">Rock City, Stealth and Rescue Rooms are next door to each other. The Bodega and Rough Trade are across town in Hockley.</p><ul class="venues" id="venues"></ul></div></section>
@@ -79,6 +80,8 @@ const safe=u=>/^https:\/\//.test(u||'')?u:'',A=x=>Array.isArray(x)?x:[];
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const link=(u,t,c='')=>`<a class="${c}" href="${esc(safe(u))}" target="_blank" rel="noopener">${t}</a>`;
 const DOT={Spotify:'#14833b','Apple Music':'#d6264a',Bandcamp:'#1d7c8f',SoundCloud:'#e85a00'};
+// Genre colours match the main guide
+const GEN={indie:['#2a3cff',''],heavy:['light-dark(#16120f,#6e5f5b)',''],folk:['#0f8a5f',''],pop:['#ff5fa2','t']};
 const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.all([get('../data/beat-the-streets.json'),get('../data/gigs.json').catch(()=>({}))]).then(([B,G])=>{
@@ -88,9 +91,7 @@ Promise.all([get('../data/beat-the-streets.json'),get('../data/gigs.json').catch
   const listen=a=>{const seen=new Set();return [...A(a.listen),...A((G.links||{})[norm(a.name)])].filter(l=>{const k=l.label;if(!safe(l.url)||seen.has(k))return false;seen.add(k);return true})};
   const pills=a=>{const L=listen(a);return L.length?`<div class="row">${L.map(l=>link(l.url,`<i style="--d:${DOT[l.label]||'#888'}"></i>${esc(l.label)}`,'chip')).join('')}</div>`:''};
   const next=a=>{const g=A(G.gigs).filter(g=>g.date!==B.date&&norm(g.artist)===norm(a.name)&&new Date(g.date+'T23:59')>now).sort((x,y)=>x.date.localeCompare(y.date))[0];return g?`<div class="nx">Also playing <b>${esc(g.venue)}</b>, ${esc(day(g.date))}</div>`:''};
-  const full=B.acts.filter(a=>a.blurb),rest=B.acts.filter(a=>!a.blurb);
-  $('acts').innerHTML=full.map(a=>`<article class="act">${/^[a-z]+$/.test(a.art||'')?`<img src="../img/bts/${a.art}.webp" alt="" loading="lazy" width="720" height="576">`:''}<div class="bd"><span class="kd">${esc(a.kind)}</span><h3 class="${a.name.length>18?'l':''}">${esc(a.name)}</h3><p>${esc(a.blurb)}</p>${next(a)}${pills(a)}<div class="src">From ${link(a.sourceUrl,esc(a.source))}</div></div></article>`).join('');
-  $('also').innerHTML=rest.map(a=>`<li><h3>${esc(a.name)}</h3>${next(a)}${pills(a)}</li>`).join('');
+  $('acts').innerHTML=[...B.acts].sort((x,y)=>!x.blurb-!y.blurb).map(a=>{const[c,t]=GEN[a.genre]||['#625a54',''];return`<li class="act ${t}" style="--c:${c}"><div class="tband">${esc(a.kind||'On the bill')}</div><div class="bd"><h3>${esc(a.name)}</h3>${a.blurb?`<div>${esc(a.blurb)}</div>`:''}${next(a)}${pills(a)}${a.sourceUrl?`<div class="via">via ${link(a.sourceUrl,esc(a.source))}</div>`:''}</div></li>`}).join('');
   $('story').innerHTML=B.story.paras.map(p=>`<p class="para">${esc(p)}</p>`).join('');
   $('aud').innerHTML=B.story.audio?`<audio controls aria-label="Listen to the story" preload="none" src="../${esc(B.story.audio)}" style="width:100%;margin-bottom:20px"></audio>`:'';
   $('srcs').innerHTML='Sources: '+B.story.sources.map(s=>link(s.url,esc(s.label))).join(', ');
