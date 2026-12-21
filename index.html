@@ -21,6 +21,7 @@
 <meta name="twitter:image" content="https://nottsgigs.inkroomsolutions.com/img/og.jpg">
 
 <meta name="theme-color" content="#ff3b1f">
+<script>(function(){var q=/[?&]xmas=([01])/.exec(location.search);if(q?q[1]==='1':Date.now()<Date.UTC(2027,0,5))document.documentElement.classList.add('xa')})()</script>
 <title>Notts Gig Guide</title>
 <meta name="description" content="Every band and DJ worth catching in Nottingham this week, plus scene news, rising local acts and venues. Updated every Monday.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -266,6 +267,23 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 .sets{margin:6px 0 0;padding:0;list-style:none;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 12px}
 .sets li b{font-variant-numeric:tabular-nums}
 .lowbox{margin:14px 0;padding:14px 16px;border-radius:12px;background:#ff8a00;color:#16120f;font-weight:600}
+/* CHRISTMAS 2026: tinsel, fairy lights and holly (Darren's Gemini images in img/xmas/). Shows until the end of 4 Jan 2027, then switches itself off. Add ?xmas=1 or ?xmas=0 to the address to force it on or off. */
+.xa .mast{padding-top:clamp(190px,24vw,330px)}
+.xa .mast .wrap{position:relative;z-index:2}
+.xl{position:absolute;left:0;right:0;height:68px;pointer-events:none;z-index:3}
+.xl i{position:absolute;inset:0;background:url(img/xmas/lights.webp) repeat-x 0 0/300px 68px}
+.xl i.g{mix-blend-mode:screen;animation:xltw 1.8s ease-in-out infinite alternate}
+.xl i.g0{background-image:url(img/xmas/glow0.webp)}
+.xl i.g1{background-image:url(img/xmas/glow1.webp);animation-duration:2.3s;animation-delay:-.8s}
+.xl i.g2{background-image:url(img/xmas/glow2.webp);animation-duration:1.4s;animation-delay:-1.3s}
+@keyframes xltw{from{opacity:.25}to{opacity:1}}
+.xt{position:absolute;left:0;right:0;height:46px;background:url(img/xmas/tinsel.webp) repeat-x 0 50%/368px 46px;pointer-events:none;z-index:4;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+.xh{position:absolute;width:70px;height:64px;background:url(img/xmas/holly.webp) center/contain no-repeat;pointer-events:none;z-index:5;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3))}
+@media (prefers-reduced-motion:reduce){.xl i.g{animation:none;opacity:.8}}
+.xa nav{border-bottom:0;background:url(img/xmas/tinsel.webp) repeat-x 0 100%/200px 25px,var(--bg);padding-bottom:24px}
+.xa nav button[aria-selected=true]{background:#b3122e;color:#fff}
+.xa .day{border-bottom-color:#b3122e}
+.xa .day .tag{background:#1f7a3a}
 </style>
 </head>
 <body>
@@ -275,6 +293,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
   <div class="mact"><span id="crewLinks" style="display:contents"></span><button class="mbtn" type="button" id="installBtn" hidden>Install the app</button></div>
   <p class="itip" id="installTip" hidden>On iPhone or iPad: tap the Share button, then "Add to Home Screen". It opens like an app and works with no signal.</p></div>
 </div></header>
+<script>(function(){if(!document.documentElement.classList.contains('xa'))return;var m=document.querySelector('.mast');if(!m)return;m.insertAdjacentHTML('beforeend','<div class="xt" style="top:-8px" aria-hidden="true"></div><div class="xl" style="top:30px" aria-hidden="true"><i></i><i class="g g0"></i><i class="g g1"></i><i class="g g2"></i></div><div class="xh" style="top:-4px;left:-6px" aria-hidden="true"></div>')})()</script>
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
