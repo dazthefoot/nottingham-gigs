@@ -15,24 +15,22 @@
  "acts": [
   {
    "name": "Air Time",
-   "day": "2027-01-22",
-   "art": "drums"
+   "day": "2027-01-22"
   },
   {
    "name": "Archy & The Astronauts",
    "day": "2027-01-01",
-   "art": "guitar",
    "kind": "Alt-rock trio",
-   "blurb": "Big riffs and bigger choruses. Joint winners of Future Sound of Nottingham 2025, who went on to open the main stage at Splendour.",
+   "blurb": "Big riffs and big choruses. Joint winners of Future Sound of Nottingham 2025.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2025/08/back-to-the-future-chatting-with-the-dual-winners-of-future-sound-of-notts-2025/"
+   "sourceUrl": "https://leftlion.co.uk/features/2025/08/back-to-the-future-chatting-with-the-dual-winners-of-future-sound-of-notts-2025/",
+   "genre": "indie"
   },
   {
    "name": "Bexx",
    "day": "2027-01-02",
-   "art": "vinyl",
    "kind": "Experimental pop-rock",
-   "blurb": "Experimental pop-rock from an artist who got her start in Nottingham and has been a Future Sound of Nottingham finalist. Her EP Sucker came out in 2023.",
+   "blurb": "Experimental pop-rock from an artist who got her start in Nottingham.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2023/10/we-chat-to-bexx-about-her-new-ep-sucker/",
    "listen": [
@@ -40,14 +38,14 @@
      "label": "Spotify",
      "url": "https://open.spotify.com/artist/6tXuCxJODkifV9zdPsA1G6"
     }
-   ]
+   ],
+   "genre": "pop"
   },
   {
    "name": "Boss Cass",
    "day": "2027-01-03",
-   "art": "micred",
    "kind": "One-man punk band",
-   "blurb": "One person, a rig and a boombox. Boss Cass is a one-man punk band with heavy hip hop influences, based in Exeter.",
+   "blurb": "One person, a rig and a boombox, with heavy hip hop influences.",
    "source": "Bandcamp",
    "sourceUrl": "https://bosscassuk.bandcamp.com/community",
    "listen": [
@@ -55,14 +53,14 @@
      "label": "Bandcamp",
      "url": "https://bosscassuk.bandcamp.com/community"
     }
-   ]
+   ],
+   "genre": "heavy"
   },
   {
    "name": "Cucamaras",
    "day": "2027-01-04",
-   "art": "drums",
    "kind": "Post-punk",
-   "blurb": "Gritty, wiry post-punk with a name for raucous live shows. They've played Beat the Streets before.",
+   "blurb": "Gritty, wiry post-punk with a name for raucous live shows.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2023/12/gig-review-cucamaras-at-the-carousel/",
    "listen": [
@@ -70,23 +68,23 @@
      "label": "Bandcamp",
      "url": "https://cucamaras.bandcamp.com/music"
     }
-   ]
+   ],
+   "genre": "indie"
   },
   {
    "name": "Drinking with Lucy",
    "day": "2027-01-05",
-   "art": "speakers",
    "kind": "Rock & grunge",
-   "blurb": "A five-piece mixing classic rock, 90s grunge and present-day indie. LeftLion reviewed their single Desert Eagle in June 2026.",
+   "blurb": "A five-piece mixing classic rock, 90s grunge and indie.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2026/06/new-music-reviews-47-emidora-saffron-gray-drinking-with-lucy-isaac-neilson/"
+   "sourceUrl": "https://leftlion.co.uk/features/2026/06/new-music-reviews-47-emidora-saffron-gray-drinking-with-lucy-isaac-neilson/",
+   "genre": "indie"
   },
   {
    "name": "emzae",
    "day": "2027-01-06",
-   "art": "vinyl",
    "kind": "Wonky pop",
-   "blurb": "Pop that's happy to be strange, with electronic and trip-hop edges. Her debut album, All Those Things I Thought I Knew, arrived in 2023.",
+   "blurb": "Pop that's happy to be strange, with electronic and trip-hop edges.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2023/08/we-catch-up-with-emzae-ahead-of-the-release-of-her-debut-album/",
    "listen": [
@@ -94,19 +92,18 @@
      "label": "Spotify",
      "url": "https://open.spotify.com/artist/07o9bmQoF82RqJz4ey7oJr"
     }
-   ]
+   ],
+   "genre": "pop"
   },
   {
    "name": "Gangsta Picnic",
-   "day": "2027-01-23",
-   "art": "acoustic"
+   "day": "2027-01-23"
   },
   {
    "name": "George Gadd + The Aftermath",
    "day": "2027-01-07",
-   "art": "mic",
    "kind": "Indie & emo",
-   "blurb": "A Stapleford songwriter with a full band behind him and emo in the bloodstream. Their debut album, Too Many Ghosts, came out in 2025.",
+   "blurb": "A Stapleford songwriter and band, with emo as a major influence.",
    "source": "LeftLion",
    "sourceUrl": "https://leftlion.co.uk/features/2025/10/stapleford-singer-george-gadd-talks-about-his-new-band-and-debut-album-too-many-ghosts/",
    "listen": [
@@ -114,28 +111,27 @@
      "label": "Bandcamp",
      "url": "https://georgegadd.bandcamp.com"
     }
-   ]
+   ],
+   "genre": "indie"
   },
   {
    "name": "Harpa",
-   "day": "2027-01-24",
-   "art": "snare"
+   "day": "2027-01-24"
   },
   {
    "name": "Headsticks",
    "day": "2027-01-08",
-   "art": "speakers",
    "kind": "Punk & roots",
-   "blurb": "Revolutionary punk roots rock'n'roll, in their own words. Formed in 2012 from the ashes of two folk-punk bands.",
+   "blurb": "Revolutionary punk roots rock'n'roll, in their own words.",
    "source": "Folking.com",
-   "sourceUrl": "https://folking.com/headsticks-new-album/"
+   "sourceUrl": "https://folking.com/headsticks-new-album/",
+   "genre": "heavy"
   },
   {
    "name": "Hunch Power",
    "day": "2027-01-09",
-   "art": "synth",
    "kind": "Punk rock",
-   "blurb": "A Nottingham band with melody-driven punk rock, fronted by Harvey Springfield. They played Beat the Streets in 2026 too.",
+   "blurb": "Melody-driven punk rock from Nottingham.",
    "source": "Music Is To Blame",
    "sourceUrl": "https://www.musicistoblame.co.uk/2022/12/hunch-power-release-punchy-indie-rock.html",
    "listen": [
@@ -143,93 +139,88 @@
      "label": "Bandcamp",
      "url": "https://hunchpower.bandcamp.com/"
     }
-   ]
+   ],
+   "genre": "heavy"
   },
   {
    "name": "Idle Hive",
-   "day": "2027-01-25",
-   "art": "guitar"
+   "day": "2027-01-25"
   },
   {
    "name": "In Chimera",
-   "day": "2027-01-26",
-   "art": "micred"
+   "day": "2027-01-26"
   },
   {
    "name": "Isaac Bloomfield",
    "day": "2027-01-10",
-   "art": "acoustic",
    "kind": "Folk & alt country",
-   "blurb": "Folk and alt country that takes its cue from 1960s and 70s songwriting, with modern life as the subject. A Future Sound of Nottingham finalist in 2023.",
+   "blurb": "Folk and alt country inspired by 1960s and 70s songwriting.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2023/06/meet-the-fsn-2023-finalists-isaac-bloomfield/"
+   "sourceUrl": "https://leftlion.co.uk/features/2023/06/meet-the-fsn-2023-finalists-isaac-bloomfield/",
+   "genre": "folk"
   },
   {
    "name": "Itch",
-   "day": "2027-01-27",
-   "art": "snare"
+   "day": "2027-01-27"
   },
   {
    "name": "Joel Foster",
    "day": "2027-01-11",
-   "art": "synth",
    "kind": "Singer",
-   "blurb": "From Burton upon Trent, with a sound influenced by Queen, Elton John and Benson Boone. The first UK headline tour was in December 2024.",
+   "blurb": "From Burton upon Trent, influenced by Queen, Elton John and Benson Boone.",
    "source": "AEG Presents",
-   "sourceUrl": "https://www.aegpresents.co.uk/event/joel-foster"
+   "sourceUrl": "https://www.aegpresents.co.uk/event/joel-foster",
+   "genre": "pop"
   },
   {
    "name": "Leah Wilcox",
    "day": "2027-01-12",
-   "art": "micred",
    "kind": "Folk-pop",
-   "blurb": "Maximalist, 70s-drenched folk-pop. Her single Hollywood packs glam guitars, ukulele and marching drums into one song.",
+   "blurb": "Maximalist, 70s-drenched folk-pop.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2026/03/new-music-reviews-42-leah-wilcox-eyre-llew-origin-one-snowy/"
+   "sourceUrl": "https://leftlion.co.uk/features/2026/03/new-music-reviews-42-leah-wilcox-eyre-llew-origin-one-snowy/",
+   "genre": "pop"
   },
   {
    "name": "Móran",
-   "day": "2027-01-28",
-   "art": "mic"
+   "day": "2027-01-28"
   },
   {
    "name": "ok, lady",
-   "day": "2027-01-29",
-   "art": "guitar"
+   "day": "2027-01-29"
   },
   {
    "name": "People Laughing",
    "day": "2027-01-13",
-   "art": "drums",
    "kind": "Rock trio",
-   "blurb": "A Nottingham three-piece who only formed in September 2025. By the following summer they had been picked to play Splendour.",
+   "blurb": "A Nottingham three-piece who formed in September 2025.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2026/07/interview-we-hear-from-people-laughing/"
+   "sourceUrl": "https://leftlion.co.uk/features/2026/07/interview-we-hear-from-people-laughing/",
+   "genre": "indie"
   },
   {
    "name": "Pict",
    "day": "2027-01-14",
-   "art": "vinyl",
    "kind": "Post-folk",
-   "blurb": "A Nottingham post-folk band who set rich vocal harmonies against gritty riffs and driving percussion.",
+   "blurb": "Rich vocal harmonies set against gritty riffs and driving percussion.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2026/02/gig-review-westside-cowboy-at-the-bodega-nottingham/"
+   "sourceUrl": "https://leftlion.co.uk/features/2026/02/gig-review-westside-cowboy-at-the-bodega-nottingham/",
+   "genre": "folk"
   },
   {
    "name": "Riley Marsh",
    "day": "2027-01-15",
-   "art": "speakers",
    "kind": "Alt-rock & folk",
-   "blurb": "An East Midlands artist mixing 90s alt-rock, grunge and folk. The single Castle Made of Sand came out in 2025.",
+   "blurb": "An East Midlands artist mixing 90s alt-rock, grunge and folk.",
    "source": "Click Roll Boom",
-   "sourceUrl": "https://www.clickrollboom.co.uk/news/riley-marsh-shares-single-castle-made-of-sand"
+   "sourceUrl": "https://www.clickrollboom.co.uk/news/riley-marsh-shares-single-castle-made-of-sand",
+   "genre": "indie"
   },
   {
    "name": "Sharp Class",
    "day": "2027-01-16",
-   "art": "acoustic",
    "kind": "Power trio",
-   "blurb": "A Nottingham power trio blending punk, soul, power-pop and Britpop. Their album Move came out in 2020.",
+   "blurb": "A Nottingham trio blending punk, soul, power-pop and Britpop.",
    "source": "Bandcamp",
    "sourceUrl": "https://sharpclassuk.bandcamp.com/album/move",
    "listen": [
@@ -237,62 +228,61 @@
      "label": "Bandcamp",
      "url": "https://sharpclassuk.bandcamp.com/music"
     }
-   ]
+   ],
+   "genre": "indie"
   },
   {
    "name": "Stuart Pearce",
    "day": "2027-01-17",
-   "art": "snare",
    "kind": "Raucous rock",
-   "blurb": "Raucous, gritty rock that LeftLion's reviewer compared to The Fall. Their debut album, Red Sport International, came out in 2023.",
+   "blurb": "Raucous, gritty rock that LeftLion compared to The Fall.",
    "source": "LeftLion",
-   "sourceUrl": "https://leftlion.co.uk/features/2023/12/gig-review-stuart-pearce-at-the-chameleon/"
+   "sourceUrl": "https://leftlion.co.uk/features/2023/12/gig-review-stuart-pearce-at-the-chameleon/",
+   "genre": "indie"
   },
   {
    "name": "Swrve",
    "day": "2027-01-18",
-   "art": "synth",
    "kind": "Alternative rock",
-   "blurb": "A Midlands four-piece with heavy guitars and big choruses. The band grew out of an earlier group, Paradise Circus.",
+   "blurb": "A Midlands four-piece with heavy guitars and big choruses.",
    "source": "Alt Tickets",
-   "sourceUrl": "https://www.alttickets.com/swrve-tickets/nottingham-the-bodega/2027-04-24-19-00"
+   "sourceUrl": "https://www.alttickets.com/swrve-tickets/nottingham-the-bodega/2027-04-24-19-00",
+   "genre": "indie"
   },
   {
    "name": "Terrianne",
    "day": "2027-01-19",
-   "art": "mic",
    "kind": "Pop",
-   "blurb": "A pop singer from Derby with a gritty, powerhouse sound. She played Beat the Streets in 2026 too.",
+   "blurb": "A pop singer from Derby with a gritty, powerhouse sound.",
    "source": "The Mic",
-   "sourceUrl": "https://www.themicmagazine.uk/post/interview-terrianne"
+   "sourceUrl": "https://www.themicmagazine.uk/post/interview-terrianne",
+   "genre": "pop"
   },
   {
    "name": "The Beertles",
-   "day": "2027-01-30",
-   "art": "guitar"
+   "day": "2027-01-30"
   },
   {
    "name": "The Public Eye",
    "day": "2027-01-20",
-   "art": "drums",
    "kind": "Indie & alt-rock",
-   "blurb": "A five-piece from Derby who formed in 2021. Their latest EP is called Éternel Romantique.",
+   "blurb": "A five-piece from Derby who formed in 2021.",
    "source": "Henley Festival",
-   "sourceUrl": "https://henley-festival.co.uk/artists/the-public-eye/"
+   "sourceUrl": "https://henley-festival.co.uk/artists/the-public-eye/",
+   "genre": "indie"
   },
   {
    "name": "Toysoldier",
-   "day": "2027-01-31",
-   "art": "vinyl"
+   "day": "2027-01-31"
   },
   {
    "name": "TV Party Tonight!",
    "day": "2027-01-21",
-   "art": "micred",
    "kind": "TV themes",
-   "blurb": "A Nottingham band who play the theme songs from TV shows, from Friends and Scrubs to Bluey and Peppa Pig.",
+   "blurb": "Theme songs from TV shows, from Friends to Peppa Pig.",
    "source": "Encore",
-   "sourceUrl": "https://encoremusicians.com/TV-Party-Tonight!"
+   "sourceUrl": "https://encoremusicians.com/TV-Party-Tonight!",
+   "genre": "pop"
   }
  ],
  "story": {
