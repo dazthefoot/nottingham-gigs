@@ -284,6 +284,13 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 .xa nav button[aria-selected=true]{background:#b3122e;color:#fff}
 .xa .day{border-bottom-color:#b3122e}
 .xa .day .tag{background:#1f7a3a}
+.bts{background:linear-gradient(90deg,rgba(14,10,11,.9) 25%,rgba(14,10,11,.25) 70%),url(img/bts/street.webp) 100% 60%/cover #14100f;color:#fff;padding:34px max(5vw,16px)}.bts[hidden]{display:none}
+.bts .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 40px;align-items:center}
+.bts h2{font-size:clamp(40px,6vw,72px);line-height:.9}.bts p{margin:8px 0 14px;font-weight:600;max-width:46ch}
+.bts .btn{background:#ff3b1f;color:#16120f;border-color:#ff3b1f;min-height:44px}
+.btsday{background:#ffd400;color:#16120f;transform:rotate(1.2deg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);box-shadow:0 14px 30px -10px rgba(0,0,0,.7)}.btsday>img{width:100%;height:100%;object-fit:cover}.btsday>div{padding:14px 16px}.btsday small{font-weight:700;font-size:14px}
+.btsday h3{font-size:32px;text-transform:uppercase;margin:4px 0 6px}.btsday p{margin:0 0 8px;font-weight:400;font-size:15px}.btsday a{font-weight:700}.btsday+.btsday{margin-top:12px}
+@media(max-width:700px){.bts{background:linear-gradient(rgba(14,10,11,.72),rgba(14,10,11,.72)),url(img/bts/street.webp) 100% 60%/cover #14100f}.bts .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -295,6 +302,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
 </div></header>
 <script>(function(){if(!document.documentElement.classList.contains('xa'))return;var m=document.querySelector('.mast');if(!m)return;m.insertAdjacentHTML('beforeend','<div class="xt" style="top:-8px" aria-hidden="true"></div><div class="xl" style="top:30px" aria-hidden="true"><i></i><i class="g g0"></i><i class="g g1"></i><i class="g g2"></i></div><div class="xh" style="top:-4px;left:-6px" aria-hidden="true"></div>')})()</script>
 <section class="wall" aria-label="This week's headline gigs"><div class="posters" id="posters"></div></section>
+<section class="bts" id="bts" aria-label="Beat the Streets" hidden></section>
 <nav role="tablist" aria-label="Sections">
   <button role="tab" data-tab="gigs" id="t-gigs">Gigs</button>
   <a class="navcrew" id="navCrew" href="crew/">👥 Crew</a>
@@ -689,6 +697,10 @@ $('share').onclick=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));if
   (navigator.share?navigator.share({text:txt}):navigator.clipboard.writeText(txt).then(()=>toast('Copied, paste it to your mates'))).catch(()=>{})};
 
 const TABS=['gigs','ahead','mixes','local','open','stories','news','rising','venues','saved'];
+// ---- Beat the Streets banner and act of the day: shows from showFrom until the festival ends. ?bts=YYYY-MM-DD previews any day. ----
+fetch('data/beat-the-streets.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(B=>{if(!B)return;const q=/[?&]bts=(\d{4}-\d\d-\d\d)/.exec(location.search),n=new Date(),d=q?q[1]:[n.getFullYear(),String(n.getMonth()+1).padStart(2,'0'),String(n.getDate()).padStart(2,'0')].join('-');
+  if(d<B.showFrom||d>B.date)return;const left=Math.round((dOf(B.date)-dOf(d))/864e5),T=B.acts.filter(a=>a.day===d);
+  $('bts').innerHTML=`<div class="wrap"><div><h2>Beat the Streets</h2><p>${left>1?left+' days to go. ':left===1?'Tomorrow. ':'Today from 1pm. '}Sunday 31 January, in aid of the homelessness charity Framework.</p><a class="btn" href="beat-the-streets/">See the line-up</a></div><div>${T.map(a=>`<div class="btsday">${/^[a-z]+$/.test(a.art||"")?`<img src="img/bts/${a.art}.webp" alt="">`:""}<div><small>Act of the day</small><h3>${esc(a.name)}</h3><p>${esc(a.blurb||'On the Beat the Streets bill.')}</p><a href="beat-the-streets/#lineup">Meet the acts</a></div></div>`).join('')}</div></div>`;$('bts').hidden=false}).catch(()=>{});
 const show=()=>{const h=location.hash.slice(1),t=TABS.includes(h)?h:'gigs';TABS.forEach(x=>{$('p-'+x).hidden=x!==t;$('t-'+x).setAttribute('aria-selected',x===t)});if(t==='venues'&&D.venues&&D.venues.length)renderMap()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.tab;show()});
 addEventListener('hashchange',show);show();

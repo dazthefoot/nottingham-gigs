@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beat the Streets 2027</title>
+<meta property="og:title" content="Beat the Streets 2027 on the Notts Gig Guide">
+<meta property="og:image" content="https://nottsgigs.inkroomsolutions.com/img/bts/street.webp">
+<meta name="description" content="Beat the Streets, Sunday 31 January 2027: the Notts Gig Guide's look at the line-up, the venues and where the money goes.">
+<link rel="icon" href="../img/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141011);--ink:light-dark(#16120f,#f6efe9);--soft:light-dark(#625a54,#b9aea6);--line:light-dark(#e6dfd9,#3a3031);--card:light-dark(#f6f2ee,#231c1d);--red:#ff3b1f;--sun:#ffd400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1;margin:0;text-transform:uppercase}
+h2{font-size:clamp(32px,5vw,48px)}p{margin:0}a{color:inherit}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.wrap{max-width:1160px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin-top:10px}
+.back{display:block;background:#0e0a0b;color:#fff;padding:12px max(5vw,16px);font-weight:700;font-size:14px;text-decoration:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:#14100f;padding:clamp(36px,5vw,64px) max(5vw,16px)}
+.hero .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:100% 60%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,10,11,.92) 30%,rgba(14,10,11,.55) 52%,transparent 72%)}
+.hero .wrap>*{max-width:560px}
+.hero h1{font-size:clamp(68px,11vw,136px);line-height:.98}
+.when{width:max-content;max-width:calc(100% + 16px)!important;margin:14px 0 14px -10px;padding:.62em 1.5em .66em;background:url(../img/bts/strip.webp) center/100% 100% no-repeat;color:#16120f;font:400 clamp(23px,2.6vw,30px)/1.1 Anton,Impact,sans-serif;text-transform:uppercase;transform:rotate(-1.4deg)}
+.where{font-weight:700;font-size:19px;line-height:1.4}
+.count{display:flex;align-items:baseline;gap:12px;margin:16px 0 10px}.count b{font:400 76px/.9 Anton,Impact,sans-serif;color:var(--sun)}.count span{font-weight:700;font-size:20px}
+.hero .row{margin:18px 0 12px}.hero small{display:block;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:8px;border:2px solid transparent;background:var(--red);color:#16120f;font:700 16px "Work Sans",sans-serif;text-decoration:none}
+.btn.o{background:none;border-color:currentColor;color:inherit}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+a:focus-visible,button:focus-visible{outline:3px solid #2a3cff;outline-offset:2px}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px;margin-top:24px}
+.act{background:var(--card);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.act img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.act .kd{font-weight:700;font-size:14px;color:var(--soft)}
+.act h3{font-size:36px;line-height:.95;overflow-wrap:anywhere}.act h3.l{font-size:30px}
+.act .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}.act .bd p{flex:1}
+.act .src,.nx{font-size:14px;color:var(--soft)}.nx b{color:var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;font-size:14px;text-decoration:none}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--d)}
+.also{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));column-gap:28px}
+.also li{border-top:2px solid var(--ink);padding:12px 0 16px;display:grid;gap:8px;align-content:start}.also h3{font-size:25px}
+.cause{background:#16120f;color:#fff}.homes{display:block;width:100%;height:clamp(220px,40vw,520px);object-fit:cover;object-position:50% 62%}.cause .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,64px);align-items:start}
+.big{font:400 clamp(68px,10vw,124px)/.9 Anton,Impact,sans-serif;color:var(--sun);margin:18px 0 8px}
+.cause p.para{font-size:18px;line-height:1.65;margin-bottom:16px}.cause small{color:#cfc5bd;font-size:14px}
+.venues{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:0}
+.venues li{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-content:space-between;border-top:2px solid var(--ink);padding:12px 0}
+.venues h3{font-size:28px;flex:1 1 220px}.venues span{flex:1 1 200px;color:var(--soft)}
+.crew{background:url(../img/bts/wall.webp) center/cover #6e2519}.crew .in{background:#16120f;color:#fff;padding:clamp(22px,3vw,36px);max-width:680px}.crew p{max-width:60ch;margin:12px 0 18px;font-size:18px}.crew small{display:block;margin-top:14px;font-size:14px}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+@media(max-width:760px){.cause .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:300px}.hero .bg{object-position:50% 100%}.hero::before{background:linear-gradient(180deg,rgba(14,10,11,.85) 58%,transparent 80%)}}
+</style>
+</head>
+<body>
+<a class="back" href="../">← Notts Gig Guide</a>
+<header class="hero"><picture><source media="(max-width:760px)" srcset="../img/bts/street-tall.webp"><img class="bg" src="../img/bts/street.webp" alt=""></picture>
+<div class="wrap"><h1>Beat the Streets</h1><div class="when">Sunday 31 January 2027</div>
+<p class="where">From 1pm at Rock City, Rescue Rooms, Stealth, The Bodega and Rough Trade.</p>
+<div class="count"><b id="n"></b><span id="nl"></span></div>
+<p>Proceeds go to Framework, the charity that supports people who are homeless. Ages 14+.</p>
+<div class="row"><a class="btn" id="tix" target="_blank" rel="noopener">Get tickets</a><a class="btn o" href="#lineup">See the line-up</a></div>
+<small>Tickets are sold by Alt Tickets. See their page for prices.</small></div></header>
+<main>
+<section class="band" id="lineup"><div class="wrap"><h2>Meet the line-up</h2><p class="lede">More than 30 acts have been announced so far. Start with these, then have a dig through the rest.</p>
+<div class="acts" id="acts"></div><h2 style="margin-top:52px">Also on the bill</h2><ul class="also" id="also"></ul></div></section>
+<section class="cause"><img class="homes" src="../img/bts/homes.webp" alt="A row of brick homes at night with lit windows and one front door open" loading="lazy"><div class="band"><div class="wrap"><div><h2>Where the money goes</h2><div class="big">8 flats</div><p>for people who had been sleeping rough, finished with help from the January 2023 festival.</p></div>
+<div><div id="aud"></div><div id="story"></div><small id="srcs"></small></div></div></div></section>
+<section class="band"><div class="wrap"><h2>The five venues</h2><p class="lede">Rock City, Stealth and Rescue Rooms are next door to each other. The Bodega and Rough Trade are across town in Hockley.</p><ul class="venues" id="venues"></ul></div></section>
+<section class="band crew"><div class="wrap"><div class="in"><h2>Don't go on your own</h2><p>Start a Gig Crew, send the link to your mates, and see who's coming before the day. Agree where to meet inside the first venue.</p><a class="btn" style="background:#fff" href="../crew/#new">Start a crew</a><small>Gig Crew is for over-18s, and for people you already know.</small></div></div></section>
+</main>
+<footer><div class="wrap">Made by the Notts Gig Guide to help spread the word. We're not the organisers. Times and acts can change, so check the ticket page before you set off.</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?u:'',A=x=>Array.isArray(x)?x:[];
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const link=(u,t,c='')=>`<a class="${c}" href="${esc(safe(u))}" target="_blank" rel="noopener">${t}</a>`;
+const DOT={Spotify:'#14833b','Apple Music':'#d6264a',Bandcamp:'#1d7c8f',SoundCloud:'#e85a00'};
+const day=s=>new Date(s+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const get=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([get('../data/beat-the-streets.json'),get('../data/gigs.json').catch(()=>({}))]).then(([B,G])=>{
+  const now=new Date(),n=Math.round((new Date(B.date+'T12:00:00')-new Date(now.getFullYear(),now.getMonth(),now.getDate(),12))/864e5);
+  $('n').textContent=n>0?n:n===0?'Today':'';$('nl').textContent=n>1?'days to go':n===1?'day to go':n===0?'from 1pm':'Thanks to everyone who came out';
+  $('tix').href=safe(B.tickets);if(n<0)$('tix').hidden=true;
+  const listen=a=>{const seen=new Set();return [...A(a.listen),...A((G.links||{})[norm(a.name)])].filter(l=>{const k=l.label;if(!safe(l.url)||seen.has(k))return false;seen.add(k);return true})};
+  const pills=a=>{const L=listen(a);return L.length?`<div class="row">${L.map(l=>link(l.url,`<i style="--d:${DOT[l.label]||'#888'}"></i>${esc(l.label)}`,'chip')).join('')}</div>`:''};
+  const next=a=>{const g=A(G.gigs).filter(g=>g.date!==B.date&&norm(g.artist)===norm(a.name)&&new Date(g.date+'T23:59')>now).sort((x,y)=>x.date.localeCompare(y.date))[0];return g?`<div class="nx">Also playing <b>${esc(g.venue)}</b>, ${esc(day(g.date))}</div>`:''};
+  const full=B.acts.filter(a=>a.blurb),rest=B.acts.filter(a=>!a.blurb);
+  $('acts').innerHTML=full.map(a=>`<article class="act">${/^[a-z]+$/.test(a.art||'')?`<img src="../img/bts/${a.art}.webp" alt="" loading="lazy" width="720" height="576">`:''}<div class="bd"><span class="kd">${esc(a.kind)}</span><h3 class="${a.name.length>18?'l':''}">${esc(a.name)}</h3><p>${esc(a.blurb)}</p>${next(a)}${pills(a)}<div class="src">From ${link(a.sourceUrl,esc(a.source))}</div></div></article>`).join('');
+  $('also').innerHTML=rest.map(a=>`<li><h3>${esc(a.name)}</h3>${next(a)}${pills(a)}</li>`).join('');
+  $('story').innerHTML=B.story.paras.map(p=>`<p class="para">${esc(p)}</p>`).join('');
+  $('aud').innerHTML=B.story.audio?`<audio controls aria-label="Listen to the story" preload="none" src="../${esc(B.story.audio)}" style="width:100%;margin-bottom:20px"></audio>`:'';
+  $('srcs').innerHTML='Sources: '+B.story.sources.map(s=>link(s.url,esc(s.label))).join(', ');
+  $('venues').innerHTML=B.venues.map(v=>{const x=A(G.venues).find(y=>y.name===v)||{};return`<li><h3>${esc(v)}</h3><span>${esc([x.address,x.postcode].filter(Boolean).join(', '))}</span>${x.lat?link(`https://www.google.com/maps/dir/?api=1&destination=${+x.lat},${+x.lon}`,'Directions','chip'):''}</li>`}).join('');
+}).catch(()=>{$('acts').textContent="Couldn't load the line-up. Check your connection and refresh."});
+}
+</script>
+</body></html>
