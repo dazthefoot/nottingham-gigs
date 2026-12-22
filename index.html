@@ -116,6 +116,8 @@ dialog#lsheet::backdrop{background:rgba(20,16,15,.55)}
 .lchip{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px}
 .lchip:hover{border-color:var(--ink)}
 .lg .mstar{margin:0}
+/* One act per line: name on the left, its buttons on the right (they drop below when there isn't room). */
+.lg.act{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:8px 0}.lg.act>b{margin:0}.lg.act .row{margin:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:700 14px "Work Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
 .btn.o{background:none;color:var(--ink)}
 .star{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:none;color:var(--soft);font-size:20px;cursor:pointer;align-self:center}
@@ -523,15 +525,15 @@ const svcOf=u=>SVCS.find(x=>x[3].test(u))||SVCS[5];
 const DARKBAND=['electronic','jazz','reggae','dnb','pop'];
 // Every act on the bill with its links (headliner first, then support acts), plus the latest mix for club nights.
 const listenFor=g=>{const seen=new Set(),out=[];const add=(nm,role,ls)=>{ls=ls.filter(l=>{const u=safe(l&&l.url);if(!u||seen.has(u))return false;seen.add(u);return true});if(ls.length)out.push({nm,role,ls})};
-  add(g.artist,'headliner',svcLinks(g.artist));
-  if(g.support)String(g.support).replace(/^ft\.?\s*/i,'').split(/\s*(?:,|\+|\bb2b\b|\bvs\.?|\bwith\b)\s*/i).map(x=>x.trim()).filter(Boolean).slice(0,8).forEach(nm=>add(nm,'support',svcLinks(nm).slice(0,4)));
+  svcActs(g.artist).forEach(a=>add(a.nm,'headliner',a.ls));
+  if(g.support)String(g.support).replace(/^ft\.?\s*/i,'').split(/\s*(?:,|\+|\bb2b\b|\bvs\.?|\bwith\b)\s*/i).map(x=>x.trim()).filter(Boolean).slice(0,8).forEach(nm=>svcActs(nm).forEach(a=>add(a.nm,'support',a.ls.slice(0,4))));
   const m=(g.genre==='electronic'||g.genre==='dnb')?mixFor(g):null;return{acts:out,mix:m&&safe(m.url)?m:null}};
 const listenBtn=g=>{const L=listenFor(g),us=[...L.acts.flatMap(a=>a.ls.map(l=>safe(l.url))),...(L.mix?[safe(L.mix.url)]:[])];if(!us.length)return'';const kinds=[...new Set(us.map(u=>svcOf(u)[0]))].map(k=>SVCS.find(x=>x[0]===k));const fresh=L.mix&&L.mix.newUntil&&dOf(L.mix.newUntil)>=today();
   return`<button class="lbtn" type="button" data-listen="${esc(g.id)}" aria-haspopup="dialog" aria-label="Listen: ${esc(kinds.map(k=>k[1]).join(', '))}">${IC.play}Listen<span class="dots">${kinds.map(k=>`<span class="dot" style="--d:${k[2]}" title="${esc(k[1])}"></span>`).join('')}</span>${fresh?'<span class="newb">NEW MIX</span>':''}</button>`};
 const lchip=l=>{const u=safe(l&&l.url);if(!u)return'';const k=svcOf(u);return`<a class="lchip" href="${esc(u)}" target="_blank" rel="noopener"><span class="dot" style="--d:${k[2]}"></span>${esc(l.label||k[1])}</a>`};
 let LSID=null;
 const fillLS=()=>{const g=D.gigs.find(x=>x.id===LSID);if(!g)return;const L=listenFor(g),fresh=L.mix&&L.mix.newUntil&&dOf(L.mix.newUntil)>=today();
-  $('lsbody').innerHTML=`<p class="lsw">${esc(g.artist)} · ${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))} · ${esc(g.venue)}</p>${L.acts.map(a=>`<div class="lg"><b>${esc(a.nm)} <span>${a.role}</span></b><div class="row">${a.ls.map(lchip).join('')}</div></div>`).join('')}${L.mix?`<div class="lg"><b>Latest mix <span>${esc(L.mix.by||'')}</span>${fresh?' <span class="newb">NEW</span>':''}</b><div class="row">${lchip({url:L.mix.url,label:L.mix.platform||'Listen'})}${mstar(L.mix,g.artist)}</div>${L.mix.title?`<p class="lsw" style="margin:6px 0 0">${esc(L.mix.title)}</p>`:''}</div>`:''}`};
+  $('lsbody').innerHTML=`<p class="lsw">${esc(g.artist)} · ${esc(dayDiff(g.date)===0?'Tonight':dayLabel(g.date))} · ${esc(g.venue)}</p>${L.acts.map(a=>`<div class="lg act"><b>${esc(a.nm)} <span>${a.role}</span></b><div class="row">${a.ls.map(lchip).join('')}</div></div>`).join('')}${L.mix?`<div class="lg"><b>Latest mix <span>${esc(L.mix.by||'')}</span>${fresh?' <span class="newb">NEW</span>':''}</b><div class="row">${lchip({url:L.mix.url,label:L.mix.platform||'Listen'})}${mstar(L.mix,g.artist)}</div>${L.mix.title?`<p class="lsw" style="margin:6px 0 0">${esc(L.mix.title)}</p>`:''}</div>`:''}`};
 const stub=g=>{const c=col(g.genre),u=safe(g.url),on=st.saved.includes(g.id),going=st.going.includes(g.id),light=DARKBAND.includes(g.genre),cw=CREWED[g.id]||[],sf=storyFor(g.artist);
   return`<li class="stub${light?' t':''}${on?(going?' is-going':' is-saved'):''}${cw.length?' in-crew':''}" style="--c:${c}"><div class="tband"><span class="tm">${g.time?esc(g.time):'TBC'}<small>${g.time&&tmins(g.time)>=1320?'late':g.time?'doors':'time'}</small></span><span class="gl">${esc(lab(g.genre))}</span></div>
   <div class="bd"><div class="bdg">${g.soldOut?'<span class="sold">Sold out</span>':g.lowTickets?'<span class="sold low">Last few tickets</span>':''}${g.pick?'<span class="sold" style="background:var(--sun);color:#16120f">Our pick</span>':''}${g.local?`<span class="localtag" style="margin:0">★ Local special</span>`:''}</div><div class="ar">${esc(g.artist)}</div>
@@ -590,7 +592,13 @@ const renderNudge=()=>{const el=$('nudge');if(!el)return;const now=Date.now();co
 const renderSaved=()=>{const s=upcoming().filter(g=>st.saved.includes(g.id));renderSavedMixes(s);const lw=s.filter(g=>g.lowTickets&&!g.soldOut);$('lowAlert').innerHTML=lw.length?`<div class="lowbox">Nearly gone: ${lw.map(g=>esc(g.artist)).join(', ')} ${lw.length===1?'is':'are'} down to the last few tickets. Grab yours soon.</div>`:'';$('savedCt').hidden=!(s.length+st.mixes.length);$('savedCt').textContent=s.length+st.mixes.length;
   INSAVED=true;const sg=s.filter(g=>st.going.includes(g.id)),si=s.filter(g=>!st.going.includes(g.id));$('saved').innerHTML=s.length?(sg.length?`<h3 class="sh">Going ✓<span>${sg.length}</span></h3>`+groupDays(sg):'')+(si.length?`<h3 class="sh">Interested<span>${si.length}</span></h3><p class="shn">Gigs you've starred. Tap "Going" once you've decided.</p>`+groupDays(si):''):'<div class="empty">Nothing here yet. Tap ★ on any gig you\'re interested in.</div>';INSAVED=false;renderNudge()};
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
-const svcLinks=name=>{const L=D.links||{},AL=D.linkAlias||{},n=String(name||''),base=[norm(n),norm(n.split(':')[0]),...n.split(/\s*(?:,|\+|:|\bb2b\b|\bvs\.?|\bx\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm),...n.split(/\s*(?:&|\+|,|:|\bb2b\b|\bvs\.?|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i).map(norm)].filter(Boolean),keys=base.flatMap(k=>[k,...[].concat(AL[k]||[]).map(norm)]),seen=new Set(),arr=[];keys.forEach(k=>(Array.isArray(L[k])?L[k]:[]).forEach(l=>{const u=safe(l&&l.url);if(u&&!seen.has(u)){seen.add(u);arr.push(l)}}));return arr};
+// A billed name's links, grouped by the act each link belongs to, so "A, B & C" never shows unlabelled buttons.
+const svcActs=name=>{const L=D.links||{},AL=D.linkAlias||{},n=String(name||''),seen=new Set(),by=new Map();
+  const head=n.split(':')[0].trim(),hk=norm(head),main=Array.isArray(L[hk])&&L[hk].length?hk:'';
+  [n,head,...n.split(/\s*(?:,|\+|:|\bb2b\b|\bvs\.?|\bx\b|\bft\.?\b|\bpresents\b)\s*/i),...n.split(/\s*(?:&|\+|,|:|\bb2b\b|\bvs\.?|\bx\b|\band\b|\bft\.?\b|\bpresents\b)\s*/i)].forEach(part=>{const k=norm(part);if(!k)return;
+    [k,...[].concat(AL[k]||[]).map(norm)].forEach(key=>(Array.isArray(L[key])?L[key]:[]).forEach(l=>{const u=safe(l&&l.url);if(!u||seen.has(u))return;seen.add(u);const gk=main&&part===n?main:k;if(!by.has(gk))by.set(gk,{nm:gk===main?head:part.trim(),ls:[]});by.get(gk).ls.push(l)}))});
+  return[...by.values()]};
+const svcLinks=name=>svcActs(name).flatMap(a=>a.ls);
 const pill=l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/soundcloud\.com/.test(u)?'sc':/mixcloud\.com/.test(u)?'mc':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`};
 const svc=name=>svcLinks(name).map(pill).join('');
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
