@@ -7112,6 +7112,46 @@
    "source": "DICE",
    "note": "Live set and signing",
    "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-v1",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "artist": "Teiger",
+   "support": "Future Theory",
+   "venue": "The Tap & Tumbler",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43587540",
+   "source": "Songkick",
+   "free": true,
+   "price": 0,
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-v2",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "artist": "El Duderino",
+   "venue": "Beeston Victory Club",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43471414",
+   "source": "Songkick",
+   "price": 5,
+   "note": "New Year's Eve",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-v3",
+   "date": "2027-02-13",
+   "time": "",
+   "artist": "Rosie Tee",
+   "support": "I Am Fya, YAY MARIA",
+   "venue": "By Our Hands We Make Our Way",
+   "genre": "pop",
+   "url": "https://www.songkick.com/concerts/43576670",
+   "source": "Songkick",
+   "price": 10,
+   "verified": "2026-12-22"
   }
  ],
  "regulars": [
@@ -7993,6 +8033,39 @@
    "address": "153-155 Woodthorpe Drive",
    "postcode": "NG3 5JL",
    "blurb": "Mapperley pub with a bring-your-own vinyl night and live music."
+  },
+  {
+   "name": "The Tap & Tumbler",
+   "url": "https://www.songkick.com/venues/545221-tap-and-tumbler",
+   "area": "Wollaton Street",
+   "cap": "",
+   "source": "Songkick",
+   "kind": "bar",
+   "address": "33 Wollaton Street",
+   "postcode": "NG1 5FW",
+   "blurb": "City-centre pub on Wollaton Street with live bands."
+  },
+  {
+   "name": "Beeston Victory Club",
+   "url": "https://www.gigantic.com/venue/beeston-nottingham/beeston-victory-club",
+   "area": "Beeston",
+   "cap": "",
+   "source": "Gigantic",
+   "kind": "small",
+   "address": "Station Road, Beeston",
+   "postcode": "NG9 2AW",
+   "blurb": "Social club in Beeston with live bands and party nights."
+  },
+  {
+   "name": "By Our Hands We Make Our Way",
+   "url": "https://www.songkick.com/venues/4523975-by-our-hands-we-make-our-way",
+   "area": "Sneinton Market",
+   "cap": "",
+   "source": "Songkick",
+   "kind": "small",
+   "address": "Unit 42, Sneinton Market, Freckingham Street",
+   "postcode": "NG1 1DQ",
+   "blurb": "Small space in Sneinton Market that hosts gigs."
   }
  ],
  "storyTheme": "On the bill",
