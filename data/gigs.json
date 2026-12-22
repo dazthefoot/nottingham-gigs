@@ -843,7 +843,8 @@
    "genre": "jazz",
    "url": "https://dice.fm/event/oemdvg-jordan-rakei-acoustic-performance-21st-jan-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "note": "There is also a matinee"
   },
   {
    "id": "n107",
@@ -1176,7 +1177,8 @@
    "url": "https://dice.fm/event/783pe6-kate-nash-live-signing-26th-jan-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
    "verified": "2026-12-17",
-   "price": 17.54
+   "price": 17.54,
+   "note": "There is also a matinee"
   },
   {
    "id": "a24",
@@ -1731,7 +1733,8 @@
    "genre": "pop",
    "url": "https://dice.fm/event/m2blpk-brooke-combe-live-meet-greet-6th-feb-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
-   "verified": "2026-12-10"
+   "verified": "2026-12-10",
+   "note": "There is also a matinee"
   },
   {
    "id": "w715",
@@ -6235,6 +6238,29 @@
    "price": 27.5,
    "note": "Touring new album Psycho Tornado",
    "verified": "2026-12-17"
+  },
+  {
+   "id": "tue22-1",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "artist": "The Fratellis",
+   "venue": "Rock City",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/the-fratellis-tickets/nottingham-rock-city/2027-02-04-19-00",
+   "source": "Gigantic",
+   "note": "Celebrating 20 years of Costello Music",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-2",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Rosalie Cunningham",
+   "venue": "The Old Cold Store",
+   "genre": "indie",
+   "url": "https://www.songkick.com/concerts/43384493-rosalie-cunningham-at-old-cold-store",
+   "source": "Songkick",
+   "verified": "2026-12-22"
   }
  ],
  "regulars": [
