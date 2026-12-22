@@ -650,7 +650,8 @@
    "genre": "indie",
    "url": "https://gigantic.com/eli-tickets/nottingham-the-grove/2027-01-15-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-17"
+   "verified": "2026-12-17",
+   "soldOut": true
   },
   {
    "id": "ts15b-28",
@@ -2334,7 +2335,8 @@
    "url": "https://gigantic.com/cariad-tickets/nottingham-the-grove/2027-02-18-19-00",
    "source": "Gigantic",
    "support": "Blu Syrup, Cherry Stone",
-   "verified": "2026-12-17"
+   "verified": "2026-12-17",
+   "soldOut": true
   },
   {
    "id": "e08",
@@ -2619,7 +2621,8 @@
    "source": "The Bodega",
    "lowTickets": true,
    "price": 14,
-   "verified": "2026-12-17"
+   "verified": "2026-12-17",
+   "soldOut": true
   },
   {
    "id": "w745",
@@ -6240,18 +6243,6 @@
    "verified": "2026-12-17"
   },
   {
-   "id": "tue22-1",
-   "date": "2027-02-04",
-   "time": "19:00",
-   "artist": "The Fratellis",
-   "venue": "Rock City",
-   "genre": "indie",
-   "url": "https://www.gigantic.com/the-fratellis-tickets/nottingham-rock-city/2027-02-04-19-00",
-   "source": "Gigantic",
-   "note": "Celebrating 20 years of Costello Music",
-   "verified": "2026-12-22"
-  },
-  {
    "id": "tue22-2",
    "date": "2027-03-19",
    "time": "",
@@ -6260,6 +6251,145 @@
    "genre": "indie",
    "url": "https://www.songkick.com/concerts/43384493-rosalie-cunningham-at-old-cold-store",
    "source": "Songkick",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-g1",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "artist": "Shallowdrown",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/shallowdrown-tickets/nottingham-the-grove/2027-01-22-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-g2",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "artist": "paper hats",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/paper-hats-tickets/nottingham-the-grove/2027-01-26-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22",
+   "soldOut": true
+  },
+  {
+   "id": "tue22-g3",
+   "date": "2027-02-22",
+   "time": "19:00",
+   "artist": "Sam Shields and Emma Robson",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/sam-shields-and-emma-robson-tickets/nottingham-the-grove/2027-02-22-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-g4",
+   "date": "2027-02-28",
+   "time": "19:00",
+   "artist": "PubKid (EP Release)",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/pubkid-ep-release-tickets/nottingham-the-grove/2027-02-28-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22",
+   "support": "Shankland, Jack C Marshall"
+  },
+  {
+   "id": "tue22-g5",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "artist": "Connexion Man (EP Launch)",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/connexion-man-ep-launch-tickets/nottingham-the-grove/2027-03-06-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-g6",
+   "date": "2027-03-18",
+   "time": "19:00",
+   "artist": "Nasty Fishmonger vs Mexican Dave",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/nottingham-the-grove/2027-03-18-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-g7",
+   "date": "2027-04-01",
+   "time": "19:00",
+   "artist": "Mark Morriss (The Bluetones)",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/mark-morriss-the-bluetones-tickets/nottingham-the-grove/2027-04-01-19-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22",
+   "support": "Izzie Derry, Peter Hall"
+  },
+  {
+   "id": "tue22-g8",
+   "date": "2027-06-04",
+   "time": "",
+   "artist": "Route 65 and The Gerry Farrow Band",
+   "venue": "The Grove",
+   "genre": "indie",
+   "url": "https://www.gigantic.com/route-65-and-the-gerry-farrow-band-live-at-the-grove-tickets/nottingham-the-grove/2027-06-04-00-00",
+   "source": "Gigantic",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-3",
+   "date": "2027-03-13",
+   "time": "",
+   "artist": "Koffee",
+   "venue": "The Palais",
+   "genre": "reggae",
+   "url": "https://www.thepalais.co.uk/events/koffee-13-03-2027",
+   "source": "The Palais",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-4",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "artist": "My Rushmore",
+   "support": "Super Mega Death Robot, Jazzcat",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/34578",
+   "source": "WeGotTickets",
+   "price": 10,
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-5",
+   "date": "2027-02-27",
+   "time": "20:00",
+   "artist": "ONLOOKER",
+   "support": "Sofftness, Flinger",
+   "venue": "JT Soar",
+   "genre": "indie",
+   "url": "https://wegottickets.com/f/34392",
+   "source": "WeGotTickets",
+   "verified": "2026-12-22"
+  },
+  {
+   "id": "tue22-6",
+   "date": "2027-04-08",
+   "time": "",
+   "artist": "She Drew The Gun",
+   "venue": "Metronome",
+   "genre": "indie",
+   "url": "https://metronome.uk.com/events/she-drew-the-gun/",
+   "source": "Metronome",
+   "note": "An evening of story, poetry and song",
    "verified": "2026-12-22"
   }
  ],
