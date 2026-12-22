@@ -115,7 +115,8 @@
    "area": "Hockley",
    "dates": [
     "2026-12-20",
-    "2027-01-24"
+    "2027-01-24",
+    "2027-02-28"
    ],
    "time": "17:00",
    "until": "21:00",
@@ -126,7 +127,7 @@
    "blurb": "Sunday evening jazz jam at the city's jazz club. Tickets and details are on Gigantic.",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-12-20-17-00",
    "source": "Gigantic (Peggy's Skylight)",
-   "checked": "2026-12-15"
+   "checked": "2026-12-22"
   },
   {
    "id": "om-fox-grapes-jam",
