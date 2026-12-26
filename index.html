@@ -79,6 +79,8 @@ input[type=search]{flex:1 1 220px;max-width:340px}
 .day{display:flex;align-items:baseline;gap:12px;margin:30px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--ink)}
 .day h3{font-size:clamp(26px,3.4vw,34px);text-transform:uppercase}
 .day .tag{font:700 13px "Work Sans",sans-serif;padding:3px 10px;border-radius:999px;background:var(--red);color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.ahead{font-size:clamp(30px,4vw,42px);text-transform:uppercase;margin:38px 0 0}.ahead+.grid{margin-top:14px}.ahead+.day{margin-top:14px}
+.card .when{font:400 26px/1.1 Anton,Impact,sans-serif;text-transform:uppercase}
 .stubs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .stubs{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;align-items:start}
 .stub{display:flex;flex-direction:column;background:linear-gradient(180deg,light-dark(transparent,color-mix(in srgb,var(--c) 13%,transparent)),transparent 170px) var(--card);border-radius:12px;overflow:hidden;position:relative;box-shadow:inset 0 0 0 1px light-dark(transparent,color-mix(in srgb,var(--c) 22%,rgba(255,255,255,.05))),0 10px 26px -12px light-dark(transparent,rgba(0,0,0,.7))}
@@ -332,8 +334,9 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
     <div id="localList"></div>
   </div></section>
   <section class="panel band" id="p-ahead" hidden><div class="wrap">
-    <h2>Plan ahead</h2><p class="lede">The big ones already on sale for the months ahead, with our picks first. Tickets for shows like these often sell out long before the week itself.</p>
-    <h3 class="anton" style="font-size:28px;text-transform:uppercase;margin-top:22px">Our picks</h3>
+    <h2>Plan ahead</h2><p class="lede">Bigger shows that are more than three weeks away but worth booking now, because tickets could go early. Sold-out gigs are left off. For every gig, tap Gigs, then Everything.</p>
+    <div id="fast"></div>
+    <h3 class="ahead">Our picks</h3>
     <div class="grid" id="picks"></div>
     <div id="months"></div>
   </div></section>
@@ -662,11 +665,17 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-okind],[da
 const renderLocal=()=>{const L=upcoming().filter(g=>g.local);
   $('localList').innerHTML=L.length?groupDays(L):`<div class="empty">No local specials coming up right now. Nottingham musicians' own events will appear here, so check back soon.</div>`;
   const t=$('t-local');if(t)t.classList.toggle('has',L.length>0)};
-const renderAhead=()=>{const far=upcoming().filter(g=>dayDiff(g.date)>21);
-  const picks=far.filter(g=>g.pick);
-  $('picks').innerHTML=picks.length?picks.map(g=>{const u=safe(g.url);return`<article class="card" style="--c:${col(g.genre)}"><span class="src">${esc(dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}))} · ${esc(g.venue)}</span><h3>${esc(g.artist)}</h3>${g.support?`<span class="src">with ${esc(g.support)}</span>`:''}<p>${esc(g.why||'')}</p><p style="flex:0">${svc(g.artist)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${st.saved.includes(g.id)}" aria-label="Interested in ${esc(g.artist)}" title="Interested">★</button></div></article>`}).join(''):'<div class="empty">Picks land as big shows are announced.</div>';
+// Plan ahead: gigs over three weeks away that still have tickets and could go early. That means our picks, anything already
+// selling fast, and real acts (not tributes) in the city's biggest rooms. Everything else stays in the main gig list.
+const AHEADV=new Set(['Motorpoint Arena','Royal Concert Hall','Theatre Royal','Rock City','The Palais','The Level','Wollaton Park','Binks Yard']);
+const goingFast=g=>!!g.lowTickets||/selling fast|sold out|last few/i.test(g.note||'');
+const bookEarly=g=>!g.soldOut&&(g.pick||goingFast(g)||(AHEADV.has(g.venue)&&!/tribute|beta room/i.test(g.artist+' '+(g.note||''))));
+const renderAhead=()=>{const far=upcoming().filter(g=>dayDiff(g.date)>21&&bookEarly(g));
+  const fast=far.filter(goingFast),picks=far.filter(g=>g.pick&&!goingFast(g));
+  $('fast').innerHTML=fast.length?`<h3 class="ahead">Selling fast</h3>${groupDays(fast)}`:'';
+  $('picks').innerHTML=picks.length?picks.map(g=>{const u=safe(g.url);return`<article class="card" style="--c:${col(g.genre)}"><span class="when">${esc(dayLabel(g.date))}</span><span class="src">${g.time?esc(g.time)+' · ':''}${esc(g.venue)}</span><h3>${esc(g.artist)}</h3>${g.support?`<span class="src">with ${esc(g.support)}</span>`:''}<p>${esc(g.why||'')}</p><p style="flex:0">${svc(g.artist)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Tickets &amp; info</a>`:''}<button class="btn o" type="button" data-ics="${esc(g.id)}">+ Calendar</button><button class="star" type="button" data-star="${esc(g.id)}" aria-pressed="${st.saved.includes(g.id)}" aria-label="Interested in ${esc(g.artist)}" title="Interested">★</button></div></article>`}).join(''):'<div class="empty">Picks land as big shows are announced.</div>';
   const months=[...new Set(far.map(g=>g.date.slice(0,7)))];
-  $('months').innerHTML=months.map(m=>`<div class="day"><h3>${esc(dOf(m+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h3></div><ul class="stubs">${far.filter(g=>g.date.startsWith(m)).map(stub).join('')}</ul>`).join('')};
+  $('months').innerHTML=months.map(m=>`<h3 class="ahead">${esc(dOf(m+'-01').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))}</h3>${groupDays(far.filter(g=>g.date.startsWith(m)))}`).join('')};
 const render=()=>{renderAhead();renderLocal();renderOpen();renderMixes();renderStories();renderPosters();renderGigs();renderNews();renderRising();renderVenues();renderSaved()};
 
 const ics=g=>{const d=g.date.replace(/-/g,''),p=n=>String(n).padStart(2,'0');let s,e;
