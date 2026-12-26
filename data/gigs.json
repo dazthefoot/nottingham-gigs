@@ -7574,7 +7574,9 @@
    "ra": "https://ra.co/clubs/195029",
    "kind": "club",
    "address": "Burton Street",
-   "postcode": "NG1 4BT"
+   "postcode": "NG1 4BT",
+   "lat": 52.956455,
+   "lon": -1.15075
   },
   {
    "name": "Binks Yard",
