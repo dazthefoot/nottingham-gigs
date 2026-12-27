@@ -44,6 +44,18 @@
    "verified": "2026-12-24"
   },
   {
+   "id": "tn27-4",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "artist": "Industry Pre-New Year's Eve",
+   "venue": "Coco Tang",
+   "genre": "electronic",
+   "url": "https://www.fatsoma.com/e/q8sf6owt/industry-pre-new-year-s-eve-at-coco-tang",
+   "source": "Fatsoma",
+   "note": "House, disco and hip hop DJs till 3am. Free entry before 11:30pm",
+   "verified": "2026-12-27"
+  },
+  {
    "id": "ts15-129",
    "date": "2026-12-27",
    "time": "22:00",
@@ -8083,6 +8095,19 @@
    "blurb": "Family-friendly spot to eat, drink and play in Beeston.",
    "lat": 52.925861,
    "lon": -1.214404
+  },
+  {
+   "name": "Coco Tang",
+   "url": "https://www.fatsoma.com/e/q8sf6owt/industry-pre-new-year-s-eve-at-coco-tang",
+   "area": "Bridlesmith Gate",
+   "cap": "",
+   "source": "Fatsoma",
+   "kind": "bar",
+   "address": "45 Bridlesmith Gate",
+   "postcode": "NG1 2GN",
+   "blurb": "City-centre cocktail bar with late DJ nights.",
+   "lat": 52.951816,
+   "lon": -1.146896
   }
  ],
  "storyTheme": "On the bill",
