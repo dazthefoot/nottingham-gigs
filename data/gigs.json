@@ -8042,7 +8042,9 @@
    "kind": "bar",
    "address": "2 Station Road, Beeston",
    "postcode": "NG9 2WJ",
-   "blurb": "Family-friendly spot to eat, drink and play in Beeston."
+   "blurb": "Family-friendly spot to eat, drink and play in Beeston.",
+   "lat": 52.925861,
+   "lon": -1.214404
   }
  ],
  "storyTheme": "On the bill",
