@@ -52,7 +52,45 @@
    "genre": "electronic",
    "url": "https://www.skiddle.com/whats-on/Nottingham/NG-One-Club/Bassline-Reloaded-Meets-Groove-City/43048342/",
    "source": "Skiddle",
-   "verified": "2026-12-24"
+   "verified": "2026-12-27"
+  },
+  {
+   "id": "tn27-1",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "artist": "Rebel Rebel: Bank Holiday Special",
+   "venue": "Rock City",
+   "genre": "pop",
+   "url": "https://www.fatsoma.com/e/hc25bl5c/rebel-rebel-the-big-fat-bank-holiday-of-the-year-bank-holiday-special-nottingham-s-greatest-sunday-night-27-12-26",
+   "source": "Fatsoma",
+   "note": "Club night till 3am, last entry 2am, 18+. Singalong anthems in the main hall, with pop and R&B in the Black Cherry Lounge",
+   "verified": "2026-12-27"
+  },
+  {
+   "id": "tn27-2",
+   "date": "2026-12-27",
+   "time": "22:00",
+   "artist": "Alpha Omega: Bank Holiday Special",
+   "venue": "Rock City",
+   "genre": "heavy",
+   "url": "https://www.fatsoma.com/e/fpog99p9/alpha-omega-bank-holiday-special-nottingham-s-best-alternative-club-night-pop-punk-emo-metal-27-12-26",
+   "source": "Fatsoma",
+   "note": "Pop punk, emo and metal club night in the Beta room till 3am, last entry 2am, 18+",
+   "price": 6,
+   "verified": "2026-12-27"
+  },
+  {
+   "id": "tn27-3",
+   "date": "2026-12-27",
+   "time": "23:00",
+   "artist": "Shameless: Xmas Hangover",
+   "venue": "The Bodega",
+   "genre": "pop",
+   "url": "https://www.fatsoma.com/e/5kw36fe8/shameless-xmas-hangover",
+   "source": "Fatsoma",
+   "note": "00s club night till 3am, 18+",
+   "price": 6,
+   "verified": "2026-12-27"
   },
   {
    "id": "ts15-83",
