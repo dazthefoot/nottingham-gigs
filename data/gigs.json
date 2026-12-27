@@ -7064,6 +7064,20 @@
    "source": "Songkick",
    "price": 10,
    "verified": "2026-12-22"
+  },
+  {
+   "id": "cs01",
+   "date": "2027-01-02",
+   "time": "10:00",
+   "artist": "The Caffeine Sessions: New Year. New Rave",
+   "venue": "The Beeston Social",
+   "genre": "electronic",
+   "url": "https://fixr.co/event/the-caffeine-sessions-new-yearnew-rave-tickets-777110021",
+   "source": "Darren (Inkroom)",
+   "free": true,
+   "price": 0,
+   "note": "Alcohol-free morning rave, 10am to 12pm (last entry 10:15am), with DJs and live sax playing house, disco, soul and throwbacks. All ages. Free tickets are limited, so book ahead",
+   "verified": "2026-12-27"
   }
  ],
  "regulars": [
@@ -8018,6 +8032,19 @@
    "blurb": "Small space in Sneinton Market that hosts gigs.",
    "lat": 52.954043,
    "lon": -1.137817
+  },
+  {
+   "name": "The Beeston Social",
+   "url": "https://thebeestonsocial.com/visit/",
+   "area": "Beeston",
+   "cap": "",
+   "source": "The Beeston Social",
+   "kind": "bar",
+   "address": "2 Station Road, Beeston",
+   "postcode": "NG9 2WJ",
+   "blurb": "Family-friendly spot to eat, drink and play in Beeston.",
+   "lat": 52.925861,
+   "lon": -1.214404
   }
  ],
  "storyTheme": "On the bill",
