@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T05:33:58Z",
- "weekOf": "2026-12-21",
- "summary": "Christmas week: a free Boxing Day stomp with The Leeds City Stompers at Billy Bootleggers, Bush Doctor's jungle bash at NG-ONE the same night, and New Year's Eve parties all over town, including Philip George at Calluna. Plan ahead for Evil Scarecrow at Rock City on 16 January and The Smashing Pumpkins at the Motorpoint Arena on 28 May.",
+ "generated": "2026-12-28T19:55:00Z",
+ "weekOf": "2026-12-28",
+ "summary": "New Year's Eve parties all over town, then Pillow Fort's emo night at The Mist Rolling Inn on 8 January and Nottingham-born saxophonist Tony Kofi's tribute to Lou Donaldson at Peggy's Skylight on 9 January. Plan ahead for Jake Bugg's solo hometown show at the Royal Concert Hall on 23 February.",
  "gigs": [
   {
    "id": "g40",
@@ -16,93 +16,6 @@
    "note": "Glam rock legends",
    "price": 32.5,
    "verified": "2026-12-24"
-  },
-  {
-   "id": "n106",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "artist": "The Leeds City Stompers",
-   "venue": "Billy Bootleggers",
-   "genre": "jazz",
-   "url": "https://dice.fm/event/aabkav-the-leeds-city-stompers-26th-dec-billy-bootleggers-nottingham-tickets",
-   "source": "DICE",
-   "price": 0,
-   "free": true,
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "n032",
-   "date": "2026-12-26",
-   "time": "20:00",
-   "artist": "Bush Doctor Xmas Party: Grooverider, Jumpin Jack Frost, Benny Page, DJ SS",
-   "venue": "NG-ONE",
-   "genre": "dnb",
-   "url": "https://www.ngone.club/event/bush-doctor-christmas-bash/",
-   "source": "NG-ONE",
-   "support": "DJ Ron, Devious D, Mrs Magoo, Miss Represent, Mistik, Optymyst & Mixi + special guest. MCs Navigator, Blacka, Shockin B, Murdyer, MC PM, Magika, Linden D, Vigilant, Burger MC, Colonel D, Crucial",
-   "note": "Jungle/D&B Christmas special, 3 rooms till 6:30am, 18+. Room 2: Mr Quest, Shelldown & Lolly, Shellz & Hooper, Skandal, Uni of D&B (Alex P), Trent Bass (Exto), Jangala showcase, T Flex & Neville G, Dun E, Don Carlos & Seymour, Diameter & Ellem3nt. Old Skool Zone: Nebula, Raz & Didi, Corrosive, Skyylab, Gaza P",
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "tn27-4",
-   "date": "2026-12-27",
-   "time": "19:00",
-   "artist": "Industry Pre-New Year's Eve",
-   "venue": "Coco Tang",
-   "genre": "electronic",
-   "url": "https://www.fatsoma.com/e/q8sf6owt/industry-pre-new-year-s-eve-at-coco-tang",
-   "source": "Fatsoma",
-   "note": "House, disco and hip hop DJs till 3am. Free entry before 11:30pm",
-   "verified": "2026-12-27"
-  },
-  {
-   "id": "ts15-129",
-   "date": "2026-12-27",
-   "time": "22:00",
-   "artist": "Bassline Reloaded Meets Groove City",
-   "venue": "NG-ONE",
-   "genre": "electronic",
-   "url": "https://www.skiddle.com/whats-on/Nottingham/NG-One-Club/Bassline-Reloaded-Meets-Groove-City/43048342/",
-   "source": "Skiddle",
-   "verified": "2026-12-27"
-  },
-  {
-   "id": "tn27-1",
-   "date": "2026-12-27",
-   "time": "22:00",
-   "artist": "Rebel Rebel: Bank Holiday Special",
-   "venue": "Rock City",
-   "genre": "pop",
-   "url": "https://www.fatsoma.com/e/hc25bl5c/rebel-rebel-the-big-fat-bank-holiday-of-the-year-bank-holiday-special-nottingham-s-greatest-sunday-night-27-12-26",
-   "source": "Fatsoma",
-   "note": "Club night till 3am, last entry 2am, 18+. Singalong anthems in the main hall, with pop and R&B in the Black Cherry Lounge",
-   "verified": "2026-12-27"
-  },
-  {
-   "id": "tn27-2",
-   "date": "2026-12-27",
-   "time": "22:00",
-   "artist": "Alpha Omega: Bank Holiday Special",
-   "venue": "Rock City",
-   "genre": "heavy",
-   "url": "https://www.fatsoma.com/e/fpog99p9/alpha-omega-bank-holiday-special-nottingham-s-best-alternative-club-night-pop-punk-emo-metal-27-12-26",
-   "source": "Fatsoma",
-   "note": "Pop punk, emo and metal club night in the Beta room till 3am, last entry 2am, 18+",
-   "price": 6,
-   "verified": "2026-12-27"
-  },
-  {
-   "id": "tn27-3",
-   "date": "2026-12-27",
-   "time": "23:00",
-   "artist": "Shameless: Xmas Hangover",
-   "venue": "The Bodega",
-   "genre": "pop",
-   "url": "https://www.fatsoma.com/e/5kw36fe8/shameless-xmas-hangover",
-   "source": "Fatsoma",
-   "note": "00s club night till 3am, 18+",
-   "price": 6,
-   "verified": "2026-12-27"
   },
   {
    "id": "ts15-83",
@@ -7143,97 +7056,81 @@
  ],
  "news": [
   {
-   "id": "n-desperate-journalist-bodega-review",
-   "date": "2026-12-19",
-   "title": "Desperate Journalist at The Bodega, reviewed",
+   "id": "n-leftlion-culture-review-2026",
+   "date": "2026-12-28",
+   "title": "LeftLion looks back on a big year for Nottingham music",
    "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/12/gig-review-desperate-journalist-at-the-bodega-nottingham/",
-   "summary": "London post-punk band Desperate Journalist played The Bodega on 12 December, with songs from latest album Gilding the Lily and an encore reaching back to 2013. They have a Nottingham connection too: their 2023 live album was recorded at JT Soar."
+   "url": "https://leftlion.co.uk/features/2026/12/the-nottingham-culture-review-of-2026/",
+   "summary": "LeftLion's review of 2026 picks out a new Sleaford Mods album in January, a Rock City launch show for local duo Alt Blk Era in May, and the final ever Splendour at Wollaton Park in July. It also remembers Hockley Hustle's twentieth birthday in October and BBC Radio 6 Music's New Music Fix Live coming to the city in November."
   },
   {
-   "id": "n-garbage-rock-city-2027",
-   "date": "2026-12-15",
-   "title": "Garbage to play Rock City in September 2027",
-   "source": "Dork",
-   "url": "https://readdork.com/news/garbage-booked-uk-tour-september-2027-slotted",
-   "summary": "Garbage have announced a run of UK headline shows around their stadium dates with Foo Fighters, and it includes Rock City on Monday 6 September 2027. Tickets went on sale on 17 December."
+   "id": "n-heather-flint-radio-1",
+   "date": "2026-12-24",
+   "title": "Nottinghamshire singer Heather Flint gets her Christmas song played on Radio 1",
+   "source": "Newark Advertiser",
+   "url": "https://www.newarkadvertiser.co.uk/news/singer-songwriter-in-shock-as-her-christmas-song-is-played-9496742/",
+   "summary": "Thurgarton singer-songwriter Heather Flint, a dog groomer by day, heard her festive single Christmas Eve played by Jess Iszatt on BBC Radio 1. She has put out five singles on her own this year, two of them picked up by BBC Introducing, and has another ready for the new year."
   },
   {
-   "id": "n-kneecap-motorpoint-review",
-   "date": "2026-12-15",
-   "title": "Kneecap bring Fenian to the Motorpoint Arena",
+   "id": "n-slift-rescue-rooms-review",
+   "date": "2026-12-17",
+   "title": "French trio SLIFT bring their space rock to Rescue Rooms",
    "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/12/gig-review-kneecap-at-motorpoint-arena-nottingham/",
-   "summary": "LeftLion has reviewed Kneecap's Nottingham arena show on Saturday 12 December, with support from Eva Lazarus. The Belfast rap trio's set drew on their album Fenian, released in May, and the encore closed with Fairytale of New York."
+   "url": "https://leftlion.co.uk/features/2026/12/gig-review-slift-at-rescue-rooms-nottingham/",
+   "summary": "LeftLion reviewed SLIFT's visit to Rescue Rooms on 11 December, where the French band played mostly songs from their fourth album Fantasia in front of swirling space visuals. Noise rockers Hey Colossus opened, and the reviewer found the whole night loud, powerful and gripping."
   },
   {
-   "id": "n-cherryholt-interview-dec-2026",
-   "date": "2026-12-14",
-   "title": "Cherryholt catch up with LeftLion ahead of two nights at Rescue Rooms",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/12/interview-we-catch-up-with-cherryholt/",
-   "summary": "Fresh from The Bodega on 10 December, Grantham five-piece Cherryholt have talked to LeftLion about how far they've come since forming in late 2023. They return to Nottingham for two nights at Rescue Rooms on 22 and 23 April, and a bigger body of work is due early in 2027."
+   "id": "n-bodega-wrapped-26",
+   "date": "2026-12-08",
+   "title": "The Bodega's staff share their most played songs of 2026",
+   "source": "The Bodega",
+   "url": "https://www.bodeganottingham.com/blog/bodega-wrapped-26/",
+   "summary": "The Bodega's team have shared the songs they streamed most this year, from Soundgarden and Steely Dan to Squid and Opus Kink. The picks are gathered into a playlist that fans can listen to."
   },
   {
-   "id": "n-panchiko-day-one-billy-woods",
-   "date": "2026-12-11",
-   "title": "Panchiko trail new album One Day with a billy woods collaboration",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/12/new-music-reviews-57-elyiz-panchiko-pretty-windows-alt-blk-era-maia-sudha/",
-   "summary": "Nottingham's Panchiko have shared 'Day One', a moody, lo-fi track from their forthcoming album One Day, with a guest verse from rapper billy woods. It's in LeftLion's latest round-up of new Notts music, along with a new EP from post-punk duo Pretty Windows and a debut single from Maia Sudha."
-  },
-  {
-   "id": "n-leftlion-music-awards-2026",
-   "date": "2026-12-10",
-   "title": "LeftLion Music Awards 2026: Lace Thief take Album of the Year",
-   "source": "LeftLion",
-   "url": "https://leftlion.co.uk/features/2026/12/the-leftlion-music-awards-2026/",
-   "summary": "LeftLion's music team has named its 2026 winners. Lace Thief's Inheritance is Album of the Year, ALT BLK ERA's Our World is EP of the Year and Willow Bay's 'Evangeline' is Song of the Year. Antony Szmierek at The Level, Man/Woman/Chainsaw at Rescue Rooms and Music Observer's night at The Grove won the gig awards, and Snow Patrol's set at the final Splendour took Festival Performance of the Year."
-  },
-  {
-   "id": "n-beat-the-streets-2027",
+   "id": "n-abc-lexicon-of-love-nottingham",
    "date": "2026-12-07",
-   "title": "Beat the Streets reveals its first acts for 31 January",
-   "source": "Alt Tickets",
-   "url": "https://www.alttickets.com/news/beat-the-streets-2027-first-names-announced",
-   "summary": "Nottingham's all-day charity festival returns on Sunday 31 January 2027, from 1pm at Rock City, Rescue Rooms, Stealth, The Bodega and Rough Trade. More than 30 acts are in the first announcement, including Cucamaras, emzae, George Gadd + The Aftermath and Leah Wilcox. Proceeds go to the homelessness charity Framework."
+   "title": "ABC bring The Lexicon of Love to the Royal Concert Hall with an orchestra",
+   "source": "Stuck in the Middle",
+   "url": "https://stuckinthemiddle.co.uk/abc-lexicon-of-love-nottingham-2027/",
+   "summary": "ABC will play their 1982 album The Lexicon of Love with the Lexicon Sinfonia, conducted by Anne Dudley, at Nottingham's Royal Concert Hall on Tuesday 5 October 2027. Tickets went on general sale on 11 December."
   }
  ],
  "rising": [
   {
-   "name": "Cherry Stone",
-   "genre": "indie",
-   "blurb": "Nottingham five-piece who met at college and won this year's Ultimate Battle of the Bands at Metronome with a unanimous vote. Think pop hooks from singer Cody Marie, with plenty of grit underneath. They play BBC Introducing's night at Metronome on 27 January, then support Cariad at The Grove on 18 February.",
-   "url": "https://leftlion.co.uk/features/2026/05/interview-we-meet-battle-victors-cherry-stone-nottingham-band/",
+   "name": "A-tota-so",
+   "genre": "heavy",
+   "blurb": "A noisy Nottingham math rock trio whose third album, I Told You So, drew comparisons with Tool and Slint from LeftLion. They see in the new year at The Mist Rolling Inn on 31 December.",
+   "url": "https://leftlion.co.uk/features/2026/10/new-music-reviews-54-rob-green-pillow-fort-lucas-walters-a-tota-so-revenge-of-calculon/",
    "source": "LeftLion"
   },
   {
-   "name": "Pillow Fort",
-   "genre": "indie",
-   "blurb": "Nottingham emo band whose debut album, Indefinite, but not Forever, came out in October along with a playable Game Boy Advance rhythm game featuring all ten songs. They headline The Mist Rolling Inn on 8 January.",
-   "url": "https://www.timeextension.com/news/2026/08/nottingham-band-pillow-fort-is-celebrating-its-debut-album-with-a-fully-playable-gba-cart",
-   "source": "Time Extension"
-  },
-  {
-   "name": "Isaac Neilson",
+   "name": "Davoli",
    "genre": "folk",
-   "blurb": "Nottingham-based singer-songwriter, originally from Buxton, who set out to play a gig every single day of 2026. See what all that practice has done when he plays BBC Introducing's night at Metronome on 27 January.",
-   "url": "https://trendng.com/derby/artist-focus-isaac-neilson-the-365-gig-mission-breaking-through-the-noise/",
-   "source": "TrendNG"
-  },
-  {
-   "name": "Blu Syrup",
-   "genre": "indie",
-   "blurb": "A Nottingham-area band with fuzzy guitars and emo-tinged alt-rock. LeftLion has picked up singles 'The Waters' and this autumn's 'REAL'. They support Cariad at The Grove on 18 February.",
-   "url": "https://leftlion.co.uk/features/2026/09/new-music-reviews-52-mondo-hunch-power-eyre-llew-blu-syrup/",
+   "blurb": "Nottingham songwriter Davoli made the Tarmac Trees EP with Jess Beer, which a LeftLion reviewer rated among the finest folk records of recent years. Catch a headline show at The Grove on 23 January.",
+   "url": "https://leftlion.co.uk/features/2025/07/new-music-reviews-27-davoli-jess-beer-vona-vella-lyvia-dirt-bloom-hallowed-men/",
    "source": "LeftLion"
   },
   {
-   "name": "Lace Thief",
+   "name": "Willow Bay",
    "genre": "folk",
-   "blurb": "The dreamy, folk-leaning project of Nottingham's Laura Dickinson. Debut album Inheritance came out in April and has just been named LeftLion's Album of the Year for 2026. No Nottingham date in the guide yet, so start with the record.",
-   "url": "https://leftlion.co.uk/features/2026/12/the-leftlion-music-awards-2026/",
+   "blurb": "A melodic indie folk trio of Aaliyah, Matt and Ben, with banjo in the mix and a debut EP called Evangeline, named by LeftLion as one of its local acts to watch this year. They play the BBC Introducing in the East Midlands night at Metronome on 27 January, then support Kylie Fox at The Grove on 1 March.",
+   "url": "https://leftlion.co.uk/features/2026/02/interview-we-catch-up-with-willow-bay-ahead-of-their-ep-launch-show-carousel/",
    "source": "LeftLion"
+  },
+  {
+   "name": "Lucas Walters",
+   "genre": "jazz",
+   "blurb": "A Nottingham jazz fusion pianist whose debut single Plato's Cave caught LeftLion's ear this autumn. He headlines Peggy's Skylight on 17 March.",
+   "url": "https://leftlion.co.uk/features/2026/10/new-music-reviews-54-rob-green-pillow-fort-lucas-walters-a-tota-so-revenge-of-calculon/",
+   "source": "LeftLion"
+  },
+  {
+   "name": "Heather Flint",
+   "genre": "pop",
+   "blurb": "A singer-songwriter from Thurgarton who got her festive single Christmas Eve played on BBC Radio 1 recently, after five independent singles this year. No Nottingham gig is listed yet, but a new single is due in the new year.",
+   "url": "https://www.newarkadvertiser.co.uk/news/singer-songwriter-in-shock-as-her-christmas-song-is-played-9496742/",
+   "source": "Newark Advertiser"
   }
  ],
  "venues": [
@@ -8113,503 +8010,491 @@
  "storyTheme": "On the bill",
  "stories": [
   {
-   "week": "2026-12-21",
-   "id": "2026-12-21-leeds-city-stompers",
-   "name": "The Leeds City Stompers",
-   "kind": "Blues & swing trio",
-   "genre": "jazz",
-   "headline": "A free Boxing Day stomp, washboard included",
-   "standfirst": "The Leeds trio bring blues, ragtime and swing to Billy Bootleggers on Saturday 26 December, and it costs nothing to get in.",
-   "paras": [
-    "If you need to get out of the house on Boxing Day, here is an easy answer. The Leeds City Stompers play Billy Bootleggers on Saturday 26 December, the music is made for dancing, and entry is free.",
-    "The group got going around 2010 as a 1920s-style community string band. These days they are a trio: Martyn Roper on guitars, vocals, harmonica and kazoo, John Arnesen on drums and washboard, and Hugh Bradley on double bass. Arnesen joined in 2018 with a jazz drumming degree from Leeds, and Bradley, who has studied with the great Danny Thompson, came on board in 2023.",
-    "Roper took the long way round to it. He got his first bass from a shop in Huddersfield when he was 12, and only turned full-time musician at 30, in 2011. He told Blues.gr this summer that the band now play at least 100 gigs a year, and he names Louis Armstrong, Robert Johnson, Hank Williams and Blind Boy Fuller among his influences.",
-    "Their album Blues, Ragtime and Swing, released in July 2020, is a good guide to the night. It runs from Shake, Rattle and Roll and Kansas City to Summertime and Down by the Riverside. Reviewing it, The Syncopated Times called them a thumping party band, and pointed out how well the songs suit Lindy hop, balboa and collegiate shag dancers. You don't need to know any of those steps to join in.",
-    "They know the room, too: they played Billy Bootleggers in July. The guide has this one starting at 7pm, so check the ticket page for the latest times before you set off."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Leeds"
-    },
-    {
-     "k": "Line-up",
-     "v": "Martyn Roper, John Arnesen, Hugh Bradley"
-    },
-    {
-     "k": "Sound",
-     "v": "Blues, ragtime, swing and hokum"
-    },
-    {
-     "k": "Album",
-     "v": "Blues, Ragtime and Swing (July 2020)"
-    },
-    {
-     "k": "Notts gig",
-     "v": "Billy Bootleggers, Sat 26 Dec 2026, 7pm, free"
-    }
-   ],
-   "local": "Billy Bootleggers, Sat 26 Dec 2026, 7pm, free",
-   "listen": [
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/7r3rtaECmYTCXQi2b0gAWk"
-    },
-    {
-     "label": "Bandcamp",
-     "url": "https://leedscitystompersmusic.bandcamp.com"
-    }
-   ],
-   "sources": [
-    {
-     "label": "DICE: The Leeds City Stompers, 26 Dec",
-     "url": "https://dice.fm/event/aabkav-the-leeds-city-stompers-26th-dec-billy-bootleggers-nottingham-tickets"
-    },
-    {
-     "label": "Blues.gr: Q&A with Martyn Roper (2026)",
-     "url": "https://blues.gr/xn/detail/1982923:BlogPost:495902"
-    },
-    {
-     "label": "The Syncopated Times: album review (2020)",
-     "url": "https://syncopatedtimes.com/leeds-city-stompers-blues-ragtime-and-swing/"
-    },
-    {
-     "label": "Leeds City Stompers on Bandcamp",
-     "url": "https://leedscitystompersmusic.bandcamp.com"
-    },
-    {
-     "label": "Skiddle: July 2026 show at Billy Bootleggers",
-     "url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/The-Leeds-City-Stompers/42577121/"
-    }
-   ],
-   "audio": "audio/2026-12-21-leeds-city-stompers.mp3",
-   "audioSecs": 102
-  },
-  {
-   "week": "2026-12-21",
-   "id": "2026-12-21-evil-scarecrow",
-   "name": "Evil Scarecrow",
-   "kind": "Metal band",
-   "genre": "heavy",
-   "headline": "Puppets, giant chopsticks and a song about bin day",
-   "standfirst": "Nottingham's silliest metal band take over Rock City on Saturday 16 January, with Haggard Cat and Mother Vulture in support.",
-   "paras": [
-    "Most metal bands bring guitars. Evil Scarecrow bring guitars, robots, puppets, inflatable unicorns and some very large chopsticks. They describe themselves as a sort-of-comedy, very heavily prop-based community dance combo with heavy metal vibes, and they are back at Rock City on Saturday 16 January.",
-    "The story starts around the turn of the millennium in Boston, Lincolnshire, where the band rose from the ashes of a group called Thor's Children. They later moved to Nottingham and climbed from local pubs to the main stage at Bloodstock Festival, having won its competition for unsigned bands along the way. On stage they go by names like Dr Hell, Brother Pain, Kraven Morrdeth and Ringmaster Monty Blitzfist.",
-    "The crowd is half the show. They told LeftLion that many of the daft moves come from watching what people at the front get up to. Crowds have done the crab dance, obeyed something called the wind stick, and watched a little alien called Roswell throw out packets of Space Raiders. At their Rock City Christmas show last year, fans tried to catch flies with eight-foot chopsticks, and first prize was a personalised copy of a crochet tutorial.",
-    "There are proper songs under the nonsense. Their fifth album, Silicon Tea, came out in October 2025 on Deadbox Records, produced by Russ Russell. Its nine tracks take on online shopping, muddy festival wellies, spam from robots and the eternal confusion of Green Bin Day. A single, Heavy Metal Happy Birthday, followed this May.",
-    "Doors are at 6.30pm with an expected finish of 10pm, it's for ages 14 and over, and tickets are £15 plus fees."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Boston, Lincolnshire, then Nottingham"
-    },
-    {
-     "k": "Latest album",
-     "v": "Silicon Tea (October 2025, Deadbox Records)"
-    },
-    {
-     "k": "Latest single",
-     "v": "Heavy Metal Happy Birthday (May 2026)"
-    },
-    {
-     "k": "Support",
-     "v": "Haggard Cat, Mother Vulture"
-    },
-    {
-     "k": "Notts gig",
-     "v": "Rock City, Sat 16 Jan 2027, doors 6.30pm, £15 plus fees, 14+"
-    }
-   ],
-   "local": "Rock City, Sat 16 Jan 2027, doors 6.30pm, £15 plus fees (14+)",
-   "listen": [
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/1SxULWBMeC87rRdPznDSYm"
-    },
-    {
-     "label": "Bandcamp",
-     "url": "https://evilscarecrow.bandcamp.com/album/silicon-tea"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Alt Tickets: Evil Scarecrow, 16 Jan 2027",
-     "url": "https://www.alttickets.com/evil-scarecrow-tickets/nottingham-rock-city/2027-01-16-18-30"
-    },
-    {
-     "label": "LeftLion: Evil Scarecrow interview (2025)",
-     "url": "https://leftlion.co.uk/features/2025/01/local-metal-group-evil-scarecrow-talk-puppets-props-and-crowd-participation/"
-    },
-    {
-     "label": "Rock City: band biography",
-     "url": "https://rock-city.co.uk/gigs/evil-scarecrow/"
-    },
-    {
-     "label": "MetalTalk: Rock City Christmas show review (2025)",
-     "url": "https://www.metaltalk.net/gig-review-evil-scarecrow-and-raised-by-owls-a-bizarre-rock-city-nottingham-christmas-show.php"
-    },
-    {
-     "label": "Bandcamp: Silicon Tea",
-     "url": "https://evilscarecrow.bandcamp.com/album/silicon-tea"
-    }
-   ],
-   "audio": "audio/2026-12-21-evil-scarecrow.mp3",
-   "audioSecs": 109
-  },
-  {
-   "week": "2026-12-21",
-   "id": "2026-12-21-smashing-pumpkins",
-   "name": "The Smashing Pumpkins",
+   "id": "2026-12-28-pillow-fort",
+   "week": "2026-12-28",
+   "name": "Pillow Fort",
    "kind": "Band",
    "genre": "indie",
-   "headline": "Three hours, two sets and a lot of Mellon Collie",
-   "standfirst": "Billy Corgan and company bring their Rats in a Cage tour to the Motorpoint Arena on Friday 28 May 2027.",
+   "headline": "The emo band who put their album on a Game Boy",
+   "standfirst": "Nottingham emo trio Pillow Fort headline a hometown night at The Mist Rolling Inn on Friday 8 January 2027, a few months after a debut album you could also play as a video game.",
    "paras": [
-    "Here's one to plan the spring around. The Smashing Pumpkins play Nottingham's Motorpoint Arena on Friday 28 May 2027, the second night of a UK run that begins in Scarborough and goes on to London, Manchester, Cardiff, Glasgow and Belfast.",
-    "The tour is called Rats in a Cage, a nod to the band's 1995 single Bullet with Butterfly Wings, and it marks 30 years of the album that song came from: Mellon Collie and the Infinite Sadness. That record was a double album of 28 songs, about two hours long, swinging from the strings of Tonight, Tonight to the snarl of Zero. Corgan says the band had talked about staging a show around it for more than a decade.",
-    "Now it's happening, in two halves. The first set is all Mellon Collie, in what Corgan calls a highly theatrical setting. The second roams across the rest of the catalogue, from the debut album Gish to Aghori Mhori Mei, which came out in 2024.",
-    "The show has already crossed North America, so we know roughly what to expect. In Boston in October they played 16 Mellon Collie songs, opening with 1979, took a 20-minute break, then came back for 14 more, including Disarm, Cherub Rock and Mayonaise. The whole thing ran to nearly three hours, with Corgan appearing for part two in a cloak and a feathered cap.",
-    "Original members James Iha and Jimmy Chamberlin are both in the line-up, on guitar and drums. Kiki Wong is the newer face on guitar, and on bass is Jack Bates, whose dad is Peter Hook of Joy Division and New Order. Hook himself plays Rock City next December, so that's both generations in Nottingham in one year. Doors for the Pumpkins are at 6pm, and tickets went on general sale on 4 December."
-   ],
-   "facts": [
-    {
-     "k": "Tour",
-     "v": "Rats in a Cage"
-    },
-    {
-     "k": "Celebrating",
-     "v": "30 years of Mellon Collie and the Infinite Sadness (1995)"
-    },
-    {
-     "k": "Line-up",
-     "v": "Billy Corgan, James Iha, Jimmy Chamberlin, Kiki Wong, Jack Bates"
-    },
-    {
-     "k": "Show",
-     "v": "Two sets, nearly three hours"
-    },
-    {
-     "k": "Notts gig",
-     "v": "Motorpoint Arena, Fri 28 May 2027, doors 6pm"
-    }
-   ],
-   "local": "Motorpoint Arena, Fri 28 May 2027, doors 6pm",
-   "listen": [
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Live Nation: Nottingham, 28 May 2027",
-     "url": "https://www.livenation.co.uk/event/the-smashing-pumpkins-the-rats-in-a-cage-tour-nottingham-tickets-edp1718648"
-    },
-    {
-     "label": "Time Out: 2027 UK tour",
-     "url": "https://www.timeout.com/uk/news/smashing-pumpkins-uk-tour-2027-dates-presale-prices-120126"
-    },
-    {
-     "label": "Live4ever: Rats in a Cage UK tour",
-     "url": "https://www.live4ever.uk.com/smashing-pumpkins-rats-in-a-cage-tour/"
-    },
-    {
-     "label": "Boston.com: tour review and setlist (October 2026)",
-     "url": "https://www.boston.com/culture/concert-reviews/2026/10/03/smashing-pumpkins-td-garden-october-2-review-setlist/"
-    }
-   ],
-   "audio": "audio/2026-12-21-smashing-pumpkins.mp3",
-   "audioSecs": 114
-  },
-  {
-   "week": "2026-12-21",
-   "id": "2026-12-21-dj-dj-ss",
-   "section": "dj",
-   "name": "DJ SS",
-   "kind": "DJ",
-   "genre": "dnb",
-   "headline": "Leicester's drum and bass builder",
-   "standfirst": "The man behind Formation Records and The Lighter plays Bush Doctor's Boxing Day bash at NG-ONE.",
-   "paras": [
-    "Drum and bass history is often told as a London story. DJ SS is one of the reasons it shouldn't be. Born Leroy Small in Leicester, he has spent more than three decades proving that the East Midlands could build its own scene, and he is just down the road for Bush Doctor's Christmas Bash at NG-ONE on Boxing Day.",
-    "He came up through hip hop and rare groove in the mid 1980s, scratching for a b-boy crew under the name Scratchenstein, which was later cut down to SS. By the time rave arrived, he told UKF, he already knew how to read a crowd. In the early 1990s he helped run the Total Kaos parties in Leicester every Friday, and a big indoor rave at Donington Park in 1991.",
-    "Formation Records began in 1990, and he has said they had to work it all out for themselves, with no internet to tell them where records got pressed. People down south made fun of their accents and called them country boys. The label went on to clock up 200 releases and more than 30 sister labels, and gave early support to names such as John B and Twisted Individual, who spent six months sleeping in the studio attic.",
-    "His own best-known tune is The Lighter, from 1995, which borrows the theme from the film Love Story and drops it into a jungle track. He also made DJ's Anthem, later remixed by Carl Cox.",
-    "In the early 2000s, when people kept saying drum and bass was dead, he started World of Drum & Bass to take the music on tour around the globe. On Boxing Day he shares the bill with Grooverider, Jumpin Jack Frost and Benny Page. It starts at 8pm."
+    "Most bands celebrate a debut album with a launch party. Pillow Fort made a video game. When their first full length record, Indefinite, but not Forever, came out in October 2026, it arrived on vinyl, on tape and on a working Game Boy Advance cartridge, and on Friday 8 January the band bring those songs to The Mist Rolling Inn.",
+    "Pillow Fort began as the solo project of singer and guitarist Ryan Crick in Leicester. He wanted to play live with a full band, so he brought in two friends and it grew into a three piece, later settling in Nottingham. Their heroes are American emo and pop punk bands such as Modern Baseball and Free Throw, and their first proper release, Words That Change in Meaning, came out on cassette in 2022.",
+    "After three quiet years they came back in 2026 with the single Codename Kids Next Year. LeftLion's reviewer heard fast guitars, urgent drums and lyrics sung with real vigour, and said the song kept growing on him with every play.",
+    "The album followed on 2 October on the band's own label, Cushion Castle. Crick has said its ten songs are largely about growing up and moving on. The game is a rhythm game in the spirit of Guitar Hero, with every song turned into a retro style level. Crick built it himself over about a year and a half, the band warn it is surprisingly difficult, and only thirty physical cartridges were made, alongside a digital version.",
+    "The gig is SpineTrench 002, a night of emo, screamo and math rock for over eighteens, with support from Carved In My Heart, Disco Injuries and speedtimedistance. Doors are at 7pm and advance tickets are 12 pounds, a little more on the door."
    ],
    "facts": [
     {
      "k": "From",
-     "v": "Leicester"
-    },
-    {
-     "k": "Label",
-     "v": "Formation Records, since 1990"
-    },
-    {
-     "k": "Best known for",
-     "v": "The Lighter (1995)"
-    },
-    {
-     "k": "Also runs",
-     "v": "World of Drum & Bass"
-    },
-    {
-     "k": "Notts gig",
-     "v": "Bush Doctor Christmas Bash, NG-ONE, Sat 26 Dec 2026, 8pm"
-    }
-   ],
-   "local": "Bush Doctor Christmas Bash, NG-ONE, Sat 26 Dec 2026, 8pm, listed at £12.50",
-   "listen": [
-    {
-     "label": "Dj ss Live. Eruption fm (2021)",
-     "url": "https://www.mixcloud.com/djss/dj-ss-live-20210228-1952/"
-    },
-    {
-     "label": "Bass Disciples Gospel & Bass Radio show (2021)",
-     "url": "https://www.mixcloud.com/djss/dj-ss-live-20210103-1700/"
-    },
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/6hCo4lPE8hHJydoluW7luI"
-    }
-   ],
-   "sources": [
-    {
-     "label": "UKF: In conversation with DJ SS (2019)",
-     "url": "https://ukf.com/read/in-conversation-with-dj-ss"
-    },
-    {
-     "label": "Wikipedia: DJ SS",
-     "url": "https://en.wikipedia.org/wiki/DJ_SS"
-    },
-    {
-     "label": "What Night Out: NG-ONE listings",
-     "url": "https://whatnightout.uk/nottingham/venues/ng-one-3167"
-    }
-   ],
-   "audio": "audio/2026-12-21-dj-dj-ss.mp3",
-   "audioSecs": 103
-  },
-  {
-   "week": "2026-12-21",
-   "id": "2026-12-21-dj-philip-george",
-   "section": "dj",
-   "name": "Philip George",
-   "kind": "DJ",
-   "genre": "electronic",
-   "headline": "From folding clothes at Next to number two in the charts",
-   "standfirst": "The Nottingham producer behind Wish You Were Mine sees in the new year at Calluna.",
-   "paras": [
-    "In 2014 Philip George was making beats in his bedroom and folding clothes at Next. By the first week of January 2015 he had the number two single in the country, with only Mark Ronson and Bruno Mars's Uptown Funk above him. This New Year's Eve the Nottingham DJ is back on home ground, headlining at Calluna on Forman Street.",
-    "Born Philip George Woodhead, he went to school in Chilwell, played piano for 12 years and picked up the drums as well. He started producing at college on Fruity Loops, then studied music technology at De Montfort University in Leicester, but left partway through his second year because he felt he could teach himself.",
-    "House wasn't his first love. He began with dubstep, then spent years on drum and bass, releasing liquid tracks as Woody on the Dutch label Liquicity. Raves in Ibiza and nights at the Warehouse Project turned his head towards house.",
-    "Then came Wish You Were Mine, built around Stevie Wonder's My Cherie Amour. He put it on SoundCloud with next to no following and watched the plays keep doubling, until the Liverpool label 3 Beat signed it. He even got to meet Stevie Wonder in Los Angeles. A second big hit, Alone No More with Anton Powers, reached number four that autumn, and he had his own late-night show on Kiss.",
-    "He told LeftLion back in 2015 that his club sets were techier and darker than the hits, and his Mint Warehouse set from September 2025 is the place to hear where he is now. Calluna's night is billed with support from Blimey O'Reilly, Raworth and Cutti Elø."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Nottingham (school in Chilwell)"
-    },
-    {
-     "k": "Biggest hit",
-     "v": "Wish You Were Mine, UK number 2 (January 2015)"
-    },
-    {
-     "k": "Also",
-     "v": "Alone No More with Anton Powers, UK number 4 (2015)"
-    },
-    {
-     "k": "Earlier alias",
-     "v": "Woody, on Liquicity"
-    },
-    {
-     "k": "Notts gig",
-     "v": "Calluna, New Year's Eve, Thu 31 Dec 2026, over-18s"
-    }
-   ],
-   "local": "Calluna, New Year's Eve, Thu 31 Dec 2026, from about £8 (18+; ticket pages show different start times, so check yours)",
-   "listen": [
-    {
-     "label": "Philip George @ Mint Warehouse, Leeds (September 2025)",
-     "url": "https://soundcloud.com/philipgeorgeuk/mint-warehouse-philip-george"
-    },
-    {
-     "label": "EarMixx 033: Philip George",
-     "url": "https://soundcloud.com/earwaxx/earmixx-033-philip-george"
-    },
-    {
-     "label": "Spotify",
-     "url": "https://open.spotify.com/artist/0Q9slhIaEgg190iG8udYIV"
-    }
-   ],
-   "sources": [
-    {
-     "label": "LeftLion: Philip George interview (2015)",
-     "url": "https://leftlion.co.uk/features/2015/02/philip-george-interview-wish-you-were-mine-kiss-fm-philip-george-woodhead-alone-no-more"
-    },
-    {
-     "label": "The Mic: interview (2015)",
-     "url": "https://themicmagazine.uk/post/interview-with-philip-george"
-    },
-    {
-     "label": "Wikipedia: Philip George (DJ)",
-     "url": "https://en.wikipedia.org/wiki/Philip_George_(DJ)"
-    },
-    {
-     "label": "Oazis: NYE with Philip George at Calluna",
-     "url": "https://oazis.app/en/event/calluna-presents-nye-with-philip-george"
-    }
-   ],
-   "audio": "audio/2026-12-21-dj-philip-george.mp3",
-   "audioSecs": 99
-  },
-  {
-   "week": "2026-12-21",
-   "id": "2026-12-21-dj-tom-shorterz",
-   "section": "dj",
-   "name": "Tom Shorterz",
-   "kind": "DJ",
-   "genre": "electronic",
-   "headline": "Birmingham bass, raised on pirate radio",
-   "standfirst": "A long-time Rainbow Venues resident plays Afta Dark's New Year's Eve party at Secret Vault.",
-   "paras": [
-    "Tom Shorterz learned the most patient job in clubbing first. His early DJ sets were weekly warm-ups at a Birmingham bar called the Moonlounge, from half past eight to ten, playing to a room that was still filling up. On New Year's Eve he has a much busier slot, going back to back with a special guest at Secret Vault on Talbot Street.",
-    "His taste was shaped by the radio. As a teenager he was into UK garage and even tried MCing at under-18s nights. When garage hardened into grime, he tuned instead to a Birmingham pirate station, Silk City FM, where DJs were still playing uplifting house and speed garage. He started buying records, the first of them from his brother, and those speed garage basslines have stayed with him.",
-    "He became a resident at The Rainbow Venues in 2008, and founded the 02:31 club brand there. Guests over the years included Katy B, Shy FX, DJ EZ and Roska, and Mixmag once made it a Night of the Month. He went on to play fabric in London, host a regular show on Rinse FM, and tour as far as Tokyo.",
-    "As a producer he has released on Rinse, Four40 Records and Virgin EMI. Gas Pipe, a mid-2010s tune, had its first play from Hannah Wants on Radio 1. He was still on Rinse last year with his Handbag House shows, and he recorded a mixtape for Afta Dark in 2026.",
-    "Afta Dark itself is a Birmingham export: a late-night house party that began at Lab11 and moved to Secret Vault for Saturdays this autumn. The New Year's Eve party runs from 9pm to 3.30am, with last entry at 11.30pm."
-   ],
-   "facts": [
-    {
-     "k": "From",
-     "v": "Birmingham"
+     "v": "Nottingham, formed in Leicester"
     },
     {
      "k": "Sound",
-     "v": "House, garage and bass"
+     "v": "Midwest emo and pop punk"
     },
     {
-     "k": "Founded",
-     "v": "02:31, at The Rainbow Venues"
+     "k": "Debut album",
+     "v": "Indefinite, but not Forever (October 2026)"
     },
     {
-     "k": "Radio",
-     "v": "Rinse FM"
+     "k": "Party trick",
+     "v": "The album is also a Game Boy Advance rhythm game"
     },
     {
      "k": "Notts gig",
-     "v": "Afta Dark x Hypa, Secret Vault, Thu 31 Dec 2026, 9pm to 3.30am, 18+"
+     "v": "The Mist Rolling Inn, Fri 8 Jan 2027, 7pm, £12 adv"
     }
    ],
-   "local": "Afta Dark x Hypa: New Year's Eve, Secret Vault, Thu 31 Dec 2026, 9pm to 3.30am (last entry 11.30pm, 18+)",
+   "local": "The Mist Rolling Inn, Fri 8 Jan 2027, 7pm, £12 advance (more on the door)",
    "listen": [
     {
-     "label": "Afta Dark mixtape (2026)",
-     "url": "https://soundcloud.com/tom-shorterz/tom-shorterz-afta-dark-mix-series-2026"
-    },
-    {
-     "label": "Handbag House Vol.6, Rinse FM (April 2025)",
-     "url": "https://soundcloud.com/rinsefm/tom-shorterz-presents-handbag-house-vol5-30-april-2025"
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/3gR2hEEesBvjiVd7qMc0TM"
     }
    ],
    "sources": [
     {
-     "label": "Skiddle: Afta Dark x Hypa NYE",
-     "url": "https://www.skiddle.com/whats-on/Nottingham/Secret-Vault/Afta-Dark-x-HYPA-Nottingham---NYE/42624431/"
+     "label": "Time Extension: Pillow Fort's playable GBA cart",
+     "url": "https://www.timeextension.com/news/2026/08/nottingham-band-pillow-fort-is-celebrating-its-debut-album-with-a-fully-playable-gba-cart"
     },
     {
-     "label": "fabric: Introducing Tom Shorterz",
-     "url": "https://www.fabriclondon.com/posts/introducing-tom-shorterz"
+     "label": "Retro Dodo: Pillow Fort's debut on GBA",
+     "url": "https://retrododo.com/british-band-pillow-fort-are-releasing-their-debut-album-on-gba-alongside-a-rhythm-game/"
     },
     {
-     "label": "The Tab: meets Tom Shorterz (2017)",
-     "url": "https://thetab.com/2017/02/28/tab-meets-tom-shorterz-birmingham-33837"
+     "label": "LeftLion: Latest Listens #49",
+     "url": "https://leftlion.co.uk/features/2026/07/new-music-reviews-49-richard-snow-emily-ashberry-pillow-fort-cathedra/"
     },
     {
-     "label": "MN2S: new signing (2015)",
-     "url": "https://mn2s.com/news/dj/new-signing-tom-shorterz"
+     "label": "Get Alternative: Pillow Fort interview",
+     "url": "https://getalternative.com/artist-interview-pillow-fort"
     },
     {
-     "label": "Skiddle: Afta Dark moves to Nottingham",
-     "url": "https://www.skiddle.com/news/all/Weekly-party-series-AFTA-DARK-announces-move-to-Nottingham/61886/"
+     "label": "Oazis: Pillow Fort at The Mist",
+     "url": "https://oazis.app/evenements/pillow-fort"
     }
    ],
-   "audio": "audio/2026-12-21-dj-tom-shorterz.mp3",
-   "audioSecs": 105
+   "audio": "audio/2026-12-28-pillow-fort.mp3",
+   "audioSecs": 113
   },
   {
-   "week": "2026-12-21",
-   "id": "2026-12-21-spot-hemulen-soundz",
-   "section": "spotlight",
-   "name": "Hemulen Soundz",
-   "kind": "Rising DJ",
-   "genre": "electronic",
-   "headline": "Cool music from hot countries, free on a Friday",
-   "standfirst": "A Nottingham crate-digger playing funky sounds from Africa, the Caribbean and Latin America, every third Friday at the Malt Cross.",
+   "id": "2026-12-28-tony-kofi-quartet-celebrates-lou-donaldson",
+   "week": "2026-12-28",
+   "name": "Tony Kofi Quartet celebrates Lou Donaldson",
+   "kind": "Jazz group",
+   "genre": "jazz",
+   "headline": "A Nottingham-born sax star salutes an alto legend",
+   "standfirst": "Nottingham-born saxophonist Tony Kofi brings his tribute to the soul jazz great Lou Donaldson to Peggy's Skylight on Saturday 9 January 2027, with an early and a late show.",
    "paras": [
-    "January can be a long, grey month. Hemulen Soundz has a cure for it. The Nottingham DJ plays what he calls funky sounds, mainly from Africa, the Caribbean and Latin America, and you can hear him for nothing at the Malt Cross on Friday 15 January, under the glass roof of the old Victorian music hall.",
-    "He isn't brand new. LeftLion was already asking for his top five back in 2014, when he had just started a monthly night called Tropical Beats at Jam Café. But he's the kind of local selector who rarely gets the spotlight, so we're putting that right.",
-    "That top five tells you plenty about how he digs. It had an Afro-funk band led by a musician from Togo, a reggae tune from Junior Byles that he grumbled was way too short, and a song in one of the languages of Suriname that he said satisfied the geographer in him. His likely favourite was an old Jamaican mento record that's hard to find on 78. He had tracked down a crackly copy, and rationed himself to one play a night, usually near home time.",
-    "His Mixcloud page is a good way in, with mixes called French Caribbean Party and Cool Music from Hot Countries. There's a surprise in there too: a whole set on the dark side of the eighties, full of post-punk and goth. He also lists Peggy's Skylight, Genre Clash and Cultural Vibrations among the places and nights he has played for.",
-    "The Malt Cross sets run from 7.30pm. After January he's back on 19 February and 19 March. It's free, though the venue, which is run as a charity, welcomes donations."
+    "Tony Kofi is one of the leading names in British jazz, and he is also a Nottingham lad. Born in the city in 1966 to Ghanaian parents, he comes back to Peggy's Skylight on Saturday 9 January with a night of music in honour of the American alto saxophone great Lou Donaldson.",
+    "His road into music was anything but smooth. He was told a musical career was unrealistic and trained as a carpenter instead. At 16 he fell from a roof while working as an apprentice and spent several days in a coma. He made a full recovery, spent his compensation on a fifty pound saxophone and taught himself, practising every day, helped by his mother's collection of jazz records. He later studied at Berklee College of Music.",
+    "Since then he has won two BBC Jazz Awards, for best album in 2005 and best instrumentalist in 2008, and has played with Courtney Pine, Abdullah Ibrahim and Ornette Coleman, among many others.",
+    "Lou Donaldson, born in 1926, was a bebop alto player who moved into soul jazz after hearing the Hammond organ of Jimmy Smith, a change championed by Blue Note founder Alfred Lion. He died in 2024. In 1993 he invited the young Kofi to an open rehearsal at the Mount Fuji jazz festival in Japan, and watching him work planted the seed for this project.",
+    "The set focuses on Donaldson's records with the organist Dr Lonnie Smith, with tunes such as Blues Walk and Alligator Bogaloo, plus music by Jimmy Smith, Pat Martino and Horace Silver. Kofi is joined by Jonathon Gee on piano, Ben Hazleton on bass and Winston Clifford on drums, with guests Matt Ratcliffe on organ and Ollie Young on guitar. There are two shows, at 6pm and 8:30pm, and tickets are 19 pounds 80 including the booking fee."
    ],
    "facts": [
     {
-     "k": "Based in",
-     "v": "Nottingham"
+     "k": "From",
+     "v": "Born in Nottingham, 1966"
     },
     {
-     "k": "Plays",
-     "v": "Afrobeat, Afro-funk, Caribbean, Latin and reggae"
+     "k": "Instrument",
+     "v": "Alto saxophone"
+    },
+    {
+     "k": "Honours",
+     "v": "BBC Jazz Awards 2005 and 2008"
+    },
+    {
+     "k": "Tribute to",
+     "v": "Lou Donaldson, 1926 to 2024"
+    },
+    {
+     "k": "Notts gig",
+     "v": "Peggy's Skylight, Sat 9 Jan 2027, 6pm and 8:30pm, £19.80"
+    }
+   ],
+   "local": "Peggy's Skylight, Sat 9 Jan 2027, 6pm and 8:30pm shows, £19.80 inc. fee",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/4uERjmJ7ITpRCv17wJs2Y0"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/artist/152522955"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Tony Kofi",
+     "url": "https://en.wikipedia.org/wiki/Tony_Kofi"
+    },
+    {
+     "label": "World Heart Beat: Tony Kofi celebrates 100 years of Lou Donaldson",
+     "url": "https://worldheartbeat.org/?p=25511"
+    },
+    {
+     "label": "ents24: Tony Kofi Quartet at Peggy's Skylight",
+     "url": "https://www.ents24.com/nottingham-events/peggys-skylight/tony-kofi-quartet-celebrates-lou-donaldson/7576776"
+    }
+   ],
+   "audio": "audio/2026-12-28-tony-kofi-quartet-celebrates-lou-donaldson.mp3",
+   "audioSecs": 124
+  },
+  {
+   "id": "2026-12-28-jake-bugg",
+   "week": "2026-12-28",
+   "name": "Jake Bugg",
+   "kind": "Singer-songwriter",
+   "genre": "indie",
+   "headline": "Clifton's troubadour comes home, just him and a guitar",
+   "standfirst": "Jake Bugg plays a stripped-back solo show at the Royal Concert Hall on Tuesday 23 February 2027, touring his seventh album, Alamo.",
+   "paras": [
+    "Jake Bugg has played some big stages since he left Clifton, but his next Nottingham date is a more intimate affair. On Tuesday 23 February he brings a stripped-back solo tour to the Royal Concert Hall, one of the last stops before the run ends at the Union Chapel in London.",
+    "Born in Nottingham in February 1994, he grew up on the Clifton estate. His uncle Mark put a guitar in his hands when he was 12, and around the same age he heard Don McLean's song Vincent on an episode of The Simpsons, a moment he counts as a turning point.",
+    "In 2011, still a teenager, he was picked for the BBC Introducing stage at Glastonbury, and a deal with Mercury Records followed. His self-titled debut album came out in October 2012 and went straight to number one, making him the youngest British male artist to debut at the top. It went double platinum and was nominated for the Mercury Prize. He has never forgotten home: the video for Slumville Sunrise was shot around Nottingham and ends in Clifton, and he has even sponsored Notts County shirts.",
+    "The new album, Alamo, came out on 13 November 2026 and goes back to his folk roots. It was produced by his old friend Jimmy Hogarth with Steve McKewan, and its eleven songs deal with love and loneliness. Bugg has said the record only worked if he let his guard down and was completely honest. The first single, Never Can Tell, is about working out which friendships are real once success arrives.",
+    "The show starts at 7:30pm. It is a big room for a man and his guitar, so if you want a seat, it is well worth booking ahead."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "Clifton, Nottingham"
+    },
+    {
+     "k": "Breakthrough",
+     "v": "BBC Introducing stage, Glastonbury 2011"
+    },
+    {
+     "k": "Debut",
+     "v": "Jake Bugg (2012), a UK number one"
+    },
+    {
+     "k": "New album",
+     "v": "Alamo (November 2026)"
+    },
+    {
+     "k": "Notts gig",
+     "v": "Royal Concert Hall, Tue 23 Feb 2027, 7:30pm"
+    }
+   ],
+   "local": "Royal Concert Hall, Tue 23 Feb 2027, 7:30pm",
+   "listen": [
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/4hf3caW9H8uFwwbv5pFjcg"
+    },
+    {
+     "label": "Apple Music",
+     "url": "https://music.apple.com/gb/artist/jake-bugg/445598869"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Americana UK: Jake Bugg returns with new album and tour",
+     "url": "https://americana-uk.com/?p=188763"
+    },
+    {
+     "label": "Visit Nottinghamshire: Jake Bugg",
+     "url": "https://visit-nottinghamshire.co.uk/ideas-and-inspiration/famous-people/entertainers-and-musicians/jake-bugg"
+    },
+    {
+     "label": "Wikiwand: Jake Bugg",
+     "url": "https://wikiwand.com/en/articles/Jake_Bugg"
+    },
+    {
+     "label": "ents24: Jake Bugg at Royal Concert Hall",
+     "url": "https://www.ents24.com/nottingham-events/theatre-royal-and-royal-concert-hall/jake-bugg/7528198"
+    }
+   ],
+   "audio": "audio/2026-12-28-jake-bugg.mp3",
+   "audioSecs": 107
+  },
+  {
+   "id": "2026-12-28-dj-lisa-pin-up",
+   "week": "2026-12-28",
+   "section": "dj",
+   "name": "Lisa Pin-up",
+   "kind": "DJ",
+   "genre": "electronic",
+   "headline": "Lisa Pin-up: the East End original who helped make hard house",
+   "standfirst": "A founding name of hard house starts 2027 at NG-ONE on New Year's Day, Friday 1 January, alongside The Thrillseekers and her old Tidy Girls bandmate Anne Savage.",
+   "paras": [
+    "Lisa Pin-up grew up in the East End of London and was hooked on the city's clubs while she was still at school, often skipping lessons to go out dancing. Before she ever played a record in public she worked as a model, doing calendar shoots and adverts, including a Nescafé ad on television in the early 1990s.",
+    "Her record collection eventually grew so big that she bought a pair of turntables and taught herself to mix. In December 1996 a demo tape reached the promoters behind the London night Puscha. They gave her a residency, and they also gave her the name Pin-up.",
+    "From there she became one of the defining DJs of hard house, the fast, bouncy, hands-in-the-air sound of the late 1990s and 2000s. She made her own records too, mostly for the Nukleuz label, with others on Tidy Trax and Rock Hard Recordings. Turn Up the Sound and Blow Your Mind both reached the UK singles chart in 2002, and the compilations Hard House Nation and Hard House Nation 2 both went gold in 2000.",
+    "In 1999 she joined Lisa Lashes, Rachel Auburn and Anne Savage in the Tidy Girls, a DJ supergroup whose first EP made the UK dance chart. That makes this New Year's Day bill a small reunion, because Anne Savage is playing too.",
+    "Expect hard, driving, joyful music from someone who has been doing this for three decades. If you want a taste first, her live set from a Frantic Christmas party at KOKO in 2023 is a good place to start."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "East End of London"
+    },
+    {
+     "k": "Playing since",
+     "v": "1996, first residency at Puscha in London"
+    },
+    {
+     "k": "Sound",
+     "v": "Hard house"
     },
     {
      "k": "Known for",
-     "v": "Tropical Beats at Jam Café"
+     "v": "Turn Up the Sound, Blow Your Mind, the Tidy Girls"
     },
     {
-     "k": "Regular slot",
-     "v": "Third Friday of the month, Malt Cross"
-    },
-    {
-     "k": "Notts gigs",
-     "v": "Malt Cross, Fri 15 Jan, Fri 19 Feb and Fri 19 Mar 2027, 7.30pm, free"
+     "k": "Notts gig",
+     "v": "Insomniacz Mission NYD 2027, NG-ONE, Fri 1 Jan 2027, 3pm, £25"
     }
    ],
-   "local": "Malt Cross, Fri 15 Jan 2027, Fri 19 Feb 2027 and Fri 19 Mar 2027, 7.30pm, free",
+   "local": "Insomniacz Mission NYD 2027, NG-ONE, Fri 1 Jan 2027, 3pm, £25",
    "listen": [
     {
-     "label": "Hemulen's Dancing Time 45's Special",
-     "url": "https://www.mixcloud.com/hemulen/hemulens-dancing-time-45s-special/"
+     "label": "Lisa Pin-Up LIVE @ Frantic Xmas Party Ko Ko 2023",
+     "url": "https://soundcloud.com/lisapinup/lisa-pin-up-live-frantic-xmas-party-ko-ko-2023-master-mix"
     },
     {
-     "label": "Unpeeled #2",
-     "url": "https://www.mixcloud.com/hemulen/unpeeled-2/"
+     "label": "Lisa Pin Up - SOPRANOS 'Go HARD Or Go HOME' Part II Promo CD",
+     "url": "https://soundcloud.com/sopranosbounce/lisa-pin-up-sopranos-go-hard"
+    },
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/1UBEFUH8ZwqEV3J6Uvs4JH"
     }
    ],
    "sources": [
     {
-     "label": "Hemulen Soundz on Mixcloud",
-     "url": "https://www.mixcloud.com/hemulen/"
+     "label": "Wikipedia: Lisa Pin-Up",
+     "url": "https://en.wikipedia.org/wiki/Lisa_Pin-Up"
     },
     {
-     "label": "LeftLion: Top five tropical beats (2014)",
-     "url": "https://leftlion.co.uk/legacy-content/top-five-tropical-beats-according-to-hemulen-soundz-6829/"
+     "label": "Resident Advisor: Lisa Pinup biography",
+     "url": "https://ra.co/dj/lisapinup/biography"
     },
     {
-     "label": "Malt Cross: Live DJ Social, 19 March 2027",
-     "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-2-2027-03-19/"
-    },
-    {
-     "label": "Malt Cross: Live DJ Social series",
-     "url": "https://maltcross.co.uk/events/live-dj-social-hemulen-soundz-3/"
+     "label": "Songkick: NG-ONE upcoming events",
+     "url": "https://labs.songkick.com/venues/4201944-ngone"
     }
    ],
-   "audio": "audio/2026-12-21-spot-hemulen-soundz.mp3",
-   "audioSecs": 104
+   "audio": "audio/2026-12-28-dj-lisa-pin-up.mp3",
+   "audioSecs": 106
+  },
+  {
+   "id": "2026-12-28-dj-agnelli-nelson",
+   "week": "2026-12-28",
+   "section": "dj",
+   "name": "Agnelli & Nelson",
+   "kind": "DJ duo",
+   "genre": "electronic",
+   "headline": "Agnelli & Nelson bring their trance anthems to The Nest",
+   "standfirst": "The Belfast duo behind El Niño and Everyday headline PaSSion Trance ClaSSics at The Nest, Notts County FC, on Saturday 9 January.",
+   "paras": [
+    "Agnelli and Nelson are Chris Agnelli and Robbie Nelson, a trance duo from Belfast who have been writing and producing dance music together since 1997. For anyone who went clubbing around the turn of the millennium, their names are tied to some of the biggest records of the era.",
+    "Their first big hit, El Niño, reached number 21 in the UK singles chart in 1998. Everyday did even better the following year, climbing to number 17, and it charted again in a remixed version in 2002. Hudson Street, Embrace and Holding Onto Nothing, which featured the singer Audrey Gallagher, kept them in the charts, and in all they have had five UK top 40 hits.",
+    "They have been busy remixers too, reworking tracks for artists ranging from Armin van Buuren to U2. Their remix of Big Sky by John O'Callaghan was voted the number one trance production of 2007 on Armin van Buuren's radio show A State of Trance. Their music has come out on labels including Vandit, Xtravaganza and Coldharbour Recordings, and they have appeared on BBC Radio 1 several times.",
+    "As DJs they have toured widely, from a run across Asia to Australia in the mid 2000s to a London residency at Knowhere, and Ministry of Sound is the club they have played most often.",
+    "PaSSion Trance ClaSSics is all about the golden age of trance, which suits them perfectly. They share the bill with JFK, Lange, Rank 1, The Space Brothers, Factor B and Marc West. Their live set from PaSSion ClaSSics in Leicester in January 2025 makes a good warm-up."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "Belfast, Northern Ireland"
+    },
+    {
+     "k": "Together since",
+     "v": "1997"
+    },
+    {
+     "k": "Sound",
+     "v": "Trance"
+    },
+    {
+     "k": "Biggest hits",
+     "v": "El Niño, number 21 in 1998, and Everyday, number 17 in 1999"
+    },
+    {
+     "k": "Notts gig",
+     "v": "PaSSion Trance ClaSSics, The Nest (Notts County FC), Sat 9 Jan 2027, 6:30pm, £25"
+    }
+   ],
+   "local": "PaSSion Trance ClaSSics, The Nest (Notts County FC), Sat 9 Jan 2027, 6:30pm, £25",
+   "listen": [
+    {
+     "label": "Agnelli & Nelson LIVE at PaSSion ClaSSics, O2 Academy Leicester. 04.01.25",
+     "url": "https://soundcloud.com/jfkpassion/pc25-an"
+    },
+    {
+     "label": "DJ Mix #61 - Agnelli & Nelson",
+     "url": "https://soundcloud.com/dancetelevision/dj-mix-61-agnelli-and-nelson"
+    },
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/25fXoLpROrtnNtQ1ifr8oN"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Agnelli & Nelson",
+     "url": "https://en.wikipedia.org/wiki/Agnelli_%26_Nelson"
+    },
+    {
+     "label": "Resident Advisor: Agnelli & Nelson",
+     "url": "https://ra.co/dj/agnellinelson"
+    },
+    {
+     "label": "Skiddle: Agnelli & Nelson artist page",
+     "url": "https://www.skiddle.com/artists/agnelli-nelson-123499486/"
+    },
+    {
+     "label": "Gigantic: PaSSion Trance ClaSSics tickets",
+     "url": "https://visit-nottinghamshire.gigantic.com/passion-trance-classics-tickets/nottingham-the-nest/2027-01-09-18-30"
+    }
+   ],
+   "audio": "audio/2026-12-28-dj-agnelli-nelson.mp3",
+   "audioSecs": 106
+  },
+  {
+   "id": "2026-12-28-dj-shy-fx",
+   "week": "2026-12-28",
+   "section": "dj",
+   "name": "Shy FX",
+   "kind": "DJ",
+   "genre": "dnb",
+   "headline": "Shy FX: the jungle pioneer behind Original Nuttah lands at Unit 13",
+   "standfirst": "The London producer who helped take jungle into the charts plays Detonate at Unit 13 on Saturday 30 January.",
+   "paras": [
+    "Shy FX is the London DJ and producer Andre Williams, and he has been making drum and bass and jungle since 1992, when his first record, Jungle Love, came out.",
+    "His breakthrough came in 1994 with Original Nuttah, made with the MC UK Apache. It entered the UK pop chart that summer, reaching number 39, and it is still thought of as one of the great ragga jungle records. Soon afterwards he started his own label, Ebony, and his track Bambaata later went to number one in the UK dance chart.",
+    "In the early 2000s he teamed up with T Power. Their single Shake Ur Body, sung by Di, reached number seven in the UK chart and made his name far beyond the clubs, and the pair followed it with the album Set It Off. In 2005 they launched the label Digital Soundboy, which put out their album Diary of a Digital Soundboy and championed younger producers until it closed at the end of 2015.",
+    "He has also produced for Dizzee Rascal, and in 2014 his soundsystem Rebel Sound, with Chase and Status, David Rodigan and MC Rage, won the Red Bull Culture Clash. More recently Roll the Dice, with Lily Allen and Stamina MC, went platinum.",
+    "Detonate brings him to Unit 13 on Saturday 30 January, an afternoon and evening of drum and bass. If you want to get in the mood first, his carnival mix makes a good warm-up."
+   ],
+   "facts": [
+    {
+     "k": "Real name",
+     "v": "Andre Williams"
+    },
+    {
+     "k": "From",
+     "v": "London"
+    },
+    {
+     "k": "Sound",
+     "v": "Jungle and drum and bass"
+    },
+    {
+     "k": "Known for",
+     "v": "Original Nuttah, Shake Ur Body, Digital Soundboy"
+    },
+    {
+     "k": "Notts gig",
+     "v": "Detonate: Shy FX, Unit 13, Sat 30 Jan 2027, 4pm, £16.50"
+    }
+   ],
+   "local": "Detonate: Shy FX, Unit 13, Sat 30 Jan 2027, 4pm, £16.50",
+   "listen": [
+    {
+     "label": "Rinse FM Podcast: Shy FX + Skibadee + more at Telepathy",
+     "url": "https://soundcloud.com/rinsefm/shyfx300814"
+    },
+    {
+     "label": "Shy FX's Carnival Mix",
+     "url": "https://www.mixcloud.com/Hunger_tv/shy-fxs-carnival-mix/"
+    },
+    {
+     "label": "Spotify",
+     "url": "https://open.spotify.com/artist/5oDtp2FC8VqBjTx1aT4P5j"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Shy FX",
+     "url": "https://en.wikipedia.org/wiki/Shy_FX"
+    },
+    {
+     "label": "Resident Advisor: Shy FX biography",
+     "url": "https://ra.co/dj/shyfx/biography"
+    },
+    {
+     "label": "Detonate",
+     "url": "https://detonate1.co.uk/?p=576"
+    },
+    {
+     "label": "Songkick: Unit 13 upcoming events",
+     "url": "https://www.songkick.com/venues/4420045-unit-13"
+    }
+   ],
+   "audio": "audio/2026-12-28-dj-shy-fx.mp3",
+   "audioSecs": 95
+  },
+  {
+   "id": "2026-12-28-spot-micah-baxter",
+   "week": "2026-12-28",
+   "section": "spotlight",
+   "name": "Micah Baxter",
+   "kind": "Rising DJ",
+   "genre": "electronic",
+   "headline": "From Peterborough to The Nest, with a house classic in his bag",
+   "standfirst": "A minimal and deep tech producer who runs his own label for new talent, and once remixed Marshall Jefferson with Lee Foss, joins the Groovebox New Year's Eve party.",
+   "paras": [
+    "If you are seeing in 2027 at The Nest, keep an ear out for Micah Baxter. He is on the Groovebox New Year's Eve bill alongside Gaskin, Ellia Jaya, Boss Priester and Alicea Büttgen, and he comes from Peterborough.",
+    "His sound is minimal and deep tech house, all rolling basslines and tight, groovy percussion. In a recent interview with Beatportal he said his music has picked up more energy over the last few years, partly so it works for a wider crowd, and that he tests new tracks on club systems in front of real dancers.",
+    "The best story is about one of the most famous house records ever made. As a young DJ he played the Solardo remix of Marshall Jefferson's Move Your Body all the time. Years later he got talking about that very track with Lee Foss in Ibiza, and the pair ended up remixing it together for its fortieth anniversary. Baxter calls it one of the proudest moments of his career.",
+    "He also looks out for newcomers. He runs his own label, Gritty Records, which puts out music by emerging producers. One of them, a nineteen-year-old from Manchester called HG, kept sending him promos until the two made a track together, Pound 4 Pound, which came out on Lost Culture. He has also released on labels including Nervous Records and Deeperfect, and big names such as Marco Carola and Joseph Capriati have backed his tunes.",
+    "The Nest party is on Thursday 31 December, and tickets were down to the last few when the guide last checked, at around forty pounds. To get a taste first, try his guest mix for Vortechx Radio on SoundCloud."
+   ],
+   "facts": [
+    {
+     "k": "From",
+     "v": "Peterborough"
+    },
+    {
+     "k": "Plays",
+     "v": "Minimal and deep tech house"
+    },
+    {
+     "k": "Runs",
+     "v": "Gritty Records, a label for emerging producers"
+    },
+    {
+     "k": "Known for",
+     "v": "Remixing Marshall Jefferson's Move Your Body with Lee Foss"
+    },
+    {
+     "k": "Notts gig",
+     "v": "Groovebox NYE, The Nest, Thu 31 Dec 2026, last few tickets"
+    }
+   ],
+   "local": "The Nest, Thu 31 Dec 2026 (Groovebox New Year's Eve)",
+   "listen": [
+    {
+     "label": "Vortechx Radio 011: Micah Baxter",
+     "url": "https://soundcloud.com/vortechxevents/vortechx-radio-011-micah-baxter"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Beatportal: Micah Baxter on working with HG, Lee Foss and reworking a Marshall Jefferson classic",
+     "url": "https://www.beatportal.com/articles/1654871-micah-baxter-on-working-with-hg-lee-foss-and-reworking-a-marshall-jefferson-classic"
+    },
+    {
+     "label": "Micah Baxter on Shotgun",
+     "url": "https://shotgun.live/en/artists/micahbaxteruk"
+    },
+    {
+     "label": "Micah Baxter on Music Of Our Desire",
+     "url": "https://events.musicofourdesire.com/artist/micah-baxter"
+    },
+    {
+     "label": "Fatsoma: NYE Groovebox at The Nest",
+     "url": "https://www.fatsoma.com/e/cb2m04xl/nye-gaskin-ellia-jaya-more-groovebox-the-nest-nottingham"
+    }
+   ],
+   "audio": "audio/2026-12-28-spot-micah-baxter.mp3",
+   "audioSecs": 106
   }
  ],
  "links": {
@@ -8788,6 +8673,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4hf3caW9H8uFwwbv5pFjcg",
     "checked": "2026-12-01"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/jake-bugg/445598869",
+    "checked": "2026-12-28"
    }
   ],
   "nothing but thieves": [
@@ -9594,6 +9484,16 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/album/2Uxdu2VRsTj2AIUI38VNfD",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/25fXoLpROrtnNtQ1ifr8oN",
+    "checked": "2026-12-28"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/artist/49782123",
+    "checked": "2026-12-28"
    }
   ],
   "shed seven": [
@@ -10298,6 +10198,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1IHY1bbjZvKR7QSjUAjCje",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/micahbaxteruk",
+    "checked": "2026-12-28"
    }
   ],
   "jentzen": [
@@ -10786,6 +10691,11 @@
     "label": "Bandcamp",
     "url": "https://a-tota-so.bandcamp.com/",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/a-tota-so",
+    "checked": "2026-12-28"
    }
   ],
   "trigger thumb": [
@@ -13920,6 +13830,39 @@
     "url": "https://open.spotify.com/artist/1U7veIfQdOj6xbmc6mWLd0",
     "checked": "2026-12-26"
    }
+  ],
+  "tony kofi": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4uERjmJ7ITpRCv17wJs2Y0",
+    "checked": "2026-12-28"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/artist/152522955",
+    "checked": "2026-12-28"
+   }
+  ],
+  "davoli": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/4KQEI0Fmw4VmSOkpM96MZi",
+    "checked": "2026-12-28"
+   }
+  ],
+  "lucas walters": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6vAyQRlSRE3nHYa4ryDV3M",
+    "checked": "2026-12-28"
+   }
+  ],
+  "heather flint": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/6ZGuPviKu98fS8UoBl3gdu",
+    "checked": "2026-12-28"
+   }
   ]
  },
  "linkAlias": {
@@ -14774,15 +14717,6 @@
    "seen": "2026-12-18",
    "newUntil": ""
   },
-  "micah baxter 2": {
-   "title": "Guest Mix 004 - Micah Baxter",
-   "url": "https://soundcloud.com/finley-davies-661415373/guest-mix-004-micah-baxter",
-   "platform": "SoundCloud",
-   "by": "Davies Records",
-   "posted": "",
-   "seen": "2026-12-18",
-   "newUntil": ""
-  },
   "jfk 2": {
    "title": "JFK LIVE at PaSSion ClaSSics. Jan 3rd 2026. O2 Academy Leicester",
    "url": "https://soundcloud.com/jfkpassion/pc26-jfk-set-rob-edit",
@@ -15023,9 +14957,7 @@
    "name": "Grooverider",
    "key": "grooverider",
    "sound": "Jungle and drum & bass.",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "grooverider",
     "grooverider 2"
@@ -15041,9 +14973,7 @@
    "name": "Jumpin Jack Frost",
    "key": "jumpin jack frost",
    "sound": "London jungle/drum & bass pioneer behind V Recordings, Philly Blunt, Chronic and Liquid V",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "jumpin jack frost",
     "jumpin jack frost 2"
@@ -15063,9 +14993,7 @@
    "name": "Benny Page",
    "key": "benny page",
    "sound": "",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "benny page",
     "benny page 2"
@@ -15081,9 +15009,7 @@
    "name": "DJ SS",
    "key": "dj ss",
    "sound": "Leicester jungle and drum & bass DJ/producer behind Formation Records",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "dj ss",
     "dj ss 2"
@@ -15099,9 +15025,7 @@
    "name": "DJ Ron",
    "key": "dj ron",
    "sound": "One of the pioneers of jungle music in the clubs and on radio",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "dj ron",
     "dj ron 2"
@@ -15117,9 +15041,7 @@
    "name": "Devious D",
    "key": "devious d",
    "sound": "",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "devious d"
    ],
@@ -15129,9 +15051,7 @@
    "name": "Mrs Magoo",
    "key": "mrs magoo",
    "sound": "",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "mrs magoo",
     "mrs magoo 2"
@@ -15151,9 +15071,7 @@
    "name": "Miss Represent",
    "key": "miss represent",
    "sound": "Northampton drum & bass and jungle DJ, liquid to tech, ex-Kool London",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "miss represent",
     "miss represent 2"
@@ -15173,9 +15091,7 @@
    "name": "Mistik",
    "key": "mistik",
    "sound": "Nottingham drum & bass and jungle DJ",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [
     "mistik",
     "mistik 2"
@@ -15191,9 +15107,7 @@
    "name": "Optymyst",
    "key": "optymyst",
    "sound": "",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [],
    "profiles": []
   },
@@ -15201,9 +15115,7 @@
    "name": "Mixi",
    "key": "mixi",
    "sound": "",
-   "gigs": [
-    "n032"
-   ],
+   "gigs": [],
    "mixes": [],
    "profiles": []
   },
@@ -15212,7 +15124,6 @@
    "key": "dun e",
    "sound": "",
    "gigs": [
-    "n032",
     "ts15-111"
    ],
    "mixes": [
@@ -15410,8 +15321,7 @@
     "n033"
    ],
    "mixes": [
-    "micah baxter",
-    "micah baxter 2"
+    "micah baxter"
    ],
    "profiles": [
     {
@@ -15973,9 +15883,9 @@
  ],
  "djStoryTheme": "Top 3 DJs this month",
  "spotlight": {
-  "key": "hemulen soundz",
-  "story": "2026-12-21-spot-hemulen-soundz",
-  "week": "2026-12-21"
+  "key": "micah baxter",
+  "story": "2026-12-28-spot-micah-baxter",
+  "week": "2026-12-28"
  },
  "analytics": {
   "goatcounter": "dazthefoot"
