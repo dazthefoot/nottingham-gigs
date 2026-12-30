@@ -9074,6 +9074,16 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1k6JTZZbrE1NMWnD3QH9Xk",
     "checked": "2026-12-04"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/pl/artist/willow-bay/1775213505",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://willowbayuk.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "ronnietoldus": [
@@ -10460,6 +10470,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4tEJ0tPvMVHONxxvOk1wOS",
     "checked": "2026-12-14"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://makestrangers.bandcamp.com/track/underestimated",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp: Underestimated",
@@ -12426,6 +12441,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7LNhh4bznMxIqjePfTAgTK",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://kittyoneal.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "corella": [
@@ -14410,6 +14430,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1dIcESz93WVjdYveQ1NMFa",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://shankland.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "tonight alive": [
@@ -14478,6 +14503,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4KQEI0Fmw4VmSOkpM96MZi",
     "checked": "2026-12-28"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/davoli/1613808253",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -14650,6 +14680,34 @@
    {
     "label": "SoundCloud",
     "url": "https://soundcloud.com/marcwestdj",
+    "checked": "2026-12-30"
+   }
+  ],
+  "jazzcat": [
+   {
+    "label": "Bandcamp",
+    "url": "https://jazzcatband.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "fraser morgan": [
+   {
+    "label": "Bandcamp",
+    "url": "https://frasermorgan.bandcamp.com/music",
+    "checked": "2026-12-30"
+   }
+  ],
+  "surface air": [
+   {
+    "label": "Bandcamp",
+    "url": "https://surfaceair.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "dekker": [
+   {
+    "label": "Bandcamp",
+    "url": "https://dekkermusic.bandcamp.com/",
     "checked": "2026-12-30"
    }
   ]
