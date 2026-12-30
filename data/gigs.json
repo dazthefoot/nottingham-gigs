@@ -815,7 +815,7 @@
    "genre": "indie",
    "url": "https://metronome.uk.com/events/the-specials-ltd/",
    "source": "Metronome",
-   "price": 25.0,
+   "price": 25,
    "note": "Tribute to The Specials",
    "verified": "2026-12-24"
   },
@@ -1216,7 +1216,7 @@
    "genre": "jazz",
    "url": "https://metronome.uk.com/events/ntu-big-band-live-27/",
    "source": "Metronome",
-   "price": 10.0,
+   "price": 10,
    "note": "Swing and jazz from Miles Davis to Sinatra",
    "verified": "2026-12-24"
   },
@@ -2591,7 +2591,7 @@
    "genre": "indie",
    "url": "https://metronome.uk.com/events/skinny-living/",
    "source": "Metronome",
-   "price": 25.0,
+   "price": 25,
    "verified": "2026-12-24"
   },
   {
@@ -3564,7 +3564,7 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/seth-lakeman-2/",
    "source": "Metronome",
-   "price": 30.0,
+   "price": 30,
    "verified": "2026-12-24"
   },
   {
@@ -4580,7 +4580,7 @@
    "genre": "electronic",
    "url": "https://metronome.uk.com/events/halina-rice/",
    "source": "Metronome",
-   "price": 20.0,
+   "price": 20,
    "note": "Immersive live set and AV",
    "verified": "2026-12-24"
   },
@@ -4754,7 +4754,7 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/jake-vaadeland-and-the-sturgeon-river-boys/",
    "source": "Metronome",
-   "price": 28.0,
+   "price": 28,
    "note": "Bluegrass, rockabilly and traditional country",
    "verified": "2026-12-24"
   },
@@ -5091,7 +5091,7 @@
    "genre": "jazz",
    "url": "https://metronome.uk.com/events/ntu-big-band-live-2027-may/",
    "source": "Metronome",
-   "price": 12.0,
+   "price": 12,
    "verified": "2026-12-24"
   },
   {
@@ -5185,7 +5185,7 @@
    "genre": "indie",
    "url": "https://metronome.uk.com/events/the-fabulous-thunderbirds/",
    "source": "Metronome",
-   "price": 35.0,
+   "price": 35,
    "note": "Rescheduled date",
    "verified": "2026-12-24"
   },
@@ -5566,7 +5566,7 @@
    "genre": "heavy",
    "url": "https://metronome.uk.com/events/nic-cage-against-the-machine/",
    "source": "Metronome",
-   "price": 15.0,
+   "price": 15,
    "note": "Comedy tribute: Nicolas Cage characters play Rage Against The Machine",
    "support": "TV Party Tonight!",
    "verified": "2026-12-24"
@@ -8728,6 +8728,13 @@
   }
  ],
  "links": {
+  "999": [
+   {
+    "label": "Spotify",
+    "url": "https://open.spotify.com/artist/14IKysoZ0qyGRsIiTk1Ase",
+    "checked": "2026-12-26"
+   }
+  ],
   "allister whitehead": [
    {
     "label": "Spotify",
@@ -8920,15 +8927,15 @@
   "glasvegas": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5cuMfLdaowL8CSaqb2qidF",
-    "checked": "2026-12-01"
+    "url": "https://open.spotify.com/artist/478peoEkoKPsTgRiVzkvPl",
+    "checked": "2026-12-30"
    }
   ],
   "editors": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7hYiX6LMP8w8d0kEc4KWuW",
-    "checked": "2026-12-01"
+    "url": "https://open.spotify.com/artist/6e9wIFWhBPHLE9bXK8gtBI",
+    "checked": "2026-12-30"
    }
   ],
   "razorlight": [
@@ -9134,6 +9141,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/this-is-the-kit/163944323",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thisisthekit.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "friendly fires": [
@@ -9225,8 +9237,8 @@
   "sweet": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7MXbwmUZwLeRoOLOMtxroO",
-    "checked": "2026-12-04"
+    "url": "https://open.spotify.com/artist/3JaAGmSTpJK35DqWrDUzBz",
+    "checked": "2026-12-30"
    },
    {
     "label": "Apple Music",
@@ -9275,8 +9287,8 @@
   "ministry": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/4PpPZjxuvXLpgA39ij65xT",
-    "checked": "2026-12-07"
+    "url": "https://open.spotify.com/artist/1DXylZlWbVvlckNqwvjTEt",
+    "checked": "2026-12-30"
    }
   ],
   "erasure": [
@@ -9296,15 +9308,15 @@
   "the s o s band": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/7sw2Awp1EqT3FPcHPw1BJM",
-    "checked": "2026-12-07"
+    "url": "https://open.spotify.com/artist/6pXCjxMOBcWtvULYkFPVW6",
+    "checked": "2026-12-30"
    }
   ],
   "the human league": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/3ls7tE9D2SIvjTmRuEtsQY",
-    "checked": "2026-12-07"
+    "url": "https://open.spotify.com/artist/1aX2dmV8XoHYCOQRxjPESG",
+    "checked": "2026-12-30"
    }
   ],
   "spiritualized acoustic mainlines": [
@@ -9615,8 +9627,8 @@
   "ming city rockers": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2CoNu2YOVoVXTnLYYfMLY8",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/0Ew6bEUqhUocEpZo3RfBKe",
+    "checked": "2026-12-30"
    },
    {
     "label": "Apple Music",
@@ -9658,8 +9670,8 @@
   "grooverider": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/4NLFDmUXPejJmnSUsTgIl4",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/65g8RO3JqCUTigI7YR3dAw",
+    "checked": "2026-12-30"
    }
   ],
   "jumpin jack frost": [
@@ -9698,8 +9710,8 @@
   "jfk": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/6EGoF9j0XfFwk2epKY0yuP",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/155bZdpGGIoeneTzImF9l8",
+    "checked": "2026-12-30"
    }
   ],
   "lange": [
@@ -9707,13 +9719,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0zgmzl8NLEOsqYNOQcSmAA",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/lange/254344601",
+    "checked": "2026-12-30"
    }
   ],
   "agnelli nelson": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2Uxdu2VRsTj2AIUI38VNfD",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/25fXoLpROrtnNtQ1ifr8oN",
+    "checked": "2026-12-30"
    },
    {
     "label": "Spotify",
@@ -9743,6 +9760,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5l93whap9W6kk2wl9spGm2",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/vinnie-caruana/274928470",
+    "checked": "2026-12-30"
    }
   ],
   "matt embree": [
@@ -9791,6 +9813,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/cowboy-hunters/1642494064",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://cowboyhunters.bandcamp.com/album/epeepee",
+    "checked": "2026-12-30"
    }
   ],
   "jordan rakei": [
@@ -9810,6 +9837,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/2vX8hKHgReZ15YguZe3Zxj",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/laurence-jones/492392159",
+    "checked": "2026-12-30"
    }
   ],
   "half man half biscuit": [
@@ -9877,13 +9909,23 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/walt-disco/1226024338",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://waltdisco.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "little grandad": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/0iJ5EGf57rB4IEzKNXa2OF",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/1Mgr4JJnFwPk3FHbu09wAl",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/little-grandad/1893687799",
+    "checked": "2026-12-30"
    }
   ],
   "black stone cherry": [
@@ -9939,13 +9981,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5ZEAzHE2TzAwUcOj6jMIgf",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/donny-osmond/141819",
+    "checked": "2026-12-30"
    }
   ],
   "alestorm": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/6YaM548rN9XZXxSBipL4QE",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/3OpqU68JpZlzvjAJj3B2Da",
+    "checked": "2026-12-30"
    },
    {
     "label": "Apple Music",
@@ -9975,6 +10022,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/the-bug-club/1552259279",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thebugclub.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "massive wagons": [
@@ -9992,8 +10044,13 @@
   "terrorvision": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2T2gnU3aZiNgAQvUsnhM8P",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/3jNwnthjUjHYvjyvRGfWuQ",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/terrorvision/14569001",
+    "checked": "2026-12-30"
    }
   ],
   "do nothing": [
@@ -10006,13 +10063,23 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/gb/artist/do-nothing/1339192771",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thebanddonothing.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "modern woman": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5ZJ5w2QxNb3b6hDxVo7mAE",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/4OW8KZOncmml2hRSXdhfO9",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://modernwoman.bandcamp.com/album/johnnys-dreamworld",
+    "checked": "2026-12-30"
    }
   ],
   "john otway": [
@@ -10042,8 +10109,13 @@
   "chinchilla": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/0bXercxmjXUaHpVhzY5uF4",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/7iNrvS80wnHDGVxw3qNRiI",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/chinchilla/1455266242",
+    "checked": "2026-12-30"
    }
   ],
   "anthony gomes": [
@@ -10075,13 +10147,23 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/us/artist/pure-reason-revolution/42271645",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://purereasonrevolution.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "theory of a deadman": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/1c8z1CNCKZJ8yo6sbG7f9u",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/74eX4C98E4FCrAMl39qRsJ",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/lu/artist/theory-of-a-deadman/16169450",
+    "checked": "2026-12-30"
    }
   ],
   "afflecks palace": [
@@ -10089,6 +10171,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4IPPxhNko81s8pZsgyYhYW",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/afflecks-palace/1477815782",
+    "checked": "2026-12-30"
    }
   ],
   "nubiyan twist": [
@@ -10101,6 +10188,11 @@
     "label": "Apple Music",
     "url": "https://music.apple.com/gb/artist/nubiyan-twist/932010388",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://nubiyantwist.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "franky rizardo": [
@@ -10115,13 +10207,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/68kRG1Z7B5IXKaxne5Yto4",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://moscowdeathbrigade.bandcamp.com/track/papers-please",
+    "checked": "2026-12-30"
    }
   ],
   "the boom yeh": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/07mxQQPCIMsbBO7YAOiwdO",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/6lxh6y4r28YY7q8fNSeSW0",
+    "checked": "2026-12-30"
    }
   ],
   "elvana": [
@@ -10148,6 +10245,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3kAJUCn4swbWxCZXW7cZ6K",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://jamielenman.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "peter doherty": [
@@ -10160,8 +10262,13 @@
   "onelinedrawing": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5egnrkdC6on6Pf6rNIyYuc",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/72u4NXmVhJXVR8XNG81WTZ",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://onelinedrawing.bandcamp.com/album/tenderwild",
+    "checked": "2026-12-30"
    }
   ],
   "seafret": [
@@ -10195,6 +10302,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0EziqO4Mehje1x6hA1Fg2m",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/ingested/316626426",
+    "checked": "2026-12-30"
    }
   ],
   "shovel dance collective": [
@@ -10202,6 +10314,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1xyaWjnqi42AlEzaXcr7IY",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://shoveldancecollective.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "malevolence": [
@@ -10209,6 +10326,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7KFv5Cni7kseXWHJnnejXk",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/pl/artist/malevolence/267420258",
+    "checked": "2026-12-30"
    }
   ],
   "meatdripper": [
@@ -10216,20 +10338,30 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1Td51VtEX4K2HiJdFyUAxr",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://meatdripperband.bandcamp.com/album/into-the-golden-orb-ep",
+    "checked": "2026-12-30"
    }
   ],
   "as everything unfolds": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/6isj0Hqo95H2vYzkEEoWvO",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/28IImD2QqPWTQ2cWgOMQNT",
+    "checked": "2026-12-30"
    }
   ],
   "admt": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/7AF8UxAKHt77J9j8ZBpH7J",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/33M0vL5kF0AMJqXYxeX7kF",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/in/artist/admt/1503055174",
+    "checked": "2026-12-30"
    }
   ],
   "big truck": [
@@ -10237,6 +10369,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4QsQMsjCxFnwbNa2qA259I",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://bigtruckband.bandcamp.com/album/midday-at-the-middleway",
+    "checked": "2026-12-30"
    }
   ],
   "quinn oulton": [
@@ -10249,8 +10386,13 @@
   "patrick topping": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/07EHEKqpc5xHak2NhneCGk",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/7yRimuQSC5Ks3T2Ts0iyZa",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/pe/artist/patrick-topping/640499342",
+    "checked": "2026-12-30"
    }
   ],
   "noah gundersen": [
@@ -10258,6 +10400,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/34482S5nfxR441wcnVfrHi",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://noahgundersenmusic.bandcamp.com/album/lover",
+    "checked": "2026-12-30"
    }
   ],
   "bodega": [
@@ -10265,6 +10412,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3lnWfdMG9U0oVMC15SEbB5",
     "checked": "2026-12-12"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://bodegabk.bandcamp.com/album/brand-on-the-run-our-brand-could-be-yr-life-deluxe",
+    "checked": "2026-12-30"
    }
   ],
   "spanish love songs": [
@@ -10277,8 +10429,13 @@
   "jon boden": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2vDY2Yryh9xnmbfpbxpcL0",
-    "checked": "2026-12-12"
+    "url": "https://open.spotify.com/artist/3BApgOPiuES6zVJ78mKNGo",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/il/artist/jon-boden/213563714",
+    "checked": "2026-12-30"
    }
   ],
   "girlband": [
@@ -10353,6 +10510,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6Ch2oY1Pde5JPXULkJsfKu",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://hurtsfall.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "carlton male voice choir": [
@@ -10384,8 +10546,8 @@
   "benji 303": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2c7DApy6aMekvwggPjV3Wc",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/2T6Wrn0EEacnlD4VVqNLXn",
+    "checked": "2026-12-30"
    }
   ],
   "philip george": [
@@ -10393,13 +10555,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0Q9slhIaEgg190iG8udYIV",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/au/artist/philip-george/672294150",
+    "checked": "2026-12-30"
    }
   ],
   "stuart pearce": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/6xRimWoYkt85l0pNGtih7I",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/5TAeGn5ArcdySJFLRcL8mc",
+    "checked": "2026-12-30"
    }
   ],
   "gaskin": [
@@ -10412,15 +10579,15 @@
   "ellia jaya": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/0JxP89UmuhvjiEDrzuB8sw",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/1TFsdiO28p3pTXN1iwvAAO",
+    "checked": "2026-12-30"
    }
   ],
   "boss priester": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/4btCPD8UzMH5if0aqSEibu",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/0aut7mlvs8CZUwZKn5e3ZE",
+    "checked": "2026-12-30"
    }
   ],
   "micah baxter": [
@@ -10445,8 +10612,13 @@
   "tom shorterz": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5WTgMe0i12wfNpuUY1HpJB",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/047fSAKtaOF9qyhq4dY0fo",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/tom-shorterz/541941965",
+    "checked": "2026-12-30"
    }
   ],
   "rsquared": [
@@ -10468,20 +10640,40 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1UBEFUH8ZwqEV3J6Uvs4JH",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/lisa-pin-up/48661729",
+    "checked": "2026-12-30"
    }
   ],
   "anne savage": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/16k3Shpf9FvSJzB2myW6nv",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/0zlcjsK96GUvkESkrJaNpQ",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/artist/anne-savage/48659607",
+    "checked": "2026-12-30"
    }
   ],
   "big ass truck i e": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/0yC7kt8sj4g4XEXmwQNKe1",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/1IegtgbvrijV4Rzw07RYM2",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/big-ass-truck-i-e/1799832122",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://bigasstruck.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "rank 1": [
@@ -10489,13 +10681,23 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1eQe86RbDKRIiGZk08r9YJ",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ie/artist/rank-1/47724800",
+    "checked": "2026-12-30"
    }
   ],
   "the space brothers": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/75qfni7UVW4m1sAeagPX4j",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/4nb1tQbYZYqvr50cdTqek5",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/the-space-brothers/17126321",
+    "checked": "2026-12-30"
    }
   ],
   "factor b": [
@@ -10508,8 +10710,8 @@
   "tony kofi quartet": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/4wHWNfaI1PIbGrWDdH5SVn",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/2TNxszdYJG6gJLs8WmKp5J",
+    "checked": "2026-12-30"
    }
   ],
   "ines loubet": [
@@ -10517,6 +10719,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3arPNQ5IyTV5OxyAmMtSCq",
     "checked": "2026-12-23"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/fr/artist/in%C3%AAs-loubet/1544179519",
+    "checked": "2026-12-30"
    }
   ],
   "palaye royale": [
@@ -10534,8 +10741,13 @@
   "neil angilley": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2JcPU8c36jLXBgHRhokGAK",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/6ndgwrM8IMLYkMJxbUaaUW",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/neil-angilley/83924663",
+    "checked": "2026-12-30"
    }
   ],
   "haggard cat": [
@@ -10567,6 +10779,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/james-marriott/458203329",
+    "checked": "2026-12-30"
    }
   ],
   "world news": [
@@ -10614,8 +10831,8 @@
   "jamie jones": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/25pB5CPziw8fvBK4gIEavs",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/4admDxmnri5Zco0xYrJ0ji",
+    "checked": "2026-12-30"
    }
   ],
   "hedex": [
@@ -10642,43 +10859,58 @@
   "roni size reprazent": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2tD6IjA7NCKNjE6IllFZi4",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/0QJsUBH0PcoT2fYI1F1Oee",
+    "checked": "2026-12-30"
    }
   ],
   "marc almond": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/3ictS1DeeqEESP0IDHRndl",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/7nBZYpVAH6bD0QlD7Mpil7",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/marc-almond/367827",
+    "checked": "2026-12-30"
    }
   ],
   "haircut 100": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/6sTkbhIkMktu7SzfbuWpev",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/6imyM8T1Xbe8v2iZe41dR7",
+    "checked": "2026-12-30"
    }
   ],
   "tummyache": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/62xklV02IanHDBvihmTEd3",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/2iGQR8gH9aKFtCxOsPGFYx",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://tummyachemusic.bandcamp.com/track/machine",
+    "checked": "2026-12-30"
    }
   ],
   "bladerunner": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/5nVCA6iIEXb74VwrhyR6oX",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/4yvREhViCsrwclRdBAdlOl",
+    "checked": "2026-12-30"
    }
   ],
   "bikini body": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2u3d8WDooF3S2FM7pKkHpl",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/4CDEnnNpEhFU82W2G4oTWt",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://bikinibody.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "dara dubh": [
@@ -10686,13 +10918,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/2KyBhlP3yU2gSY3ngrIHHX",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://daradubh.bandcamp.com/album/in-my-element",
+    "checked": "2026-12-30"
    }
   ],
   "the last internationale": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/6EErGCkiSHMIxEk847yetu",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/2K9hz9205EQR7KkKNdyXFc",
+    "checked": "2026-12-30"
    }
   ],
   "south arcade": [
@@ -10712,15 +10949,15 @@
   "noahfinnce": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/1aEc77hzAYxfk7GO3xkpZ3",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/6y7T3BaNMGAYgRbATEq4cM",
+    "checked": "2026-12-30"
    }
   ],
   "the velveteers": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/3HWdBSozGCPDONMpCmnKDf",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/79wCmFlJs2qglR5n4UHMoq",
+    "checked": "2026-12-30"
    }
   ],
   "inspiral carpets": [
@@ -10742,20 +10979,30 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7sMcWECQxLm7EoKdRlSCAn",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thebonesofjrjones.bandcamp.com/album/radio-waves",
+    "checked": "2026-12-30"
    }
   ],
   "bury tomorrow": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/50aCXGFtnx1DoFpfGDOiHc",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/6BD4lgmnh4vy6kkCaZRDWt",
+    "checked": "2026-12-30"
    }
   ],
   "the felice brothers": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/08Pq8QExzP2l9racXen1M5",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/4Ajgo7nAsTzjSFymIfBjZ1",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thefelicebrothers-tl.bandcamp.com/music",
+    "checked": "2026-12-30"
    }
   ],
   "shy fx": [
@@ -10808,8 +11055,8 @@
   "ezra collective": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2BwKd9lWotQIhROHSWQ78h",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W",
+    "checked": "2026-12-30"
    }
   ],
   "the view": [
@@ -10822,8 +11069,8 @@
   "megadeth": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/6ouAFvDtaYWB7PdGaRtJGq",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf",
+    "checked": "2026-12-30"
    }
   ],
   "everything everything": [
@@ -10838,20 +11085,25 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5DGJC3n9DS0Y9eY5ul9y0O",
     "checked": "2026-12-19"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://marikahackman.bandcamp.com/music",
+    "checked": "2026-12-30"
    }
   ],
   "the orb": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7FVvHGA46aU7mkwx4iHMRE",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/5HAtRoEPUvGSA7ziTGB1cF",
+    "checked": "2026-12-30"
    }
   ],
   "seasick steve": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/1A0OqRc3nIzUz1YHUEI7j0",
-    "checked": "2026-12-19"
+    "url": "https://open.spotify.com/artist/6OVkHZQP8QoBYqr1ejCGDv",
+    "checked": "2026-12-30"
    }
   ],
   "kim wilde": [
@@ -10997,6 +11249,11 @@
     "checked": "2026-12-26"
    },
    {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/charlotte-carpenter/396225401",
+    "checked": "2026-12-30"
+   },
+   {
     "label": "Bandcamp",
     "url": "https://charlottecarpentermusic.bandcamp.com/album/a-modern-rage",
     "checked": "2026-12-23"
@@ -11024,8 +11281,8 @@
   "super mega death robot": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/1ypeVeUnVmvUYPpj78fTF9",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/0cyUcktIJDiX0ReS0lPVfH",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -11060,8 +11317,8 @@
   "nev clay": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/2WRya1EJ8IiGdJp75njoJA",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/2A0BfJ2HTuYrQewxpZvox5",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -11371,8 +11628,8 @@
   "sister wives": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7LjCUrG8S32ls0hiXDO0AL",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/0Sz7D674ny17kmI9YWnC17",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -11383,8 +11640,8 @@
   "coilguns": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/44JpO91r4qyzHRqoQTPjzO",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/02NSYcRNKSTchMm72ZigOH",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -11479,8 +11736,8 @@
   "funke and the two tone baby": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/3tEJ2txcL5FuCJSS1wLiYg",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/2MffbeP9zTw8cxdjpIu3oP",
+    "checked": "2026-12-30"
    },
    {
     "label": "Bandcamp",
@@ -11791,20 +12048,25 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/27dlc9DXRxHfkl4oCpuB8Z",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thisisnotpaperhats.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "electric gumbo": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/2oHdTyWusB9wucCXEqoA7M",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/5qPfHsfMTKmkE5Y4yZ0jyr",
+    "checked": "2026-12-30"
    }
   ],
   "chris bowden": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7vPmje6IPzrWFdpEShjpiM",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/5NX2mMZqJeLx9cYXq3LWQW",
+    "checked": "2026-12-30"
    }
   ],
   "anti clone": [
@@ -11817,8 +12079,8 @@
   "jeremy sassoon": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2l8NBzyaAYp8lqMyPxN7el",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/7soBIOnaADrJhKRONLL31k",
+    "checked": "2026-12-30"
    }
   ],
   "tsuki": [
@@ -11831,15 +12093,20 @@
   "captain bass": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/2WAbExfkXR3zXRq0QyRr7Y",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/1XS6lKOHQLnfn6HKRwU5VG",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/djcaptainbass/captain-bass-happy-new-year-ft-quantix",
+    "checked": "2026-12-30"
    }
   ],
   "jamie safir": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/7fCSuFsI3YNVTTSQk9JOXj",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/25QJ79pG4KdTcE1PFpzTR0",
+    "checked": "2026-12-30"
    }
   ],
   "freddie kofi": [
@@ -11854,27 +12121,32 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4yJ5JaEQvtAynbcucAiN0R",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/james-taylor-quartet/81941777",
+    "checked": "2026-12-30"
    }
   ],
   "yuri goloubev": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/3HcAFJM2WXcqptP5rbF5Dg",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/6DvuFC0xFUcEx90vWyGZvQ",
+    "checked": "2026-12-30"
    }
   ],
   "dan forshaw": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5429OfslUpOx1mhSqvUKtI",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/6dQ64Mhu7AdJlcXdHD4Jtl",
+    "checked": "2026-12-30"
    }
   ],
   "azekel": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/47ntQ03dyKTcA21Hu2mvBO",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/446nYwuXzCKnDwZUu4kGQA",
+    "checked": "2026-12-30"
    }
   ],
   "pulled apart by horses": [
@@ -11882,20 +12154,25 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0AUkXuvc92Zd0E9qKbkfsy",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/pulled-apart-by-horses/277134407",
+    "checked": "2026-12-30"
    }
   ],
   "tragedy": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/596kubp5rxz8okRERPiD1k",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/7b0yxxyDBE2QtBBr3Fa1xD",
+    "checked": "2026-12-30"
    }
   ],
   "dargz": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/4N7KpPGZNV3CplOpNFQ3k7",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/0AggcZhPMyJglaaruoxJpN",
+    "checked": "2026-12-30"
    }
   ],
   "l p rhythm": [
@@ -11917,27 +12194,37 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4XWU6kWmuSBJJ1QL0BV3NZ",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://orchardslive.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "hmltd": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/3wLIgyorM7ruLIUPpez65A",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/0yd6o6a2MaOjsF1SglI4Hw",
+    "checked": "2026-12-30"
    }
   ],
   "kalandra": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/7bI5b4KEynXXnebLcBMPr1",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/2N0vFuOoMtAQfBmhsRo24e",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://kalandra.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "pengshui": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/5NHTEh2nhu44g0gr71mnXu",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/7F8CwvvwIi7GJvZ7qD2ybR",
+    "checked": "2026-12-30"
    }
   ],
   "signs of the swarm": [
@@ -11959,6 +12246,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0PY1X64i2EWLucPpunaJRy",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://themeffs.bandcamp.com/music",
+    "checked": "2026-12-30"
    }
   ],
   "wailing banshee": [
@@ -11966,6 +12258,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/36i3pxHtUHZxF5YV3E3tng",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://wailingbanshee.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "gary clail": [
@@ -11973,6 +12270,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1zxM2VN0Wa3jGR4eB4NPXV",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://garyclail.bandcamp.com/album/end-of-the-century-party",
+    "checked": "2026-12-30"
    }
   ],
   "gans": [
@@ -11980,6 +12282,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/05PzzXnIetN4rWDlYv23SK",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://gansbham.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "anna erhard": [
@@ -11987,13 +12294,18 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/11OTiI6xYGpLxS3aoVkI9e",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://annaerhard.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "steve ignorant": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/track/1UZt5wMk3uhJuRTmkpOfyp",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/6j2TgxYyBUVwhFg7fYaDEY",
+    "checked": "2026-12-30"
    }
   ],
   "kris drever": [
@@ -12001,6 +12313,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/14T0l4AeAGbmAZjpQNdcqk",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://krisdrever.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "penetration": [
@@ -12013,15 +12330,15 @@
   "peeling flesh": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/0N60bvPnClrzNcKTMPKdnz",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/40DbKvYvADTiks7hZIUPHG",
+    "checked": "2026-12-30"
    }
   ],
   "the dead daisies": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/1VG4bKilJ2ViDyTvrtCUnf",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/6VDAPUov4yNDHyQlPqrpNH",
+    "checked": "2026-12-30"
    }
   ],
   "eli paperboy reed": [
@@ -12034,8 +12351,13 @@
   "eliza carthy": [
    {
     "label": "Spotify",
-    "url": "https://open.spotify.com/album/0CDHmDeSpPjECIJYvhYcor",
-    "checked": "2026-12-26"
+    "url": "https://open.spotify.com/artist/3ZSRiAJKs42ymp2KYA80Qh",
+    "checked": "2026-12-30"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://elizacarthy.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "arthur hill": [
@@ -12071,6 +12393,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6b6QVdUlocAllySCrU4gQs",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://pintglass.bandcamp.com/album/way-of-the-geeza",
+    "checked": "2026-12-30"
    }
   ],
   "laura de greef": [
@@ -12141,6 +12468,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5kD1IXOvV30AavIW5so1tA",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://the-slow-country.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "frankie stew and harvey gunn": [
@@ -12211,6 +12543,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/0ZwDAPxunVcyDy8yOu18ir",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://garyclail.bandcamp.com/album/end-of-the-century-party",
+    "checked": "2026-12-30"
    }
   ],
   "faster horses": [
@@ -12232,6 +12569,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3qLYYWMzSn0etC2aF6OC5V",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://archyandtheastronauts.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "4am kru": [
@@ -12246,6 +12588,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3qeG4iaWZCauchpE2pgHfx",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://britishbirds.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "the karma effect": [
@@ -12392,13 +12739,6 @@
    {
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7GGtuvcBdHQYVbXi9B8YnY",
-    "checked": "2026-12-26"
-   }
-  ],
-  "999": [
-   {
-    "label": "Spotify",
-    "url": "https://open.spotify.com/artist/14IKysoZ0qyGRsIiTk1Ase",
     "checked": "2026-12-26"
    }
   ],
@@ -13289,6 +13629,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3hppZYnoNkwmo2pXbRNeF3",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/native-james/1181149890",
+    "checked": "2026-12-30"
    }
   ],
   "battle beast": [
@@ -13296,6 +13641,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7k5jeohQCF20a8foBD9ize",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/battle-beast/412807070",
+    "checked": "2026-12-30"
    }
   ],
   "wizardthrone": [
@@ -13303,6 +13653,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4ehqoVPYWvrKDUdmknHP1V",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/us/artist/wizardthrone/1560223233",
+    "checked": "2026-12-30"
    }
   ],
   "damp matches": [
@@ -13317,6 +13672,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1Kpz4HxilmXzCt2eLpGgID",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/the-virginmarys/371828603",
+    "checked": "2026-12-30"
    }
   ],
   "oscar browne": [
@@ -13324,6 +13684,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4bUu22hsY40JUvqwA4dkDE",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://oscarbrowne.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "mothica": [
@@ -13331,6 +13696,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/1JhiIIXT9DWqEU3BYFZwGA",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/nz/artist/mothica/939909127",
+    "checked": "2026-12-30"
    }
   ],
   "delilah bon": [
@@ -13338,6 +13708,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/5JUFYlgwsbqpLcU9TMlsve",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/gb/artist/delilah-bon/1517825553",
+    "checked": "2026-12-30"
    }
   ],
   "grandson": [
@@ -13422,6 +13797,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/7zmodLiW0gCZ1ACtUjqvNb",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://carissajohnson.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "rachael sage": [
@@ -13443,6 +13823,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3CKoNNHadnfwIuDzOmX7vF",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://conchurwhite.bandcamp.com/album/swirling-violets",
+    "checked": "2026-12-30"
    }
   ],
   "stick to your guns": [
@@ -13478,6 +13863,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/3R8YaXfqQxyJv4tonAjL7h",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://thewaterchorus.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "frozemode": [
@@ -13961,6 +14351,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6tH0cbmSP8TfYEmPh4ITN4",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://noisemakersguild.bandcamp.com/track/desert-song",
+    "checked": "2026-12-30"
    }
   ],
   "connexion man": [
@@ -13968,6 +14363,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6ZOJBAkCMSzjDVYPfqfNAr",
     "checked": "2026-12-26"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://connexionman.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "ellie gowers": [
@@ -14078,6 +14478,11 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/4KQEI0Fmw4VmSOkpM96MZi",
     "checked": "2026-12-28"
+   },
+   {
+    "label": "Bandcamp",
+    "url": "https://davoli.bandcamp.com/",
+    "checked": "2026-12-30"
    }
   ],
   "lucas walters": [
@@ -14092,6 +14497,160 @@
     "label": "Spotify",
     "url": "https://open.spotify.com/artist/6ZGuPviKu98fS8UoBl3gdu",
     "checked": "2026-12-28"
+   }
+  ],
+  "the dry retch": [
+   {
+    "label": "Bandcamp",
+    "url": "https://thedryretch.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "the james oliver band": [
+   {
+    "label": "Bandcamp",
+    "url": "https://jamesoliver1234.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "zadkiel": [
+   {
+    "label": "Bandcamp",
+    "url": "https://zadkieluk.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "amy eftekhari": [
+   {
+    "label": "Bandcamp",
+    "url": "https://amyeftekhari.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "eleanor mcgregor": [
+   {
+    "label": "Bandcamp",
+    "url": "https://eleanormcgregor.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "old saw": [
+   {
+    "label": "Bandcamp",
+    "url": "https://oldsawtownandcountry.bandcamp.com/album/the-wringing-cloth",
+    "checked": "2026-12-30"
+   }
+  ],
+  "yumah": [
+   {
+    "label": "Bandcamp",
+    "url": "https://yumah.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "michelle laverick": [
+   {
+    "label": "Bandcamp",
+    "url": "https://michellelaverick.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "seas of mirth": [
+   {
+    "label": "Bandcamp",
+    "url": "https://seasofmirth.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "knives": [
+   {
+    "label": "Bandcamp",
+    "url": "https://knivesnoise.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "helgrind": [
+   {
+    "label": "Bandcamp",
+    "url": "https://helgrinduk.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "good luck": [
+   {
+    "label": "Bandcamp",
+    "url": "https://wearegoodluck.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "pict": [
+   {
+    "label": "Bandcamp",
+    "url": "https://pict-notts.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "alicea buttgen": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/aliceabuttgen",
+    "checked": "2026-12-30"
+   }
+  ],
+  "jermaine trilloski": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/trilla0121/tracks",
+    "checked": "2026-12-30"
+   }
+  ],
+  "dun e": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/kieran-dunmore/dun-e-the-smoke-show-guest-mix-basskicks-leicester-15620-ft-marvin-drp-mc-stevo",
+    "checked": "2026-12-30"
+   }
+  ],
+  "dream state": [
+   {
+    "label": "Bandcamp",
+    "url": "https://dreamstate-uk.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "lonely the brave": [
+   {
+    "label": "Bandcamp",
+    "url": "https://lonelythebraveuk.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "projector": [
+   {
+    "label": "Bandcamp",
+    "url": "https://projectorofficial.bandcamp.com/",
+    "checked": "2026-12-30"
+   }
+  ],
+  "windwaker": [
+   {
+    "label": "Bandcamp",
+    "url": "https://windwaker.bandcamp.com/music",
+    "checked": "2026-12-30"
+   }
+  ],
+  "zero": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/zero_uk/tracks",
+    "checked": "2026-12-30"
+   }
+  ],
+  "marc west": [
+   {
+    "label": "SoundCloud",
+    "url": "https://soundcloud.com/marcwestdj",
+    "checked": "2026-12-30"
    }
   ]
  },
