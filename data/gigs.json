@@ -18,30 +18,6 @@
    "verified": "2026-12-24"
   },
   {
-   "id": "ts15-83",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "artist": "Possum Head",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-12-29-19-00",
-   "source": "Gigantic",
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "ts15-84",
-   "date": "2026-12-30",
-   "time": "18:00",
-   "artist": "Gemma & The Travellers",
-   "venue": "Peggy's Skylight",
-   "genre": "jazz",
-   "url": "https://www.gigantic.com/gemma-the-travellers-tickets/nottingham-peggy-s-skylight/2026-12-30-18-00",
-   "source": "Gigantic",
-   "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24",
-   "lowTickets": true
-  },
-  {
    "id": "e05",
    "date": "2026-12-31",
    "time": "21:00",
@@ -278,7 +254,7 @@
    "source": "Skiddle",
    "support": "Lisa Pin-up, Anne Savage",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w748",
@@ -328,7 +304,7 @@
    "url": "https://www.bodeganottingham.com/gigs/girlband-2/",
    "source": "The Bodega",
    "price": 15,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -450,7 +426,7 @@
    "genre": "indie",
    "url": "https://dice.fm/event/py3ngk-shed-seven-live-signing-11th-jan-rough-trade-nottingham-nottingham-tickets",
    "source": "DICE",
-   "verified": "2026-12-17",
+   "verified": "2026-12-31",
    "price": 18.71,
    "soldOut": true
   },
@@ -611,7 +587,7 @@
    "source": "Alt Tickets",
    "support": "Haggard Cat, Mother Vulture",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n129",
@@ -804,7 +780,7 @@
    "url": "https://rock-city.co.uk/gigs/half-man-half-biscuit-2-rock-city-nottingham-tickets-2026/",
    "source": "Rock City",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "met01",
@@ -913,7 +889,7 @@
    "url": "https://rock-city.co.uk/gigs/limehouse-lizzy-2-rock-city-nottingham-tickets-2027-2/",
    "source": "Rock City",
    "support": "Guns N' Roses Experience",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 24,
    "note": "Tribute to Thin Lizzy"
   },
@@ -1095,7 +1071,7 @@
    "url": "https://gigantic.com/eevah-tickets/nottingham-the-grove/2027-01-27-19-00",
    "source": "Gigantic",
    "support": "Estella, Lara Elise Grant",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n057",
@@ -1108,7 +1084,7 @@
    "source": "The Bodega",
    "support": "Native James",
    "soldOut": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-101",
@@ -1145,7 +1121,7 @@
    "source": "Rock City",
    "support": "Battle Beast, Wizardthrone",
    "price": 32.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-102",
@@ -1241,7 +1217,7 @@
    "genre": "indie",
    "url": "https://www.alttickets.com/pigeon-tickets/nottingham-rescue-rooms/2027-01-29-19-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true,
    "price": 16.5
   },
@@ -1307,7 +1283,7 @@
    "source": "Rock City",
    "support": "The Virginmarys",
    "price": 33,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-104",
@@ -1489,7 +1465,7 @@
    "source": "Rock City",
    "support": "Mothica, Delilah Bon",
    "price": 30,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "t02",
@@ -1594,7 +1570,7 @@
    "url": "https://rock-city.co.uk/gigs/theory-of-a-deadman-3-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
    "support": "Eddie and the Getaway",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 35
   },
   {
@@ -1705,7 +1681,7 @@
    "url": "https://www.alttickets.com/elvana-elvis-fronted-nirvana-tickets/nottingham-rock-city/2027-02-06-18-30",
    "source": "Alt Tickets",
    "price": 30.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-71",
@@ -2002,7 +1978,7 @@
    "genre": "pop",
    "url": "https://www.alttickets.com/admt-tickets/nottingham-rescue-rooms/2027-02-13-18-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -2161,7 +2137,7 @@
    "url": "https://www.rescuerooms.com/gigs/tragedy-all-metal-tribute-to-the-bee-gees-beyond/",
    "source": "Rescue Rooms",
    "support": "The Darknis",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 22
   },
   {
@@ -2292,7 +2268,7 @@
    "url": "https://rock-city.co.uk/gigs/bury-tomorrow-3-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
    "support": "Stick To Your Guns, Windwaker, Elwood Stray",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "lowTickets": true,
    "price": 32.5
   },
@@ -2305,7 +2281,7 @@
    "genre": "folk",
    "url": "https://www.alttickets.com/the-felice-brothers-tickets/nottingham-rescue-rooms/2027-02-19-18-30",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n139",
@@ -2461,7 +2437,7 @@
    "genre": "pop",
    "url": "https://rock-city.co.uk/gigs/keo-night-2/",
    "source": "Rock City",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 27.5
   },
   {
@@ -2532,7 +2508,7 @@
    "genre": "heavy",
    "url": "https://rock-city.co.uk/gigs/florence-black/",
    "source": "Rock City",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 28
   },
   {
@@ -2917,7 +2893,7 @@
    "genre": "jazz",
    "url": "https://www.alttickets.com/ezra-collective-tickets/nottingham-rock-city/2027-03-03-18-30",
    "source": "Alt Tickets",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -3185,7 +3161,7 @@
    "genre": "folk",
    "url": "https://www.alttickets.com/kris-drever-cahalen-morrison-tickets/nottingham-the-bodega/2027-03-07-19-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a05",
@@ -3199,7 +3175,7 @@
    "pick": true,
    "why": "Big, brooding, dancefloor indie, and Rock City is exactly the right size for it.",
    "support": "World News",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -3248,7 +3224,7 @@
    "source": "Alt Tickets",
    "support": "",
    "note": "Featuring Kelly Hansen",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "m06",
@@ -3368,7 +3344,7 @@
    "url": "https://www.alttickets.com/tx2-tickets/nottingham-rescue-rooms/2027-03-12-18-30",
    "source": "Alt Tickets",
    "price": 23.5,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -3507,7 +3483,7 @@
    "genre": "indie",
    "url": "https://www.alttickets.com/fright-years-tickets/nottingham-the-bodega/2027-03-16-19-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-75",
@@ -3775,7 +3751,7 @@
    "genre": "jazz",
    "url": "https://www.alttickets.com/eddie-9v-tickets/nottingham-rescue-rooms/2027-03-21-18-30",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a07",
@@ -4250,7 +4226,7 @@
    "genre": "jazz",
    "url": "https://www.alttickets.com/mansur-brown-tickets/nottingham-the-bodega/2027-04-09-19-00",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu45",
@@ -4262,7 +4238,7 @@
    "url": "https://rock-city.co.uk/gigs/the-house-garage-orchestra/",
    "source": "Rock City",
    "price": 30,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-27",
@@ -4307,7 +4283,7 @@
    "genre": "heavy",
    "url": "https://www.alttickets.com/brass-against-tickets/nottingham-rescue-rooms/2027-04-11-18-30",
    "source": "Alt Tickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-28",
@@ -4852,7 +4828,7 @@
    "source": "Live Nation",
    "pick": true,
    "why": "Britpop's most joyful band at Rock City. Alright will raise the roof.",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -6417,7 +6393,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-19-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6636,7 +6612,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-20-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -7271,7 +7247,7 @@
    "genre": "indie",
    "url": "https://www.alttickets.com/lonely-the-brave-tickets/nottingham-rescue-rooms/2027-05-11-18-30",
    "source": "Alt Tickets",
-   "verified": "2026-12-29"
+   "verified": "2026-12-31"
   }
  ],
  "regulars": [
