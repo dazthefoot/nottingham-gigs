@@ -15,7 +15,7 @@
    "source": "Alt Tickets",
    "note": "Glam rock legends",
    "price": 32.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "e05",
@@ -65,7 +65,7 @@
    "url": "https://rock-city.co.uk/gigs/day-fever-new-years-eve/",
    "source": "Rock City",
    "price": 16,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-85",
@@ -77,7 +77,7 @@
    "url": "https://www.gigantic.com/me-mr-jones-tickets/nottingham-peggy-s-skylight/2026-12-31-18-00",
    "source": "Gigantic",
    "soldOut": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-124",
@@ -108,7 +108,7 @@
   {
    "id": "n034",
    "date": "2026-12-31",
-   "time": "19:00",
+   "time": "20:00",
    "artist": "Stuart Pearce + Friends",
    "venue": "JT Soar",
    "genre": "indie",
@@ -116,7 +116,7 @@
    "source": "WeGotTickets",
    "support": "Dog Explosion",
    "price": 10,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n033",
@@ -191,7 +191,7 @@
    "url": "https://www.fatsoma.com/e/xojp3gkq/rock-city-presents-the-new-years-eve-countdown-2026-31-12-26",
    "source": "Fatsoma",
    "price": 28.5,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "lowTickets": true
   },
   {
@@ -266,7 +266,7 @@
    "url": "https://rock-city.co.uk/gigs/guns-2-roses-2-rock-city-nottingham-tickets-2026-2/",
    "source": "Rock City",
    "support": "Metallica Reloaded, ACDC Reborn",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 17
   },
   {
@@ -280,7 +280,7 @@
    "source": "Malt Cross",
    "free": true,
    "price": 0,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n038",
@@ -292,7 +292,7 @@
    "url": "https://www.gigantic.com/lee-jones-quartet-tickets/nottingham-peggy-s-skylight/2027-01-07-19-00",
    "source": "Gigantic",
    "price": 12.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n037",
@@ -329,7 +329,7 @@
    "url": "https://www.gigantic.com/thomas-atlas-tickets/nottingham-peggy-s-skylight/2027-01-08-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n039",
@@ -354,7 +354,7 @@
    "url": "https://www.gigantic.com/tony-kofi-quartet-celebrates-lou-dona-tickets/nottingham-peggy-s-skylight/2027-01-09-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-2",
@@ -367,7 +367,7 @@
    "url": "https://www.gigantic.com/scoundrel-found-tickets/nottingham-the-mist-rolling-inn/2027-01-09-19-00",
    "source": "Gigantic",
    "price": 6,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-31",
@@ -381,7 +381,7 @@
    "source": "Malt Cross",
    "free": true,
    "price": 0,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-88",
@@ -390,9 +390,10 @@
    "artist": "Peggy's House Band feat. Rachel Foster: A Tribute to Billie Holiday",
    "venue": "Peggy's Skylight",
    "genre": "jazz",
-   "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-10-13-00",
+   "url": "https://www.gigantic.com/peggy-s-house-band-tickets/nottingham-peggy-s-skylight/2027-01-10-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31",
+   "soldOut": true
   },
   {
    "id": "ts15-89",
@@ -403,7 +404,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/kirsty-merryn-tickets/nottingham-peggy-s-skylight/2027-01-10-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-137",
@@ -415,7 +416,7 @@
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-01-10T19%3A30%3A00-the-ultimate-eagles",
    "source": "Albert Hall",
    "price": 33.27,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n040",
@@ -440,7 +441,7 @@
    "url": "https://www.bodeganottingham.com/gigs/matt-embree-vinnie-caruana/",
    "source": "The Bodega",
    "price": 20,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-90",
@@ -451,7 +452,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2026-01-13-19-00-2395",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-91",
@@ -462,7 +463,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-14-19-00-76397",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-5",
@@ -474,7 +475,7 @@
    "url": "https://www.gigantic.com/the-telephones-tickets/nottingham-the-mist-rolling-inn/2027-01-15-00-00",
    "source": "Gigantic",
    "price": 10,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-92",
@@ -486,12 +487,13 @@
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-15-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31",
+   "soldOut": true
   },
   {
    "id": "n043",
    "date": "2027-01-15",
-   "time": "19:00",
+   "time": "19:30",
    "artist": "Monovoid",
    "venue": "JT Soar",
    "genre": "heavy",
@@ -499,7 +501,7 @@
    "source": "WeGotTickets",
    "support": "Masquerader, Ahreman",
    "price": 10,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n128",
@@ -510,7 +512,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/eli-tickets/nottingham-the-grove/2027-01-15-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 11
   },
   {
@@ -525,7 +527,7 @@
    "source": "Malt Cross",
    "free": true,
    "price": 0,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-1",
@@ -536,7 +538,7 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/gigs/quadrophenia-night-3/",
    "source": "Rescue Rooms",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 20
   },
   {
@@ -549,7 +551,8 @@
    "url": "https://www.fatsoma.com/e/6fvkpahy/unit-13-tempo-2027-opening-party",
    "source": "Fatsoma",
    "price": 5.2,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31",
+   "lowTickets": true
   },
   {
    "id": "ts15-157",
@@ -574,7 +577,7 @@
    "url": "https://www.gigantic.com/neil-angilley-tickets/nottingham-peggy-s-skylight/2027-01-16-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "c08",
@@ -600,7 +603,7 @@
    "source": "Gigantic",
    "support": "Litmus Paper, Itch",
    "soldOut": true,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 11
   },
   {
@@ -612,7 +615,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-17-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-95",
@@ -623,7 +626,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-17-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n130",
@@ -636,7 +639,7 @@
    "source": "Gigantic",
    "support": "The Missing Piece, Terminal Fever",
    "price": 11,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w733",
@@ -647,7 +650,7 @@
    "genre": "folk",
    "url": "https://gigantic.com/nottingham-folk-night-tickets/nottingham-the-grove/2027-01-18-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n044",
@@ -660,7 +663,7 @@
    "source": "The Bodega",
    "support": "Bad Gravy",
    "soldOut": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-156",
@@ -671,7 +674,7 @@
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/james-marriott-acoustic-performance--18-01-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n045",
@@ -695,7 +698,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-20-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n046",
@@ -734,7 +737,7 @@
    "source": "Metronome",
    "note": "Garage rock and 60s R&B",
    "price": 30,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-97",
@@ -745,7 +748,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-21-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n050",
@@ -768,7 +771,7 @@
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-22-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n048",
@@ -793,7 +796,7 @@
    "source": "Metronome",
    "price": 25,
    "note": "Tribute to The Specials",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n049",
@@ -805,7 +808,7 @@
    "url": "https://www.bodeganottingham.com/gigs/garage-flower/",
    "source": "The Bodega",
    "soldOut": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n047",
@@ -830,7 +833,7 @@
    "source": "Malt Cross",
    "free": true,
    "price": 0,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n051",
@@ -853,7 +856,7 @@
    "url": "https://www.thepalais.co.uk/events/day-fever-23-01-2027",
    "source": "The Palais",
    "price": 12,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-17",
@@ -865,7 +868,7 @@
    "url": "https://www.fatsoma.com/e/f6w9khyt/nottingham-an-afternoon-of-indie-indie-for-the-over-30s-sat-23rd-january-3pm-7pm",
    "source": "Fatsoma",
    "price": 11,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-99",
@@ -877,7 +880,7 @@
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-23-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w749",
@@ -903,7 +906,7 @@
    "url": "https://gigantic.com/davoli-tickets/nottingham-the-grove/2027-01-23-19-00",
    "source": "Gigantic",
    "price": 11,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n053",
@@ -926,7 +929,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-01-23T19%3A30%3A00-the-music-of-michael-the-jacksons-the-candlelight-concert",
    "source": "Albert Hall",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 34.5
   },
   {
@@ -949,7 +952,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-24-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a01",
@@ -962,7 +965,7 @@
    "source": "Motorpoint Arena",
    "pick": true,
    "why": "Germany's maddest metalcore party band in an arena. Expect costumes, pyro and a crowd dancing like it's a wedding.",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n054",
@@ -974,7 +977,7 @@
    "url": "https://www.bodeganottingham.com/gigs/tummyache/",
    "source": "The Bodega",
    "price": 11,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n055",
@@ -998,7 +1001,7 @@
    "source": "Rescue Rooms",
    "support": "Pintglass, Skitz",
    "price": 17,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n132",
@@ -1010,19 +1013,7 @@
    "url": "https://gigantic.com/conrad-ellis-tickets/nottingham-the-grove/2027-01-25-19-00",
    "source": "Gigantic",
    "price": 13.2,
-   "verified": "2026-12-24"
-  },
-  {
-   "id": "b03",
-   "date": "2027-01-25",
-   "time": "19:00",
-   "artist": "Walt Disco",
-   "venue": "The Bodega",
-   "genre": "indie",
-   "url": "https://www.bodeganottingham.com/gigs/walt-disco-3/",
-   "source": "The Bodega",
-   "price": 14,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n056",
@@ -1047,7 +1038,7 @@
    "url": "https://rock-city.co.uk/gigs/black-stone-cherry-3/",
    "source": "Rock City",
    "pick": false,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -1059,7 +1050,7 @@
    "genre": "pop",
    "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=DONNYMP27",
    "source": "Motorpoint Arena",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n133",
@@ -1095,7 +1086,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-27-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-152",
@@ -1108,7 +1099,7 @@
    "url": "https://metronome.uk.com/events/bbc-introducing-in-the-east-midlands-27-01-27/",
    "source": "Metronome",
    "price": 4.54,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n059",
@@ -1132,7 +1123,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-28-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n060",
@@ -1144,7 +1135,7 @@
    "url": "https://www.rescuerooms.com/gigs/nightmare-of-you/",
    "source": "Rescue Rooms",
    "price": 21,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-103",
@@ -1156,12 +1147,12 @@
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-29-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n063",
    "date": "2027-01-29",
-   "time": "19:00",
+   "time": "19:30",
    "artist": "Butcherbird",
    "venue": "JT Soar",
    "genre": "indie",
@@ -1169,7 +1160,7 @@
    "source": "WeGotTickets",
    "support": "Mercury's Well, Yeah Maybe",
    "price": 10,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n134",
@@ -1181,7 +1172,7 @@
    "url": "https://gigantic.com/pixie-kut-tickets/nottingham-the-grove/2027-01-29-19-00",
    "source": "Gigantic",
    "support": "Damp Matches, Musical Fruit",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "met02",
@@ -1194,7 +1185,7 @@
    "source": "Metronome",
    "price": 10,
    "note": "Swing and jazz from Miles Davis to Sinatra",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n061",
@@ -1206,7 +1197,7 @@
    "url": "https://www.bodeganottingham.com/gigs/the-bug-club-2/",
    "source": "The Bodega",
    "price": 20,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n062",
@@ -1231,7 +1222,7 @@
    "url": "https://www.fatsoma.com/rescuerooms/promotions/97bk10ry/hoa-hoa-hoa-rave-night-2-nottingham",
    "source": "Fatsoma",
    "price": 8,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n066",
@@ -1244,7 +1235,7 @@
    "source": "Fatsoma",
    "support": "Captain Bass",
    "price": 12.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "dt01",
@@ -1262,7 +1253,7 @@
   {
    "id": "bb01",
    "date": "2027-01-30",
-   "time": "18:00",
+   "time": "17:00",
    "artist": "Seven Dark Lords",
    "venue": "Billy Bootleggers",
    "genre": "folk",
@@ -1270,7 +1261,8 @@
    "source": "Fatsoma",
    "free": true,
    "price": 0,
-   "note": "Americana and alt-country with blues and rock 'n' roll; on stage 6pm, more live music later, 18+"
+   "note": "Americana and alt-country with blues and rock 'n' roll; on stage 6pm, more live music later, 18+",
+   "verified": "2026-12-31"
   },
   {
    "id": "n064",
@@ -1295,7 +1287,7 @@
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-30-18-00",
    "source": "Gigantic",
    "note": "Early show; there is also a late show at 8:30pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "e07",
@@ -1307,7 +1299,7 @@
    "url": "https://www.rescuerooms.com/gigs/do-nothing-2/",
    "source": "Rescue Rooms",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n135",
@@ -1319,7 +1311,7 @@
    "url": "https://gigantic.com/evening-plans-tickets/nottingham-the-grove/2027-01-30-19-00",
    "source": "Gigantic",
    "support": "Headgazer, Make Strangers",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "b04",
@@ -1332,7 +1324,7 @@
    "source": "The Bodega",
    "support": "Oscar Browne",
    "price": 14,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n065",
@@ -1380,7 +1372,7 @@
    "genre": "indie",
    "url": "https://rock-city.co.uk/gigs/beat-the-streets-2027-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "title": "All-day charity festival",
    "note": "also at Rescue Rooms, Stealth, The Bodega and Rough Trade. Ages 14+"
   },
@@ -1393,7 +1385,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/pat-mccarthy-tickets/nottingham-peggy-s-skylight/2027-01-31-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-38",
@@ -1417,7 +1409,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-01-31-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-70",
@@ -1429,7 +1421,7 @@
    "genre": "hiphop",
    "url": "https://www.gigantic.com/vixxen-tickets/nottingham-the-grove/2027-01-31-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n069",
@@ -1452,7 +1444,7 @@
    "url": "https://www.rescuerooms.com/gigs/anthony-gomes/",
    "source": "Rescue Rooms",
    "price": 26,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n068",
@@ -1488,7 +1480,7 @@
    "url": "https://www.rescuerooms.com/gigs/the-cheap-thrills/",
    "source": "Rescue Rooms",
    "price": 14,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w740",
@@ -1499,7 +1491,7 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/gigs/pure-reason-revolution-rescue-rooms-nottingham-tickets-2026/",
    "source": "Rescue Rooms",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 25
   },
   {
@@ -1512,7 +1504,7 @@
    "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=NBTMP27",
    "source": "Motorpoint Arena",
    "support": "grandson, Tom A. Smith",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w726",
@@ -1524,7 +1516,7 @@
    "url": "https://www.rescuerooms.com/gigs/nubiyan-twist-february-2027/",
    "source": "Rescue Rooms",
    "price": 26,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu6",
@@ -1536,7 +1528,7 @@
    "url": "https://tickets.motorpointarenanottingham.com/shows/show.aspx?sh=FRANKRMP27",
    "source": "Motorpoint Arena",
    "support": "Franky Rizardo",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu7",
@@ -1558,7 +1550,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-05-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w707",
@@ -1583,7 +1575,7 @@
    "url": "https://www.bodeganottingham.com/gigs/afflecks-palace-3/",
    "source": "The Bodega",
    "price": 16,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n070",
@@ -1607,7 +1599,7 @@
    "url": "https://www.bodeganottingham.com/gigs/jamie-lenman/",
    "source": "The Bodega",
    "price": 22.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w751",
@@ -1618,7 +1610,7 @@
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/peter-doherty-06-02-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu9",
@@ -1692,7 +1684,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/one-cab-presents-the-febrrruary-tour-tickets/nottingham-the-grove/2027-02-06-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-18",
@@ -1704,7 +1696,7 @@
    "url": "https://www.fatsoma.com/e/jn58sfgz/sex-pistols-expos%C3%A9-total-clash",
    "source": "Fatsoma",
    "price": 15,
-   "verified": "2026-12-15"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-42",
@@ -1741,7 +1733,7 @@
    "source": "Malt Cross",
    "free": true,
    "price": 0,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w716",
@@ -1753,7 +1745,7 @@
    "url": "https://www.bodeganottingham.com/gigs/onelinedrawing-jonah-matranga-2/",
    "source": "The Bodega",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w717",
@@ -1765,19 +1757,19 @@
    "url": "https://www.bodeganottingham.com/gigs/dessie-magee/",
    "source": "The Bodega",
    "price": 16,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-6",
    "date": "2027-02-10",
-   "time": "19:00",
+   "time": "19:30",
    "artist": "Sigils UK",
    "support": "Structure Moderne, Tiny Forehead",
    "venue": "The Mist Rolling Inn",
    "genre": "heavy",
-   "url": "https://www.songkick.com/concerts/43541710-sigils-uk-at-mist-rolling-inn",
-   "source": "Songkick",
-   "verified": "2026-12-17",
+   "url": "https://www.gigantic.com/tiny-forehead-tickets/nottingham-the-mist-rolling-inn/2027-02-10-19-30",
+   "source": "Gigantic",
+   "verified": "2026-12-31",
    "price": 9
   },
   {
@@ -1793,7 +1785,7 @@
    "pick": true,
    "why": "Jazz-funk trumpet legend Tom Browne, backed by The Brit Funk Association.",
    "price": 30,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a04",
@@ -1805,7 +1797,7 @@
    "url": "https://www.alttickets.com/seafret-tickets/nottingham-rescue-rooms/2027-02-10-19-30",
    "source": "Alt Tickets",
    "price": 27.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w741",
@@ -1818,7 +1810,7 @@
    "source": "Rescue Rooms",
    "support": "Psycroptic, Netherwalker, Tracheotomy",
    "price": 23,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w761",
@@ -1843,7 +1835,7 @@
    "url": "https://gigantic.com/kitty-o-neal-tickets/nottingham-the-grove/2027-02-11-19-00",
    "source": "Gigantic",
    "support": "Chapter II, Kate Stapley",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "m03",
@@ -1856,7 +1848,7 @@
    "source": "Metronome",
    "support": "Katacombs",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w708",
@@ -1869,7 +1861,7 @@
    "source": "Rock City",
    "support": "Guilt Trip, Bodyweb",
    "price": 32.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w718",
@@ -1881,7 +1873,7 @@
    "url": "https://www.bodeganottingham.com/gigs/meatdripper/",
    "source": "The Bodega",
    "price": 13,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w742",
@@ -1893,7 +1885,7 @@
    "url": "https://www.rescuerooms.com/gigs/as-everything-unfolds/",
    "source": "Rescue Rooms",
    "price": 20,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "g44",
@@ -1905,7 +1897,7 @@
    "url": "https://metronome.uk.com/events/shovel-dance-collective/",
    "source": "Metronome",
    "price": 18,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-127",
@@ -1930,7 +1922,7 @@
    "source": "The Bodega",
    "support": "Ashaine White",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w762",
@@ -1953,7 +1945,7 @@
    "genre": "electronic",
    "url": "https://rock-city.co.uk/gigs/day-fever-february/",
    "source": "Rock City",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 12
   },
   {
@@ -1991,7 +1983,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/eleanor-mcgregor-tickets/nottingham-the-grove/2027-02-13-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-32",
@@ -2017,7 +2009,7 @@
    "url": "https://www.rescuerooms.com/gigs/noah-gundersen/",
    "source": "Rescue Rooms",
    "price": 28.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-58",
@@ -2028,7 +2020,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-14-12-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n137",
@@ -2039,7 +2031,7 @@
    "genre": "folk",
    "url": "https://gigantic.com/dara-dubh-tickets/nottingham-the-grove/2027-02-15-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w727",
@@ -2051,7 +2043,7 @@
    "url": "https://www.rescuerooms.com/gigs/bodega/",
    "source": "Rescue Rooms",
    "price": 18.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w752",
@@ -2062,7 +2054,7 @@
    "genre": "heavy",
    "url": "https://www.thepalais.co.uk/events/spanish-love-songs-16-02-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-7",
@@ -2074,7 +2066,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/mrs-frighthouse-tickets/nottingham-the-mist-rolling-inn/2027-02-16-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 11
   },
   {
@@ -2101,7 +2093,7 @@
    "source": "The Bodega",
    "support": "Yerra Yerra, Carissa Johnson",
    "price": 22.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "m04",
@@ -2113,7 +2105,7 @@
    "url": "https://metronome.uk.com/events/jon-boden/",
    "source": "Metronome",
    "price": 22,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n138",
@@ -2125,7 +2117,7 @@
    "url": "https://gigantic.com/ben-mcelroy-tickets/nottingham-the-grove/2027-02-17-19-00",
    "source": "Gigantic",
    "support": "Either/Or, Yumah",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w744",
@@ -2161,7 +2153,7 @@
    "url": "https://rock-city.co.uk/gigs/south-arcade-rock-city-nottingham-tickets-2027/",
    "source": "Rock City",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w720",
@@ -2173,7 +2165,7 @@
    "url": "https://www.bodeganottingham.com/gigs/bathing-suits/",
    "source": "The Bodega",
    "price": 13,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-74",
@@ -2184,7 +2176,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-02-18T18%3A15%3A00-luther-vandross-the-candlelight-concert",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w734",
@@ -2196,7 +2188,7 @@
    "url": "https://gigantic.com/cariad-tickets/nottingham-the-grove/2027-02-18-19-00",
    "source": "Gigantic",
    "support": "Blu Syrup, Cherry Stone",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -2209,7 +2201,7 @@
    "url": "https://www.rescuerooms.com/gigs/esprit-dair-rescue-rooms-nottingham-tickets-2027/",
    "source": "Rescue Rooms",
    "price": 20,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "o03",
@@ -2233,7 +2225,7 @@
    "url": "https://www.bodeganottingham.com/gigs/bex/",
    "source": "The Bodega",
    "price": 13,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-158",
@@ -2292,7 +2284,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/dekker-tickets/nottingham-the-grove/2027-02-19-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-29",
@@ -2317,7 +2309,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-02-19T19%3A30%3A00-the-music-of-bruce-springsteen-the-candlelight-concert",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w711",
@@ -2329,7 +2321,7 @@
    "url": "https://rock-city.co.uk/gigs/keo/",
    "source": "Rock City",
    "soldOut": true,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 27.5
   },
   {
@@ -2343,7 +2335,7 @@
    "source": "The Bodega",
    "support": "NORY",
    "price": 15,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-130",
@@ -2368,7 +2360,7 @@
    "source": "Alt Tickets",
    "support": "Bruise Control",
    "price": 16,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w771",
@@ -2426,7 +2418,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-21-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w712",
@@ -2484,7 +2476,7 @@
    "url": "https://www.bodeganottingham.com/gigs/danny-griffiths/",
    "source": "The Bodega",
    "price": 14,
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -2497,7 +2489,7 @@
    "url": "https://www.rescuerooms.com/gigs/corella/",
    "source": "Rescue Rooms",
    "price": 22,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w713",
@@ -2521,7 +2513,7 @@
    "url": "https://metronome.uk.com/events/scientist/",
    "source": "Metronome",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-73",
@@ -2532,7 +2524,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/ncy-milky-band-tickets/nottingham-the-grove/2027-02-24-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w723",
@@ -2544,7 +2536,7 @@
    "url": "https://www.bodeganottingham.com/gigs/love-rarely/",
    "source": "The Bodega",
    "price": 13,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w746",
@@ -2555,7 +2547,7 @@
    "genre": "indie",
    "url": "https://www.rescuerooms.com/gigs/scarlet-rebels/",
    "source": "Rescue Rooms",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 20
   },
   {
@@ -2568,7 +2560,7 @@
    "url": "https://metronome.uk.com/events/skinny-living/",
    "source": "Metronome",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n108",
@@ -2591,7 +2583,7 @@
    "url": "https://www.bodeganottingham.com/gigs/the-slow-country/",
    "source": "The Bodega",
    "price": 12.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu14",
@@ -2604,7 +2596,7 @@
    "source": "Rock City",
    "price": 12,
    "note": "In Rock City's Beta room; psychedelic street punk / desert rock three-piece",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu15",
@@ -2627,7 +2619,7 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/34056",
    "source": "WeGotTickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-35",
@@ -2655,7 +2647,7 @@
    "support": "Evening Plans, Make Strangers",
    "price": 15,
    "lowTickets": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "w747",
@@ -2667,7 +2659,7 @@
    "url": "https://www.rescuerooms.com/gigs/blind-channel-2/",
    "source": "Rescue Rooms",
    "price": 17.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-8",
@@ -2678,7 +2670,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/plastic-heart-tickets/nottingham-the-mist-rolling-inn/2027-02-27-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 8.8
   },
   {
@@ -2690,7 +2682,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-27-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-62",
@@ -2787,7 +2779,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/frank-cognoscenti-tickets/nottingham-peggy-s-skylight/2027-02-28-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu18",
@@ -2837,7 +2829,7 @@
    "url": "https://gigantic.com/kylie-fox-tickets/nottingham-the-grove/2027-03-01-19-00",
    "source": "Gigantic",
    "support": "Willow Bay, Michelle Laverick",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-2",
@@ -2918,7 +2910,7 @@
    "url": "https://gigantic.com/grace-smith-trio-tickets/nottingham-the-grove/2027-03-04-19-00",
    "source": "Gigantic",
    "support": "The Water Chorus",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu25",
@@ -2980,7 +2972,7 @@
    "source": "Albert Hall",
    "price": 31,
    "note": "Daniel Martinez flamenco production: guitar, song and dance",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-114",
@@ -3065,7 +3057,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/wailing-banshee-tickets/nottingham-the-angel-microbrewery/2027-03-06-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 13.2
   },
   {
@@ -3236,7 +3228,7 @@
    "url": "https://metronome.uk.com/events/eli-paperboy-reed/",
    "source": "Metronome",
    "price": 25,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-4",
@@ -3260,7 +3252,7 @@
    "url": "https://www.gigantic.com/archy-and-the-astronauts-march-2027-mini-tour-tickets/nottingham-the-grove/2027-03-10-19-00",
    "source": "Gigantic",
    "note": "Tickets on sale Fri 1 Jan 2027",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "e11",
@@ -3439,7 +3431,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/perpetual-paradox-tickets/nottingham-the-mist-rolling-inn/2027-03-14-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu38",
@@ -3494,7 +3486,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/allman-brown-tickets/nottingham-the-grove/2027-03-16-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-46",
@@ -3529,7 +3521,7 @@
    "url": "https://metronome.uk.com/events/nouvelle-vague/",
    "source": "Metronome",
    "price": 32.5,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "met04",
@@ -3541,7 +3533,7 @@
    "url": "https://metronome.uk.com/events/seth-lakeman-2/",
    "source": "Metronome",
    "price": 30,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n081",
@@ -3575,7 +3567,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/helgrind-the-unholy-tour-tickets/nottingham-the-mist-rolling-inn/2027-03-19-19-30",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 8.8
   },
   {
@@ -3809,7 +3801,7 @@
    "url": "https://www.thepalais.co.uk/events/graveyard-blues-pills-25-03-2027",
    "source": "The Palais",
    "support": "Blues Pills",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-76",
@@ -3820,7 +3812,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/dryadic-tickets/nottingham-the-grove/2027-03-25-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-153",
@@ -3833,7 +3825,7 @@
    "source": "Metronome",
    "price": 28.5,
    "note": "Tickets on sale Fri 18 Dec at 10am",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a08",
@@ -3939,7 +3931,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/vehicle-tickets/nottingham-the-grove/2027-03-28-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "mp02",
@@ -4016,7 +4008,7 @@
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/dinosaur-pile-up-01-04-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "e12",
@@ -4038,7 +4030,7 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/martin-stephenson-and-the-daintees/",
    "source": "Metronome",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-22",
@@ -4061,7 +4053,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-04-03T19%3A30%3A00-the-music-of-prince-the-candlelight-concert",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu43",
@@ -4105,7 +4097,7 @@
    "genre": "folk",
    "url": "https://gigantic.com/charm-of-finches-tickets/nottingham-the-grove/2027-04-06-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-24",
@@ -4163,7 +4155,7 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "50 Years of Ruts music 1977–2027",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-12",
@@ -4175,7 +4167,7 @@
    "url": "https://www.songkick.com/concerts/43552395-kombynat-robotron-at-mist-rolling-inn",
    "source": "Songkick",
    "price": 16,
-   "verified": "2026-12-17"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-26",
@@ -4261,7 +4253,7 @@
    "url": "https://gigantic.com/pons-aelius-tickets/nottingham-the-grove/2027-04-11-19-00",
    "source": "Gigantic",
    "support": "Daniel Kittmer",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "b08",
@@ -4399,7 +4391,7 @@
    "source": "Metronome",
    "price": 22.5,
    "note": "Tribute to The Style Council, playing Café Bleu",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "o05",
@@ -4443,7 +4435,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/the-david-tattersall-group-tickets/nottingham-the-grove/2027-04-17-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-31",
@@ -4465,7 +4457,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/the-david-tattersall-group-tickets/nottingham-the-grove/2027-04-17-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-32",
@@ -4558,7 +4550,7 @@
    "source": "Metronome",
    "price": 20,
    "note": "Immersive live set and AV",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "date": "2027-04-23",
@@ -4592,7 +4584,7 @@
    "genre": "folk",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-04-23T19:30:00-on-ir-live",
    "source": "Albert Hall",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 38.52
   },
   {
@@ -4683,7 +4675,7 @@
    "genre": "heavy",
    "url": "https://www.thepalais.co.uk/events/suicide-silence-28-04-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a12",
@@ -4732,7 +4724,7 @@
    "source": "Metronome",
    "price": 28,
    "note": "Bluegrass, rockabilly and traditional country",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-38",
@@ -4754,7 +4746,7 @@
    "genre": "heavy",
    "url": "https://metronome.uk.com/events/frost/",
    "source": "Metronome",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "c11",
@@ -4789,7 +4781,7 @@
    "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-04-30-19-00",
    "source": "Gigantic",
    "note": "Night one",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n146",
@@ -4801,7 +4793,7 @@
    "url": "https://gigantic.com/cheap-dirty-horse-tickets/nottingham-the-grove/2027-05-01-19-00",
    "source": "Gigantic",
    "note": "Night two",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "bk01",
@@ -4815,7 +4807,7 @@
    "support": "Sandy Rivera, Fat Tony",
    "price": 27,
    "note": "Groovebox open-air disco and house on the outdoor terrace, 2pm–10pm",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a13",
@@ -4857,7 +4849,7 @@
    "source": "Metronome",
    "price": 32.5,
    "note": "Funk",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-39",
@@ -4913,7 +4905,7 @@
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/catfishing-the-bottlemen-08-05-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "n087",
@@ -4937,7 +4929,7 @@
    "url": "https://wegottickets.com/f/31507",
    "source": "WeGotTickets",
    "price": 12,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-41",
@@ -4960,7 +4952,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-08T19%3A30%3A00-a-night-to-remember-motown-show",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a15",
@@ -4983,7 +4975,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/chimer-tickets/nottingham-the-grove/2027-05-11-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-42",
@@ -5006,7 +4998,7 @@
    "url": "https://gigantic.com/bitter-kisses-tickets/nottingham-the-grove/2027-05-12-19-00",
    "source": "Gigantic",
    "support": "Dye, Hystamine",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "met10",
@@ -5019,7 +5011,7 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "Country-rock guitar",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a16",
@@ -5068,7 +5060,7 @@
    "url": "https://metronome.uk.com/events/ntu-big-band-live-2027-may/",
    "source": "Metronome",
    "price": 12,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu56",
@@ -5081,7 +5073,7 @@
    "source": "Albert Hall",
    "price": 28,
    "note": "Ska/2 Tone stage show with live band",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-71",
@@ -5092,7 +5084,7 @@
    "genre": "electronic",
    "url": "https://binksyard.com/event/joel-corry-extended-set/",
    "source": "Binks Yard",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-44",
@@ -5163,7 +5155,7 @@
    "source": "Metronome",
    "price": 35,
    "note": "Rescheduled date",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-48",
@@ -5185,7 +5177,7 @@
    "genre": "heavy",
    "url": "https://www.thepalais.co.uk/events/nekrogoblikon-21-05-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15b-78",
@@ -5196,7 +5188,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-21T18%3A15%3A00-an-orchestral-tribute-to-queen",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-49",
@@ -5243,7 +5235,7 @@
    "url": "https://www.thepalais.co.uk/events/florence-road-22-05-2027",
    "source": "The Palais",
    "soldOut": true,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-131",
@@ -5289,7 +5281,7 @@
    "genre": "pop",
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-22T19%3A30%3A00-the-music-whitney-the-candlelight-concert",
    "source": "Albert Hall",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "e14",
@@ -5358,7 +5350,7 @@
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-05-28T19:30:00-red-hot-chilli-pipers-live-in-concert",
    "source": "Albert Hall",
    "price": 38.09,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-139",
@@ -5396,7 +5388,7 @@
    "url": "https://www.thepalais.co.uk/events/dot-to-dot-festival-2027-30-05-2027",
    "source": "The Palais",
    "note": "Multi-venue city festival",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "price": 35
   },
   {
@@ -5409,7 +5401,7 @@
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-06-02T19:30:00-music-of-the-mystics-sufi-qawwali-night-with-fanna-fi-allah",
    "source": "Albert Hall",
    "price": 32,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-134",
@@ -5479,7 +5471,7 @@
    "genre": "folk",
    "url": "https://gigantic.com/murphy-campbell-tickets/nottingham-the-grove/2027-06-07-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "r13",
@@ -5531,7 +5523,7 @@
    "genre": "folk",
    "url": "https://metronome.uk.com/events/chuck-prophet-4/",
    "source": "Metronome",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "met13",
@@ -5545,7 +5537,7 @@
    "price": 15,
    "note": "Comedy tribute: Nicolas Cage characters play Rage Against The Machine",
    "support": "TV Party Tonight!",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tu58",
@@ -5712,7 +5704,7 @@
    "genre": "indie",
    "url": "https://www.thepalais.co.uk/events/just-radiohead-11-09-2027",
    "source": "The Palais",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Tribute to Radiohead"
   },
   {
@@ -5802,7 +5794,7 @@
    "genre": "pop",
    "url": "https://www.thepalais.co.uk/events/blancmange-xpropaganda-02-10-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-61",
@@ -5986,7 +5978,7 @@
    "url": "https://metronome.uk.com/events/9-below-zero/",
    "source": "Metronome",
    "support": "Ben Waters",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "a22",
@@ -6010,7 +6002,7 @@
    "source": "Metronome",
    "price": 32.5,
    "note": "Tribute: 60th anniversary of C.C.R",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "ts15-150",
@@ -6106,7 +6098,7 @@
    "source": "Metronome",
    "price": 27.5,
    "note": "Touring new album Psycho Tornado",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-g1",
@@ -6117,7 +6109,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/shallowdrown-tickets/nottingham-the-grove/2027-01-22-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-g2",
@@ -6128,7 +6120,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/paper-hats-tickets/nottingham-the-grove/2027-01-26-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "soldOut": true
   },
   {
@@ -6140,7 +6132,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/sam-shields-and-emma-robson-tickets/nottingham-the-grove/2027-02-22-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-g4",
@@ -6151,7 +6143,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/pubkid-ep-release-tickets/nottingham-the-grove/2027-02-28-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "support": "Shankland, Jack C Marshall"
   },
   {
@@ -6163,7 +6155,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/connexion-man-ep-launch-tickets/nottingham-the-grove/2027-03-06-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-g6",
@@ -6174,7 +6166,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/nottingham-the-grove/2027-03-18-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-g7",
@@ -6185,7 +6177,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/mark-morriss-the-bluetones-tickets/nottingham-the-grove/2027-04-01-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "support": "Izzie Derry, Peter Hall"
   },
   {
@@ -6197,7 +6189,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/route-65-and-the-gerry-farrow-band-live-at-the-grove-tickets/nottingham-the-grove/2027-06-04-00-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-3",
@@ -6208,7 +6200,7 @@
    "genre": "reggae",
    "url": "https://www.thepalais.co.uk/events/koffee-13-03-2027",
    "source": "The Palais",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-4",
@@ -6221,7 +6213,7 @@
    "url": "https://wegottickets.com/f/34578",
    "source": "WeGotTickets",
    "price": 10,
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-5",
@@ -6233,7 +6225,7 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/34392",
    "source": "WeGotTickets",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-6",
@@ -6245,7 +6237,7 @@
    "url": "https://metronome.uk.com/events/she-drew-the-gun/",
    "source": "Metronome",
    "note": "An evening of story, poetry and song",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p1",
@@ -6256,7 +6248,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-03-17-45",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late (20:15) shows"
   },
   {
@@ -6268,7 +6260,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-04-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p3",
@@ -6279,7 +6271,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-06-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6291,7 +6283,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-07-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p5",
@@ -6302,7 +6294,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-07-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p6",
@@ -6313,7 +6305,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-10-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p7",
@@ -6324,7 +6316,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-11-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p8",
@@ -6335,7 +6327,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-12-18-00-37752",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6347,7 +6339,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/dan-forshaw-quartet-tickets/nottingham-peggy-s-skylight/2027-02-13-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6359,7 +6351,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-14-18-00-65313",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6371,7 +6363,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-17-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p12",
@@ -6382,7 +6374,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-18-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p13",
@@ -6405,7 +6397,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/pure-desmond-tickets/nottingham-peggy-s-skylight/2027-02-20-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6417,7 +6409,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-21-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p16",
@@ -6428,7 +6420,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-24-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p17",
@@ -6439,7 +6431,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-02-26-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6451,7 +6443,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-04-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p19",
@@ -6462,7 +6454,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/will-james-phil-maguire-tickets/nottingham-peggy-s-skylight/2027-03-05-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6474,7 +6466,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-06-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6486,7 +6478,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/a-sketch-of-chet-tickets/nottingham-peggy-s-skylight/2027-03-07-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p22",
@@ -6497,7 +6489,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-house-band-tickets/nottingham-peggy-s-skylight/2027-03-07-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p23",
@@ -6508,7 +6500,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-10-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p24",
@@ -6519,7 +6511,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-11-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p25",
@@ -6530,7 +6522,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-12-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6542,7 +6534,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-13-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6554,7 +6546,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-14-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p28",
@@ -6565,7 +6557,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/caoilfhionn-rose-tickets/nottingham-peggy-s-skylight/2027-03-14-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "support": "Catmilk"
   },
   {
@@ -6577,7 +6569,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-17-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Album launch"
   },
   {
@@ -6589,7 +6581,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-digs-disney-tickets/nottingham-peggy-s-skylight/2027-03-18-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p31",
@@ -6600,7 +6592,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-19-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6624,7 +6616,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-house-band-tickets/nottingham-peggy-s-skylight/2027-03-21-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p34",
@@ -6635,7 +6627,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-spotlight-tickets/nottingham-peggy-s-skylight/2027-03-21-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p35",
@@ -6646,7 +6638,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-26-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows"
   },
   {
@@ -6658,7 +6650,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-27-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Early and late shows; the late show is sold out"
   },
   {
@@ -6670,7 +6662,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/kind-of-miles-tickets/nottingham-peggy-s-skylight/2027-03-28-13-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "note": "Tribute to Miles Davis"
   },
   {
@@ -6682,7 +6674,7 @@
    "genre": "jazz",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-03-31-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p39",
@@ -6693,7 +6685,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-04-11-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-p40",
@@ -6704,7 +6696,7 @@
    "genre": "folk",
    "url": "https://www.gigantic.com/peggy-s-skylight-tickets/nottingham-peggy-s-skylight/2027-05-09-18-00",
    "source": "Gigantic",
-   "verified": "2026-12-24",
+   "verified": "2026-12-31",
    "support": "Here's the Steeple"
   },
   {
@@ -6716,7 +6708,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/ishtar-terra-tickets/nottingham-the-mist-rolling-inn/2027-01-23-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-s2",
@@ -6727,7 +6719,7 @@
    "genre": "indie",
    "url": "https://www.gigantic.com/charlotte-carpenter-tickets/nottingham-the-mist-rolling-inn/2027-01-26-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-s3",
@@ -6738,7 +6730,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/anti-clone-tickets/nottingham-the-mist-rolling-inn/2027-01-28-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-s4",
@@ -6873,7 +6865,7 @@
    "genre": "heavy",
    "url": "https://www.gigantic.com/godsticks-tickets/nottingham-the-mist-rolling-inn/2027-04-04-18-30",
    "source": "Gigantic",
-   "verified": "2026-12-24"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue22-s16",
@@ -7172,7 +7164,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/distant-satellite-tickets/nottingham-the-grove/2027-01-20-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-29"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue29-b9",
@@ -7212,7 +7204,7 @@
    "genre": "indie",
    "url": "https://gigantic.com/heather-tickets/nottingham-the-grove/2027-02-10-19-00",
    "source": "Gigantic",
-   "verified": "2026-12-29"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue29-1",
@@ -7224,7 +7216,7 @@
    "genre": "indie",
    "url": "https://wegottickets.com/f/34849",
    "source": "WeGotTickets",
-   "verified": "2026-12-29"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue29-4",
@@ -7236,7 +7228,7 @@
    "url": "https://www.alberthallnottingham.co.uk/event-detail.htm?id=2027-04-24T20:00:00-an-orchestral-tribute-to-john-williams-vs-hans-zimmer",
    "source": "Albert Hall",
    "note": "Tribute to the film music of John Williams and Hans Zimmer by the Great British Film Orchestra. Shows at 5pm and 8pm",
-   "verified": "2026-12-29"
+   "verified": "2026-12-31"
   },
   {
    "id": "tue29-5",
