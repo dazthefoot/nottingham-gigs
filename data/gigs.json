@@ -15777,20 +15777,20 @@
    "newUntil": ""
   },
   "k klass": {
-   "title": "CENTREFORCE RADIO- K-KLASS - 25-06-26-1400",
-   "url": "https://www.mixcloud.com/Centreforce883/centreforce-radio-k-klass-25-06-26-1400-wav/",
+   "title": "K-KLASS CENTREFORCE 08-10-26",
+   "url": "https://www.mixcloud.com/KKlass/k-klass-centreforce-08-10-26/",
    "platform": "Mixcloud",
-   "by": "883 Centreforce",
-   "posted": "",
+   "by": "K-Klass",
+   "posted": "2026-10",
    "seen": "2027-01-01",
    "newUntil": ""
   },
   "k klass 2": {
-   "title": "K-KLASS \"90s Fest 2020\" Lockdown DJ Mix 18th April 2020",
-   "url": "https://www.mixcloud.com/KKlass/k-klass-90s-fest-2020-lockdown-dj-mix-18th-april-2020/",
+   "title": "K-KLASS - CENTREFORCE RADIO SHOW 01-10-26",
+   "url": "https://www.mixcloud.com/KKlass/k-klass-centreforce-radio-show-01-10-26/",
    "platform": "Mixcloud",
    "by": "K-Klass",
-   "posted": "2020-04-18",
+   "posted": "2026-10",
    "seen": "2027-01-01",
    "newUntil": ""
   },
@@ -15804,11 +15804,11 @@
    "newUntil": ""
   },
   "jonathan ulysses": {
-   "title": "Jonathan Ulysses - May 2014",
-   "url": "https://www.mixcloud.com/SpaceIbiza/jonathan-ulysses-may-2014/",
+   "title": "summer Hits 26",
+   "url": "https://www.mixcloud.com/JonathanUlysses/summer-hits-26/",
    "platform": "Mixcloud",
-   "by": "Space Ibiza",
-   "posted": "2014",
+   "by": "Jonathan Ulysses",
+   "posted": "2026",
    "seen": "2027-01-01",
    "newUntil": ""
   },
@@ -15827,6 +15827,51 @@
    "platform": "SoundCloud",
    "by": "Camo & Krooked",
    "posted": "",
+   "seen": "2027-01-01",
+   "newUntil": ""
+  },
+  "k klass 3": {
+   "title": "CENTREFORCE RADIO- K-KLASS - 25-06-26-1400",
+   "url": "https://www.mixcloud.com/Centreforce883/centreforce-radio-k-klass-25-06-26-1400-wav/",
+   "platform": "Mixcloud",
+   "by": "883 Centreforce",
+   "posted": "2026-06",
+   "seen": "2027-01-01",
+   "newUntil": ""
+  },
+  "k klass 4": {
+   "title": "K-KLASS \"90s Fest 2020\" Lockdown DJ Mix 18th April 2020",
+   "url": "https://www.mixcloud.com/KKlass/k-klass-90s-fest-2020-lockdown-dj-mix-18th-april-2020/",
+   "platform": "Mixcloud",
+   "by": "K-Klass",
+   "posted": "2020-04-18",
+   "seen": "2027-01-01",
+   "newUntil": ""
+  },
+  "jonathan ulysses 2": {
+   "title": "Jonathan Ulysses - May 2014",
+   "url": "https://www.mixcloud.com/SpaceIbiza/jonathan-ulysses-may-2014/",
+   "platform": "Mixcloud",
+   "by": "Space Ibiza",
+   "posted": "2014",
+   "seen": "2027-01-01",
+   "newUntil": ""
+  },
+  "dirty disco sound system": {
+   "title": "Edits 'N Versions #7",
+   "url": "https://www.mixcloud.com/DirtyDiscoSoundsystem/edits-n-versions-7/",
+   "platform": "Mixcloud",
+   "by": "Dirty Disco Soundsystem",
+   "posted": "2027-01-01",
+   "seen": "2027-01-01",
+   "newUntil": "2027-01-08"
+  },
+  "dirty disco sound system 2": {
+   "title": "DDS X Malt Cross (5-12-26) #1",
+   "url": "https://www.mixcloud.com/DirtyDiscoSoundsystem/dds-x-malt-cross-5-12-26-1/",
+   "platform": "Mixcloud",
+   "by": "Dirty Disco Soundsystem",
+   "posted": "2026-12",
    "seen": "2027-01-01",
    "newUntil": ""
   }
@@ -16043,13 +16088,21 @@
   {
    "name": "Dirty Disco Sound System",
    "key": "dirty disco sound system",
-   "sound": "",
+   "sound": "Disco, dub, electronica and post-punk.",
    "gigs": [
     "ts15b-34",
     "ts15b-35"
    ],
-   "mixes": [],
-   "profiles": []
+   "mixes": [
+    "dirty disco sound system",
+    "dirty disco sound system 2"
+   ],
+   "profiles": [
+    {
+     "label": "Mixcloud",
+     "url": "https://www.mixcloud.com/DirtyDiscoSoundsystem/"
+    }
+   ]
   },
   {
    "name": "Shy FX",
@@ -16270,7 +16323,7 @@
   {
    "name": "K-Klass",
    "key": "k klass",
-   "sound": "",
+   "sound": "Funky, vocal house.",
    "gigs": [
     "lz01"
    ],
@@ -16288,7 +16341,7 @@
   {
    "name": "Inland Knights",
    "key": "inland knights",
-   "sound": "",
+   "sound": "Nottingham house duo (Drop Music).",
    "gigs": [
     "lz01"
    ],
@@ -16311,7 +16364,8 @@
     "lz01"
    ],
    "mixes": [
-    "jonathan ulysses"
+    "jonathan ulysses",
+    "jonathan ulysses 2"
    ],
    "profiles": [
     {
