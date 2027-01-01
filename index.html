@@ -164,6 +164,7 @@ dialog#lsheet::backdrop{background:rgba(20,16,15,.55)}
 .mq .n{font-family:Anton,Impact,sans-serif;font-size:22px;min-width:1.4em;text-align:center}
 .mq .b{flex:1;min-width:0;display:grid;gap:2px}.mq .mt{color:var(--ink);font-weight:800;text-decoration:none;line-height:1.3}.mq .mt:hover{text-decoration:underline}
 .mq .w{font-size:13px;color:var(--soft)}.mq .mstar{margin:0}
+.mdel{flex:none;width:44px;height:44px;margin:-5px -8px -5px 0;border:0;border-radius:50%;background:none;color:var(--soft);font-size:18px;line-height:1;cursor:pointer}.mdel:hover{color:var(--ink)}
 .dj .mix{border-radius:12px;padding:6px 12px;line-height:1.3;display:flex;width:fit-content;max-width:100%}
 .dj.has{border-color:var(--c,#ff3b1f)}
 .gold{position:relative;margin:22px 0 6px;padding:22px 20px 20px;border-radius:18px;border:2px solid #8a6508;color:#241800;
@@ -199,7 +200,8 @@ dialog#reader::backdrop{background:rgba(20,16,15,.65)}
 .facts b{display:block;font-size:13px;color:var(--soft)}
 .rbody ul{padding-left:18px;font-size:15px}
 footer{padding:28px max(5vw,16px);border-top:3px solid var(--ink);font-size:14px;color:var(--soft)}
-.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:9;max-width:calc(100% - 32px)}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;z-index:9;width:max-content;max-width:calc(100% - 32px)}
+.toast button{font:inherit;color:inherit;background:none;border:0;text-decoration:underline;cursor:pointer;padding:10px 8px;margin:-10px -8px -10px 6px}
 .toast[hidden]{display:none}
 @media(max-width:980px){.posters{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,44%);overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 10px}.poster{scroll-snap-align:start}}
 @media(max-width:600px){.posters{grid-auto-columns:72%}}
@@ -372,7 +374,7 @@ a.mbtn{display:inline-flex;align-items:center;text-decoration:none}
     <div class="grid" id="venues"></div>
   </div></section>
   <section class="panel band" id="p-saved" hidden><div class="wrap">
-    <h2>Saved</h2><p class="lede">Star gigs and mixes to keep them here. Saved on this phone only.</p>
+    <h2>Saved</h2><p class="lede">Star gigs and mixes to keep them here. Tap ✕ to take a mix off. Saved on this phone only.</p>
     <div id="savedMixes"></div>
     <h3 class="sh">Your gigs</h3>
     <div class="tools"><span id="crewTools" style="display:contents"><a class="btn" href="crew/">Gig Crew: who's going? →</a></span><button class="btn o" type="button" id="share">Copy my list</button><button class="btn o" type="button" id="savedCal">Add all to calendar</button><a class="btn o" href="feedback/?from=saved">Send feedback</a></div>
@@ -463,7 +465,7 @@ const col=g=>(G[g]||G.pop)[1];
 const lab=g=>(G[g]||G.pop)[0];
 const LS='notts-gigs';let st={};try{st=JSON.parse(localStorage.getItem(LS))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
-st.saved=Array.isArray(st.saved)?st.saved:[];st.going=Array.isArray(st.going)?st.going.filter(x=>st.saved.includes(x)):[];st.snooze=st.snooze&&typeof st.snooze==='object'?st.snooze:{};st.mixes=Array.isArray(st.mixes)?st.mixes.filter(m=>m&&m.url):[];
+st.saved=Array.isArray(st.saved)?st.saved:[];st.going=Array.isArray(st.going)?st.going.filter(x=>st.saved.includes(x)):[];st.snooze=st.snooze&&typeof st.snooze==='object'?st.snooze:{};st.mixes=Array.isArray(st.mixes)?st.mixes.filter(m=>m&&m.url):[];st.mixHide=Array.isArray(st.mixHide)?st.mixHide:[];
 const V={when:'week',genre:'all',venue:'all',q:'',price:'any',mw:'week'};
 let D={gigs:[],news:[],rising:[],venues:[],regulars:[],stories:[],links:{},storyTheme:''};
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
@@ -471,7 +473,7 @@ const dOf=s=>new Date(s+'T12:00:00');
 const dayLabel=s=>dOf(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
 const dayDiff=s=>Math.round((dOf(s)-today()-12*36e5)/864e5);
 const tmins=t=>{if(!t)return 2000;const[h,m]=t.split(':').map(Number);return(h<6?h+24:h)*60+(m||0)};
-let tt=0;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2600)};
+let tt=0;const toast=(m,undo)=>{$('toast').textContent=m;if(undo)$('toast').insertAdjacentHTML('beforeend',` <button type="button" id="${undo}">Undo</button>`);$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,undo?7000:2600)};
 
 const upcoming=()=>D.gigs.filter(g=>dayDiff(g.date)>=0).sort((a,b)=>a.date.localeCompare(b.date)||tmins(a.time)-tmins(b.time));
 // Live "what's on" line for the masthead, rebuilt from the gig list every time the page opens (no AI, no network)
@@ -569,16 +571,16 @@ const VK=[['all','All'],['big','Gig venues'],['club','Clubs'],['small','Small ro
 const renderVenues=()=>{const mw=V.mw||'all',up=upcoming().filter(g=>mw==='tonight'?dayDiff(g.date)===0:mw==='week'?dayDiff(g.date)<=6:true),hits=v=>up.filter(g=>g.venue===v.name||g.venue.includes(v.name)).length;$('vkind').innerHTML=VK.map(([k,l])=>`<button class="chip" type="button" data-vk="${k}" aria-pressed="${(V.vk||'all')===k}">${l}</button>`).join('');
   const vsort=n=>n.replace(/^the\s+/i,'').toLowerCase();const VL=D.venues.filter(v=>((V.vk||'all')==='all'||(v.kind||'big')===V.vk)&&(mw==='all'||hits(v)>0)).slice().sort((a,b)=>(hits(b)>0)-(hits(a)>0)||vsort(a.name).localeCompare(vsort(b.name)));$('venues').innerHTML=VL.length?VL.map(v=>{const u=safe(v.url),n=hits(v);
   return`<article class="card"><span class="src">${esc(v.address?v.address+(v.postcode?', '+v.postcode:''):v.area)}${v.cap?' · capacity '+esc(v.cap):''}</span><h3>${esc(v.name)}</h3><p>${esc(v.blurb)}</p><div class="row" style="justify-content:flex-start;flex-wrap:wrap">${n?`<button class="btn" type="button" data-showvenue="${esc(v.name)}">${n} ${mw==='tonight'?'tonight':mw==='week'?'this week':'upcoming'}</button>`:'<span class="src" style="align-self:center">No gigs listed right now</span>'}${u&&u!==safe(v.ra)?`<a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">${esc(v.source==='Official site'?'Venue site':v.source)}</a>`:''}${safe(v.ra)?`<a class="btn o" href="${esc(safe(v.ra))}" target="_blank" rel="noopener">On RA</a>`:''}</div></article>`}).join(''):`<div class="empty">No venues with gigs ${mw==='tonight'?'tonight':'in the next 7 days'}${(V.vk||'all')!=='all'?' of this type':''}.</div>`};
-const savedQueue=s=>{const out=[],seen=new Set(),X=D.mixes||{};const add=(m,dj,why)=>{const u=safe(m&&m.url);if(!u||seen.has(u))return;seen.add(u);out.push({m,dj,why,u})};
+const savedQueue=s=>{const out=[],seen=new Set(),X=D.mixes||{};const add=(m,dj,why)=>{const u=safe(m&&m.url);if(!u||seen.has(u)||(why!=='starred'&&st.mixHide.includes(u)))return;seen.add(u);out.push({m,dj,why,u})};
   st.mixes.forEach(x=>add(x,x.dj,'starred'));
   s.forEach(g=>{const lbl=dOf(g.date).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' · '+g.venue;const mf=mixFor(g);if(mf)add(mf,g.artist,lbl);
     (D.djs||[]).filter(d=>Array.isArray(d.gigs)&&d.gigs.includes(g.id)).forEach(d=>(d.mixes||[]).forEach(k=>X[k]&&add(X[k],d.name,lbl)))});
   return out};
 let QI=0;
 const renderSavedMixes=s=>{const q=savedQueue(s);if(QI>=q.length)QI=0;
-  $('savedMixes').innerHTML=`<h3 class="sh">Your mixes</h3>`+(q.length?`<div class="tools"><button class="btn" type="button" id="playNext" data-next="1">▶ Play ${QI?'next':'first'} · ${QI+1} of ${q.length}</button><button class="btn o" type="button" id="copyMixes">Copy mix links</button></div>
-  <ol class="mq">${q.map((x,i)=>`<li class="${i<QI?'done':''}${i===QI?' cur':''}"><span class="n">${i+1}</span><div class="b"><a class="mt" href="${esc(x.u)}" target="_blank" rel="noopener" data-qi="${i}">▶ ${esc(x.m.title||'Mix')}</a><span class="w">${esc(x.dj||'')}${x.m.platform?' · '+esc(x.m.platform):''}${x.why==='starred'?'':' · from your gig: '+esc(x.why)}</span></div>${mstar(x.m,x.dj)}</li>`).join('')}</ol>`
-  :'<div class="empty">No mixes yet. Tap ★ next to any mix on the DJ mixes tab, or save a club night that has one.</div>')};
+  $('savedMixes').innerHTML=`<h3 class="sh">Your mixes</h3>`+(q.length?`<div class="tools"><button class="btn" type="button" id="playNext" data-next="1">▶ Play ${QI?'next':'first'} · ${QI+1} of ${q.length}</button><button class="btn o" type="button" id="copyMixes">Copy mix links</button><button class="btn o" type="button" id="clearMixes">Remove all</button></div>
+  <ol class="mq">${q.map((x,i)=>`<li class="${i<QI?'done':''}${i===QI?' cur':''}"><span class="n">${i+1}</span><div class="b"><a class="mt" href="${esc(x.u)}" target="_blank" rel="noopener" data-qi="${i}">▶ ${esc(x.m.title||'Mix')}</a><span class="w">${esc(x.dj||'')}${x.m.platform?' · '+esc(x.m.platform):''}${x.why==='starred'?'':' · from your gig: '+esc(x.why)}</span></div>${x.why==='starred'?'':mstar(x.m,x.dj)}<button class="mdel" type="button" data-mdel="${esc(x.u)}" aria-label="Remove from your mixes: ${esc(x.m.title||'Mix')}">✕</button></li>`).join('')}</ol>`
+  :'<div class="empty">No mixes here. Tap ★ next to any mix on the DJ mixes tab, or save a club night that has one.</div>')};
 const crewGigs=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}'),P=c.posted||{},m={};(c.list||[]).forEach(x=>(Array.isArray(P[x.g])?P[x.g]:[]).forEach(p=>{if(p&&p.id)(m[p.id]=m[p.id]||[]).push({n:x.n||'My crew',s:p.s})}));return m}catch(e){return{}}};
 let CREWED=crewGigs();
 const myCrews=()=>{try{const c=JSON.parse(localStorage.getItem('notts-crews')||'{}');return (c.list||[]).filter(x=>x&&/^[A-Za-z0-9]{12,40}$/.test(x.g||''))}catch(e){return[]}};
@@ -602,6 +604,10 @@ const svcActs=name=>{const L=D.links||{},AL=D.linkAlias||{},n=String(name||''),s
   return[...by.values()]};
 const svcLinks=name=>svcActs(name).flatMap(a=>a.ls);
 const pill=l=>{const u=safe(l&&l.url);if(!u)return'';const c=/open\.spotify\.com/.test(u)?'sp':/music\.apple\.com/.test(u)?'am':/soundcloud\.com/.test(u)?'sc':/mixcloud\.com/.test(u)?'mc':'ot';return`<a class="svc ${c}" href="${esc(u)}" target="_blank" rel="noopener">${esc(l.label||'Listen')}</a>`};
+let MIXUNDO=null;
+const dropMixes=urls=>{MIXUNDO={mixes:st.mixes.slice(),hide:st.mixHide.slice(),qi:QI};const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));QI-=q.slice(0,QI).filter(x=>urls.includes(x.u)).length;
+  st.mixes=st.mixes.filter(x=>!urls.includes(safe(x.url)));st.mixHide=[...new Set([...st.mixHide,...urls])].slice(-500);save();mixesChanged();toast(urls.length===1?'Mix removed':urls.length+' mixes removed','undoMix')};
+const mixesChanged=()=>{renderMixes();renderGigs();renderSaved();renderAhead();renderLocal()};
 const svc=name=>svcLinks(name).map(pill).join('');
 const storyFor=name=>D.stories.find(s=>norm(s.name)===norm(name));
 const djWin=()=>{const up=upcoming();const lim=new Date(today().getTime()+62*864e5);return (Array.isArray(D.djs)?D.djs:[]).map(dj=>{const gs=up.filter(g=>(dj.gigs||[]).includes(g.id)&&dOf(g.date)<=lim);return gs.length?{...dj,next:gs[0]}:null}).filter(Boolean).sort((a,b)=>a.next.date.localeCompare(b.next.date))};
@@ -690,7 +696,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   if(b.dataset.vk){V.vk=b.dataset.vk;renderVenues();return}
   if(b.dataset.when){V.when=b.dataset.when;renderGigs();return}
   if(b.dataset.genre){V.genre=b.dataset.genre;renderGigs();return}
-  if(b.dataset.mstar){const u=b.dataset.mstar,i=st.mixes.findIndex(x=>x.url===u);if(i<0){const r=MIXIDX[u]||{m:{url:u}};const m=r.m;st.mixes.push({url:u,title:m.title||'',platform:m.platform||'',by:m.by||'',posted:m.posted||'',dj:r.dj||'',at:new Date().toISOString().slice(0,10)})}else st.mixes.splice(i,1);save();if($('lsheet').open)fillLS();renderMixes();renderGigs();renderSaved();renderAhead();renderLocal();toast(i<0?'Mix saved':'Mix removed');return}
+  if(b.dataset.mstar){const u=b.dataset.mstar,i=st.mixes.findIndex(x=>x.url===u);if(i<0){st.mixHide=st.mixHide.filter(x=>x!==u);const r=MIXIDX[u]||{m:{url:u}};const m=r.m;st.mixes.push({url:u,title:m.title||'',platform:m.platform||'',by:m.by||'',posted:m.posted||'',dj:r.dj||'',at:new Date().toISOString().slice(0,10)})}else st.mixes.splice(i,1);save();if($('lsheet').open)fillLS();renderMixes();renderGigs();renderSaved();renderAhead();renderLocal();toast(i<0?'Mix saved':'Mix removed');return}
+  if(b.dataset.mdel){const all=[...document.querySelectorAll('[data-mdel]')],i=all.indexOf(b);dropMixes([b.dataset.mdel]);const left=document.querySelectorAll('[data-mdel]');if(left.length)left[Math.min(i,left.length-1)].focus({preventScroll:true});return}
+  if(b.id==='clearMixes'){dropMixes(savedQueue(upcoming().filter(g=>st.saved.includes(g.id))).map(x=>x.u));return}
+  if(b.id==='undoMix'){if(MIXUNDO){st.mixes=MIXUNDO.mixes;st.mixHide=MIXUNDO.hide;QI=MIXUNDO.qi;MIXUNDO=null;save();mixesChanged();toast('Mixes put back')}return}
   if(b.dataset.next){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));if(!q.length)return;const x=q[QI%q.length];window.open(x.u,'_blank','noopener');QI=(QI+1)%q.length;renderSaved();return}
   if(b.id==='copyMixes'){const q=savedQueue(upcoming().filter(g=>st.saved.includes(g.id)));const txt=q.map((x,i)=>`${i+1}. ${x.dj?x.dj+' – ':''}${x.m.title||''}\n${x.u}`).join('\n\n');(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Mix links copied'),()=>toast('Copy not available'));return}
   if(b.dataset.tocrew){CREWPICK=CREWPICK===b.dataset.tocrew?null:b.dataset.tocrew;renderGigs();renderSaved();renderAhead();renderLocal();return}
